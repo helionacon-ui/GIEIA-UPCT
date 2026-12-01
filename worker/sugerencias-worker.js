@@ -1,4 +1,5 @@
 // Cloudflare Worker: recibe sugerencias de las guías (sin cuenta) y las crea como issue en GIEIA-UPCT.
+// Despliegue automático desde GitHub (Workers Builds).
 // Secreto necesario (Settings → Variables → Secret): GITHUB_TOKEN = token fine-grained con
 // acceso SOLO al repo helionacon-ui/GIEIA-UPCT y permiso «Issues: Read and write».
 const REPO = 'helionacon-ui/GIEIA-UPCT';
