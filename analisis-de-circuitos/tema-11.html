@@ -1,18 +1,16 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>T11 Redes de dos puertas (cuadripolos) · Análisis de Circuitos · Apuntes</title>
-<meta name="description" content="Análisis de Circuitos (GIEyA): tema 11, Redes de dos puertas (cuadripolos)">
-
-
+<meta content="Análisis de Circuitos (GIEyA): tema 11, Redes de dos puertas (cuadripolos)" name="description"/>
 <script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="style.css?v=20261201d">
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -101,48 +99,86 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#b06a00">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Circuitos">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#b06a00" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Circuitos" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes, boletines y prácticas) · página creada en noviembre de 2026</p></div>
-<div class="crumb"><a href="index.html">Análisis de Circuitos</a><span class="sep">›</span><span>Cuadripolos y elementos no lineales</span><span class="sep">›</span><span>T11 · Redes de dos puertas (cuadripolos)</span></div><a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<div class="crumb"><a href="index.html">Análisis de Circuitos</a><span class="sep">›</span><span>Cuadripolos y elementos no lineales</span><span class="sep">›</span><span>T11 · Redes de dos puertas (cuadripolos)</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav aria-label="Índice" class="toc"><a href="index.html" style="--tc:var(--c0)">Portada</a><div class="grp">Empezar</div><a href="index.html#cero" style="--tc:var(--c0)">Empieza aquí desde cero</a><a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a><a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a><div class="grp">Primer parcial · continua y fasores</div><a href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes eléctricas</a><a href="tema-02.html" style="--tc:var(--c3)">T2 Circuitos de corriente continua: reducción de redes</a><a href="tema-03.html" style="--tc:var(--c4)">T3 Teoremas fundamentales en continua</a><a href="tema-04.html" style="--tc:var(--c5)">T4 Ondas periódicas, señal senoidal y fasor</a><a href="tema-05.html" style="--tc:var(--c6)">T5 R, L y C en alterna: impedancia y admitancia</a><a href="tema-06.html" style="--tc:var(--c7)">T6 Potencia en corriente alterna</a><div class="grp">Segundo parcial · alterna, transitorios y trifásica</div><a href="tema-07.html" style="--tc:var(--c8)">T7 Teoremas fundamentales en alterna</a><a href="tema-08.html" style="--tc:var(--c1)">T8 Régimen transitorio</a><a href="tema-09.html" style="--tc:var(--c2)">T9 Sistemas trifásicos equilibrados</a><a href="tema-10.html" style="--tc:var(--c3)">T10 Potencia en sistemas trifásicos</a><div class="grp">Cuadripolos y elementos no lineales</div><a href="tema-11.html" class="on" aria-current="page" style="--tc:var(--c4)">T11 Redes de dos puertas (cuadripolos)</a><a href="tema-12.html" style="--tc:var(--c5)">T12 Elementos no lineales: diodos y transistores</a><div class="grp">Practicar</div><a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a><a href="examenes.html" style="--tc:var(--c8)">Problemas tipo resueltos</a><a href="problemas.html" style="--tc:var(--c8)">Los boletines oficiales</a><a href="laboratorio.html" style="--tc:var(--c7)">Prácticas de laboratorio</a><a href="formulario.html" style="--tc:var(--c8)">Formulario</a></nav>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Primer parcial · continua y fasores</div>
+<a href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes eléctricas</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Circuitos de corriente continua: reducción de redes</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Teoremas fundamentales en continua</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Ondas periódicas, señal senoidal y fasor</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 R, L y C en alterna: impedancia y admitancia</a>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Potencia en corriente alterna</a>
+<div class="grp">Segundo parcial · alterna, transitorios y trifásica</div>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Teoremas fundamentales en alterna</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Régimen transitorio</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Sistemas trifásicos equilibrados</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Potencia en sistemas trifásicos</a>
+<div class="grp">Cuadripolos y elementos no lineales</div>
+<a aria-current="page" class="cur" href="tema-11.html" style="--tc:var(--c4)">T11 Redes de dos puertas (cuadripolos)</a>
+<a href="tema-12.html" style="--tc:var(--c5)">T12 Elementos no lineales: diodos y transistores</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<a href="problemas.html" style="--tc:var(--c8)">Los boletines oficiales</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas tipo resueltos</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas de laboratorio</a>
+</nav>
 <main>
 <section class="sec tema" style="--tc:var(--c4);--tcs:var(--c4s)">
-<div class="sh"><span aria-hidden="true" class="badge">11</span><div class="shx"><p class="kick">Cuadripolos y elementos no lineales · Tema 11</p><h2 id="t11">Redes de dos puertas (cuadripolos)</h2><div class="tags"><span class="tag">Cuadripolos y elementos no lineales</span><span class="tag">Segundo parcial</span></div></div></div>
-<div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> describir un bloque de dos terminales de entrada y dos de salida con los parámetros z, y, h y g, saber cuándo usar cada juego y combinar cuadripolos en serie y en paralelo.</p>
+<div class="sh"><span aria-hidden="true" class="badge">11</span><div class="shx"><p class="kick">Cuadripolos y elementos no lineales · Tema 11</p><h2 id="t11">Redes de dos puertas (cuadripolos)</h2><div class="tags"><span class="tag">Cuadripolos y elementos no lineales</span><span class="tag">Segundo parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Cómo se mide cada parámetro:</b> Todos los juegos se obtienen igual: se anula una variable y se mide el cociente.</li><li><b>Las cuatro descripciones:</b> Un cuadripolo lineal y sin fuentes independientes internas queda descrito por cuatro números complejos.</li><li><b>Reciprocidad y simetría:</b> Un amplificador con transistor no es recíproco: h<sub>21</sub>=β es grande y h<sub>12</sub> casi cero.</li><li><b>Equivalentes en T y en π:</b> Cualquier cuadripolo recíproco se puede sustituir por tres impedancias.</li></ul><div class="go"><a href="reels.html#r-t11-1">▶ Reels del tema →</a></div></div>
+<details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> describir un bloque de dos terminales de entrada y dos de salida con los parámetros z, y, h y g, saber cuándo usar cada juego y combinar cuadripolos en serie y en paralelo.</p>
 <p class="lede">Un <b>cuadripolo</b> (o red de dos puertas) es una caja con un par de bornes de entrada y otro de salida. No importa lo que haya dentro: basta con cuatro números que relacionen \(V_1, I_1, V_2, I_2\). Es la forma de analizar un amplificador, un filtro o una línea sin repetir todo el circuito interno.</p>
 <p class="run"><b>Convenio:</b> las dos corrientes entran por el terminal superior de su puerta. De las cuatro magnitudes, dos son independientes y dos dependientes; según cuáles elijas sale un juego de parámetros distinto.</p>
 <p class="run"><b>Impedancia (z):</b> \(V=\mathbf{z}I\), se miden dejando puertas en <b>abierto</b>. <b>Admitancia (y):</b> \(I=\mathbf{y}V\), en <b>cortocircuito</b>. <b>Híbridos (h):</b> mezclan \(V_1, I_2\) en función de \(I_1, V_2\): son los del transistor. <b>Inversos (g):</b> los contrarios de h.</p>
 <p class="run"><b>Asociación:</b> en serie se suman las matrices <b>z</b>; en paralelo, las <b>y</b>; en cascada, se multiplican las matrices de transmisión <b>ABCD</b>.</p>
-</div>
+</div></div></details>
 <details class="nom"><summary><span aria-hidden="true" class="nom-ic">Aa</span>Nomenclatura del tema 11 <span class="src">6 símbolos</span></summary><div class="inner">
 <div class="tw"><table><tr><th>Símbolo</th><th>Qué significa</th><th>Unidades · ejemplo</th></tr><tr><td class="sym">z₁₁, z₁₂, z₂₁, z₂₂</td><td>Parámetros de impedancia</td><td class="u">Ω; con puertas en abierto</td></tr><tr><td class="sym">y₁₁ … y₂₂</td><td>Parámetros de admitancia</td><td class="u">S; con puertas en cortocircuito</td></tr><tr><td class="sym">h₁₁, h₁₂, h₂₁, h₂₂</td><td>Parámetros híbridos</td><td class="u">Ω, –, –, S</td></tr><tr><td class="sym">A, B, C, D</td><td>Parámetros de transmisión</td><td class="u">para cascada</td></tr><tr><td class="sym">Recíproco</td><td>z₁₂ = z₂₁ (sin fuentes dependientes)</td><td class="u">—</td></tr><tr><td class="sym">Simétrico</td><td>z₁₁ = z₂₂</td><td class="u">—</td></tr></table></div></div></details>
-<!--amp1--><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Cómo se mide cada parámetro</p><p class="lede">Todos los juegos se obtienen igual: se anula una variable y se mide el cociente. Lo único que cambia es <b>qué</b> se anula.</p>
+<!--amp1--><details class="fold"><summary>Explicación ampliada <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Cómo se mide cada parámetro</p><p class="lede">Todos los juegos se obtienen igual: se anula una variable y se mide el cociente. Lo único que cambia es <b>qué</b> se anula.</p>
 <div class="tw"><table><tr><th>Parámetro</th><th>Definición</th><th>Ensayo</th></tr><tr><td>z₁₁</td><td>V₁/I₁ con I₂ = 0</td><td>Salida en <b>abierto</b></td></tr><tr><td>z₂₁</td><td>V₂/I₁ con I₂ = 0</td><td>Salida en abierto</td></tr><tr><td>y₁₁</td><td>I₁/V₁ con V₂ = 0</td><td>Salida en <b>cortocircuito</b></td></tr><tr><td>h₁₁</td><td>V₁/I₁ con V₂ = 0</td><td>Salida en cortocircuito</td></tr><tr><td>h₂₂</td><td>I₂/V₂ con I₁ = 0</td><td>Entrada en <b>abierto</b></td></tr></table></div><p class="run"><b>Regla para no perderse:</b> si el subíndice de la variable que anulas es una <b>corriente</b> (I = 0), la puerta va en <b>abierto</b>; si es una <b>tensión</b> (V = 0), va en <b>cortocircuito</b>.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> El signo de \(I_2\) es la fuente de error número uno. Con el convenio estándar \(I_2\) <b>entra</b> en la red por el borne superior de la puerta 2. Si en el problema la dibujan saliendo, hay que cambiarle el signo en las cuatro ecuaciones, no solo en una.</div>
-</div><!--/amp1--><!--manim:ac-t11--><figure class="fig manim-fig" id="anim-ac-t11"><p class="ft">Animación · Parámetros Z de un cuadripolo</p><div class="manim" data-anim="ac-t11"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t11-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+</div></div></details><!--/amp1--><!--manim:ac-t11--><figure class="fig manim-fig" id="anim-ac-t11"><p class="ft">Animación · Parámetros Z de un cuadripolo</p><div class="manim" data-anim="ac-t11"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
+<!--deep--><details class="fold" id="t11-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Las cuatro descripciones</h4>
 <div class="box key deepnote"><b>Idea clave.</b> un cuadripolo lineal y sin fuentes independientes internas queda descrito por <b>cuatro</b> números complejos. Cuál de los cuatro juegos usar es una cuestión de comodidad, no de física: todos describen la misma caja.</div>
-<div class="eqd">\[\begin{bmatrix}V_1\\V_2\end{bmatrix}=\begin{bmatrix}z_{11}&z_{12}\\z_{21}&z_{22}\end{bmatrix}\begin{bmatrix}I_1\\I_2\end{bmatrix}\qquad\begin{bmatrix}I_1\\I_2\end{bmatrix}=\begin{bmatrix}y_{11}&y_{12}\\y_{21}&y_{22}\end{bmatrix}\begin{bmatrix}V_1\\V_2\end{bmatrix}\]</div>
-<div class="eqd">\[\begin{bmatrix}V_1\\I_2\end{bmatrix}=\begin{bmatrix}h_{11}&h_{12}\\h_{21}&h_{22}\end{bmatrix}\begin{bmatrix}I_1\\V_2\end{bmatrix}\]</div>
+<div class="eqd">\[\begin{bmatrix}V_1\\V_2\end{bmatrix}=\begin{bmatrix}z_{11}&amp;z_{12}\\z_{21}&amp;z_{22}\end{bmatrix}\begin{bmatrix}I_1\\I_2\end{bmatrix}\qquad\begin{bmatrix}I_1\\I_2\end{bmatrix}=\begin{bmatrix}y_{11}&amp;y_{12}\\y_{21}&amp;y_{22}\end{bmatrix}\begin{bmatrix}V_1\\V_2\end{bmatrix}\]</div>
+<div class="eqd">\[\begin{bmatrix}V_1\\I_2\end{bmatrix}=\begin{bmatrix}h_{11}&amp;h_{12}\\h_{21}&amp;h_{22}\end{bmatrix}\begin{bmatrix}I_1\\V_2\end{bmatrix}\]</div>
 <p>Las matrices <b>z</b> e <b>y</b> son inversas una de la otra, \(\mathbf{y}=\mathbf{z}^{-1}\), siempre que ninguna sea singular. Hay redes para las que uno de los juegos <b>no existe</b>: un transformador ideal, por ejemplo, no tiene parámetros z ni y, pero sí ABCD.</p>
 <h4><span class="hn">2</span>Reciprocidad y simetría</h4>
 <ul><li><b>Recíproca:</b> \(z_{12}=z_{21}\) (equivalentemente \(y_{12}=y_{21}\), \(h_{12}=-h_{21}\)). Lo son todas las redes hechas solo de R, L, C y transformadores: no hay fuentes dependientes dentro. Es la traducción en cuadripolos del teorema de reciprocidad del tema 3.</li><li><b>Simétrica:</b> \(z_{11}=z_{22}\). La red se ve igual desde las dos puertas; se puede dar la vuelta sin que nada cambie.</li></ul>
@@ -154,22 +190,24 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <p>Si la red <b>no</b> es recíproca hace falta una cuarta rama: una fuente dependiente. Es exactamente el modelo híbrido del transistor del que se habla en Electrónica Analógica.</p>
 <h4><span class="hn">4</span>Asociación de cuadripolos</h4>
 <div class="tw"><table><tr><th>Conexión</th><th>Qué se suma</th><th>Condición</th></tr><tr><td>Serie-serie</td><td>Matrices <b>z</b></td><td>Prueba de Brune</td></tr><tr><td>Paralelo-paralelo</td><td>Matrices <b>y</b></td><td>Prueba de Brune</td></tr><tr><td>Serie-paralelo</td><td>Matrices <b>h</b></td><td>—</td></tr><tr><td>Cascada</td><td>Se <b>multiplican</b> las ABCD</td><td>Siempre vale</td></tr></table></div><div class="box trap deepnote"><b>Cuidado.</b> Sumar matrices solo es legítimo si al conectar las redes <b>no se altera</b> el funcionamiento interno de ninguna (la llamada prueba de Brune). Con masas comunes mal colocadas la suma falla. La cascada con ABCD no tiene ese problema, y por eso es la que se usa en líneas de transmisión y filtros en escalera.</div>
-<div class="eqd">\[\begin{bmatrix}V_1\\I_1\end{bmatrix}=\begin{bmatrix}A&B\\C&D\end{bmatrix}\begin{bmatrix}V_2\\-I_2\end{bmatrix}\qquad \mathbf{T}_{\text{total}}=\mathbf{T}_1\mathbf{T}_2\cdots\mathbf{T}_n\]</div>
+<div class="eqd">\[\begin{bmatrix}V_1\\I_1\end{bmatrix}=\begin{bmatrix}A&amp;B\\C&amp;D\end{bmatrix}\begin{bmatrix}V_2\\-I_2\end{bmatrix}\qquad \mathbf{T}_{\text{total}}=\mathbf{T}_1\mathbf{T}_2\cdots\mathbf{T}_n\]</div>
 <h4><span class="hn">5</span>Funciones de un cuadripolo cargado</h4>
 <p>Con una carga \(Z_L\) en la salida y una fuente de impedancia \(Z_S\) en la entrada:</p>
 <div class="eqd">\[Z_{in}=z_{11}-\frac{z_{12}z_{21}}{z_{22}+Z_L}\qquad Z_{out}=z_{22}-\frac{z_{12}z_{21}}{z_{11}+Z_S}\]</div>
 <div class="eqd">\[A_v=\frac{V_2}{V_1}=\frac{z_{21}Z_L}{z_{11}(z_{22}+Z_L)-z_{12}z_{21}}\]</div>
 <p>El segundo término de \(Z_{in}\) es el <b>efecto de la carga reflejado a la entrada</b>: si la red es unilateral (\(z_{12}=0\)), desaparece y la entrada no se entera de lo que haya en la salida. Esa es la ventaja de los circuitos unilaterales.</p>
-</div><!--/deep--><h3 id="t11-ejercicios">Ejercicios tipo, paso a paso</h3><details class="paso"><summary><span class="pn">1</span>Red en T con Z_a = 10 Ω, Z_b = 20 Ω, Z_c = 30 Ω: parámetros z.</summary><div class="inner"><p>\(z_{11}=10+30=40\ \Omega\); \(z_{22}=20+30=50\ \Omega\); \(z_{12}=z_{21}=30\ \Omega\). Es recíproca (solo resistencias) pero no simétrica (\(z_{11}\neq z_{22}\)).</p></div></details><details class="paso"><summary><span class="pn">2</span>Esa misma red cargada con R_L = 50 Ω: impedancia de entrada.</summary><div class="inner"><p>\(Z_{in}=40-\dfrac{30\times30}{50+50}=40-9=31\ \Omega\). Sin carga (\(Z_L\to\infty\)) sería \(z_{11}=40\ \Omega\): la carga la baja.</p></div></details><details class="paso"><summary><span class="pn">3</span>Convertir z a y en la misma red.</summary><div class="inner"><p>\(\Delta z=z_{11}z_{22}-z_{12}z_{21}=40(50)-900=1100\). \(y_{11}=z_{22}/\Delta z=50/1100=45{,}5\) mS; \(y_{22}=40/1100=36{,}4\) mS; \(y_{12}=y_{21}=-30/1100=-27{,}3\) mS. Sigue siendo recíproca, como debía.</p></div></details><details class="paso"><summary><span class="pn">4</span>Dos cuadripolos iguales en cascada, cada uno con A=2, B=3, C=1, D=2.</summary><div class="inner"><p>Se multiplican las matrices: \(A_t=2(2)+3(1)=7\); \(B_t=2(3)+3(2)=12\); \(C_t=1(2)+2(1)=4\); \(D_t=1(3)+2(2)=7\). Comprobación: \(AD-BC=49-48=1\), como corresponde a una red recíproca.</p></div></details>
+</div><!--/deep--></div></details><h3 id="t11-ejercicios">Ejercicios tipo, paso a paso</h3><details class="paso"><summary><span class="pn">1</span>Red en T con Z_a = 10 Ω, Z_b = 20 Ω, Z_c = 30 Ω: parámetros z.</summary><div class="inner"><p>\(z_{11}=10+30=40\ \Omega\); \(z_{22}=20+30=50\ \Omega\); \(z_{12}=z_{21}=30\ \Omega\). Es recíproca (solo resistencias) pero no simétrica (\(z_{11}\neq z_{22}\)).</p></div></details><details class="paso"><summary><span class="pn">2</span>Esa misma red cargada con R_L = 50 Ω: impedancia de entrada.</summary><div class="inner"><p>\(Z_{in}=40-\dfrac{30\times30}{50+50}=40-9=31\ \Omega\). Sin carga (\(Z_L\to\infty\)) sería \(z_{11}=40\ \Omega\): la carga la baja.</p></div></details><details class="paso"><summary><span class="pn">3</span>Convertir z a y en la misma red.</summary><div class="inner"><p>\(\Delta z=z_{11}z_{22}-z_{12}z_{21}=40(50)-900=1100\). \(y_{11}=z_{22}/\Delta z=50/1100=45{,}5\) mS; \(y_{22}=40/1100=36{,}4\) mS; \(y_{12}=y_{21}=-30/1100=-27{,}3\) mS. Sigue siendo recíproca, como debía.</p></div></details><details class="paso"><summary><span class="pn">4</span>Dos cuadripolos iguales en cascada, cada uno con A=2, B=3, C=1, D=2.</summary><div class="inner"><p>Se multiplican las matrices: \(A_t=2(2)+3(1)=7\); \(B_t=2(3)+3(2)=12\); \(C_t=1(2)+2(1)=4\); \(D_t=1(3)+2(2)=7\). Comprobación: \(AD-BC=49-48=1\), como corresponde a una red recíproca.</p></div></details>
 <h3 id="t11-trucos">Trucos de examen y errores típicos</h3><div class="deep"><div class="box key deepnote"><b>Truco.</b> Regla única para medir parámetros: si anulas una <b>corriente</b> (I = 0), la puerta va en <b>abierto</b>; si anulas una <b>tensión</b> (V = 0), en <b>cortocircuito</b>. De ahí salen los cuatro juegos sin memorizar nada más.</div><div class="box key deepnote"><b>Truco.</b> Comprueba la reciprocidad al terminar: si la red solo tiene R, L, C y transformadores, tiene que salir \(z_{12}=z_{21}\). Si no sale, hay un error de signo.</div><div class="box key deepnote"><b>Truco.</b> Red en T: \(z_{11}=Z_a+Z_c\), \(z_{22}=Z_b+Z_c\), \(z_{12}=z_{21}=Z_c\). La rama común es directamente el parámetro cruzado.</div><div class="box key deepnote"><b>Truco.</b> Para pasar de z a y, invierte la matriz: \(y_{11}=z_{22}/\Delta z\), \(y_{22}=z_{11}/\Delta z\), \(y_{12}=-z_{12}/\Delta z\). Fíjate en el <b>cruce</b> de subíndices y en el signo menos.</div><div class="box key deepnote"><b>Truco.</b> En cascada se multiplican las ABCD, y en una red recíproca debe cumplirse \(AD-BC=1\). Es la comprobación más rápida que existe.</div><div class="box trap deepnote"><b>Error típico.</b> Dibujar \(I_2\) saliendo de la red. El convenio estándar la pone <b>entrando</b>; si el enunciado la dibuja al revés hay que cambiar el signo en las cuatro ecuaciones.</div><div class="box trap deepnote"><b>Error típico.</b> Sumar matrices z de dos cuadripolos conectados en paralelo. En paralelo se suman las <b>y</b>; en serie, las z.</div><div class="box trap deepnote"><b>Error típico.</b> Olvidar que \(Z_{in}\) depende de la carga: \(Z_{in}=z_{11}-z_{12}z_{21}/(z_{22}+Z_L)\). Solo vale \(z_{11}\) si la salida está en abierto.</div></div>
 </section>
-<nav class="pager" aria-label="Páginas"><a href="tema-10.html"><small>← Anterior</small>T10 Potencia en sistemas trifásicos</a><a class="nx" href="tema-12.html"><small>Siguiente →</small>T12 · Elementos no lineales: diodos y transistores</a></nav>
+<nav aria-label="Páginas" class="pager"><a href="tema-10.html"><small>← Anterior</small>T10 Potencia en sistemas trifásicos</a><a class="nx" href="tema-12.html"><small>Siguiente →</small>T12 · Elementos no lineales: diodos y transistores</a></nav>
 <p class="inicio" style="margin:36px 0 8px;text-align:center;font-size:13px;color:var(--muted)">Guía no oficial de Análisis de Circuitos (GIEyA) · Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes, boletines y prácticas) · página creada en noviembre de 2026</p>
 </main>
 </div>
 <script src="app.js"></script>
 <script src="sims.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>
