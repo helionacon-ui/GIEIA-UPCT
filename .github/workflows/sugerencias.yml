@@ -1,0 +1,37 @@
+name: Publicar sugerencias aprobadas
+
+on:
+  issues:
+    types: [opened, edited, labeled, unlabeled, closed, reopened, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: sugerencias
+  cancel-in-progress: false
+
+jobs:
+  csv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Generar sugerencias.csv con las issues aprobadas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: node scripts/build-sugerencias.js
+      - name: Guardar si ha cambiado
+        run: |
+          if git diff --quiet -- sugerencias.csv; then echo "Sin cambios"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sugerencias.csv
+          git commit -m "Actualiza sugerencias aprobadas"
+          git pull --rebase
+          git push
