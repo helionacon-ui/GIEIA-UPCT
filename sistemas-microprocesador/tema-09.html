@@ -1,18 +1,16 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>T9 La memoria EEPROM de datos · Sistemas basados en Microprocesador · Apuntes</title>
-<meta name="description" content="Sistemas basados en Microprocesador (GIEyA): tema 9, La memoria EEPROM de datos">
-
-
+<meta content="Sistemas basados en Microprocesador (GIEyA): tema 9, La memoria EEPROM de datos" name="description"/>
 <script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="style.css?v=20261201d">
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -101,32 +99,66 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1f3c88">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Micros">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1f3c88" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Micros" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2020-09">2020/21</time> (apuntes de la asignatura, programas de teoría comentados, ejercicios de entrega y la práctica final del ascensor) · página creada en noviembre de 2026</p></div>
-<div class="crumb"><a href="index.html">Sistemas basados en Microprocesador</a><span class="sep">›</span><span>Recursos y aplicaciones</span><span class="sep">›</span><span>T9 · La memoria EEPROM de datos</span></div><a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<div class="crumb"><a href="index.html">Sistemas basados en Microprocesador</a><span class="sep">›</span><span>Recursos y aplicaciones</span><span class="sep">›</span><span>T9 · La memoria EEPROM de datos</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav aria-label="Índice" class="toc"><a href="index.html" style="--tc:var(--c0)">Portada</a><div class="grp">Empezar</div><a href="index.html#cero" style="--tc:var(--c0)">Empieza aquí desde cero</a><a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a><a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a><div class="grp">El microcontrolador y su programación</div><a href="tema-01.html" style="--tc:var(--c2)">T1 El microcontrolador PIC16F84A</a><a href="tema-02.html" style="--tc:var(--c3)">T2 El repertorio de instrucciones y la estructura de un programa</a><a href="tema-03.html" style="--tc:var(--c4)">T3 Operaciones aritméticas y lógicas: comparaciones y máscaras</a><a href="tema-04.html" style="--tc:var(--c5)">T4 Gestión del tiempo por cuenta de instrucciones</a><a href="tema-05.html" style="--tc:var(--c6)">T5 El temporizador TMR0 y el divisor de frecuencias</a><div class="grp">Recursos y aplicaciones</div><a href="tema-06.html" style="--tc:var(--c7)">T6 Puertas de entrada y salida</a><a href="tema-07.html" style="--tc:var(--c8)">T7 Periféricos: displays, teclados y actuadores</a><a href="tema-08.html" style="--tc:var(--c1)">T8 Interrupciones</a><a href="tema-09.html" style="--tc:var(--c2)" class="on" aria-current="page">T9 La memoria EEPROM de datos</a><div class="grp">Practicar</div><a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a><a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a><a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a><a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y herramientas</a><a href="formulario.html" style="--tc:var(--c8)">Formulario</a></nav>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">El microcontrolador y su programación</div>
+<a href="tema-01.html" style="--tc:var(--c2)">T1 El microcontrolador PIC16F84A</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 El repertorio de instrucciones y la estructura de un programa</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Operaciones aritméticas y lógicas: comparaciones y máscaras</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Gestión del tiempo por cuenta de instrucciones</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 El temporizador TMR0 y el divisor de frecuencias</a>
+<div class="grp">Recursos y aplicaciones</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Puertas de entrada y salida</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Periféricos: displays, teclados y actuadores</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Interrupciones</a>
+<a aria-current="page" class="cur" href="tema-09.html" style="--tc:var(--c2)">T9 La memoria EEPROM de datos</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y herramientas</a>
+</nav>
 <main>
 <section class="sec tema" style="--tc:var(--c2);--tcs:var(--c2s)">
-<div class="sh"><span aria-hidden="true" class="badge">9</span><div class="shx"><p class="kick">Recursos y aplicaciones · Tema 9</p><h2 id="t9">La memoria EEPROM de datos</h2><div class="tags"><span class="tag">Recursos y aplicaciones</span><span class="tag">Periféricos</span></div></div></div>
-<div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> leer y escribir la EEPROM del PIC respetando la secuencia obligatoria y entender sus limitaciones.</p><ul>
+<div class="sh"><span aria-hidden="true" class="badge">9</span><div class="shx"><p class="kick">Recursos y aplicaciones · Tema 9</p><h2 id="t9">La memoria EEPROM de datos</h2><div class="tags"><span class="tag">Recursos y aplicaciones</span><span class="tag">Periféricos</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>La EEPROM: memoria que no se borra al apagar:</b> El PIC16F84A tiene 64 bytes de EEPROM de datos que conservan su contenido sin alimentación (configuración del usuario, contadores, calibraciones).</li><li><b>Secuencias de lectura y escritura:</b> Lectura: (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, bsf EECON1,RD ; banco 0, movf EEDATA,0 : el dato está en W.</li><li><b>La memoria EEPROM de datos:</b> La EEPROM conserva los datos al apagar la alimentación.</li></ul><div class="go"><a href="reels.html#r-t9-1">▶ Reels del tema →</a></div></div>
+<details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> leer y escribir la EEPROM del PIC respetando la secuencia obligatoria y entender sus limitaciones.</p><ul>
 <li>La <b>EEPROM de datos</b> del PIC16F84A son <b>64 bytes</b> de memoria <b>no volátil</b>: conservan su contenido al quitar la alimentación. Es donde se guardan configuraciones, contadores que deben sobrevivir a un corte de luz, calibraciones o el último estado del sistema.</li>
 <li>No forma parte del mapa de memoria de datos: se accede a ella <b>indirectamente</b>, a través de cuatro registros. <b>EEADR</b> (dirección), <b>EEDATA</b> (dato), <b>EECON1</b> (control) y <b>EECON2</b> (un registro «fantasma» que sólo sirve para la secuencia de desbloqueo).</li>
 <li>La <b>lectura</b> es sencilla: se pone la dirección en EEADR, se activa el bit RD de EECON1 y el dato aparece en EEDATA en el ciclo siguiente.</li>
@@ -135,18 +167,18 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <li>Durante la secuencia hay que <b>deshabilitar las interrupciones</b> (borrar GIE) y volver a habilitarlas después. Una interrupción entre el 0x55 y el 0xAA rompería el desbloqueo.</li>
 <li>Una escritura tarda unos <b>10 ms</b>, muchísimo comparado con el microsegundo de una instrucción. Hay que esperar a que termine, comprobando el bit <b>WR</b> (que el hardware baja al acabar) o atendiendo la interrupción <b>EEIF</b>.</li>
 <li>La EEPROM tiene una vida limitada: del orden de <b>un millón de ciclos</b> de borrado y escritura por celda. Parece mucho, pero un programa que escriba cada segundo agota una celda en doce días. Por eso nunca se escribe en un bucle rápido: se escribe sólo cuando el dato <b>cambia</b>, y si hace falta se reparte el desgaste entre varias direcciones.</li>
-</ul></div>
+</ul></div></div></details>
 <details class="nom"><summary><span aria-hidden="true" class="nom-ic">Aa</span>Nomenclatura del tema 9 <span class="src">10 entradas</span></summary><div class="inner">
 <div class="tw"><table><tr><th>Símbolo</th><th>Significado</th><th>Unidad · nota</th></tr><tr><td class="sym">EEDATA</td><td>dato</td><td class="u">0x08 banco 0</td></tr><tr><td class="sym">EEADR</td><td>dirección</td><td class="u">0x09 banco 0</td></tr><tr><td class="sym">EECON1</td><td>control</td><td class="u">0x88 banco 1</td></tr><tr><td class="sym">EECON2</td><td>sólo para la secuencia</td><td class="u">0x89</td></tr><tr><td class="sym">RD</td><td>orden de lectura</td><td class="u"></td></tr><tr><td class="sym">WR</td><td>orden de escritura</td><td class="u">lo borra el hardware</td></tr><tr><td class="sym">WREN</td><td>permiso de escritura</td><td class="u"></td></tr><tr><td class="sym">0x55 / 0xAA</td><td>secuencia obligatoria</td><td class="u"></td></tr><tr><td class="sym">10 ms</td><td>duración de una escritura</td><td class="u"></td></tr><tr><td class="sym">10⁶</td><td>ciclos de vida por celda</td><td class="u"></td></tr></table></div></div></details>
 <figure class="fig"><p class="ft">Figura interactiva - secuencia de escritura en EEPROM y desgaste</p><div data-sim="eeprom"></div><figcaption>Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.</figcaption></figure>
-<!--amp1--><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">La EEPROM: memoria que no se borra al apagar</p><p class="lede">El PIC16F84A tiene 64 bytes de <b>EEPROM de datos</b> que conservan su contenido sin alimentación (configuración del usuario, contadores, calibraciones). No está en el mapa de la RAM: se accede de forma indirecta a través de cuatro registros: <b>EEADR</b> (dirección, 0 a 63), <b>EEDATA</b> (dato), <b>EECON1</b> (control: bits RD, WR, WREN, EEIF, WRERR) y <b>EECON2</b> (solo para la secuencia de seguridad). EEADR y EEDATA están en el banco 0; EECON1 y EECON2 en el banco 1, por eso hay que ir cambiando de banco. Escribir tarda varios milisegundos (el hardware lo hace solo y avisa con EEIF), mientras que leer es inmediato (1 ciclo).</p><p class="ft">Secuencias de lectura y escritura</p><p class="run"><b>Lectura:</b> (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, <code>bsf EECON1,RD</code>; banco 0, <code>movf EEDATA,0</code>: el dato está en W. <b>Escritura</b>: más delicada, porque una escritura accidental estropearía datos. Por eso exige una secuencia de seguridad obligatoria, sin interrupciones en medio: <b>(1)</b> dirección en EEADR y dato en EEDATA (banco 0); <b>(2)</b> en el banco 1, <code>bsf EECON1,WREN</code> (permiso); <b>(3)</b> con las interrupciones <b>desactivadas</b> (GIE = 0), <code>movlw 0x55</code>, <code>movwf EECON2</code>, <code>movlw 0xAA</code>, <code>movwf EECON2</code>; <b>(4)</b> <code>bsf EECON1,WR</code>; <b>(5)</b> esperar el fin (WR vuelve a 0, o EEIF = 1), borrar EEIF y poner WREN a 0. No se puede escribir sin WREN.</p></div><!--/amp1--><!--manim:sbm-t9--><figure class="fig manim-fig" id="anim-sbm-t9"><p class="ft">Animación · Escribir en la EEPROM</p><div class="manim" data-anim="sbm-t9"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t9-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--amp1--><details class="fold"><summary>Explicación ampliada <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">La EEPROM: memoria que no se borra al apagar</p><p class="lede">El PIC16F84A tiene 64 bytes de <b>EEPROM de datos</b> que conservan su contenido sin alimentación (configuración del usuario, contadores, calibraciones). No está en el mapa de la RAM: se accede de forma indirecta a través de cuatro registros: <b>EEADR</b> (dirección, 0 a 63), <b>EEDATA</b> (dato), <b>EECON1</b> (control: bits RD, WR, WREN, EEIF, WRERR) y <b>EECON2</b> (solo para la secuencia de seguridad). EEADR y EEDATA están en el banco 0; EECON1 y EECON2 en el banco 1, por eso hay que ir cambiando de banco. Escribir tarda varios milisegundos (el hardware lo hace solo y avisa con EEIF), mientras que leer es inmediato (1 ciclo).</p><p class="ft">Secuencias de lectura y escritura</p><p class="run"><b>Lectura:</b> (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, <code>bsf EECON1,RD</code>; banco 0, <code>movf EEDATA,0</code>: el dato está en W. <b>Escritura</b>: más delicada, porque una escritura accidental estropearía datos. Por eso exige una secuencia de seguridad obligatoria, sin interrupciones en medio: <b>(1)</b> dirección en EEADR y dato en EEDATA (banco 0); <b>(2)</b> en el banco 1, <code>bsf EECON1,WREN</code> (permiso); <b>(3)</b> con las interrupciones <b>desactivadas</b> (GIE = 0), <code>movlw 0x55</code>, <code>movwf EECON2</code>, <code>movlw 0xAA</code>, <code>movwf EECON2</code>; <b>(4)</b> <code>bsf EECON1,WR</code>; <b>(5)</b> esperar el fin (WR vuelve a 0, o EEIF = 1), borrar EEIF y poner WREN a 0. No se puede escribir sin WREN.</p></div></div></details><!--/amp1--><!--manim:sbm-t9--><figure class="fig manim-fig" id="anim-sbm-t9"><p class="ft">Animación · Escribir en la EEPROM</p><div class="manim" data-anim="sbm-t9"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
+<!--deep--><details class="fold" id="t9-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>La memoria EEPROM de datos</h4>
 <div class="box key deepnote"><b>Idea clave.</b> la EEPROM conserva los datos al apagar la alimentación. Es más lenta de escribir que la RAM, y tiene un número limitado de escrituras.</div>
 <ul><li>Se accede a través de los registros EECON1, EEADR y EEDATA.</li><li>La escritura exige una secuencia fija de instrucciones (55h y AAh) para evitar escrituras accidentales.</li></ul>
 <details class="dem"><summary><span class="pn">∴</span>Escribir y leer un dato</summary><div class="inner"><ol class="pasos"><li>Carga la dirección en EEADR y el dato en EEDATA.</li><li>Activa el bit de escritura (WREN).</li><li>Ejecuta la secuencia de desbloqueo.</li><li>Espera a que termine la escritura (bit WR a 0) antes de seguir.</li></ol>
 <div class="box trap deepnote"><b>Cuidado.</b> No apagues la alimentación durante la escritura en EEPROM: el dato puede quedar corrupto.</div></div></details>
-</div><!--/deep--><h3 id="t9-formulas">Fórmulas y conceptos que hay que saber</h3>
+</div><!--/deep--></div></details><h3 id="t9-formulas">Fórmulas y conceptos que hay que saber</h3>
 <div class="box key"><ul><li><b>Registros implicados:</b></li></ul>
 <div class="tw"><table><tr><th>Registro</th><th>Banco</th><th>Para qué</th></tr>
 <tr><td><b>EEDATA</b> (0x08)</td><td>0</td><td>dato leído o a escribir</td></tr>
@@ -286,16 +318,18 @@ Bucle   call    LeerBoton
         bsf   EECON1,RD       ; orden de lectura
         bcf   STATUS,RP0      ; banco 0
         movf  EEDATA,0        ; W = dato leído
-</code></pre><p>El hardware borra RD solo; el dato ya está en EEDATA justo después de poner RD (la lectura es de 1 ciclo).</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 3 · Orden de la secuencia de escritura</p><p>Ordena estas acciones para escribir 0xA5 en la dirección 2 y di cuántas instrucciones tiene la parte «crítica» (la que no puede interrumpirse): <code>bsf EECON1,WR</code>, <code>movlw 0x55</code>, <code>movwf EECON2</code>, <code>movlw 0xAA</code>, <code>movwf EECON2</code>.</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Con EEADR = 2, EEDATA = A5h (banco 0) y <code>bsf EECON1,WREN</code> (banco 1), y con GIE = 0: <b>1</b> <code>movlw 0x55</code>; <b>2</b> <code>movwf EECON2</code>; <b>3</b> <code>movlw 0xAA</code>; <b>4</b> <code>movwf EECON2</code>; <b>5</b> <code>bsf EECON1,WR</code>. Son <b>5 instrucciones</b> seguidas e ininterrumpibles. Si se cambia el orden, se interpone otra instrucción o se interrumpe, la escritura no se inicia (protección del chip). Después hay que esperar a que acabe, borrar EEIF y poner WREN = 0.</p></div></details></div><!--/amp2--><!--vid--><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><button class="vthumb" type="button" data-v="SiCzR16j44w" data-t="MANEJO DE LA MEMORIA EEPROM DE DATOS EN PIC Y…" aria-label="Reproducir: MANEJO DE LA MEMORIA EEPROM DE DATOS EN PIC Y…"><img src="https://i.ytimg.com/vi/SiCzR16j44w/hqdefault.jpg" alt="" loading="lazy"><span class="vplay"></span><span class="vdur">35:36</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=SiCzR16j44w" target="_blank" rel="noopener">MANEJO DE LA MEMORIA EEPROM DE DATOS EN PIC Y…</a><p class="vm">Alcides Ramos Za · YouTube</p></div></div><div class="vcard"><button class="vthumb" type="button" data-v="MW6_TrktPTc" data-t="LAS MEMORIAS FLASH, RAM, EEPROM EN EL MICRO CO…" aria-label="Reproducir: LAS MEMORIAS FLASH, RAM, EEPROM EN EL MICRO CO…"><img src="https://i.ytimg.com/vi/MW6_TrktPTc/hqdefault.jpg" alt="" loading="lazy"><span class="vplay"></span><span class="vdur">9:01</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=MW6_TrktPTc" target="_blank" rel="noopener">LAS MEMORIAS FLASH, RAM, EEPROM EN EL MICRO CO…</a><p class="vm">ELECTRONICA HOY · YouTube</p></div></div></div><script>if(!window.__vp){window.__vp=1;document.addEventListener('click',function(e){var b=e.target.closest('.vthumb');if(!b)return;var c=b.closest('.vcard');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?rel=0&autoplay=1';f.title=b.dataset.t;f.allow='accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen';f.allowFullscreen=true;c.replaceChild(f,b);});}</script></div><!--/vid--><h3 id="t9-auto">Autoevaluación</h3>
+</code></pre><p>El hardware borra RD solo; el dato ya está en EEDATA justo después de poner RD (la lectura es de 1 ciclo).</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 3 · Orden de la secuencia de escritura</p><p>Ordena estas acciones para escribir 0xA5 en la dirección 2 y di cuántas instrucciones tiene la parte «crítica» (la que no puede interrumpirse): <code>bsf EECON1,WR</code>, <code>movlw 0x55</code>, <code>movwf EECON2</code>, <code>movlw 0xAA</code>, <code>movwf EECON2</code>.</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Con EEADR = 2, EEDATA = A5h (banco 0) y <code>bsf EECON1,WREN</code> (banco 1), y con GIE = 0: <b>1</b> <code>movlw 0x55</code>; <b>2</b> <code>movwf EECON2</code>; <b>3</b> <code>movlw 0xAA</code>; <b>4</b> <code>movwf EECON2</code>; <b>5</b> <code>bsf EECON1,WR</code>. Son <b>5 instrucciones</b> seguidas e ininterrumpibles. Si se cambia el orden, se interpone otra instrucción o se interrumpe, la escritura no se inicia (protección del chip). Después hay que esperar a que acabe, borrar EEIF y poner WREN = 0.</p></div></details></div><!--/amp2--><!--vid--><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><button aria-label="Reproducir: MANEJO DE LA MEMORIA EEPROM DE DATOS EN PIC Y…" class="vthumb" data-t="MANEJO DE LA MEMORIA EEPROM DE DATOS EN PIC Y…" data-v="SiCzR16j44w" type="button"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/SiCzR16j44w/hqdefault.jpg"/><span class="vplay"></span><span class="vdur">35:36</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=SiCzR16j44w" rel="noopener" target="_blank">MANEJO DE LA MEMORIA EEPROM DE DATOS EN PIC Y…</a><p class="vm">Alcides Ramos Za · YouTube</p></div></div><div class="vcard"><button aria-label="Reproducir: LAS MEMORIAS FLASH, RAM, EEPROM EN EL MICRO CO…" class="vthumb" data-t="LAS MEMORIAS FLASH, RAM, EEPROM EN EL MICRO CO…" data-v="MW6_TrktPTc" type="button"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/MW6_TrktPTc/hqdefault.jpg"/><span class="vplay"></span><span class="vdur">9:01</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=MW6_TrktPTc" rel="noopener" target="_blank">LAS MEMORIAS FLASH, RAM, EEPROM EN EL MICRO CO…</a><p class="vm">ELECTRONICA HOY · YouTube</p></div></div></div><script>if(!window.__vp){window.__vp=1;document.addEventListener('click',function(e){var b=e.target.closest('.vthumb');if(!b)return;var c=b.closest('.vcard');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?rel=0&autoplay=1';f.title=b.dataset.t;f.allow='accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen';f.allowFullscreen=true;c.replaceChild(f,b);});}</script></div><!--/vid--><h3 id="t9-auto">Autoevaluación</h3>
 <p class="muted">Responde antes de desplegar.</p><details class="paso"><summary><span class="pn">1</span>¿Cuánta EEPROM de datos tiene el PIC16F84A?</summary><div class="inner"><p><b>64 bytes</b> no volátiles, direcciones 0 a 63.</p></div></details><details class="paso"><summary><span class="pn">2</span>¿Qué cuatro registros intervienen?</summary><div class="inner"><p>EEDATA y EEADR (banco 0), EECON1 y EECON2 (banco 1).</p></div></details><details class="paso"><summary><span class="pn">3</span>¿Cuál es la secuencia obligatoria de escritura?</summary><div class="inner"><p>Escribir <b>0x55</b> y luego <b>0xAA</b> en EECON2 y, a continuación, poner a 1 el bit WR.</p></div></details><details class="paso"><summary><span class="pn">4</span>¿Por qué existe esa secuencia?</summary><div class="inner"><p>Para que un programa descontrolado o un pico de tensión no puedan corromper la memoria por accidente.</p></div></details><details class="paso"><summary><span class="pn">5</span>¿Por qué hay que deshabilitar las interrupciones durante la escritura?</summary><div class="inner"><p>Porque una interrupción entre el 0x55 y el 0xAA rompería el desbloqueo y la escritura no ocurriría.</p></div></details><details class="paso"><summary><span class="pn">6</span>¿Cuánto tarda una escritura y cómo se sabe que acabó?</summary><div class="inner"><p>Unos <b>10 ms</b>; el hardware <b>borra el bit WR</b> al terminar (o activa EEIF).</p></div></details><details class="paso"><summary><span class="pn">7</span>¿Cuántos ciclos de escritura soporta y qué implica?</summary><div class="inner"><p>Del orden de <b>un millón</b> por celda: hay que escribir sólo cuando el dato cambie, nunca en un bucle rápido.</p></div></details>
 </section>
-<nav class="pager" aria-label="Páginas"><a href="tema-08.html"><small>← Anterior</small>T8 · Interrupciones</a><a class="nx" href="cuestiones.html"><small>Siguiente →</small>Cuestiones de teoría</a></nav>
+<nav aria-label="Páginas" class="pager"><a href="tema-08.html"><small>← Anterior</small>T8 · Interrupciones</a><a class="nx" href="cuestiones.html"><small>Siguiente →</small>Cuestiones de teoría</a></nav>
 <p class="inicio" style="margin:36px 0 8px;text-align:center;font-size:13px;color:var(--muted)">Guía no oficial de Sistemas basados en Microprocesador (GIEyA) · Datos tomados del curso <time datetime="2020-09">2020/21</time> (apuntes de la asignatura, programas de teoría comentados, ejercicios de entrega y la práctica final del ascensor) · página creada en noviembre de 2026</p>
 </main>
 </div>
 <script src="app.js"></script>
 <script src="sims.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

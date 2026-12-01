@@ -1,18 +1,16 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>T2 Sistemas de referencia y matrices de rotación · Sistemas Robotizados · Apuntes</title>
-<meta name="description" content="Sistemas Robotizados (GIEyA): tema 2, Sistemas de referencia y matrices de rotación">
-
-
+<meta content="Sistemas Robotizados (GIEyA): tema 2, Sistemas de referencia y matrices de rotación" name="description"/>
 <script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="style.css?v=20261201d">
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -101,32 +99,68 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#7b3fa6">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Robots">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#7b3fa6" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Robots" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (apuntes, prácticas de MATLAB y del robot ABB, scripts y exámenes de 2016 a 2024) · página creada en noviembre de 2026</p></div>
-<div class="crumb"><a href="index.html">Sistemas Robotizados</a><span class="sep">›</span><span>Herramientas matemáticas y cinemática directa</span><span class="sep">›</span><span>T2 · Sistemas de referencia y matrices de rotación</span></div><a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<div class="crumb"><a href="index.html">Sistemas Robotizados</a><span class="sep">›</span><span>Herramientas matemáticas y cinemática directa</span><span class="sep">›</span><span>T2 · Sistemas de referencia y matrices de rotación</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav aria-label="Índice" class="toc"><a href="index.html" style="--tc:var(--c0)">Portada</a><div class="grp">Empezar</div><a href="index.html#cero" style="--tc:var(--c0)">Empieza aquí desde cero</a><a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a><a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a><div class="grp">Herramientas matemáticas y cinemática directa</div><a href="tema-01.html" style="--tc:var(--c2)">T1 El robot industrial</a><a href="tema-02.html" style="--tc:var(--c3)" class="on" aria-current="page">T2 Sistemas de referencia y matrices de rotación</a><a href="tema-03.html" style="--tc:var(--c4)">T3 Matrices de transformación homogénea</a><a href="tema-04.html" style="--tc:var(--c5)">T4 Cuaternios</a><a href="tema-05.html" style="--tc:var(--c6)">T5 Cinemática directa: Denavit-Hartenberg</a><div class="grp">Cinemática inversa, velocidades y trayectorias</div><a href="tema-06.html" style="--tc:var(--c7)">T6 Cinemática inversa</a><a href="tema-07.html" style="--tc:var(--c8)">T7 Matriz jacobiana y singularidades</a><a href="tema-08.html" style="--tc:var(--c1)">T8 Estática y dinámica del robot</a><a href="tema-09.html" style="--tc:var(--c2)">T9 Generación de trayectorias</a><a href="tema-10.html" style="--tc:var(--c3)">T10 Programación de robots y visión artificial</a><div class="grp">Practicar</div><a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a><a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a><a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a><a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y laboratorio</a><a href="robotstudio.html" style="--tc:var(--c7)">RobotStudio paso a paso</a><a href="formulario.html" style="--tc:var(--c8)">Formulario</a></nav>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Herramientas matemáticas y cinemática directa</div>
+<a href="tema-01.html" style="--tc:var(--c2)">T1 El robot industrial</a>
+<a aria-current="page" class="cur" href="tema-02.html" style="--tc:var(--c3)">T2 Sistemas de referencia y matrices de rotación</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Matrices de transformación homogénea</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Cuaternios</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Cinemática directa: Denavit-Hartenberg</a>
+<div class="grp">Cinemática inversa, velocidades y trayectorias</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Cinemática inversa</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Matriz jacobiana y singularidades</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Estática y dinámica del robot</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Generación de trayectorias</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Programación de robots y visión artificial</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="robotstudio.html" style="--tc:var(--c7)">RobotStudio paso a paso</a>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y laboratorio</a>
+</nav>
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
-<div class="sh"><span aria-hidden="true" class="badge">2</span><div class="shx"><p class="kick">Herramientas matemáticas y cinemática directa · Tema 2</p><h2 id="t2">Sistemas de referencia y matrices de rotación</h2><div class="tags"><span class="tag">Herramientas matemáticas y cinemática directa</span><span class="tag">1.er parcial</span></div></div></div>
-<div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> representar la orientación de un sólido con una matriz de rotación, componer giros y pasar de una representación a otra.</p><ul>
+<div class="sh"><span aria-hidden="true" class="badge">2</span><div class="shx"><p class="kick">Herramientas matemáticas y cinemática directa · Tema 2</p><h2 id="t2">Sistemas de referencia y matrices de rotación</h2><div class="tags"><span class="tag">Herramientas matemáticas y cinemática directa</span><span class="tag">1.er parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Qué es una matriz de rotación:</b> Una matriz de rotación 3×3 dice cómo está girado un sistema de ejes respecto a otro; también sirve para girar un vector.</li><li><b>Orden de las rotaciones y eje-ángulo:</b> Las rotaciones no conmutan : girar 90° alrededor de x y luego 90° alrededor de z no da lo mismo que al revés.</li><li><b>Matriz de rotación:</b> Una matriz de rotación R describe la orientación de un sistema de referencia respecto a otro.</li></ul><div class="go"><a href="reels.html#r-t2-1">▶ Reels del tema →</a></div></div>
+<details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> representar la orientación de un sólido con una matriz de rotación, componer giros y pasar de una representación a otra.</p><ul>
 <li>Un <b>sistema de referencia</b> es una terna de ejes ortonormales dextrógiros \((x,y,z)\) con un origen. Toda la robótica consiste en relacionar sistemas: el de la base, el de cada eslabón, el de la herramienta, el de la pieza, el de la cámara.</li>
 <li>La <b>matriz de rotación</b> \({}^{A}R_{B}\) tiene por columnas los <b>vectores unitarios de los ejes de B expresados en A</b>. Es la respuesta a la pregunta «¿hacia dónde apuntan los ejes de B vistos desde A?».</li>
 <li>Esa misma matriz sirve para dos cosas distintas: <b>cambiar de base</b> un vector, \({}^{A}v={}^{A}R_{B}\,{}^{B}v\), y <b>rotar</b> un vector dentro del mismo sistema. Son interpretaciones distintas de la misma operación y conviene tenerlas separadas en la cabeza.</li>
@@ -134,25 +168,25 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <li>Una rotación tiene sólo <b>3 grados de libertad</b> aunque la matriz tenga 9 números: hay 6 ecuaciones de ortonormalidad que los ligan.</li>
 <li>Al <b>componer giros</b>, el orden importa: \(R_1R_2\ne R_2R_1\). La regla práctica es la de <b>premultiplicar o postmultiplicar</b>: si el giro es respecto a los ejes <b>fijos</b> (los del sistema de partida) se <b>premultiplica</b>; si es respecto a los ejes <b>móviles</b> (los que ya han girado) se <b>postmultiplica</b>.</li>
 <li>Hay otras formas de describir una orientación: <b>ángulos de Euler</b> (tres giros sucesivos sobre ejes móviles, por ejemplo ZYZ), <b>roll-pitch-yaw</b> (tres giros sobre ejes fijos XYZ), el <b>par eje-ángulo</b> (un eje \(\vec k\) y un ángulo \(\theta\)) y los <b>cuaternios</b> del tema siguiente. Todas describen lo mismo con ventajas distintas.</li>
-</ul></div>
+</ul></div></div></details>
 <details class="nom"><summary><span aria-hidden="true" class="nom-ic">Aa</span>Nomenclatura del tema 2 <span class="src">8 entradas</span></summary><div class="inner">
 <div class="tw"><table><tr><th>Símbolo</th><th>Significado</th><th>Unidad · nota</th></tr><tr><td class="sym">ᴬR_B</td><td>matriz de rotación de B en A</td><td class="u">ortonormal</td></tr><tr><td class="sym">Rᵀ = R⁻¹</td><td>inversa de una rotación</td><td class="u"></td></tr><tr><td class="sym">det R</td><td>determinante</td><td class="u">+1</td></tr><tr><td class="sym">R(x,θ)</td><td>rotación elemental</td><td class="u"></td></tr><tr><td class="sym">k</td><td>eje de giro</td><td class="u">unitario</td></tr><tr><td class="sym">θ</td><td>ángulo de giro</td><td class="u">rad o grados</td></tr><tr><td class="sym">tr R</td><td>traza</td><td class="u">1 + 2cos θ</td></tr><tr><td class="sym">[k]×</td><td>matriz antisimétrica</td><td class="u">Rodrigues</td></tr></table></div></div></details>
 <figure class="fig"><p class="ft">Figura interactiva - composicion de giros y eje-angulo equivalente</p><div data-sim="rotacion"></div><figcaption>Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.</figcaption></figure>
-<!--amp1--><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Qué es una matriz de rotación</p><p class="lede">Una matriz de rotación \(3\times3\) dice cómo está girado un sistema de ejes respecto a otro; también sirve para girar un vector. Sus columnas son los ejes del sistema nuevo escritos en el viejo, y por eso son perpendiculares y de módulo 1. Tiene propiedades muy cómodas: \(R^{-1}=R^T\) (invertir es trasponer), \(\det R=+1\) y \({}^AR_C={}^AR_B\,{}^BR_C\) (las rotaciones consecutivas se multiplican en ese orden cuando cada giro se hace respecto a los ejes <em>móviles</em>). Las tres rotaciones básicas son giros alrededor de \(x\), \(y\) o \(z\), con \(\cos\theta\) en la diagonal y \(\pm\sin\theta\) fuera de ella.</p><p class="ft">Orden de las rotaciones y eje-ángulo</p><p>Las rotaciones <b>no conmutan</b>: girar 90° alrededor de \(x\) y luego 90° alrededor de \(z\) no da lo mismo que al revés. Por eso hay que fijarse en si cada giro es respecto a ejes <b>fijos</b> (se premultiplica: \(R=R_nR_{n-1}\cdots R_1\)) o <b>móviles</b> (se postmultiplica: \(R=R_1R_2\cdots R_n\)). Toda composición de giros equivale a un único giro \(\theta\) alrededor de un eje \(\vec k\) (<b>eje-ángulo</b>): el ángulo sale de la traza, \(\cos\theta=\dfrac{\operatorname{tr}R-1}{2}\), y el eje, de la parte antisimétrica: \(\vec k\propto(r_{32}-r_{23},\,r_{13}-r_{31},\,r_{21}-r_{12})\).</p></div><!--/amp1--><!--manim:sr-t2--><figure class="fig manim-fig" id="anim-sr-t2"><p class="ft">Animación · Matriz de rotación</p><div class="manim" data-anim="sr-t2"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t2-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--amp1--><details class="fold"><summary>Explicación ampliada <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Qué es una matriz de rotación</p><p class="lede">Una matriz de rotación \(3\times3\) dice cómo está girado un sistema de ejes respecto a otro; también sirve para girar un vector. Sus columnas son los ejes del sistema nuevo escritos en el viejo, y por eso son perpendiculares y de módulo 1. Tiene propiedades muy cómodas: \(R^{-1}=R^T\) (invertir es trasponer), \(\det R=+1\) y \({}^AR_C={}^AR_B\,{}^BR_C\) (las rotaciones consecutivas se multiplican en ese orden cuando cada giro se hace respecto a los ejes <em>móviles</em>). Las tres rotaciones básicas son giros alrededor de \(x\), \(y\) o \(z\), con \(\cos\theta\) en la diagonal y \(\pm\sin\theta\) fuera de ella.</p><p class="ft">Orden de las rotaciones y eje-ángulo</p><p>Las rotaciones <b>no conmutan</b>: girar 90° alrededor de \(x\) y luego 90° alrededor de \(z\) no da lo mismo que al revés. Por eso hay que fijarse en si cada giro es respecto a ejes <b>fijos</b> (se premultiplica: \(R=R_nR_{n-1}\cdots R_1\)) o <b>móviles</b> (se postmultiplica: \(R=R_1R_2\cdots R_n\)). Toda composición de giros equivale a un único giro \(\theta\) alrededor de un eje \(\vec k\) (<b>eje-ángulo</b>): el ángulo sale de la traza, \(\cos\theta=\dfrac{\operatorname{tr}R-1}{2}\), y el eje, de la parte antisimétrica: \(\vec k\propto(r_{32}-r_{23},\,r_{13}-r_{31},\,r_{21}-r_{12})\).</p></div></div></details><!--/amp1--><!--manim:sr-t2--><figure class="fig manim-fig" id="anim-sr-t2"><p class="ft">Animación · Matriz de rotación</p><div class="manim" data-anim="sr-t2"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
+<!--deep--><details class="fold" id="t2-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Matriz de rotación</h4>
 <div class="box key deepnote"><b>Idea clave.</b> una matriz de rotación \(R\) describe la orientación de un sistema de referencia respecto a otro. Sus columnas son los vectores unitarios del nuevo sistema expresados en el antiguo.</div>
 <div class="eqd">\[R^{T}R=I\qquad\det R=1\]</div>
-<ul><li>Rotación alrededor del eje \(z\) un ángulo \(\theta\): \(R_z(\theta)=\begin{pmatrix}\cos\theta&-\sin\theta&0\\\sin\theta&\cos\theta&0\\0&0&1\end{pmatrix}\).</li><li>Las matrices de rotación <b>no conmutan</b>: el orden de las rotaciones importa.</li></ul>
+<ul><li>Rotación alrededor del eje \(z\) un ángulo \(\theta\): \(R_z(\theta)=\begin{pmatrix}\cos\theta&amp;-\sin\theta&amp;0\\\sin\theta&amp;\cos\theta&amp;0\\0&amp;0&amp;1\end{pmatrix}\).</li><li>Las matrices de rotación <b>no conmutan</b>: el orden de las rotaciones importa.</li></ul>
 <details class="dem"><summary><span class="pn">∴</span>Ángulos de Euler y RPY</summary><div class="inner"><p>Describen la orientación con tres ángulos. Los de Euler giran alrededor de ejes del sistema móvil, y los RPY (balanceo, cabeceo, guiñada) alrededor de los fijos. Tienen singularidades: en ciertas orientaciones se pierde un grado de libertad.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> Con ángulos de Euler, existe un caso de bloqueo de cardan donde dos grados de libertad se alinean. No se puede obtener la orientación de forma única.</div></div></details>
-</div><!--/deep--><h3 id="t2-formulas">Fórmulas y conceptos que hay que saber</h3>
+</div><!--/deep--></div></details><h3 id="t2-formulas">Fórmulas y conceptos que hay que saber</h3>
 <div class="box key"><ul>
 <li><b>Rotaciones básicas</b> (ángulo \(\theta\), sentido antihorario mirando el eje de frente):</li>
 </ul>
-\[R(x,\theta)=\begin{pmatrix}1&0&0\\ 0&\cos\theta&-\sin\theta\\ 0&\sin\theta&\cos\theta\end{pmatrix}\quad
-R(y,\theta)=\begin{pmatrix}\cos\theta&0&\sin\theta\\ 0&1&0\\ -\sin\theta&0&\cos\theta\end{pmatrix}\]
-\[R(z,\theta)=\begin{pmatrix}\cos\theta&-\sin\theta&0\\ \sin\theta&\cos\theta&0\\ 0&0&1\end{pmatrix}\]
+\[R(x,\theta)=\begin{pmatrix}1&amp;0&amp;0\\ 0&amp;\cos\theta&amp;-\sin\theta\\ 0&amp;\sin\theta&amp;\cos\theta\end{pmatrix}\quad
+R(y,\theta)=\begin{pmatrix}\cos\theta&amp;0&amp;\sin\theta\\ 0&amp;1&amp;0\\ -\sin\theta&amp;0&amp;\cos\theta\end{pmatrix}\]
+\[R(z,\theta)=\begin{pmatrix}\cos\theta&amp;-\sin\theta&amp;0\\ \sin\theta&amp;\cos\theta&amp;0\\ 0&amp;0&amp;1\end{pmatrix}\]
 <ul>
 <li><b>Propiedades:</b> \(R^{-1}=R^{T}\) · \(\det R=+1\) · \({}^{A}R_{B}=\left({}^{B}R_{A}\right)^{T}\) · \({}^{A}R_{C}={}^{A}R_{B}\,{}^{B}R_{C}\).</li>
 <li><b>Cambio de base de un vector:</b> \({}^{A}v={}^{A}R_{B}\,{}^{B}v\).</li>
@@ -184,28 +218,30 @@ R(y,\theta)=\begin{pmatrix}\cos\theta&0&\sin\theta\\ 0&1&0\\ -\sin\theta&0&\cos\
 <li>Comprueba el resultado y calcula el eje y el ángulo de giro equivalentes.</li></ol></div>
 <details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>1) Composición.</b> El primer giro es respecto a los ejes de partida y el segundo respecto a los ejes <b>ya girados</b>, así que el segundo <b>postmultiplica</b>:</p>
 \[{}^{0}R_{1}=R(z,90^\circ)\,R(x,90^\circ)=
-\begin{pmatrix}0&-1&0\\ 1&0&0\\ 0&0&1\end{pmatrix}
-\begin{pmatrix}1&0&0\\ 0&0&-1\\ 0&1&0\end{pmatrix}
-=\boxed{\begin{pmatrix}0&0&1\\ 1&0&0\\ 0&1&0\end{pmatrix}}\]
+\begin{pmatrix}0&amp;-1&amp;0\\ 1&amp;0&amp;0\\ 0&amp;0&amp;1\end{pmatrix}
+\begin{pmatrix}1&amp;0&amp;0\\ 0&amp;0&amp;-1\\ 0&amp;1&amp;0\end{pmatrix}
+=\boxed{\begin{pmatrix}0&amp;0&amp;1\\ 1&amp;0&amp;0\\ 0&amp;1&amp;0\end{pmatrix}}\]
 <p>Se lee directamente: el eje \(x_1\) apunta como \(+y_0\) (primera columna \((0,1,0)\)), el \(y_1\) como \(+z_0\) y el \(z_1\) como \(+x_0\). Es una permutación cíclica de los ejes.</p>
 <p><b>2) Cambio de base.</b></p>
-\[{}^{0}v={}^{0}R_{1}\,{}^{1}v=\begin{pmatrix}0&0&1\\ 1&0&0\\ 0&1&0\end{pmatrix}\begin{pmatrix}1\\2\\3\end{pmatrix}=\boxed{\begin{pmatrix}3\\1\\2\end{pmatrix}}\]
+\[{}^{0}v={}^{0}R_{1}\,{}^{1}v=\begin{pmatrix}0&amp;0&amp;1\\ 1&amp;0&amp;0\\ 0&amp;1&amp;0\end{pmatrix}\begin{pmatrix}1\\2\\3\end{pmatrix}=\boxed{\begin{pmatrix}3\\1\\2\end{pmatrix}}\]
 <p>El módulo se conserva: \(\sqrt{1+4+9}=\sqrt{14}\) en los dos sistemas, como tiene que ser en toda rotación.</p>
 <p><b>3) Eje y ángulo.</b> La traza vale \(0+0+0=0\), luego</p>
 \[\cos\theta=\frac{0-1}{2}=-\frac12\ \Rightarrow\ \theta=\boxed{120^\circ}\]
 \[\vec k=\frac{1}{2\sin 120^\circ}\begin{pmatrix}r_{32}-r_{23}\\ r_{13}-r_{31}\\ r_{21}-r_{12}\end{pmatrix}
 =\frac{1}{\sqrt3}\begin{pmatrix}1\\1\\1\end{pmatrix}=\boxed{\tfrac{1}{\sqrt3}(1,1,1)}\]
 <div class="box key"><p>Un giro de 120° alrededor de la diagonal del cubo \((1,1,1)\) permuta cíclicamente los ejes: \(x\to y\to z\to x\). Repetido tres veces da 360°, es decir, la identidad, que es justamente lo que hace \(R^3=I\). Comprobaciones así de rápidas son la mejor manera de cazar errores de signo.</p></div></div></details></div>
-<!--amp2--><h3 id="t2-ejercicios">Ejercicios resueltos</h3><p class="muted">Intenta cada uno antes de desplegar la solución.</p><div class="prob"><div class="enun"><p class="et">Ejercicio 1 · Girar un vector</p><p>Gira el vector \((1,0,0)\) con \(R(z,90^\circ)\).</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(R(z,90^\circ)=\begin{pmatrix}0&-1&0\\1&0&0\\0&0&1\end{pmatrix}\). \(R\,(1,0,0)^T=(0,1,0)^T\): el eje \(x\) pasa a apuntar donde estaba el \(y\).</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 2 · Las rotaciones no conmutan</p><p>Con \(\vec v=(1,0,0)\), calcula \(R(x,90^\circ)\,R(z,90^\circ)\,\vec v\) y \(R(z,90^\circ)\,R(x,90^\circ)\,\vec v\).</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Primero (se aplica antes \(R(z,90^\circ)\)): \(R_z\vec v=(0,1,0)\), luego \(R_x\) lo lleva a \((0,0,1)\). Segundo: \(R_x\vec v=(1,0,0)\) (no cambia, está en el eje \(x\)) y \(R_z\) da \((0,1,0)\). Resultados distintos: <b>(0,0,1) ≠ (0,1,0)</b>, el orden importa.</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 3 · Eje-ángulo de una composición</p><p>Para \(R=R(x,90^\circ)R(z,90^\circ)=\begin{pmatrix}0&-1&0\\0&0&-1\\1&0&0\end{pmatrix}\), halla el ángulo y el eje equivalentes.</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(\operatorname{tr}R=0\) ⇒ \(\cos\theta=(0-1)/2=-0{,}5\) ⇒ <b>\(\theta=120^\circ\)</b>. Eje: \((r_{32}-r_{23},\,r_{13}-r_{31},\,r_{21}-r_{12})=(0+1,\,0-1,\,0+1)=(1,-1,1)\) ⇒ \(\vec k=\tfrac1{\sqrt3}(1,-1,1)\). Es el giro que, de una vez, equivale a los dos.</p></div></details></div><!--/amp2--><!--vid--><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><button class="vthumb" type="button" data-v="LZqt05XENdY" data-t="Matrices de Rotación | Sistemas robotizados" aria-label="Reproducir: Matrices de Rotación | Sistemas robotizados"><img src="https://i.ytimg.com/vi/LZqt05XENdY/hqdefault.jpg" alt="" loading="lazy"><span class="vplay"></span><span class="vdur">9:33</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=LZqt05XENdY" target="_blank" rel="noopener">Matrices de Rotación | Sistemas robotizados</a><p class="vm">Leopoldo Armesto · YouTube</p></div></div><div class="vcard"><button class="vthumb" type="button" data-v="stYoZVRsfuE" data-t="(Versión Detallada) Matrices de Rotación con e…" aria-label="Reproducir: (Versión Detallada) Matrices de Rotación con e…"><img src="https://i.ytimg.com/vi/stYoZVRsfuE/hqdefault.jpg" alt="" loading="lazy"><span class="vplay"></span><span class="vdur">28:40</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=stYoZVRsfuE" target="_blank" rel="noopener">(Versión Detallada) Matrices de Rotación con e…</a><p class="vm">Ingeniería Astud · YouTube</p></div></div><div class="vcard"><button class="vthumb" type="button" data-v="fVxuJbXTcx0" data-t="Matrices de rotación con ejemplos y parámetros…" aria-label="Reproducir: Matrices de rotación con ejemplos y parámetros…"><img src="https://i.ytimg.com/vi/fVxuJbXTcx0/hqdefault.jpg" alt="" loading="lazy"><span class="vplay"></span><span class="vdur">26:48</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=fVxuJbXTcx0" target="_blank" rel="noopener">Matrices de rotación con ejemplos y parámetros…</a><p class="vm">César Chávez - I · YouTube</p></div></div></div><script>if(!window.__vp){window.__vp=1;document.addEventListener('click',function(e){var b=e.target.closest('.vthumb');if(!b)return;var c=b.closest('.vcard');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?rel=0&autoplay=1';f.title=b.dataset.t;f.allow='accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen';f.allowFullscreen=true;c.replaceChild(f,b);});}</script></div><!--/vid--><h3 id="t2-auto">Autoevaluación</h3>
+<!--amp2--><h3 id="t2-ejercicios">Ejercicios resueltos</h3><p class="muted">Intenta cada uno antes de desplegar la solución.</p><div class="prob"><div class="enun"><p class="et">Ejercicio 1 · Girar un vector</p><p>Gira el vector \((1,0,0)\) con \(R(z,90^\circ)\).</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(R(z,90^\circ)=\begin{pmatrix}0&amp;-1&amp;0\\1&amp;0&amp;0\\0&amp;0&amp;1\end{pmatrix}\). \(R\,(1,0,0)^T=(0,1,0)^T\): el eje \(x\) pasa a apuntar donde estaba el \(y\).</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 2 · Las rotaciones no conmutan</p><p>Con \(\vec v=(1,0,0)\), calcula \(R(x,90^\circ)\,R(z,90^\circ)\,\vec v\) y \(R(z,90^\circ)\,R(x,90^\circ)\,\vec v\).</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Primero (se aplica antes \(R(z,90^\circ)\)): \(R_z\vec v=(0,1,0)\), luego \(R_x\) lo lleva a \((0,0,1)\). Segundo: \(R_x\vec v=(1,0,0)\) (no cambia, está en el eje \(x\)) y \(R_z\) da \((0,1,0)\). Resultados distintos: <b>(0,0,1) ≠ (0,1,0)</b>, el orden importa.</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 3 · Eje-ángulo de una composición</p><p>Para \(R=R(x,90^\circ)R(z,90^\circ)=\begin{pmatrix}0&amp;-1&amp;0\\0&amp;0&amp;-1\\1&amp;0&amp;0\end{pmatrix}\), halla el ángulo y el eje equivalentes.</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(\operatorname{tr}R=0\) ⇒ \(\cos\theta=(0-1)/2=-0{,}5\) ⇒ <b>\(\theta=120^\circ\)</b>. Eje: \((r_{32}-r_{23},\,r_{13}-r_{31},\,r_{21}-r_{12})=(0+1,\,0-1,\,0+1)=(1,-1,1)\) ⇒ \(\vec k=\tfrac1{\sqrt3}(1,-1,1)\). Es el giro que, de una vez, equivale a los dos.</p></div></details></div><!--/amp2--><!--vid--><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><button aria-label="Reproducir: Matrices de Rotación | Sistemas robotizados" class="vthumb" data-t="Matrices de Rotación | Sistemas robotizados" data-v="LZqt05XENdY" type="button"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/LZqt05XENdY/hqdefault.jpg"/><span class="vplay"></span><span class="vdur">9:33</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=LZqt05XENdY" rel="noopener" target="_blank">Matrices de Rotación | Sistemas robotizados</a><p class="vm">Leopoldo Armesto · YouTube</p></div></div><div class="vcard"><button aria-label="Reproducir: (Versión Detallada) Matrices de Rotación con e…" class="vthumb" data-t="(Versión Detallada) Matrices de Rotación con e…" data-v="stYoZVRsfuE" type="button"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/stYoZVRsfuE/hqdefault.jpg"/><span class="vplay"></span><span class="vdur">28:40</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=stYoZVRsfuE" rel="noopener" target="_blank">(Versión Detallada) Matrices de Rotación con e…</a><p class="vm">Ingeniería Astud · YouTube</p></div></div><div class="vcard"><button aria-label="Reproducir: Matrices de rotación con ejemplos y parámetros…" class="vthumb" data-t="Matrices de rotación con ejemplos y parámetros…" data-v="fVxuJbXTcx0" type="button"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/fVxuJbXTcx0/hqdefault.jpg"/><span class="vplay"></span><span class="vdur">26:48</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=fVxuJbXTcx0" rel="noopener" target="_blank">Matrices de rotación con ejemplos y parámetros…</a><p class="vm">César Chávez - I · YouTube</p></div></div></div><script>if(!window.__vp){window.__vp=1;document.addEventListener('click',function(e){var b=e.target.closest('.vthumb');if(!b)return;var c=b.closest('.vcard');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?rel=0&autoplay=1';f.title=b.dataset.t;f.allow='accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen';f.allowFullscreen=true;c.replaceChild(f,b);});}</script></div><!--/vid--><h3 id="t2-auto">Autoevaluación</h3>
 <p class="muted">Responde antes de desplegar.</p><details class="paso"><summary><span class="pn">1</span>¿Qué son las columnas de \({}^{A}R_{B}\)?</summary><div class="inner"><p>Los <b>vectores unitarios de los ejes de B expresados en el sistema A</b>.</p></div></details><details class="paso"><summary><span class="pn">2</span>¿Por qué la inversa de una matriz de rotación es su traspuesta?</summary><div class="inner"><p>Porque es <b>ortonormal</b>: \(R^{T}R=I\). Las columnas son unitarias y perpendiculares entre sí.</p></div></details><details class="paso"><summary><span class="pn">3</span>¿Cuándo se premultiplica y cuándo se postmultiplica un giro?</summary><div class="inner"><p>Respecto a ejes <b>fijos</b> se premultiplica; respecto a ejes <b>móviles</b> (los ya girados) se postmultiplica.</p></div></details><details class="paso"><summary><span class="pn">4</span>Una matriz de rotación tiene 9 números. ¿Cuántos grados de libertad representa?</summary><div class="inner"><p><b>Tres</b>. Las seis condiciones de ortonormalidad ligan los nueve elementos.</p></div></details><details class="paso"><summary><span class="pn">5</span>¿Cómo se completa una matriz de rotación de la que se conocen dos columnas?</summary><div class="inner"><p>Con el <b>producto vectorial</b>: la tercera columna es \(z=x\times y\) respetando el orden dextrógiro.</p></div></details><details class="paso"><summary><span class="pn">6</span>¿Qué indica que el determinante de una supuesta matriz de rotación salga \(-1\)?</summary><div class="inner"><p>Que el sistema es <b>levógiro</b> o que hay un signo mal puesto: no es una rotación pura sino una rotación con reflexión.</p></div></details>
 </section>
-<nav class="pager" aria-label="Páginas"><a href="tema-01.html"><small>← Anterior</small>T1 · El robot industrial</a><a class="nx" href="tema-03.html"><small>Siguiente →</small>T3 · Matrices de transformación homogénea</a></nav>
+<nav aria-label="Páginas" class="pager"><a href="tema-01.html"><small>← Anterior</small>T1 · El robot industrial</a><a class="nx" href="tema-03.html"><small>Siguiente →</small>T3 · Matrices de transformación homogénea</a></nav>
 <p class="inicio" style="margin:36px 0 8px;text-align:center;font-size:13px;color:var(--muted)">Guía no oficial de Sistemas Robotizados (GIEyA) · Datos tomados del curso <time datetime="2023-09">2023/24</time> (apuntes, prácticas de MATLAB y del robot ABB, scripts y exámenes de 2016 a 2024) · página creada en noviembre de 2026</p>
 </main>
 </div>
 <script src="app.js"></script>
 <script src="sims.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31216" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31216"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>
