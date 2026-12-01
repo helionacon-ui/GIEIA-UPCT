@@ -12,7 +12,8 @@ window.REELS = [
 "text": "Magnitudes, unidades y vectores en 30 s",
 "sub": "Objetivo: Distinguir magnitudes escalares y vectoriales, operar con vectores y usar el análisis dimensional para…",
 "d": 6,
-"cap": "Objetivo: Distinguir magnitudes escalares y vectoriales, operar con vectores y usar el análisis dimensional para comprobar ecuaciones."
+"cap": "Objetivo: Distinguir magnitudes escalares y vectoriales, operar con vectores y usar el análisis dimensional para comprobar ecuaciones.",
+"say": "En un minuto, lo esencial de magnitudes, unidades y vectores. Objetivo: Distinguir magnitudes escalares y vectoriales, operar con vectores y usar el análisis dimensional para comprobar ecuaciones. Una magnitud física es una propiedad que se puede medir comparándola con una unidad."
 },
 {
 "t": "steps",
@@ -23,7 +24,8 @@ window.REELS = [
 "Según su naturaleza son escalares (un número y su unidad: masa, energía), vectoriales (módulo…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Distinguir magnitudes escalares y vectoriales, operar con vectores y usar el análisis dimensional para comprobar ecuaciones. La segunda: una magnitud física es una propiedad que se puede medir comparándola con una unidad. Y la tercera: según su naturaleza son escalares (un número y su unidad: masa, energía), vectoriales (módulo, dirección y sentido: velocidad, fuerza) o tensoriales."
 },
 {
 "t": "end",
@@ -32,7 +34,8 @@ window.REELS = [
 "Una magnitud física es una propiedad que se puede medir comparándola con una unidad.",
 "Según su naturaleza son escalares (un número y su unidad: masa, energía), vectoriales…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Distinguir magnitudes escalares y vectoriales, operar con vectores y usar el análisis dimensional para comprobar ecuaciones. Una magnitud física es una propiedad que se puede medir comparándola con una unidad. Con esto ya tienes lo importante de magnitudes, unidades y vectores."
 }
 ]
 },
@@ -48,7 +51,8 @@ window.REELS = [
 "text": "Unidades: el arte de no equivocarse por un factor 1000",
 "sub": "Toda magnitud física es número × unidad , y las dos partes cuentan.",
 "d": 6,
-"cap": "Toda magnitud física es número × unidad , y las dos partes cuentan."
+"cap": "Toda magnitud física es número × unidad , y las dos partes cuentan.",
+"say": "Vamos con unidades: el arte de no equivocarse por un factor 1000. Toda magnitud física es número × unidad, y las dos partes cuentan. En el Sistema Internacional las básicas de este curso son metro, kilogramo, segundo, kelvin y mol; el resto (newton, julio, pascal…) se construyen combinándolas: 1 N=1 kg·m/s^{2}."
 },
 {
 "t": "steps",
@@ -59,7 +63,8 @@ window.REELS = [
 "Para cambiar de unidades, multiplica por «unos» escritos como fracción: 72 km/h·(1000 m)/(1…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: toda magnitud física es número × unidad, y las dos partes cuentan. La segunda: en el Sistema Internacional las básicas de este curso son metro, kilogramo, segundo, kelvin y mol; el resto (newton, julio, pascal…) se construyen combinándolas: 1 N=1 kg·m/s^{2}. Y la tercera: para cambiar de unidades, multiplica por «unos» escritos como fracción: 72 km/h·(1000 m)/(1 km)·(1 h)/(3600 s)=20 m/s."
 },
 {
 "t": "end",
@@ -68,7 +73,8 @@ window.REELS = [
 "En el Sistema Internacional las básicas de este curso son metro, kilogramo, segundo…",
 "Para cambiar de unidades, multiplica por «unos» escritos como fracción: 72 km/h·(1000…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Toda magnitud física es número × unidad, y las dos partes cuentan. En el Sistema Internacional las básicas de este curso son metro, kilogramo, segundo, kelvin y mol; el resto (newton, julio, pascal…) se construyen combinándolas: 1 N=1 kg·m/s^{2}. Con esto ya tienes lo importante de unidades: el arte de no equivocarse por un factor 1000."
 }
 ]
 },
@@ -84,7 +90,8 @@ window.REELS = [
 "text": "Vectores: qué guarda cada operación",
 "sub": "Un vector tiene módulo, dirección y sentido; en componentes, A=(A_{x},A_{y},A_{z}).",
 "d": 6,
-"cap": "Un vector tiene módulo, dirección y sentido; en componentes, A=(A_{x},A_{y},A_{z})."
+"cap": "Un vector tiene módulo, dirección y sentido; en componentes, A=(A_{x},A_{y},A_{z}).",
+"say": "Vamos con vectores: qué guarda cada operación. Un vector tiene módulo, dirección y sentido; en componentes, A=(A_{x},A_{y},A_{z}). Un vector unitario se obtiene dividiendo por su módulo: u=A/|A|."
 },
 {
 "t": "steps",
@@ -94,7 +101,8 @@ window.REELS = [
 "Vectorial A×B: un vector perpendicular a ambos, de módulo |A||B|sinθ (el área del…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, escalar A·B=|A||B|cosθ=A_{x}B_{x}+A_{y}B_{y}+A_{z}B_{z}: un número que mide cuánto apuntan en la misma dirección. Si es 0, son perpendiculares. Aparece en el trabajo, W=F·d. Y por último, vectorial A×B: un vector perpendicular a ambos, de módulo |A||B|sinθ (el área del paralelogramo). Aparece en el momento de una fuerza, τ=r×F."
 },
 {
 "t": "end",
@@ -103,7 +111,8 @@ window.REELS = [
 "Escalar A·B=|A||B|cosθ=A_{x}B_{x}+A_{y}B_{y}+A_{z}B_{z}: un número que mide cuánto…",
 "Vectorial A×B: un vector perpendicular a ambos, de módulo |A||B|sinθ (el área del…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un vector tiene módulo, dirección y sentido; en componentes, A=(A_{x},A_{y},A_{z}). Escalar A·B=|A||B|cosθ=A_{x}B_{x}+A_{y}B_{y}+A_{z}B_{z}: un número que mide cuánto apuntan en la misma dirección. Si es 0, son perpendiculares. Aparece en el trabajo, W=F·d. Con esto ya tienes lo importante de vectores: qué guarda cada operación."
 }
 ]
 },
@@ -119,7 +128,8 @@ window.REELS = [
 "text": "Las unidades se comprueban solas",
 "sub": "Una ecuación física solo puede ser correcta si los dos miembros tienen las mismas dimensiones .",
 "d": 6,
-"cap": "No se puede igualar metros con segundos."
+"cap": "No se puede igualar metros con segundos.",
+"say": "Vamos con las unidades se comprueban solas. Una ecuación física solo puede ser correcta si los dos miembros tienen las mismas dimensiones. No se puede igualar metros con segundos."
 },
 {
 "t": "tex",
@@ -131,7 +141,8 @@ window.REELS = [
 "alt": "T=CL^{a}m^{b}g^{c}",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que T=CL^{a}m^{b}g^{c}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -141,14 +152,16 @@ window.REELS = [
 "deducir la forma de una ley, como en el ejemplo siguiente."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, detectar errores : si al final de un problema te sale m/s donde esperabas m, algo falló;. Y por último, deducir la forma de una ley, como en el ejemplo siguiente."
 },
 {
 "t": "text",
 "head": "Ejemplo: deducir el periodo del péndulo sin resolver ninguna ecuación",
 "body": "Suponemos que el periodo depende de la longitud, la masa y la gravedad: Las dimensiones son [T]=T, [L]=L, [m]=M y [g]=LT^{-2}.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Suponemos que el periodo depende de la longitud, la masa y la gravedad: Las dimensiones son [T]=T, [L]=L, [m]=M y [g]=LT^{-2}. Igualamos los exponentes: Masa: ningún otro factor lleva M, luego b=0. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -157,7 +170,8 @@ window.REELS = [
 "Una ecuación física solo puede ser correcta si los dos miembros tienen las mismas…",
 "detectar errores : si al final de un problema te sale m/s donde esperabas m, algo falló;"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una ecuación física solo puede ser correcta si los dos miembros tienen las mismas dimensiones. detectar errores : si al final de un problema te sale m/s donde esperabas m, algo falló;. Con esto ya tienes lo importante de las unidades se comprueban solas."
 }
 ]
 },
@@ -173,7 +187,8 @@ window.REELS = [
 "text": "Un vector no es «tres números»",
 "sub": "El vector es algo físico (una fuerza, una velocidad) que no depende de los ejes que elijas.",
 "d": 6,
-"cap": "Las componentes sí cambian; el módulo, no."
+"cap": "Las componentes sí cambian; el módulo, no.",
+"say": "Vamos con un vector no es «tres números». El vector es algo físico (una fuerza, una velocidad) que no depende de los ejes que elijas. Las componentes sí cambian; el módulo, no."
 },
 {
 "t": "tex",
@@ -184,14 +199,16 @@ window.REELS = [
 "alt": "A_{x}'=A_{x}cosα+A_{y}sinα, A_{y}'=-A_{x}sinα+A_{y}cosα",
 "note": "Lo que se conserva son el módulo √(A_{x}^{2}+A_{y}^{2}) y los productos escalares.",
 "d": 9,
-"cap": "Por eso el producto escalar es tan útil: es un número que todos los observadores calculan igual ."
+"cap": "Por eso el producto escalar es tan útil: es un número que todos los observadores calculan igual .",
+"say": "Ahora, la fórmula que tienes que dominar. Lo que se conserva son el módulo √(A_{x}^{2}+A_{y}^{2}) y los productos escalares. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Por qué A·B=|A||B|cosθ es lo mismo que…",
 "body": "Calculamos |A-B|^{2} de dos formas.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Calculamos |A-B|^{2} de dos formas. Teorema del coseno en el triángulo de lados A, B y A-B: |A-B|^{2}=A^{2}+B^{2}-2ABcosθ. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -200,7 +217,8 @@ window.REELS = [
 "El vector es algo físico (una fuerza, una velocidad) que no depende de los ejes que…",
 "Por eso el producto escalar es tan útil: es un número que todos los observadores…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El vector es algo físico (una fuerza, una velocidad) que no depende de los ejes que elijas. Lo que se conserva son el módulo √(A_{x}^{2}+A_{y}^{2}) y los productos escalares. Con esto ya tienes lo importante de un vector no es «tres números»."
 }
 ]
 },
@@ -216,7 +234,8 @@ window.REELS = [
 "text": "Producto escalar y producto vectorial",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con producto escalar y producto vectorial."
 },
 {
 "t": "tex",
@@ -227,7 +246,8 @@ window.REELS = [
 "alt": "A×B=(A_{y}B_{z}-A_{z}B_{y}, A_{z}B_{x}-A_{x}B_{z}…",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que A×B=(A_{y}B_{z}-A_{z}B_{y}, A_{z}B_{x}-A_{x}B_{z}, A_{x}B_{y}-A_{y}B_{x}). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -237,14 +257,16 @@ window.REELS = [
 "Vectorial A×B: resultado vector , perpendicular a ambos. Su módulo es |A||B|sinθ, el área del…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, escalar A·B: resultado número. Mide cuánto de uno apunta en la dirección del otro. Es 0 si son perpendiculares. Aparece en el trabajo y en las proyecciones. Y por último, vectorial A×B: resultado vector, perpendicular a ambos. Su módulo es |A||B|sinθ, el área del paralelogramo que forman. Aparece en el momento de una fuerza."
 },
 {
 "t": "text",
 "head": "Propiedades que se usan en los problemas",
 "body": "No es conmutativo: B×A=-A×B.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? No es conmutativo: B×A=-A×B. El sentido lo da la regla de la mano derecha (una convención). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -253,7 +275,8 @@ window.REELS = [
 "Escalar A·B: resultado número . Mide cuánto de uno apunta en la dirección del otro. Es…",
 "Vectorial A×B: resultado vector , perpendicular a ambos. Su módulo es |A||B|sinθ, el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Escalar A·B: resultado número. Mide cuánto de uno apunta en la dirección del otro. Es 0 si son perpendiculares. Aparece en el trabajo y en las proyecciones. Vectorial A×B: resultado vector, perpendicular a ambos. Su módulo es |A||B|sinθ, el área del paralelogramo que forman. Aparece en el momento de una fuerza. Con esto ya tienes lo importante de producto escalar y producto vectorial."
 }
 ]
 },
@@ -269,7 +292,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -280,14 +304,16 @@ window.REELS = [
 "En análisis dimensional: escribe X=Ka^{x} b^{y} c^{z}, iguala exponentes de M, L, T y resuelve."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, escribe los vectores por componentes; para ángulos usa el producto escalar y para áreas, momentos o perpendiculares el vectorial. Después, en momentos respecto a un eje: calcula M_{O} en un punto del eje, proyecta sobre u_{eje}. Y por último, en análisis dimensional: escribe X=Ka^{x} b^{y} c^{z}, iguala exponentes de M, L, T y resuelve."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Confundir producto escalar (número) y vectorial (vector); el vectorial cambia de signo al invertir el orden. Sumar módulos como si fueran escalares. En el momento respecto a un punto que no es el origen…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Confundir producto escalar (número) y vectorial (vector); el vectorial cambia de signo al invertir el orden. Sumar módulos como si fueran escalares."
 },
 {
 "t": "end",
@@ -296,7 +322,8 @@ window.REELS = [
 "En momentos respecto a un eje: calcula M_{O} en un punto del eje, proyecta sobre…",
 "En análisis dimensional: escribe X=Ka^{x} b^{y} c^{z}, iguala exponentes de M, L, T y…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Escribe los vectores por componentes; para ángulos usa el producto escalar y para áreas, momentos o perpendiculares el vectorial. En momentos respecto a un eje: calcula M_{O} en un punto del eje, proyecta sobre u_{eje}. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -312,7 +339,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Recopilación 1.1, n.º 8) Dados A=3imath-2jmath-k y B=imath-2k aplicados en P(3,0,-1), calcula el momento…",
 "d": 6,
-"cap": "Enunciado (Recopilación 1.1, n.º 8) Dados A=3imath-2jmath-k y B=imath-2k aplicados en P(3,0,-1), calcula el momento resultante respecto a O(1,2,3) y…"
+"cap": "Enunciado (Recopilación 1.1, n.º 8) Dados A=3imath-2jmath-k y B=imath-2k aplicados en P(3,0,-1), calcula el momento resultante respecto a O(1,2,3) y…",
+"say": "Vamos con problema tipo. Enunciado (Recopilación 1.1, n.º 8) Dados A=3imath-2jmath-k y B=imath-2k aplicados en P(3,0,-1), calcula el momento resultante respecto a O(1,2,3) y comprueba el teorema de Varignon. (n.º 16a) Deduce por análisis dimensional el periodo de un péndulo, T=f(l,g), con K=2π. ✓ Ver solución paso a paso r=P-O=(2,-2,-4)."
 },
 {
 "t": "steps",
@@ -323,7 +351,8 @@ window.REELS = [
 "Resultante R=A+B=(4,-2,-3)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Recopilación 1.1, n.º 8) Dados A=3imath-2jmath-k y B=imath-2k aplicados en P(3,0,-1), calcula el momento resultante respecto a O(1,2,3) y comprueba el teorema de Varignon. La segunda: (n.º 16a) Deduce por análisis dimensional el periodo de un péndulo, T=f(l,g), con K=2π. ✓ Ver solución paso a paso r=P-O=(2,-2,-4). Y la tercera: resultante R=A+B=(4,-2,-3)."
 },
 {
 "t": "end",
@@ -332,7 +361,8 @@ window.REELS = [
 "(n.º 16a) Deduce por análisis dimensional el periodo de un péndulo, T=f(l,g), con K=2π.…",
 "Resultante R=A+B=(4,-2,-3)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Recopilación 1.1, n.º 8) Dados A=3imath-2jmath-k y B=imath-2k aplicados en P(3,0,-1), calcula el momento resultante respecto a O(1,2,3) y comprueba el teorema de Varignon. (n.º 16a) Deduce por análisis dimensional el periodo de un péndulo, T=f(l,g), con K=2π. ✓ Ver solución paso a paso r=P-O=(2,-2,-4). Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -348,7 +378,8 @@ window.REELS = [
 "text": "Cinemática y movimiento relativo en 30 s",
 "sub": "Objetivo: Describir el movimiento con posición, velocidad y aceleración; usar componentes intrínsecas y resolver…",
 "d": 6,
-"cap": "Objetivo: Describir el movimiento con posición, velocidad y aceleración; usar componentes intrínsecas y resolver problemas de movimiento relativo."
+"cap": "Objetivo: Describir el movimiento con posición, velocidad y aceleración; usar componentes intrínsecas y resolver problemas de movimiento relativo.",
+"say": "En un minuto, lo esencial de cinemática y movimiento relativo. Objetivo: Describir el movimiento con posición, velocidad y aceleración; usar componentes intrínsecas y resolver problemas de movimiento relativo. Velocidad y aceleración instantáneas son derivadas de la posición: v=dr/dt, a=dv/dt; al revés, se integra."
 },
 {
 "t": "steps",
@@ -359,7 +390,8 @@ window.REELS = [
 "El tiro parabólico es un MRU en x y un MRUA en y."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Describir el movimiento con posición, velocidad y aceleración; usar componentes intrínsecas y resolver problemas de movimiento relativo. La segunda: velocidad y aceleración instantáneas son derivadas de la posición: v=dr/dt, a=dv/dt; al revés, se integra. Y la tercera: el tiro parabólico es un MRU en x y un MRUA en y."
 },
 {
 "t": "end",
@@ -368,7 +400,8 @@ window.REELS = [
 "Velocidad y aceleración instantáneas son derivadas de la posición: v=dr/dt, a=dv/dt; al…",
 "El tiro parabólico es un MRU en x y un MRUA en y."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Describir el movimiento con posición, velocidad y aceleración; usar componentes intrínsecas y resolver problemas de movimiento relativo. Velocidad y aceleración instantáneas son derivadas de la posición: v=dr/dt, a=dv/dt; al revés, se integra. Con esto ya tienes lo importante de cinemática y movimiento relativo."
 }
 ]
 },
@@ -384,7 +417,8 @@ window.REELS = [
 "text": "Posición, velocidad, aceleración: tres derivadas encadenadas",
 "sub": "Si conoces la posición r(t), la velocidad es su derivada y la aceleración, la derivada de la velocidad.",
 "d": 6,
-"cap": "Si conoces la posición r(t), la velocidad es su derivada y la aceleración, la derivada de la velocidad."
+"cap": "Si conoces la posición r(t), la velocidad es su derivada y la aceleración, la derivada de la velocidad.",
+"say": "Vamos con posición, velocidad, aceleración: tres derivadas encadenadas. Si conoces la posición r(t), la velocidad es su derivada y la aceleración, la derivada de la velocidad. Si conoces la aceleración, integras y necesitas condiciones iniciales para fijar las constantes."
 },
 {
 "t": "steps",
@@ -394,7 +428,8 @@ window.REELS = [
 "Tiro parabólico : dos movimientos independientes. En horizontal, MRU; en vertical, MRUA con…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, MRUA (a constante): v=v_{0}+at, x=x_{0}+v_{0}t+1/2at^{2}, v^{2}=v_{0}^{2}+2aΔ x. Elige la ecuación que no contenga la incógnita que no te piden. Y por último, tiro parabólico : dos movimientos independientes. En horizontal, MRU; en vertical, MRUA con a=-g. El tiempo es lo único que comparten."
 },
 {
 "t": "end",
@@ -403,7 +438,8 @@ window.REELS = [
 "MRUA (a constante): v=v_{0}+at, x=x_{0}+v_{0}t+1/2at^{2}, v^{2}=v_{0}^{2}+2aΔ x. Elige…",
 "Tiro parabólico : dos movimientos independientes. En horizontal, MRU; en vertical, MRUA…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si conoces la posición r(t), la velocidad es su derivada y la aceleración, la derivada de la velocidad. MRUA (a constante): v=v_{0}+at, x=x_{0}+v_{0}t+1/2at^{2}, v^{2}=v_{0}^{2}+2aΔ x. Elige la ecuación que no contenga la incógnita que no te piden. Con esto ya tienes lo importante de posición, velocidad, aceleración: tres derivadas encadenadas."
 }
 ]
 },
@@ -419,7 +455,8 @@ window.REELS = [
 "text": "Movimiento relativo: sumar velocidades como vectores",
 "sub": "Si un objeto P se mueve con velocidad v_{P/B} respecto a un sistema móvil B y este se mueve con v_{B/A} respecto a…",
 "d": 6,
-"cap": "Si un objeto P se mueve con velocidad v_{P/B} respecto a un sistema móvil B y este se mueve con v_{B/A} respecto a tierra A, entonces…"
+"cap": "Si un objeto P se mueve con velocidad v_{P/B} respecto a un sistema móvil B y este se mueve con v_{B/A} respecto a tierra A, entonces…",
+"say": "Vamos con movimiento relativo: sumar velocidades como vectores. Si un objeto P se mueve con velocidad v_{P/B} respecto a un sistema móvil B y este se mueve con v_{B/A} respecto a tierra A, entonces v_{P/A}=v_{P/B}+v_{B/A}. Es una suma vectorial, no de módulos."
 },
 {
 "t": "steps",
@@ -430,7 +467,8 @@ window.REELS = [
 "El ejemplo clásico es una barca en un río: la velocidad de la barca respecto al agua más la de…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: si un objeto P se mueve con velocidad v_{P/B} respecto a un sistema móvil B y este se mueve con v_{B/A} respecto a tierra A, entonces v_{P/A}=v_{P/B}+v_{B/A}. La segunda: es una suma vectorial, no de módulos. Y la tercera: el ejemplo clásico es una barca en un río: la velocidad de la barca respecto al agua más la de la corriente respecto a tierra da la velocidad real."
 },
 {
 "t": "end",
@@ -439,7 +477,8 @@ window.REELS = [
 "Es una suma vectorial , no de módulos.",
 "El ejemplo clásico es una barca en un río: la velocidad de la barca respecto al agua…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si un objeto P se mueve con velocidad v_{P/B} respecto a un sistema móvil B y este se mueve con v_{B/A} respecto a tierra A, entonces v_{P/A}=v_{P/B}+v_{B/A}. Es una suma vectorial, no de módulos. Con esto ya tienes lo importante de movimiento relativo: sumar velocidades como vectores."
 }
 ]
 },
@@ -455,7 +494,8 @@ window.REELS = [
 "text": "Todo sale de dos definiciones",
 "sub": "Velocidad y aceleración son derivadas ; las ecuaciones del movimiento son sus integrales .",
 "d": 6,
-"cap": "Velocidad y aceleración son derivadas ; las ecuaciones del movimiento son sus integrales ."
+"cap": "Velocidad y aceleración son derivadas ; las ecuaciones del movimiento son sus integrales .",
+"say": "Vamos con todo sale de dos definiciones. Velocidad y aceleración son derivadas; las ecuaciones del movimiento son sus integrales."
 },
 {
 "t": "tex",
@@ -467,14 +507,16 @@ window.REELS = [
 "alt": "v^{2}=v_{0}^{2}+2a(x-x_{0})",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que v^{2}=v_{0}^{2}+2a(x-x_{0}). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Movimiento con aceleración constante (MRUA)",
 "body": "Integramos la aceleración: v=v_{0}+at.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Integramos la aceleración: v=v_{0}+at. Integramos la velocidad: x=x_{0}+v_{0}t+1/2at^{2}. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -482,7 +524,8 @@ window.REELS = [
 "v^{2}=v_{0}^{2}+2a(x-x_{0})",
 "Velocidad y aceleración son derivadas ; las ecuaciones del movimiento son sus…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Velocidad y aceleración son derivadas; las ecuaciones del movimiento son sus integrales. Con esto ya tienes lo importante de todo sale de dos definiciones."
 }
 ]
 },
@@ -498,7 +541,8 @@ window.REELS = [
 "text": "Tiro parabólico",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con tiro parabólico."
 },
 {
 "t": "tex",
@@ -510,21 +554,24 @@ window.REELS = [
 "alt": "x=v_{0}cosθ t, y=v_{0}sinθ t-1/2gt^{2}",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que x=v_{0}cosθ t, y=v_{0}sinθ t-1/2gt^{2}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Alcance y altura máxima",
 "body": "Alcance (llega a la misma altura): R=(v_{0}^{2}sin2θ)/g.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Alcance (llega a la misma altura): R=(v_{0}^{2}sin2θ)/g. Es máximo para θ=45^{°}, y θ y 90^{°}-θ alcanzan lo mismo. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
 "items": [
 "x=v_{0}cosθ t, y=v_{0}sinθ t-1/2gt^{2}"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con esto ya tienes lo importante de tiro parabólico."
 }
 ]
 },
@@ -540,7 +587,8 @@ window.REELS = [
 "text": "Movimiento circular: de dónde sale v^{2}/R",
 "sub": "Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ).",
 "d": 6,
-"cap": "Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ)."
+"cap": "Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ).",
+"say": "Vamos con movimiento circular: de dónde sale v^{2}/R. Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ). En una trayectoria cualquiera, R se sustituye por el radio de curvatura ρ."
 },
 {
 "t": "tex",
@@ -552,7 +600,8 @@ window.REELS = [
 "alt": "v=Rω(-sinθ,cosθ)",
 "note": "Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ).",
 "d": 9,
-"cap": "En una trayectoria cualquiera, R se sustituye por el radio de curvatura ρ."
+"cap": "En una trayectoria cualquiera, R se sustituye por el radio de curvatura ρ.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que v=Rω(-sinθ,cosθ). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -562,7 +611,8 @@ window.REELS = [
 "Normal (centrípeta): a_{n}=ω^{2}R=v^{2}/R. Cambia la dirección ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, tangencial: a_{t}=Rα. Cambia el módulo de la velocidad. Y por último, normal (centrípeta): a_{n}=ω^{2}R=v^{2}/R. Cambia la dirección."
 },
 {
 "t": "end",
@@ -571,7 +621,8 @@ window.REELS = [
 "Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ).",
 "Tangencial: a_{t}=Rα. Cambia el módulo de la velocidad."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ). Tangencial: a_{t}=Rα. Cambia el módulo de la velocidad. Con esto ya tienes lo importante de movimiento circular: de dónde sale v^{2}/R."
 }
 ]
 },
@@ -587,7 +638,8 @@ window.REELS = [
 "text": "Movimiento relativo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con movimiento relativo."
 },
 {
 "t": "tex",
@@ -599,7 +651,8 @@ window.REELS = [
 "alt": "v=V+v'+ω×r'",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que v=V+v'+ω×r'. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -609,14 +662,16 @@ window.REELS = [
 "Si S' gira , los vectores unitarios de S' cambian con el tiempo y aparecen términos nuevos."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, si S' solo se traslada : v=v'+V y a=a'+A. Es la suma de velocidades de siempre. Y por último, si S' gira, los vectores unitarios de S' cambian con el tiempo y aparecen términos nuevos."
 },
 {
 "t": "text",
 "head": "Velocidad y aceleración en un sistema que gira",
 "body": "Escribimos r'=x'imath'+y'jmath'+z'k'.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Escribimos r'=x'imath'+y'jmath'+z'k'. Al derivar hay que derivar también los unitarios, que giran con ω: dimath'/dt=ω×imath'. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -625,7 +680,8 @@ window.REELS = [
 "Si S' solo se traslada : v=v'+V y a=a'+A. Es la suma de velocidades de siempre.",
 "Si S' gira , los vectores unitarios de S' cambian con el tiempo y aparecen términos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si S' solo se traslada : v=v'+V y a=a'+A. Es la suma de velocidades de siempre. Si S' gira, los vectores unitarios de S' cambian con el tiempo y aparecen términos nuevos. Con esto ya tienes lo importante de movimiento relativo."
 }
 ]
 },
@@ -641,7 +697,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -652,14 +709,16 @@ window.REELS = [
 "Para el triedro intrínseco: primero a_{t} con el producto escalar, luego a_{n} y ρ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, fija el sistema de ejes y qué es S y S'. Escribe ω, α, r', v', a' como vectores. Después, calcula cada término de la composición con productos vectoriales (determinantes), sin saltarte el de Coriolis. Y por último, para el triedro intrínseco: primero a_{t} con el producto escalar, luego a_{n} y ρ."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Olvidar la aceleración de Coriolis cuando hay velocidad relativa en un sistema que gira. Usar a_{n}=ω^{2} r' con el radio equivocado: es la distancia al eje, no al origen. Convertir mal r.p.m. a rad/s…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Olvidar la aceleración de Coriolis cuando hay velocidad relativa en un sistema que gira. Usar a_{n}=ω^{2} r' con el radio equivocado: es la distancia al eje, no al origen."
 },
 {
 "t": "end",
@@ -668,7 +727,8 @@ window.REELS = [
 "Calcula cada término de la composición con productos vectoriales (determinantes), sin…",
 "Para el triedro intrínseco: primero a_{t} con el producto escalar, luego a_{n} y ρ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Fija el sistema de ejes y qué es S y S'. Escribe ω, α, r', v', a' como vectores. Calcula cada término de la composición con productos vectoriales (determinantes), sin saltarte el de Coriolis. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -684,7 +744,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema de examen n.º 1) Un disco horizontal gira en sentido antihorario con ω=2 rad/s constante.",
 "d": 6,
-"cap": "Enunciado (Problema de examen n.º 1) Un disco horizontal gira en sentido antihorario con ω=2 rad/s constante."
+"cap": "Enunciado (Problema de examen n.º 1) Un disco horizontal gira en sentido antihorario con ω=2 rad/s constante.",
+"say": "Vamos con problema tipo. Enunciado (Problema de examen n.º 1) Un disco horizontal gira en sentido antihorario con ω=2 rad/s constante. Una partícula P se desliza radialmente hacia el centro con v'=2 m/s y a'=0,5 m/s² respecto al disco."
 },
 {
 "t": "steps",
@@ -695,7 +756,8 @@ window.REELS = [
 "Calcula la velocidad y la aceleración absolutas cuando está a 5 m del centro (P sobre el eje…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema de examen n.º 1) Un disco horizontal gira en sentido antihorario con ω=2 rad/s constante. La segunda: una partícula P se desliza radialmente hacia el centro con v'=2 m/s y a'=0,5 m/s² respecto al disco. Y la tercera: calcula la velocidad y la aceleración absolutas cuando está a 5 m del centro (P sobre el eje y). ✓ Ver solución paso a paso Ejes: ω=2k, r'=5jmath, v'=-2jmath, a'=-0,5jmath, α=0, v_{0}=a_{0}=0."
 },
 {
 "t": "end",
@@ -704,7 +766,8 @@ window.REELS = [
 "Una partícula P se desliza radialmente hacia el centro con v'=2 m/s y a'=0,5 m/s²…",
 "Calcula la velocidad y la aceleración absolutas cuando está a 5 m del centro (P sobre…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema de examen n.º 1) Un disco horizontal gira en sentido antihorario con ω=2 rad/s constante. Una partícula P se desliza radialmente hacia el centro con v'=2 m/s y a'=0,5 m/s² respecto al disco. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -720,7 +783,8 @@ window.REELS = [
 "text": "Dinámica, fuerzas de inercia y gravitación en 30 s",
 "sub": "Objetivo: Aplicar las leyes de Newton, el rozamiento, los momentos lineal y angular y la ley de gravitación.",
 "d": 6,
-"cap": "Objetivo: Aplicar las leyes de Newton, el rozamiento, los momentos lineal y angular y la ley de gravitación."
+"cap": "Objetivo: Aplicar las leyes de Newton, el rozamiento, los momentos lineal y angular y la ley de gravitación.",
+"say": "En un minuto, lo esencial de dinámica, fuerzas de inercia y gravitación. Objetivo: Aplicar las leyes de Newton, el rozamiento, los momentos lineal y angular y la ley de gravitación. Masa inerte: (resistencia a cambiar de movimiento) y masa gravitatoria (la que atrae y es atraída) coinciden."
 },
 {
 "t": "steps",
@@ -731,7 +795,8 @@ window.REELS = [
 "Fuerza : causa del cambio de movimiento o de la deformación."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Aplicar las leyes de Newton, el rozamiento, los momentos lineal y angular y la ley de gravitación. La segunda: masa inerte: (resistencia a cambiar de movimiento) y masa gravitatoria (la que atrae y es atraída) coinciden. Y la tercera: fuerza : causa del cambio de movimiento o de la deformación."
 },
 {
 "t": "end",
@@ -740,7 +805,8 @@ window.REELS = [
 "Masa inerte: (resistencia a cambiar de movimiento) y masa gravitatoria (la que atrae y…",
 "Fuerza : causa del cambio de movimiento o de la deformación."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Aplicar las leyes de Newton, el rozamiento, los momentos lineal y angular y la ley de gravitación. Masa inerte: (resistencia a cambiar de movimiento) y masa gravitatoria (la que atrae y es atraída) coinciden. Con esto ya tienes lo importante de dinámica, fuerzas de inercia y gravitación."
 }
 ]
 },
@@ -756,7 +822,8 @@ window.REELS = [
 "text": "Las tres leyes de Newton en una frase cada una",
 "sub": "1.ª (inercia): sin fuerza neta, un cuerpo conserva su velocidad.",
 "d": 6,
-"cap": "1.ª (inercia): sin fuerza neta, un cuerpo conserva su velocidad."
+"cap": "1.ª (inercia): sin fuerza neta, un cuerpo conserva su velocidad.",
+"say": "Vamos con las tres leyes de Newton en una frase cada una. 1.ª (inercia): sin fuerza neta, un cuerpo conserva su velocidad. 3.ª: si A empuja a B, B empuja a A con la misma fuerza y sentido contrario sobre otro cuerpo; por eso nunca se cancelan entre sí en el diagrama de uno solo."
 },
 {
 "t": "steps",
@@ -767,7 +834,8 @@ window.REELS = [
 "Método universal: (1) dibuja el cuerpo aislado y todas las fuerzas que actúan sobre él…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: 1.ª (inercia): sin fuerza neta, un cuerpo conserva su velocidad. La segunda: 3.ª: si A empuja a B, B empuja a A con la misma fuerza y sentido contrario sobre otro cuerpo; por eso nunca se cancelan entre sí en el diagrama de uno solo. Y la tercera: método universal: (1) dibuja el cuerpo aislado y todas las fuerzas que actúan sobre él (diagrama de cuerpo libre), (2) elige ejes cómodos (en un plano inclinado, uno paralelo y otro perpendicular), (3) escribe Σ F=ma en cada eje, (4) resuelve."
 },
 {
 "t": "end",
@@ -776,7 +844,8 @@ window.REELS = [
 "3.ª: si A empuja a B, B empuja a A con la misma fuerza y sentido contrario sobre otro…",
 "Método universal: (1) dibuja el cuerpo aislado y todas las fuerzas que actúan sobre él…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. 1.ª (inercia): sin fuerza neta, un cuerpo conserva su velocidad. 3.ª: si A empuja a B, B empuja a A con la misma fuerza y sentido contrario sobre otro cuerpo; por eso nunca se cancelan entre sí en el diagrama de uno solo. Con esto ya tienes lo importante de las tres leyes de Newton en una frase cada una."
 }
 ]
 },
@@ -792,7 +861,8 @@ window.REELS = [
 "text": "Rozamiento, tensiones y movimiento circular",
 "sub": "El rozamiento estático se adapta hasta un máximo μ_{e}N; el cinético vale μ_{c}N y se opone al movimiento.",
 "d": 6,
-"cap": "El rozamiento estático se adapta hasta un máximo μ_{e}N; el cinético vale μ_{c}N y se opone al movimiento."
+"cap": "El rozamiento estático se adapta hasta un máximo μ_{e}N; el cinético vale μ_{c}N y se opone al movimiento.",
+"say": "Vamos con rozamiento, tensiones y movimiento circular. El rozamiento estático se adapta hasta un máximo μ_{e}N; el cinético vale μ_{c}N y se opone al movimiento. Ojo: N no siempre es mg; en un plano inclinado, N=mgcosθ."
 },
 {
 "t": "steps",
@@ -803,7 +873,8 @@ window.REELS = [
 "En una cuerda ideal y una polea sin masa, la tensión es la misma a ambos lados."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el rozamiento estático se adapta hasta un máximo μ_{e}N; el cinético vale μ_{c}N y se opone al movimiento. La segunda: ojo: N no siempre es mg; en un plano inclinado, N=mgcosθ. Y la tercera: en una cuerda ideal y una polea sin masa, la tensión es la misma a ambos lados."
 },
 {
 "t": "end",
@@ -812,7 +883,8 @@ window.REELS = [
 "Ojo: N no siempre es mg ; en un plano inclinado, N=mgcosθ.",
 "En una cuerda ideal y una polea sin masa, la tensión es la misma a ambos lados."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El rozamiento estático se adapta hasta un máximo μ_{e}N; el cinético vale μ_{c}N y se opone al movimiento. Ojo: N no siempre es mg; en un plano inclinado, N=mgcosθ. Con esto ya tienes lo importante de rozamiento, tensiones y movimiento circular."
 }
 ]
 },
@@ -828,7 +900,8 @@ window.REELS = [
 "text": "La segunda ley: qué dice realmente",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con la segunda ley: qué dice realmente."
 },
 {
 "t": "tex",
@@ -840,7 +913,8 @@ window.REELS = [
 "alt": "tanθ≤μ_{e} ⇒ θ_{c}=arctanμ_{e}",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que tanθ≤μ_{e} ⇒ θ_{c}=arctanμ_{e}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -851,14 +925,16 @@ window.REELS = [
 "La forma dp/dt sigue valiendo con masa variable (cohetes, tema 6)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, F es la suma de todas las fuerzas que actúan sobre el cuerpo, nunca las que él ejerce. Después, solo vale en un sistema inercial. Y por último, la forma dp/dt sigue valiendo con masa variable (cohetes, tema 6)."
 },
 {
 "t": "text",
 "head": "Plano inclinado: ¿cuándo empieza a deslizar?",
 "body": "Perpendicular al plano: N=mgcosθ.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Perpendicular al plano: N=mgcosθ. A lo largo del plano, el rozamiento estático equilibra el peso: f=mgsinθ. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -867,7 +943,8 @@ window.REELS = [
 "F es la suma de todas las fuerzas que actúan sobre el cuerpo , nunca las que él ejerce.",
 "Solo vale en un sistema inercial ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. F es la suma de todas las fuerzas que actúan sobre el cuerpo, nunca las que él ejerce. Solo vale en un sistema inercial. Con esto ya tienes lo importante de la segunda ley: qué dice realmente."
 }
 ]
 },
@@ -883,7 +960,8 @@ window.REELS = [
 "text": "Fuerzas de inercia (sistemas no inerciales)",
 "sub": "Desde un sistema que acelera con A, la segunda ley exige añadir una fuerza ficticia -mA.",
 "d": 6,
-"cap": "No es una interacción real: no hay nadie que la ejerza ni pareja de acción-reacción."
+"cap": "No es una interacción real: no hay nadie que la ejerza ni pareja de acción-reacción.",
+"say": "Vamos con fuerzas de inercia (sistemas no inerciales). Desde un sistema que acelera con A, la segunda ley exige añadir una fuerza ficticia -mA. No es una interacción real: no hay nadie que la ejerza ni pareja de acción-reacción."
 },
 {
 "t": "tex",
@@ -894,14 +972,16 @@ window.REELS = [
 "alt": "ma'=F-mA",
 "note": "No es una interacción real: no hay nadie que la ejerza ni pareja de acción-reacción.",
 "d": 9,
-"cap": "Es el precio de describir el movimiento desde un sistema acelerado."
+"cap": "Es el precio de describir el movimiento desde un sistema acelerado.",
+"say": "Ahora, la fórmula que tienes que dominar. Es el precio de describir el movimiento desde un sistema acelerado. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Dos casos que aparecen siempre",
 "body": "Ascensor que sube con aceleración a: peso aparente N=m(g+a).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Ascensor que sube con aceleración a: peso aparente N=m(g+a). Pesas más al arrancar hacia arriba y menos al frenar. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -910,7 +990,8 @@ window.REELS = [
 "Desde un sistema que acelera con A, la segunda ley exige añadir una fuerza ficticia -mA.",
 "Es el precio de describir el movimiento desde un sistema acelerado."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Desde un sistema que acelera con A, la segunda ley exige añadir una fuerza ficticia -mA. No es una interacción real: no hay nadie que la ejerza ni pareja de acción-reacción. Con esto ya tienes lo importante de fuerzas de inercia (sistemas no inerciales)."
 }
 ]
 },
@@ -926,7 +1007,8 @@ window.REELS = [
 "text": "Gravitación",
 "sub": "Teorema de las capas (Newton).",
 "d": 6,
-"cap": "Una esfera homogénea atrae a un cuerpo exterior como si toda su masa estuviese en el centro."
+"cap": "Una esfera homogénea atrae a un cuerpo exterior como si toda su masa estuviese en el centro.",
+"say": "Vamos con gravitación. Teorema de las capas (Newton). Una esfera homogénea atrae a un cuerpo exterior como si toda su masa estuviese en el centro."
 },
 {
 "t": "tex",
@@ -938,14 +1020,16 @@ window.REELS = [
 "alt": "T^{2}=(4π^{2})/GMr^{3}",
 "note": "Con ella se explican las leyes de Kepler y el valor de g.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Con ella se explican las leyes de Kepler y el valor de g. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Tercera ley de Kepler y velocidad orbital",
 "body": "Órbita circular: la gravedad es la fuerza centrípeta, GMm/(r^{2})=(mv^{2})/r.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Órbita circular: la gravedad es la fuerza centrípeta, GMm/(r^{2})=(mv^{2})/r. Velocidad orbital: v=√(GM/r). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -954,7 +1038,8 @@ window.REELS = [
 "Teorema de las capas (Newton).",
 "Con ella se explican las leyes de Kepler y el valor de g."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Teorema de las capas (Newton). Con ella se explican las leyes de Kepler y el valor de g. Con esto ya tienes lo importante de gravitación."
 }
 ]
 },
@@ -970,7 +1055,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -982,14 +1068,16 @@ window.REELS = [
 "Si hay cuerda, misma aceleración (en módulo) para los cuerpos unidos; polea ideal, misma…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, diagrama de sólido libre de cada cuerpo (peso, normal, tensión, rozamiento, fuerzas aplicadas). Después, ejes según el movimiento: en planos inclinados, paralelo y perpendicular al plano; en giros, radial (hacia el centro) y tangencial. Luego, σ F=ma por componentes; en movimiento circular la radial es mv^{2}/r=mω^{2} r. Y por último, si hay cuerda, misma aceleración (en módulo) para los cuerpos unidos; polea ideal, misma tensión."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Poner F_{r}=μ N cuando el cuerpo está parado sin deslizamiento inminente. Suponer N=mg en planos inclinados o cuando hay fuerzas con componente vertical. Confundir μ_{e} y μ_{d}: el estático decide si se…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Poner F_{r}=μ N cuando el cuerpo está parado sin deslizamiento inminente. Suponer N=mg en planos inclinados o cuando hay fuerzas con componente vertical."
 },
 {
 "t": "end",
@@ -998,7 +1086,8 @@ window.REELS = [
 "Ejes según el movimiento: en planos inclinados, paralelo y perpendicular al plano; en…",
 "Σ F=ma por componentes; en movimiento circular la radial es mv^{2}/r=mω^{2} r."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Diagrama de sólido libre de cada cuerpo (peso, normal, tensión, rozamiento, fuerzas aplicadas). Ejes según el movimiento: en planos inclinados, paralelo y perpendicular al plano; en giros, radial (hacia el centro) y tangencial. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1014,7 +1103,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Recopilación 1.3, n.º 9) Un cuerpo está sobre un plano que se va elevando; empieza a deslizar cuando el…",
 "d": 6,
-"cap": "Enunciado (Recopilación 1.3, n.º 9) Un cuerpo está sobre un plano que se va elevando; empieza a deslizar cuando el plano forma 30°, y en la bajada…"
+"cap": "Enunciado (Recopilación 1.3, n.º 9) Un cuerpo está sobre un plano que se va elevando; empieza a deslizar cuando el plano forma 30°, y en la bajada…",
+"say": "Vamos con problema tipo. Enunciado (Recopilación 1.3, n.º 9) Un cuerpo está sobre un plano que se va elevando; empieza a deslizar cuando el plano forma 30°, y en la bajada recorre 3 m en 3 s. (n.º 11) Un cuerpo de 1 kg cae desde el reposo con rozamiento del aire F=0,1v."
 },
 {
 "t": "steps",
@@ -1025,7 +1115,8 @@ window.REELS = [
 "(n.º 11) Un cuerpo de 1 kg cae desde el reposo con rozamiento del aire F=0,1v."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Recopilación 1.3, n.º 9) Un cuerpo está sobre un plano que se va elevando; empieza a deslizar cuando el plano forma 30°, y en la bajada recorre 3 m en 3 s. La segunda: calcula μ_{e} y μ_{d}. Y la tercera: (n.º 11) Un cuerpo de 1 kg cae desde el reposo con rozamiento del aire F=0,1v."
 },
 {
 "t": "end",
@@ -1034,7 +1125,8 @@ window.REELS = [
 "Calcula μ_{e} y μ_{d}.",
 "(n.º 11) Un cuerpo de 1 kg cae desde el reposo con rozamiento del aire F=0,1v."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Recopilación 1.3, n.º 9) Un cuerpo está sobre un plano que se va elevando; empieza a deslizar cuando el plano forma 30°, y en la bajada recorre 3 m en 3 s. Calcula μ_{e} y μ_{d}. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1050,7 +1142,8 @@ window.REELS = [
 "text": "Trabajo y energía en 30 s",
 "sub": "Objetivo: Calcular trabajos, energías cinética y potencial, y aplicar la conservación de la energía.",
 "d": 6,
-"cap": "Objetivo: Calcular trabajos, energías cinética y potencial, y aplicar la conservación de la energía."
+"cap": "Objetivo: Calcular trabajos, energías cinética y potencial, y aplicar la conservación de la energía.",
+"say": "En un minuto, lo esencial de trabajo y energía. Objetivo: Calcular trabajos, energías cinética y potencial, y aplicar la conservación de la energía. El trabajo es la circulación de la fuerza: W=∫F· dr; en general depende del camino."
 },
 {
 "t": "steps",
@@ -1061,7 +1154,8 @@ window.REELS = [
 "Una fuerza es conservativa si su trabajo en cualquier camino cerrado es cero (equivalente: no…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Calcular trabajos, energías cinética y potencial, y aplicar la conservación de la energía. La segunda: el trabajo es la circulación de la fuerza: W=∫F· dr; en general depende del camino. Y la tercera: una fuerza es conservativa si su trabajo en cualquier camino cerrado es cero (equivalente: no depende del camino; equivalente: ∇×F=0)."
 },
 {
 "t": "end",
@@ -1070,7 +1164,8 @@ window.REELS = [
 "El trabajo es la circulación de la fuerza: W=∫F· dr; en general depende del camino.",
 "Una fuerza es conservativa si su trabajo en cualquier camino cerrado es cero…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Calcular trabajos, energías cinética y potencial, y aplicar la conservación de la energía. El trabajo es la circulación de la fuerza: W=∫F· dr; en general depende del camino. Con esto ya tienes lo importante de trabajo y energía."
 }
 ]
 },
@@ -1086,7 +1181,8 @@ window.REELS = [
 "text": "Trabajo y energía cinética: el atajo frente a Newton",
 "sub": "El trabajo de una fuerza es W=F·Δr=Fdcosθ para una fuerza constante: solo cuenta la componente en la dirección del…",
 "d": 6,
-"cap": "El trabajo de una fuerza es W=F·Δr=Fdcosθ para una fuerza constante: solo cuenta la componente en la dirección del movimiento ."
+"cap": "El trabajo de una fuerza es W=F·Δr=Fdcosθ para una fuerza constante: solo cuenta la componente en la dirección del movimiento .",
+"say": "Vamos con trabajo y energía cinética: el atajo frente a Newton. El trabajo de una fuerza es W=F·Δr=Fdcosθ para una fuerza constante: solo cuenta la componente en la dirección del movimiento. Una fuerza perpendicular (la normal, la centrípeta) no trabaja."
 },
 {
 "t": "steps",
@@ -1097,7 +1193,8 @@ window.REELS = [
 "El teorema trabajo–energía cinética dice W_{total}=Δ E_{c}=1/2mv_{f}^{2}-1/2mv_{i}^{2}."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el trabajo de una fuerza es W=F·Δr=Fdcosθ para una fuerza constante: solo cuenta la componente en la dirección del movimiento. La segunda: una fuerza perpendicular (la normal, la centrípeta) no trabaja. Y la tercera: el teorema trabajo–energía cinética dice W_{total}=Δ E_{c}=1/2mv_{f}^{2}-1/2mv_{i}^{2}."
 },
 {
 "t": "end",
@@ -1106,7 +1203,8 @@ window.REELS = [
 "Una fuerza perpendicular (la normal, la centrípeta) no trabaja.",
 "El teorema trabajo–energía cinética dice W_{total}=Δ E_{c}=1/2mv_{f}^{2}-1/2mv_{i}^{2}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El trabajo de una fuerza es W=F·Δr=Fdcosθ para una fuerza constante: solo cuenta la componente en la dirección del movimiento. Una fuerza perpendicular (la normal, la centrípeta) no trabaja. Con esto ya tienes lo importante de trabajo y energía cinética: el atajo frente a Newton."
 }
 ]
 },
@@ -1122,7 +1220,8 @@ window.REELS = [
 "text": "Fuerzas conservativas, energía mecánica y potencia",
 "sub": "Una fuerza es conservativa si su trabajo no depende del camino (peso, fuerza elástica, gravitación).",
 "d": 6,
-"cap": "Una fuerza es conservativa si su trabajo no depende del camino (peso, fuerza elástica, gravitación)."
+"cap": "Una fuerza es conservativa si su trabajo no depende del camino (peso, fuerza elástica, gravitación).",
+"say": "Vamos con fuerzas conservativas, energía mecánica y potencia. Una fuerza es conservativa si su trabajo no depende del camino (peso, fuerza elástica, gravitación). Entonces se define una energía potencial: E_{p}=mgh, E_{p}=1/2kx^{2}, y la energía mecánica E=E_{c}+E_{p} se conserva."
 },
 {
 "t": "steps",
@@ -1133,7 +1232,8 @@ window.REELS = [
 "El rozamiento no es conservativo: el trabajo que hace se pierde como calor, y se escribe…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una fuerza es conservativa si su trabajo no depende del camino (peso, fuerza elástica, gravitación). La segunda: entonces se define una energía potencial: E_{p}=mgh, E_{p}=1/2kx^{2}, y la energía mecánica E=E_{c}+E_{p} se conserva. Y la tercera: el rozamiento no es conservativo: el trabajo que hace se pierde como calor, y se escribe E_{f}-E_{i}=W_{nc}."
 },
 {
 "t": "end",
@@ -1142,7 +1242,8 @@ window.REELS = [
 "Entonces se define una energía potencial: E_{p}=mgh, E_{p}=1/2kx^{2}, y la energía…",
 "El rozamiento no es conservativo: el trabajo que hace se pierde como calor, y se…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una fuerza es conservativa si su trabajo no depende del camino (peso, fuerza elástica, gravitación). Entonces se define una energía potencial: E_{p}=mgh, E_{p}=1/2kx^{2}, y la energía mecánica E=E_{c}+E_{p} se conserva. Con esto ya tienes lo importante de fuerzas conservativas, energía mecánica y potencia."
 }
 ]
 },
@@ -1158,7 +1259,8 @@ window.REELS = [
 "text": "El teorema trabajo-energía se demuestra",
 "sub": "Definimos el trabajo de una fuerza como W=∫F·dr.",
 "d": 6,
-"cap": "Definimos el trabajo de una fuerza como W=∫F·dr."
+"cap": "Definimos el trabajo de una fuerza como W=∫F·dr.",
+"say": "Vamos con el teorema trabajo-energía se demuestra. Definimos el trabajo de una fuerza como W=∫F·dr. Si F es la fuerza neta, la segunda ley lo convierte en una variación de energía cinética."
 },
 {
 "t": "tex",
@@ -1169,14 +1271,16 @@ window.REELS = [
 "alt": "W=1/2mv_{2}^{2}-1/2mv_{1}^{2}=Δ K",
 "note": "Definimos el trabajo de una fuerza como W=∫F·dr.",
 "d": 9,
-"cap": "Si F es la fuerza neta, la segunda ley lo convierte en una variación de energía cinética."
+"cap": "Si F es la fuerza neta, la segunda ley lo convierte en una variación de energía cinética.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que W=1/2mv_{2}^{2}-1/2mv_{1}^{2}=Δ K. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Demostración",
 "body": "Sustituimos F=mdv/dt y dr=vdt.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Sustituimos F=mdv/dt y dr=vdt. W=∫ mv·dv. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1185,7 +1289,8 @@ window.REELS = [
 "Definimos el trabajo de una fuerza como W=∫F·dr.",
 "Si F es la fuerza neta, la segunda ley lo convierte en una variación de energía…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Definimos el trabajo de una fuerza como W=∫F·dr. Si F es la fuerza neta, la segunda ley lo convierte en una variación de energía cinética. Con esto ya tienes lo importante de el teorema trabajo-energía se demuestra."
 }
 ]
 },
@@ -1201,7 +1306,8 @@ window.REELS = [
 "text": "Fuerzas conservativas y energía potencial",
 "sub": "Una fuerza es conservativa si su trabajo entre dos puntos no depende del camino (o, lo mismo, si en un lazo cerrado…",
 "d": 6,
-"cap": "Entonces existe una función U tal que F=-∇ U y W_{1→2}=U_{1}-U_{2}."
+"cap": "Entonces existe una función U tal que F=-∇ U y W_{1→2}=U_{1}-U_{2}.",
+"say": "Vamos con fuerzas conservativas y energía potencial. Una fuerza es conservativa si su trabajo entre dos puntos no depende del camino (o, lo mismo, si en un lazo cerrado vale 0). Entonces existe una función U tal que F=-∇ U y W_{1→2}=U_{1}-U_{2}."
 },
 {
 "t": "tex",
@@ -1213,14 +1319,16 @@ window.REELS = [
 "alt": "v_{e}=√(2GM/R)≈11,2 km/s (Tierra)",
 "note": "Entonces existe una función U tal que F=-∇ U y W_{1→2}=U_{1}-U_{2}.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que v_{e}=√(2GM/R)≈11,2 km/s (Tierra). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Las tres energías potenciales del curso",
 "body": "Peso (cerca de la superficie): U=mgy.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Peso (cerca de la superficie): U=mgy. Muelle : F=-kx⇒ U=1/2kx^{2} (cero en la longitud natural). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1229,7 +1337,8 @@ window.REELS = [
 "Una fuerza es conservativa si su trabajo entre dos puntos no depende del camino (o, lo…",
 "Entonces existe una función U tal que F=-∇ U y W_{1→2}=U_{1}-U_{2}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una fuerza es conservativa si su trabajo entre dos puntos no depende del camino (o, lo mismo, si en un lazo cerrado vale 0). Entonces existe una función U tal que F=-∇ U y W_{1→2}=U_{1}-U_{2}. Con esto ya tienes lo importante de fuerzas conservativas y energía potencial."
 }
 ]
 },
@@ -1245,7 +1354,8 @@ window.REELS = [
 "text": "Leer una curva de energía potencial",
 "sub": "Potencia: P=F·v.",
 "d": 6,
-"cap": "Una fuerza perpendicular a la velocidad (normal, magnética) no hace trabajo ."
+"cap": "Una fuerza perpendicular a la velocidad (normal, magnética) no hace trabajo .",
+"say": "Vamos con leer una curva de energía potencial. Potencia: P=F·v. Una fuerza perpendicular a la velocidad (normal, magnética) no hace trabajo."
 },
 {
 "t": "steps",
@@ -1257,7 +1367,8 @@ window.REELS = [
 "El cuerpo solo puede estar donde U≤ E. Los puntos con U=E son los puntos de retorno ."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dU/dx=0: punto de equilibrio (F=0). Después, U''>0 (mínimo): equilibrio estable. Las oscilaciones pequeñas son armónicas con k=U''. Luego, U''<0 (máximo): equilibrio inestable. Y por último, el cuerpo solo puede estar donde U≤ E. Los puntos con U=E son los puntos de retorno."
 },
 {
 "t": "end",
@@ -1266,7 +1377,8 @@ window.REELS = [
 "dU/dx=0: punto de equilibrio (F=0).",
 "U''>0 (mínimo): equilibrio estable . Las oscilaciones pequeñas son armónicas con k=U''."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Potencia: P=F·v. dU/dx=0: punto de equilibrio (F=0). Con esto ya tienes lo importante de leer una curva de energía potencial."
 }
 ]
 },
@@ -1282,7 +1394,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1294,14 +1407,16 @@ window.REELS = [
 "Si piden fuerza normal o tensión en un punto, combina energía (para v) con Σ F_{n}=mv^{2}/R."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, decide si hay fuerzas no conservativas; si no, E_{m,A}=E_{m,B}; si sí, E_{m,B}-E_{m,A}=W_{roz}=-μ N d. Después, fija el origen de E_{p} una vez y mantenlo. Luego, en muelles sobre planos inclinados, suma las tres energías: cinética, elástica y gravitatoria (la ley de Hooke mide desde la longitud natural). Y por último, si piden fuerza normal o tensión en un punto, combina energía (para v) con Σ F_{n}=mv^{2}/R."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Olvidar la energía potencial gravitatoria al comprimir un muelle en un plano inclinado. Dar el trabajo del rozamiento positivo: siempre es negativo. Confundir la condición de \"no abandonar la pista\" (N≥0) con…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Olvidar la energía potencial gravitatoria al comprimir un muelle en un plano inclinado. Dar el trabajo del rozamiento positivo: siempre es negativo."
 },
 {
 "t": "end",
@@ -1310,7 +1425,8 @@ window.REELS = [
 "Fija el origen de E_{p} una vez y mantenlo.",
 "En muelles sobre planos inclinados, suma las tres energías: cinética, elástica y…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Decide si hay fuerzas no conservativas; si no, E_{m,A}=E_{m,B}; si sí, E_{m,B}-E_{m,A}=W_{roz}=-μ N d. Fija el origen de E_{p} una vez y mantenlo. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1326,7 +1442,8 @@ window.REELS = [
 "text": "Balance de energía paso a paso: un bloque con rozamiento",
 "sub": "Cuando hay rozamiento, la energía mecánica no se conserva.",
 "d": 6,
-"cap": "Cuando hay rozamiento, la energía mecánica no se conserva."
+"cap": "Cuando hay rozamiento, la energía mecánica no se conserva.",
+"say": "Vamos con balance de energía paso a paso: un bloque con rozamiento. Cuando hay rozamiento, la energía mecánica no se conserva. El método es un balance: energía inicial, trabajo de las fuerzas no conservativas, energía final, y de ahí la velocidad."
 },
 {
 "t": "steps",
@@ -1337,14 +1454,16 @@ window.REELS = [
 "Así no hace falta conocer la aceleración."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: cuando hay rozamiento, la energía mecánica no se conserva. La segunda: el método es un balance: energía inicial, trabajo de las fuerzas no conservativas, energía final, y de ahí la velocidad. Y la tercera: así no hace falta conocer la aceleración."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Usar la altura h en el trabajo del rozamiento: el rozamiento actúa a lo largo de d=h/sinθ. Olvidar el signo negativo del trabajo de rozamiento. Poner E_{c,f} en vez de v: hay que despejar con la raíz cuadrada.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Usar la altura h en el trabajo del rozamiento: el rozamiento actúa a lo largo de d=h/sinθ. Olvidar el signo negativo del trabajo de rozamiento."
 },
 {
 "t": "end",
@@ -1353,7 +1472,8 @@ window.REELS = [
 "El método es un balance: energía inicial, trabajo de las fuerzas no conservativas…",
 "Así no hace falta conocer la aceleración."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cuando hay rozamiento, la energía mecánica no se conserva. El método es un balance: energía inicial, trabajo de las fuerzas no conservativas, energía final, y de ahí la velocidad. Con esto ya tienes lo importante de balance de energía paso a paso: un bloque con rozamiento."
 }
 ]
 },
@@ -1369,7 +1489,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema de examen n.º 14) Un muelle (k=100 N/m) está en su longitud natural al pie de un plano inclinado…",
 "d": 6,
-"cap": "Enunciado (Problema de examen n.º 14) Un muelle (k=100 N/m) está en su longitud natural al pie de un plano inclinado 30°; al cuerpo (m=5 kg, μ=0,1)…"
+"cap": "Enunciado (Problema de examen n.º 14) Un muelle (k=100 N/m) está en su longitud natural al pie de un plano inclinado 30°; al cuerpo (m=5 kg, μ=0,1)…",
+"say": "Vamos con problema tipo. Enunciado (Problema de examen n.º 14) Un muelle (k=100 N/m) está en su longitud natural al pie de un plano inclinado 30°; al cuerpo (m=5 kg, μ=0,1) enganchado a él se le comunica v=10 m/s hacia arriba. a) Distancia máxima recorrida. b) Velocidad a la mitad de esa distancia. ✓ Ver solución paso a paso a) Energía: 1/2mv^{2}=1/2kd^{2}+mgdsin30+μ mgcos30d → 250=50d^{2}+(24,5+4,24)d → 50d^{2}+28,74d-250=0 → d=1,97 m. b) En d/2=0,984 m: 1/2mv^{2}=250-50(0,984)^{2}-28,74·0,984=173,4 J → v=8,33 m/s. (Recopilación 1.4, n.º 12, oficial) Lazo de radio R desde altura h: E_{c} arriba =mg(h-2R); a=2g(h-2R)/R; h_{min}=5R/2; N=mg(2h/R-5)."
 },
 {
 "t": "steps",
@@ -1379,7 +1500,8 @@ window.REELS = [
 "(Recopilación 1.4, n.º 12, oficial) Lazo de radio R desde altura h: E_{c} arriba =mg(h-2R)…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema de examen n.º 14) Un muelle (k=100 N/m) está en su longitud natural al pie de un plano inclinado 30°; al cuerpo (m=5 kg, μ=0,1) enganchado a él se le comunica v=10 m/s hacia arriba. a) Distancia máxima recorrida. b) Velocidad a la mitad de esa distancia. ✓ Ver solución paso a paso a) Energía: 1/2mv^{2}=1/2kd^{2}+mgdsin30+μ mgcos30d → 250=50d^{2}+(24,5+4,24)d → 50d^{2}+28,74d-250=0 → d=1,97 m. b) En d/2=0,984 m: 1/2mv^{2}=250-50(0,984)^{2}-28,74·0,984=173,4 J → v=8,33 m/s. La segunda: (Recopilación 1.4, n.º 12, oficial) Lazo de radio R desde altura h: E_{c} arriba =mg(h-2R); a=2g(h-2R)/R; h_{min}=5R/2; N=mg(2h/R-5)."
 },
 {
 "t": "end",
@@ -1387,7 +1509,8 @@ window.REELS = [
 "Enunciado (Problema de examen n.º 14) Un muelle (k=100 N/m) está en su longitud natural…",
 "(Recopilación 1.4, n.º 12, oficial) Lazo de radio R desde altura h: E_{c} arriba…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. (Recopilación 1.4, n.º 12, oficial) Lazo de radio R desde altura h: E_{c} arriba =mg(h-2R); a=2g(h-2R)/R; h_{min}=5R/2; N=mg(2h/R-5). Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1403,7 +1526,8 @@ window.REELS = [
 "text": "Movimiento oscilatorio en 30 s",
 "sub": "Objetivo: Describir el MAS, relacionar sus magnitudes y aplicarlo al muelle y al péndulo.",
 "d": 6,
-"cap": "Objetivo: Describir el MAS, relacionar sus magnitudes y aplicarlo al muelle y al péndulo."
+"cap": "Objetivo: Describir el MAS, relacionar sus magnitudes y aplicarlo al muelle y al péndulo.",
+"say": "En un minuto, lo esencial de movimiento oscilatorio. Objetivo: Describir el MAS, relacionar sus magnitudes y aplicarlo al muelle y al péndulo. Muelle (F=-kx) y péndulo para ángulos pequeños (F_{t}=-mgsinθ≈-mgs/L) tienen la misma forma: fuerza recuperadora proporcional al desplazamiento."
 },
 {
 "t": "steps",
@@ -1414,7 +1538,8 @@ window.REELS = [
 "De m″x=-kx sale el MAS : x=Acos(ω t+φ), que es solución si ω^{2}=k/m."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Describir el MAS, relacionar sus magnitudes y aplicarlo al muelle y al péndulo. La segunda: muelle (F=-kx) y péndulo para ángulos pequeños (F_{t}=-mgsinθ≈-mgs/L) tienen la misma forma: fuerza recuperadora proporcional al desplazamiento. Y la tercera: de m″x=-kx sale el MAS : x=Acos(ω t+φ), que es solución si ω^{2}=k/m."
 },
 {
 "t": "end",
@@ -1423,7 +1548,8 @@ window.REELS = [
 "Muelle (F=-kx) y péndulo para ángulos pequeños (F_{t}=-mgsinθ≈-mgs/L) tienen la misma…",
 "De m″x=-kx sale el MAS : x=Acos(ω t+φ), que es solución si ω^{2}=k/m."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Describir el MAS, relacionar sus magnitudes y aplicarlo al muelle y al péndulo. Muelle (F=-kx) y péndulo para ángulos pequeños (F_{t}=-mgsinθ≈-mgs/L) tienen la misma forma: fuerza recuperadora proporcional al desplazamiento. Con esto ya tienes lo importante de movimiento oscilatorio."
 }
 ]
 },
@@ -1439,7 +1565,8 @@ window.REELS = [
 "text": "Por qué el muelle oscila: la fuerza recuperadora",
 "sub": "Cuando la fuerza es proporcional al desplazamiento y de signo contrario, F=-kx, el movimiento es un movimiento armónico…",
 "d": 6,
-"cap": "Cuando la fuerza es proporcional al desplazamiento y de signo contrario, F=-kx, el movimiento es un movimiento armónico simple ."
+"cap": "Cuando la fuerza es proporcional al desplazamiento y de signo contrario, F=-kx, el movimiento es un movimiento armónico simple .",
+"say": "Vamos con por qué el muelle oscila: la fuerza recuperadora. Cuando la fuerza es proporcional al desplazamiento y de signo contrario, F=-kx, el movimiento es un movimiento armónico simple. Con F=ma sale ″x=-ω^{2}x con ω=√(k/m), y la solución es una sinusoide: x=Acos(ω t+φ)."
 },
 {
 "t": "steps",
@@ -1450,7 +1577,8 @@ window.REELS = [
 "Tres cosas que memorizar: (1) ω depende solo de la masa y la rigidez, no de la amplitud ; (2)…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: cuando la fuerza es proporcional al desplazamiento y de signo contrario, F=-kx, el movimiento es un movimiento armónico simple. La segunda: con F=ma sale ″x=-ω^{2}x con ω=√(k/m), y la solución es una sinusoide: x=Acos(ω t+φ). Y la tercera: tres cosas que memorizar: (1) ω depende solo de la masa y la rigidez, no de la amplitud; (2) la velocidad es máxima en el centro y la aceleración en los extremos; (3) T=2π/ω y f=1/T."
 },
 {
 "t": "end",
@@ -1459,7 +1587,8 @@ window.REELS = [
 "Con F=ma sale ″x=-ω^{2}x con ω=√(k/m), y la solución es una sinusoide: x=Acos(ω t+φ).",
 "Tres cosas que memorizar: (1) ω depende solo de la masa y la rigidez, no de la amplitud…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cuando la fuerza es proporcional al desplazamiento y de signo contrario, F=-kx, el movimiento es un movimiento armónico simple. Con F=ma sale ″x=-ω^{2}x con ω=√(k/m), y la solución es una sinusoide: x=Acos(ω t+φ). Con esto ya tienes lo importante de por qué el muelle oscila: la fuerza recuperadora."
 }
 ]
 },
@@ -1475,7 +1604,8 @@ window.REELS = [
 "text": "Amplitud y fase a partir de las condiciones iniciales",
 "sub": "A y φ no dependen del sistema, sino de cómo lo sueltas .",
 "d": 6,
-"cap": "A y φ no dependen del sistema, sino de cómo lo sueltas ."
+"cap": "A y φ no dependen del sistema, sino de cómo lo sueltas .",
+"say": "Vamos con amplitud y fase a partir de las condiciones iniciales. A y φ no dependen del sistema, sino de cómo lo sueltas. Con la posición y la velocidad en t=0: x_{0}=Acosφ, v_{0}=-Aωsinφ."
 },
 {
 "t": "steps",
@@ -1486,7 +1616,8 @@ window.REELS = [
 "Elevando al cuadrado y sumando, A=√(x_{0}^{2}+(v_{0}/ω)^{2})."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: A y φ no dependen del sistema, sino de cómo lo sueltas. La segunda: con la posición y la velocidad en t=0: x_{0}=Acosφ, v_{0}=-Aωsinφ. Y la tercera: elevando al cuadrado y sumando, A=√(x_{0}^{2}+(v_{0}/ω)^{2})."
 },
 {
 "t": "end",
@@ -1495,7 +1626,8 @@ window.REELS = [
 "Con la posición y la velocidad en t=0: x_{0}=Acosφ, v_{0}=-Aωsinφ.",
 "Elevando al cuadrado y sumando, A=√(x_{0}^{2}+(v_{0}/ω)^{2})."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. A y φ no dependen del sistema, sino de cómo lo sueltas. Con la posición y la velocidad en t=0: x_{0}=Acosφ, v_{0}=-Aωsinφ. Con esto ya tienes lo importante de amplitud y fase a partir de las condiciones iniciales."
 }
 ]
 },
@@ -1511,7 +1643,8 @@ window.REELS = [
 "text": "Por qué un muelle oscila de forma sinusoidal",
 "sub": "Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada por ω_{0}^{2}).",
 "d": 6,
-"cap": "Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada por ω_{0}^{2})."
+"cap": "Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada por ω_{0}^{2}).",
+"say": "Vamos con por qué un muelle oscila de forma sinusoidal. Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada por ω_{0}^{2}). Esa función es el seno o el coseno."
 },
 {
 "t": "tex",
@@ -1523,7 +1656,8 @@ window.REELS = [
 "alt": "E=1/2kA^{2}",
 "note": "Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada por ω_{0}^{2}).",
 "d": 9,
-"cap": "Esa función es el seno o el coseno."
+"cap": "Esa función es el seno o el coseno.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que E=1/2kA^{2}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1534,14 +1668,16 @@ window.REELS = [
 "Reordenando, la ecuación del oscilador armónico :"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, fuerza recuperadora lineal: F=-kx. Después, segunda ley: m″x=-kx. Y por último, reordenando, la ecuación del oscilador armónico :."
 },
 {
 "t": "text",
 "head": "Solución, condiciones iniciales y energía",
 "body": "Solución: x=Acos(ω_{0}t+φ).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Solución: x=Acos(ω_{0}t+φ). Se comprueba que cumple ″x=-ω_{0}^{2}x. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1550,7 +1686,8 @@ window.REELS = [
 "Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada…",
 "Fuerza recuperadora lineal: F=-kx."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada por ω_{0}^{2}). Fuerza recuperadora lineal: F=-kx. Con esto ya tienes lo importante de por qué un muelle oscila de forma sinusoidal."
 }
 ]
 },
@@ -1566,7 +1703,8 @@ window.REELS = [
 "text": "Muelles en serie, en paralelo y verticales",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con muelles en serie, en paralelo y verticales."
 },
 {
 "t": "steps",
@@ -1577,7 +1715,8 @@ window.REELS = [
 "Vertical: el peso solo desplaza el equilibrio en mg/k. Midiendo desde el nuevo equilibrio la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, paralelo: todos se alargan lo mismo y las fuerzas se suman, k_{eq}=k_{1}+k_{2}. Más rígido. Después, serie: transmiten la misma fuerza y los alargamientos se suman, 1/(k_{eq})=1/(k_{1})+1/(k_{2}). Más blando. Y por último, vertical: el peso solo desplaza el equilibrio en mg/k. Midiendo desde el nuevo equilibrio la ecuación es idéntica y ω_{0}=√(k/m) no cambia."
 },
 {
 "t": "end",
@@ -1586,7 +1725,8 @@ window.REELS = [
 "Serie: transmiten la misma fuerza y los alargamientos se suman…",
 "Vertical: el peso solo desplaza el equilibrio en mg/k. Midiendo desde el nuevo…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Paralelo: todos se alargan lo mismo y las fuerzas se suman, k_{eq}=k_{1}+k_{2}. Más rígido. Serie: transmiten la misma fuerza y los alargamientos se suman, 1/(k_{eq})=1/(k_{1})+1/(k_{2}). Más blando. Con esto ya tienes lo importante de muelles en serie, en paralelo y verticales."
 }
 ]
 },
@@ -1602,7 +1742,8 @@ window.REELS = [
 "text": "El péndulo: una aproximación y su error",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con el péndulo: una aproximación y su error."
 },
 {
 "t": "tex",
@@ -1613,7 +1754,8 @@ window.REELS = [
 "alt": "T≈ T_{0}(1+(θ_{0}^{2})/16) (θ_{0}en rad)",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que T≈ T_{0}(1+(θ_{0}^{2})/16) (θ_{0}en rad). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1625,7 +1767,8 @@ window.REELS = [
 "Con θ_{0}=60^{°}, cerca del 7 %."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, componente tangencial del peso: mLθ″=-mgsinθ. Después, solo para ángulos pequeños, sinθ≈θ, y sale un oscilador armónico con ω_{0}=√(g/L). Luego, con θ_{0}=20^{°}, el error es del 0,8 %. Y por último, con θ_{0}=60^{°}, cerca del 7 %."
 },
 {
 "t": "end",
@@ -1634,7 +1777,8 @@ window.REELS = [
 "Componente tangencial del peso: mLθ″=-mgsinθ.",
 "Solo para ángulos pequeños, sinθ≈θ, y sale un oscilador armónico con ω_{0}=√(g/L)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Componente tangencial del peso: mLθ″=-mgsinθ. Solo para ángulos pequeños, sinθ≈θ, y sale un oscilador armónico con ω_{0}=√(g/L). Con esto ya tienes lo importante de el péndulo: una aproximación y su error."
 }
 ]
 },
@@ -1650,7 +1794,8 @@ window.REELS = [
 "text": "Amortiguamiento y resonancia",
 "sub": "Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω_{0}^{2}x=0, con γ=b/2m.",
 "d": 6,
-"cap": "Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω_{0}^{2}x=0, con γ=b/2m."
+"cap": "Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω_{0}^{2}x=0, con γ=b/2m.",
+"say": "Vamos con amortiguamiento y resonancia. Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω_{0}^{2}x=0, con γ=b/2m. Probando x=e^{rt} sale r=-γ±√(γ^{2}-ω_{0}^{2})."
 },
 {
 "t": "tex",
@@ -1661,7 +1806,8 @@ window.REELS = [
 "alt": "A(ω)=(F_{0}/m)/(√((ω_{0}^{2}-ω^{2})^{2}+4γ^{2}ω^{2}))",
 "note": "Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω_{0}^{2}x=0, con γ=b/2m.",
 "d": 9,
-"cap": "Probando x=e^{rt} sale r=-γ±√(γ^{2}-ω_{0}^{2})."
+"cap": "Probando x=e^{rt} sale r=-γ±√(γ^{2}-ω_{0}^{2}).",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que A(ω)=(F_{0}/m)/(√((ω_{0}^{2}-ω^{2})^{2}+4γ^{2}ω^{2})). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1672,14 +1818,16 @@ window.REELS = [
 "γ>ω_{0} sobreamortiguado: vuelve despacio, sin oscilar."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, γ<ω_{0} subamortiguado: oscila con ω'=√(ω_{0}^{2}-γ^{2}) y envolvente e^{-γ t}. Después, γ=ω_{0} crítico: vuelve al equilibrio lo más rápido posible sin oscilar (amortiguadores de coche). Y por último, γ>ω_{0} sobreamortiguado: vuelve despacio, sin oscilar."
 },
 {
 "t": "text",
 "head": "Oscilación forzada y resonancia",
 "body": "Si se fuerza con F_{0}cosω t, en régimen estacionario la amplitud es: Es máxima cerca de ω_{0}: resonancia .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Si se fuerza con F_{0}cosω t, en régimen estacionario la amplitud es: Es máxima cerca de ω_{0}: resonancia. Es tanto más alta cuanto menor es el amortiguamiento. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1688,7 +1836,8 @@ window.REELS = [
 "Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω_{0}^{2}x=0, con γ=b/2m.",
 "γ<ω_{0} subamortiguado: oscila con ω'=√(ω_{0}^{2}-γ^{2}) y envolvente e^{-γ t}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω_{0}^{2}x=0, con γ=b/2m. γ<ω_{0} subamortiguado: oscila con ω'=√(ω_{0}^{2}-γ^{2}) y envolvente e^{-γ t}. Con esto ya tienes lo importante de amortiguamiento y resonancia."
 }
 ]
 },
@@ -1704,7 +1853,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1715,14 +1865,16 @@ window.REELS = [
 "Para velocidades en una posición, usa la energía; para instantes, la ecuación del movimiento."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, identifica k y m (o L y g) y calcula ω y T. Después, con las condiciones iniciales (posición y velocidad en t=0) obtén A y φ. Y por último, para velocidades en una posición, usa la energía; para instantes, la ecuación del movimiento."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Calculadora en grados: la fase va en radianes. Pensar que el periodo del péndulo depende de la masa o de la amplitud (pequeña): no. Medir x desde la longitud natural en un muelle vertical: se mide desde la…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Calculadora en grados: la fase va en radianes. Pensar que el periodo del péndulo depende de la masa o de la amplitud (pequeña): no."
 },
 {
 "t": "end",
@@ -1731,7 +1883,8 @@ window.REELS = [
 "Con las condiciones iniciales (posición y velocidad en t=0) obtén A y φ.",
 "Para velocidades en una posición, usa la energía; para instantes, la ecuación del…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Identifica k y m (o L y g) y calcula ω y T. Con las condiciones iniciales (posición y velocidad en t=0) obtén A y φ. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1747,7 +1900,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema de examen n.º 10) Una masa m unida a un muelle k sobre superficie horizontal se separa x=A y se…",
 "d": 6,
-"cap": "Enunciado (Problema de examen n.º 10) Una masa m unida a un muelle k sobre superficie horizontal se separa x=A y se suelta. a) Velocidad en una…"
+"cap": "Enunciado (Problema de examen n.º 10) Una masa m unida a un muelle k sobre superficie horizontal se separa x=A y se suelta. a) Velocidad en una…",
+"say": "Vamos con problema tipo. Enunciado (Problema de examen n.º 10) Una masa m unida a un muelle k sobre superficie horizontal se separa x=A y se suelta. a) Velocidad en una posición x cualquiera sin rozamiento. b) Lo mismo con coeficiente de rozamiento μ. ✓ Ver solución paso a paso a) 1/2kA^{2}=1/2kx^{2}+1/2mv^{2}⇒ v=√(()/km(A^{2}-x^{2})). b) El rozamiento hace un trabajo -μ mg(A-x) en el primer recorrido: 1/2kA^{2}-μ mg(A-x)=1/2kx^{2}+1/2mv^{2}⇒ v=√(()/km(A^{2}-x^{2})-2μ g(A-x)). Solo vale mientras v real; el cuerpo se para antes de llegar a -A."
 },
 {
 "t": "steps",
@@ -1757,7 +1911,8 @@ window.REELS = [
 "Solo vale mientras v real; el cuerpo se para antes de llegar a -A."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema de examen n.º 10) Una masa m unida a un muelle k sobre superficie horizontal se separa x=A y se suelta. a) Velocidad en una posición x cualquiera sin rozamiento. b) Lo mismo con coeficiente de rozamiento μ. ✓ Ver solución paso a paso a) 1/2kA^{2}=1/2kx^{2}+1/2mv^{2}⇒ v=√(()/km(A^{2}-x^{2})). b) El rozamiento hace un trabajo -μ mg(A-x) en el primer recorrido: 1/2kA^{2}-μ mg(A-x)=1/2kx^{2}+1/2mv^{2}⇒ v=√(()/km(A^{2}-x^{2})-2μ g(A-x)). La segunda: solo vale mientras v real; el cuerpo se para antes de llegar a -A."
 },
 {
 "t": "end",
@@ -1765,7 +1920,8 @@ window.REELS = [
 "Enunciado (Problema de examen n.º 10) Una masa m unida a un muelle k sobre superficie…",
 "Solo vale mientras v real; el cuerpo se para antes de llegar a -A."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Solo vale mientras v real; el cuerpo se para antes de llegar a -A. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1781,7 +1937,8 @@ window.REELS = [
 "text": "Oscilador armónico: ω, T, velocidad y energía",
 "sub": "Un bloque en un resorte oscila con ω = √(k/m); la energía se conserva.",
 "d": 6,
-"cap": "Un bloque en un resorte oscila con ω = √(k/m); la energía se conserva."
+"cap": "Un bloque en un resorte oscila con ω = √(k/m); la energía se conserva.",
+"say": "Vamos con oscilador armónico: ω, T, velocidad y energía. Un bloque en un resorte oscila con ω = √(k/m); la energía se conserva. Vídeos para aprender y practicar."
 },
 {
 "t": "steps",
@@ -1792,7 +1949,8 @@ window.REELS = [
 "Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un bloque en un resorte oscila con ω = √(k/m); la energía se conserva. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
 },
 {
 "t": "end",
@@ -1801,7 +1959,8 @@ window.REELS = [
 "Vídeos para aprender y practicar",
 "Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un bloque en un resorte oscila con ω = √(k/m); la energía se conserva. Vídeos para aprender y practicar. Con esto ya tienes lo importante de oscilador armónico: ω, T, velocidad y energía."
 }
 ]
 },
@@ -1817,7 +1976,8 @@ window.REELS = [
 "text": "Sistemas de partículas en 30 s",
 "sub": "Objetivo: Calcular el centro de masas y aplicar la conservación del momento lineal y angular a sistemas y colisiones.",
 "d": 6,
-"cap": "Objetivo: Calcular el centro de masas y aplicar la conservación del momento lineal y angular a sistemas y colisiones."
+"cap": "Objetivo: Calcular el centro de masas y aplicar la conservación del momento lineal y angular a sistemas y colisiones.",
+"say": "En un minuto, lo esencial de sistemas de partículas. Objetivo: Calcular el centro de masas y aplicar la conservación del momento lineal y angular a sistemas y colisiones. Las fuerzas internas se cancelan por pares (3.ª ley) en la fuerza total, por eso ΣF_{ext}=Ma_{CM}; pero sí cuentan para la energía cinética o la deformación del sistema."
 },
 {
 "t": "steps",
@@ -1828,7 +1988,8 @@ window.REELS = [
 "El centro de masas es el promedio de posiciones ponderado con la masa; en figuras continuas se…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Calcular el centro de masas y aplicar la conservación del momento lineal y angular a sistemas y colisiones. La segunda: las fuerzas internas se cancelan por pares (3.ª ley) en la fuerza total, por eso ΣF_{ext}=Ma_{CM}; pero sí cuentan para la energía cinética o la deformación del sistema. Y la tercera: el centro de masas es el promedio de posiciones ponderado con la masa; en figuras continuas se integra con dm=ρdV, σdS o λdl."
 },
 {
 "t": "end",
@@ -1837,7 +1998,8 @@ window.REELS = [
 "Las fuerzas internas se cancelan por pares (3.ª ley) en la fuerza total, por eso…",
 "El centro de masas es el promedio de posiciones ponderado con la masa; en figuras…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Calcular el centro de masas y aplicar la conservación del momento lineal y angular a sistemas y colisiones. Las fuerzas internas se cancelan por pares (3.ª ley) en la fuerza total, por eso ΣF_{ext}=Ma_{CM}; pero sí cuentan para la energía cinética o la deformación del sistema. Con esto ya tienes lo importante de sistemas de partículas."
 }
 ]
 },
@@ -1853,7 +2015,8 @@ window.REELS = [
 "text": "Centro de masas y por qué simplifica todo",
 "sub": "El centro de masas r_{cm}=(Σ m_{i}r_{i})/(Σ m_{i}) es el punto que se mueve como si toda la masa estuviera allí y todas…",
 "d": 6,
-"cap": "El centro de masas r_{cm}=(Σ m_{i}r_{i})/(Σ m_{i}) es el punto que se mueve como si toda la masa estuviera allí y todas las fuerzas externas actuasen…"
+"cap": "El centro de masas r_{cm}=(Σ m_{i}r_{i})/(Σ m_{i}) es el punto que se mueve como si toda la masa estuviera allí y todas las fuerzas externas actuasen…",
+"say": "Vamos con centro de masas y por qué simplifica todo. El centro de masas r_{cm}=(Σ m_{i}r_{i})/(Σ m_{i}) es el punto que se mueve como si toda la masa estuviera allí y todas las fuerzas externas actuasen sobre él: ΣF_{ext}=Ma_{cm}. Las fuerzas internas, por la 3.ª ley, se cancelan por parejas."
 },
 {
 "t": "steps",
@@ -1864,7 +2027,8 @@ window.REELS = [
 "Por eso un petardo que explota en el aire no altera la trayectoria de su centro de masas."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el centro de masas r_{cm}=(Σ m_{i}r_{i})/(Σ m_{i}) es el punto que se mueve como si toda la masa estuviera allí y todas las fuerzas externas actuasen sobre él: ΣF_{ext}=Ma_{cm}. La segunda: las fuerzas internas, por la 3.ª ley, se cancelan por parejas. Y la tercera: por eso un petardo que explota en el aire no altera la trayectoria de su centro de masas."
 },
 {
 "t": "end",
@@ -1873,7 +2037,8 @@ window.REELS = [
 "Las fuerzas internas, por la 3.ª ley, se cancelan por parejas.",
 "Por eso un petardo que explota en el aire no altera la trayectoria de su centro de…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El centro de masas r_{cm}=(Σ m_{i}r_{i})/(Σ m_{i}) es el punto que se mueve como si toda la masa estuviera allí y todas las fuerzas externas actuasen sobre él: ΣF_{ext}=Ma_{cm}. Las fuerzas internas, por la 3.ª ley, se cancelan por parejas. Con esto ya tienes lo importante de centro de masas y por qué simplifica todo."
 }
 ]
 },
@@ -1889,7 +2054,8 @@ window.REELS = [
 "text": "Momento lineal y choques",
 "sub": "El momento lineal p=mv cambia solo por fuerzas externas: ΣF_{ext}=dp/dt.",
 "d": 6,
-"cap": "El momento lineal p=mv cambia solo por fuerzas externas: ΣF_{ext}=dp/dt."
+"cap": "El momento lineal p=mv cambia solo por fuerzas externas: ΣF_{ext}=dp/dt.",
+"say": "Vamos con momento lineal y choques. El momento lineal p=mv cambia solo por fuerzas externas: ΣF_{ext}=dp/dt. En un choque, las fuerzas internas son enormes pero se cancelan y el momento total se conserva (siempre, en ambas componentes)."
 },
 {
 "t": "steps",
@@ -1900,7 +2066,8 @@ window.REELS = [
 "La energía cinética, en cambio, solo se conserva en el choque elástico ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el momento lineal p=mv cambia solo por fuerzas externas: ΣF_{ext}=dp/dt. La segunda: en un choque, las fuerzas internas son enormes pero se cancelan y el momento total se conserva (siempre, en ambas componentes). Y la tercera: la energía cinética, en cambio, solo se conserva en el choque elástico."
 },
 {
 "t": "end",
@@ -1909,7 +2076,8 @@ window.REELS = [
 "En un choque, las fuerzas internas son enormes pero se cancelan y el momento total se…",
 "La energía cinética, en cambio, solo se conserva en el choque elástico ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El momento lineal p=mv cambia solo por fuerzas externas: ΣF_{ext}=dp/dt. En un choque, las fuerzas internas son enormes pero se cancelan y el momento total se conserva (siempre, en ambas componentes). Con esto ya tienes lo importante de momento lineal y choques."
 }
 ]
 },
@@ -1925,7 +2093,8 @@ window.REELS = [
 "text": "Centro de masas: las fuerzas internas no cuentan",
 "sub": "Es el punto que se mueve como si toda la masa estuviese en él y todas las fuerzas externas actuasen sobre él.",
 "d": 6,
-"cap": "Es el punto que se mueve como si toda la masa estuviese en él y todas las fuerzas externas actuasen sobre él."
+"cap": "Es el punto que se mueve como si toda la masa estuviese en él y todas las fuerzas externas actuasen sobre él.",
+"say": "Vamos con centro de masas: las fuerzas internas no cuentan. Es el punto que se mueve como si toda la masa estuviese en él y todas las fuerzas externas actuasen sobre él."
 },
 {
 "t": "tex",
@@ -1937,14 +2106,16 @@ window.REELS = [
 "alt": "F_{ext}=Ma_{cm}",
 "note": "Es el punto que se mueve como si toda la masa estuviese en él y todas las fuerzas externas actuasen sobre él.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que F_{ext}=Ma_{cm}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Demostración de F_{ext}=Ma_{cm}",
 "body": "Sumamos la segunda ley de todas las partículas: Σ m_{i}a_{i}=ΣF_{i}^{ext}+Σ_{i}Σ_{j≠ i}F_{ij}.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Sumamos la segunda ley de todas las partículas: Σ m_{i}a_{i}=ΣF_{i}^{ext}+Σ_{i}Σ_{j≠ i}F_{ij}. Por la tercera ley, F_{ij}=-F_{ji}: la doble suma de fuerzas internas se anula por parejas. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1952,7 +2123,8 @@ window.REELS = [
 "F_{ext}=Ma_{cm}",
 "Es el punto que se mueve como si toda la masa estuviese en él y todas las fuerzas…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Es el punto que se mueve como si toda la masa estuviese en él y todas las fuerzas externas actuasen sobre él. Con esto ya tienes lo importante de centro de masas: las fuerzas internas no cuentan."
 }
 ]
 },
@@ -1968,7 +2140,8 @@ window.REELS = [
 "text": "Teorema de König y colisiones",
 "sub": "La energía cinética es la del centro de masas más la del movimiento respecto a él.",
 "d": 6,
-"cap": "La energía cinética es la del centro de masas más la del movimiento respecto a él."
+"cap": "La energía cinética es la del centro de masas más la del movimiento respecto a él.",
+"say": "Vamos con teorema de König y colisiones. La energía cinética es la del centro de masas más la del movimiento respecto a él. En un choque el momento se conserva, así que v_{cm} no cambia: solo puede perderse K_{rel}."
 },
 {
 "t": "tex",
@@ -1980,14 +2153,16 @@ window.REELS = [
 "alt": "v_{1}'=((m_{1}-m_{2})v_{1}+2m_{2}v_{2})/(m_{1}+m_{2})",
 "note": "La energía cinética es la del centro de masas más la del movimiento respecto a él.",
 "d": 9,
-"cap": "En un choque el momento se conserva, así que v_{cm} no cambia: solo puede perderse K_{rel} ."
+"cap": "En un choque el momento se conserva, así que v_{cm} no cambia: solo puede perderse K_{rel} .",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que v_{1}'=((m_{1}-m_{2})v_{1}+2m_{2}v_{2})/(m_{1}+m_{2}). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Choque elástico y totalmente inelástico (1D)",
 "body": "Elástico (se conservan p y K): la velocidad relativa se invierte, v_{1}'-v_{2}'=-(v_{1}-v_{2}).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Elástico (se conservan p y K): la velocidad relativa se invierte, v_{1}'-v_{2}'=-(v_{1}-v_{2}). De ahí: Con m_{1}=m_{2} intercambian velocidades. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1996,7 +2171,8 @@ window.REELS = [
 "La energía cinética es la del centro de masas más la del movimiento respecto a él.",
 "En un choque el momento se conserva, así que v_{cm} no cambia: solo puede perderse…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La energía cinética es la del centro de masas más la del movimiento respecto a él. En un choque el momento se conserva, así que v_{cm} no cambia: solo puede perderse K_{rel}. Con esto ya tienes lo importante de teorema de König y colisiones."
 }
 ]
 },
@@ -2012,7 +2188,8 @@ window.REELS = [
 "text": "Masa variable: el cohete",
 "sub": "El logaritmo crece despacio: para ganar velocidad hace falta mucho combustible, por eso se usan etapas que se…",
 "d": 6,
-"cap": "El logaritmo crece despacio: para ganar velocidad hace falta mucho combustible, por eso se usan etapas que se desprenden."
+"cap": "El logaritmo crece despacio: para ganar velocidad hace falta mucho combustible, por eso se usan etapas que se desprenden.",
+"say": "Vamos con masa variable: el cohete. El logaritmo crece despacio: para ganar velocidad hace falta mucho combustible, por eso se usan etapas que se desprenden."
 },
 {
 "t": "tex",
@@ -2023,7 +2200,8 @@ window.REELS = [
 "alt": "Δ v=uln(m_{0})/(m_{f}) (Tsiolkovski)",
 "note": "El logaritmo crece despacio: para ganar velocidad hace falta mucho combustible, por eso se usan etapas que se desprenden.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que Δ v=uln(m_{0})/(m_{f}) (Tsiolkovski). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2034,7 +2212,8 @@ window.REELS = [
 "Integramos de m_{0} a m_{f}:"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el cohete expulsa gas a velocidad u respecto a él. Sin fuerzas externas, el momento total se conserva. Después, por cada dm<0 de masa que pierde: mdv=-udm. Y por último, integramos de m_{0} a m_{f}:."
 },
 {
 "t": "end",
@@ -2043,7 +2222,8 @@ window.REELS = [
 "El logaritmo crece despacio: para ganar velocidad hace falta mucho combustible, por eso…",
 "El cohete expulsa gas a velocidad u respecto a él. Sin fuerzas externas, el momento…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El logaritmo crece despacio: para ganar velocidad hace falta mucho combustible, por eso se usan etapas que se desprenden. El cohete expulsa gas a velocidad u respecto a él. Sin fuerzas externas, el momento total se conserva. Con esto ya tienes lo importante de masa variable: el cohete."
 }
 ]
 },
@@ -2059,7 +2239,8 @@ window.REELS = [
 "text": "Momento angular de un sistema",
 "sub": "Solo los momentos externos lo cambian.",
 "d": 6,
-"cap": "Solo los momentos externos lo cambian."
+"cap": "Solo los momentos externos lo cambian.",
+"say": "Vamos con momento angular de un sistema. Solo los momentos externos lo cambian. Sin momento externo se conserva: la patinadora que recoge los brazos reduce su momento de inercia y gira más rápido."
 },
 {
 "t": "tex",
@@ -2070,7 +2251,8 @@ window.REELS = [
 "alt": "L=L_{cm}+L_{rel}, dL/dt=τ_{ext}",
 "note": "Solo los momentos externos lo cambian.",
 "d": 9,
-"cap": "Sin momento externo se conserva: la patinadora que recoge los brazos reduce su momento de inercia y gira más rápido ."
+"cap": "Sin momento externo se conserva: la patinadora que recoge los brazos reduce su momento de inercia y gira más rápido .",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que L=L_{cm}+L_{rel}, dL/dt=τ_{ext}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "end",
@@ -2079,7 +2261,8 @@ window.REELS = [
 "Solo los momentos externos lo cambian.",
 "Sin momento externo se conserva: la patinadora que recoge los brazos reduce su momento…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Solo los momentos externos lo cambian. Sin momento externo se conserva: la patinadora que recoge los brazos reduce su momento de inercia y gira más rápido. Con esto ya tienes lo importante de momento angular de un sistema."
 }
 ]
 },
@@ -2095,7 +2278,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2106,14 +2290,16 @@ window.REELS = [
 "Barcas y trineos sin rozamiento: x_{CM} no se mueve."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, centro de masas: elige ejes con simetría, divide en figuras simples (huecos con masa negativa). Después, choques: conserva p por componentes; añade E_{c} solo si es elástico, o la ecuación de e si te lo dan. Y por último, barcas y trineos sin rozamiento: x_{CM} no se mueve."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Conservar la energía cinética en choques inelásticos. Olvidar que en el péndulo balístico la energía solo se conserva después del impacto, no durante. Tomar la velocidad del objeto respecto al trineo como si…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Conservar la energía cinética en choques inelásticos. Olvidar que en el péndulo balístico la energía solo se conserva después del impacto, no durante."
 },
 {
 "t": "end",
@@ -2122,7 +2308,8 @@ window.REELS = [
 "Choques: conserva p por componentes; añade E_{c} solo si es elástico, o la ecuación de…",
 "Barcas y trineos sin rozamiento: x_{CM} no se mueve."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Centro de masas: elige ejes con simetría, divide en figuras simples (huecos con masa negativa). Choques: conserva p por componentes; añade E_{c} solo si es elástico, o la ecuación de e si te lo dan. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2138,7 +2325,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema de examen n.º 7) Una bola de billar a 2 m/s choca oblicuamente con otra idéntica en reposo.",
 "d": 6,
-"cap": "Enunciado (Problema de examen n.º 7) Una bola de billar a 2 m/s choca oblicuamente con otra idéntica en reposo."
+"cap": "Enunciado (Problema de examen n.º 7) Una bola de billar a 2 m/s choca oblicuamente con otra idéntica en reposo.",
+"say": "Vamos con problema tipo. Enunciado (Problema de examen n.º 7) Una bola de billar a 2 m/s choca oblicuamente con otra idéntica en reposo. Se pierde el 17 %: no es elástico (en el elástico entre masas iguales las velocidades finales formarían 90°)."
 },
 {
 "t": "steps",
@@ -2149,7 +2337,8 @@ window.REELS = [
 "Se pierde el 17 %: no es elástico (en el elástico entre masas iguales las velocidades finales…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema de examen n.º 7) Una bola de billar a 2 m/s choca oblicuamente con otra idéntica en reposo. La segunda: tras el choque una se mueve a 1,5 m/s formando 30° con la dirección inicial. a) Velocidad de la otra. b) ¿Es elástico? ✓ Ver solución paso a paso a) p: 2imath=1,5(cos30,sin30)+v_{2}⇒v_{2}=(0,70,-0,75) m/s: |v_{2}|=1,03 m/s a -46,9^{°} (al otro lado). b) E_{c} (por unidad de m/2): antes 2^{2}=4; después 1,5^{2}+1,03^{2}=3,30. Y la tercera: se pierde el 17 %: no es elástico (en el elástico entre masas iguales las velocidades finales formarían 90°)."
 },
 {
 "t": "end",
@@ -2158,7 +2347,8 @@ window.REELS = [
 "Tras el choque una se mueve a 1,5 m/s formando 30° con la dirección inicial. a)…",
 "Se pierde el 17 %: no es elástico (en el elástico entre masas iguales las velocidades…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema de examen n.º 7) Una bola de billar a 2 m/s choca oblicuamente con otra idéntica en reposo. Se pierde el 17 %: no es elástico (en el elástico entre masas iguales las velocidades finales formarían 90°). Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -2174,7 +2364,8 @@ window.REELS = [
 "text": "Dinámica del sólido rígido. Sistemas de fuerzas en 30 s",
 "sub": "Objetivo: Calcular momentos de inercia, aplicar la ecuación de rotación y la rodadura, y reducir sistemas de fuerzas.",
 "d": 6,
-"cap": "Objetivo: Calcular momentos de inercia, aplicar la ecuación de rotación y la rodadura, y reducir sistemas de fuerzas."
+"cap": "Objetivo: Calcular momentos de inercia, aplicar la ecuación de rotación y la rodadura, y reducir sistemas de fuerzas.",
+"say": "En un minuto, lo esencial de dinámica del sólido rígido. Sistemas de fuerzas. Objetivo: Calcular momentos de inercia, aplicar la ecuación de rotación y la rodadura, y reducir sistemas de fuerzas. En un sólido rígido todas las partículas giran con la misma ω."
 },
 {
 "t": "steps",
@@ -2185,7 +2376,8 @@ window.REELS = [
 "Proyectando L sobre el eje sale L_{z}=(Σ m_{i}r_{i}^{2})ω=Iω: el momento de inercia es la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Calcular momentos de inercia, aplicar la ecuación de rotación y la rodadura, y reducir sistemas de fuerzas. La segunda: en un sólido rígido todas las partículas giran con la misma ω. Y la tercera: proyectando L sobre el eje sale L_{z}=(Σ m_{i}r_{i}^{2})ω=Iω: el momento de inercia es la resistencia a cambiar la rotación (papel de la masa en traslación)."
 },
 {
 "t": "end",
@@ -2194,7 +2386,8 @@ window.REELS = [
 "En un sólido rígido todas las partículas giran con la misma ω.",
 "Proyectando L sobre el eje sale L_{z}=(Σ m_{i}r_{i}^{2})ω=Iω: el momento de inercia es…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Calcular momentos de inercia, aplicar la ecuación de rotación y la rodadura, y reducir sistemas de fuerzas. En un sólido rígido todas las partículas giran con la misma ω. Con esto ya tienes lo importante de dinámica del sólido rígido. Sistemas de fuerzas."
 }
 ]
 },
@@ -2210,7 +2403,8 @@ window.REELS = [
 "text": "Rotación = traslación con nombres nuevos",
 "sub": "Casi todo lo de rotación es una traducción de la traslación: posición → ángulo θ, velocidad → ω, aceleración → α, masa…",
 "d": 6,
-"cap": "Casi todo lo de rotación es una traducción de la traslación: posición → ángulo θ, velocidad → ω, aceleración → α, masa → momento de inercia I=Σ…"
+"cap": "Casi todo lo de rotación es una traducción de la traslación: posición → ángulo θ, velocidad → ω, aceleración → α, masa → momento de inercia I=Σ…",
+"say": "Vamos con rotación = traslación con nombres nuevos. Casi todo lo de rotación es una traducción de la traslación: posición → ángulo θ, velocidad → ω, aceleración → α, masa → momento de inercia I=Σ m_{i}r_{i}^{2}, fuerza → momento τ=rFsinθ, momento lineal → momento angular L=Iω. La ley fundamental es Στ=Iα."
 },
 {
 "t": "steps",
@@ -2221,7 +2415,8 @@ window.REELS = [
 "I depende del eje: disco o cilindro macizo 1/2MR^{2}, aro MR^{2}, esfera maciza 2/5MR^{2}…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: casi todo lo de rotación es una traducción de la traslación: posición → ángulo θ, velocidad → ω, aceleración → α, masa → momento de inercia I=Σ m_{i}r_{i}^{2}, fuerza → momento τ=rFsinθ, momento lineal → momento angular L=Iω. La segunda: la ley fundamental es Στ=Iα. Y la tercera: I depende del eje: disco o cilindro macizo 1/2MR^{2}, aro MR^{2}, esfera maciza 2/5MR^{2}, barra por el centro 1/12ML^{2}."
 },
 {
 "t": "end",
@@ -2230,7 +2425,8 @@ window.REELS = [
 "La ley fundamental es Στ=Iα.",
 "I depende del eje: disco o cilindro macizo 1/2MR^{2}, aro MR^{2}, esfera maciza…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La ley fundamental es Στ=Iα. I depende del eje: disco o cilindro macizo 1/2MR^{2}, aro MR^{2}, esfera maciza 2/5MR^{2}, barra por el centro 1/12ML^{2}. Con esto ya tienes lo importante de rotación = traslación con nombres nuevos."
 }
 ]
 },
@@ -2246,7 +2442,8 @@ window.REELS = [
 "text": "Rodadura sin deslizar y conservación del momento angular",
 "sub": "Si un cuerpo rueda sin deslizar, v_{cm}=ω R y su energía cinética tiene dos partes: E_{c}=1/2Mv^{2}+1/2Iω^{2}.",
 "d": 6,
-"cap": "Si un cuerpo rueda sin deslizar, v_{cm}=ω R y su energía cinética tiene dos partes: E_{c}=1/2Mv^{2}+1/2Iω^{2}."
+"cap": "Si un cuerpo rueda sin deslizar, v_{cm}=ω R y su energía cinética tiene dos partes: E_{c}=1/2Mv^{2}+1/2Iω^{2}.",
+"say": "Vamos con rodadura sin deslizar y conservación del momento angular. Si un cuerpo rueda sin deslizar, v_{cm}=ω R y su energía cinética tiene dos partes: E_{c}=1/2Mv^{2}+1/2Iω^{2}. Por eso, bajando un plano, un cilindro llega más tarde que un bloque sin rozamiento: parte de la energía se invierte en girar."
 },
 {
 "t": "steps",
@@ -2257,7 +2454,8 @@ window.REELS = [
 "La aceleración es a=gsinθ/(1+I/(MR^{2}))."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: si un cuerpo rueda sin deslizar, v_{cm}=ω R y su energía cinética tiene dos partes: E_{c}=1/2Mv^{2}+1/2Iω^{2}. La segunda: por eso, bajando un plano, un cilindro llega más tarde que un bloque sin rozamiento: parte de la energía se invierte en girar. Y la tercera: la aceleración es a=gsinθ/(1+I/(MR^{2}))."
 },
 {
 "t": "end",
@@ -2266,7 +2464,8 @@ window.REELS = [
 "Por eso, bajando un plano, un cilindro llega más tarde que un bloque sin rozamiento…",
 "La aceleración es a=gsinθ/(1+I/(MR^{2}))."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si un cuerpo rueda sin deslizar, v_{cm}=ω R y su energía cinética tiene dos partes: E_{c}=1/2Mv^{2}+1/2Iω^{2}. Por eso, bajando un plano, un cilindro llega más tarde que un bloque sin rozamiento: parte de la energía se invierte en girar. Con esto ya tienes lo importante de rodadura sin deslizar y conservación del momento angular."
 }
 ]
 },
@@ -2282,7 +2481,8 @@ window.REELS = [
 "text": "El momento de inercia sale de la energía cinética",
 "sub": "Es a la rotación lo que la masa a la traslación, pero depende de dónde está la masa respecto al eje.",
 "d": 6,
-"cap": "Es a la rotación lo que la masa a la traslación, pero depende de dónde está la masa respecto al eje."
+"cap": "Es a la rotación lo que la masa a la traslación, pero depende de dónde está la masa respecto al eje.",
+"say": "Vamos con el momento de inercia sale de la energía cinética. Es a la rotación lo que la masa a la traslación, pero depende de dónde está la masa respecto al eje."
 },
 {
 "t": "tex",
@@ -2294,7 +2494,8 @@ window.REELS = [
 "alt": "I=∫_{0}^{R} r^{2}σ2π rdr=1/2πσ R^{4}=1/2MR^{2}",
 "note": "Es a la rotación lo que la masa a la traslación, pero depende de dónde está la masa respecto al eje.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que I=∫_{0}^{R} r^{2}σ2π rdr=1/2πσ R^{4}=1/2MR^{2}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2305,7 +2506,8 @@ window.REELS = [
 "Se define el momento de inercia:"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, un sólido gira con ω alrededor de un eje fijo: cada partícula lleva v_{i}=ω r_{i}. Después, energía cinética: K=Σ1/2m_{i}v_{i}^{2}=1/2(Σ m_{i}r_{i}^{2})ω^{2}. Y por último, se define el momento de inercia:."
 },
 {
 "t": "tex",
@@ -2316,14 +2518,16 @@ window.REELS = [
 ],
 "alt": "I=I_{cm}+Md^{2}",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras."
 },
 {
 "t": "text",
 "head": "Disco homogéneo y teorema de Steiner",
 "body": "Disco de masa M y radio R, respecto a su eje.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Disco de masa M y radio R, respecto a su eje. Dividimos en anillos de radio r y ancho dr, con dm=σ2π rdr y σ=M/π R^{2}: Steiner. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2332,7 +2536,8 @@ window.REELS = [
 "Es a la rotación lo que la masa a la traslación, pero depende de dónde está la masa…",
 "Un sólido gira con ω alrededor de un eje fijo: cada partícula lleva v_{i}=ω r_{i}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Es a la rotación lo que la masa a la traslación, pero depende de dónde está la masa respecto al eje. Un sólido gira con ω alrededor de un eje fijo: cada partícula lleva v_{i}=ω r_{i}. Con esto ya tienes lo importante de el momento de inercia sale de la energía cinética."
 }
 ]
 },
@@ -2348,7 +2553,8 @@ window.REELS = [
 "text": "La ecuación de la rotación",
 "sub": "Es la segunda ley para giros.",
 "d": 6,
-"cap": "Es la segunda ley para giros."
+"cap": "Es la segunda ley para giros.",
+"say": "Vamos con la ecuación de la rotación. Es la segunda ley para giros. El momento τ=r×F solo cuenta la componente de la fuerza perpendicular al brazo : empujar la puerta cerca de las bisagras cuesta mucho más."
 },
 {
 "t": "tex",
@@ -2359,7 +2565,8 @@ window.REELS = [
 "alt": "τ=Iα",
 "note": "Es la segunda ley para giros.",
 "d": 9,
-"cap": "El momento τ=r×F solo cuenta la componente de la fuerza perpendicular al brazo : empujar la puerta cerca de las bisagras cuesta mucho más."
+"cap": "El momento τ=r×F solo cuenta la componente de la fuerza perpendicular al brazo : empujar la puerta cerca de las bisagras cuesta mucho más.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que τ=Iα. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "end",
@@ -2368,7 +2575,8 @@ window.REELS = [
 "Es la segunda ley para giros.",
 "El momento τ=r×F solo cuenta la componente de la fuerza perpendicular al brazo …"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Es la segunda ley para giros. El momento τ=r×F solo cuenta la componente de la fuerza perpendicular al brazo : empujar la puerta cerca de las bisagras cuesta mucho más. Con esto ya tienes lo importante de la ecuación de la rotación."
 }
 ]
 },
@@ -2384,7 +2592,8 @@ window.REELS = [
 "text": "Rodadura sin deslizamiento",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con rodadura sin deslizamiento."
 },
 {
 "t": "tex",
@@ -2395,7 +2604,8 @@ window.REELS = [
 "alt": "K=1/2Mv_{cm}^{2}+1/2I_{cm}ω^{2}=1/2Mv^{2}(1+k)",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que K=1/2Mv_{cm}^{2}+1/2I_{cm}ω^{2}=1/2Mv^{2}(1+k). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2405,14 +2615,16 @@ window.REELS = [
 "Energía: traslación más rotación. Con I_{cm}=kMR^{2}:"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, condición: el punto de contacto está instantáneamente en reposo, v_{cm}=ω R y a_{cm}=α R. Y por último, energía: traslación más rotación. Con I_{cm}=kMR^{2}:."
 },
 {
 "t": "text",
 "head": "Bajando por un plano inclinado",
 "body": "Por energía desde una altura h: v=√(2gh/(1+k)).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Por energía desde una altura h: v=√(2gh/(1+k)). Por dinámica: a=gsinθ/(1+k). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2421,7 +2633,8 @@ window.REELS = [
 "Condición: el punto de contacto está instantáneamente en reposo, v_{cm}=ω R y a_{cm}=α…",
 "Energía: traslación más rotación. Con I_{cm}=kMR^{2}:"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Condición: el punto de contacto está instantáneamente en reposo, v_{cm}=ω R y a_{cm}=α R. Energía: traslación más rotación. Con I_{cm}=kMR^{2}:. Con esto ya tienes lo importante de rodadura sin deslizamiento."
 }
 ]
 },
@@ -2437,7 +2650,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2449,14 +2663,16 @@ window.REELS = [
 "Si piden si desliza: calcula el rozamiento necesario y compáralo con μ N."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dibuja fuerzas y elige el eje de momentos (CM, o punto de contacto en rodadura para eliminar el rozamiento). Después, plantea Σ F=Ma_{CM}, Σ M=Iα y la ligadura a=α R (rodadura) o a=α R para una cuerda que no desliza. Luego, comprueba el resultado por energías: Mgh=1/2Mv^{2}+1/2Iω^{2}. Y por último, si piden si desliza: calcula el rozamiento necesario y compáralo con μ N."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Usar I_{CM} para un eje que no pasa por el CM sin Steiner. Suponer la misma tensión a los dos lados de una polea con masa. Olvidar la energía de rotación en la rodadura. Poner el rozamiento de rodadura siempre…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Usar I_{CM} para un eje que no pasa por el CM sin Steiner. Suponer la misma tensión a los dos lados de una polea con masa."
 },
 {
 "t": "end",
@@ -2465,7 +2681,8 @@ window.REELS = [
 "Plantea Σ F=Ma_{CM}, Σ M=Iα y la ligadura a=α R (rodadura) o a=α R para una cuerda que…",
 "Comprueba el resultado por energías: Mgh=1/2Mv^{2}+1/2Iω^{2}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dibuja fuerzas y elige el eje de momentos (CM, o punto de contacto en rodadura para eliminar el rozamiento). Plantea Σ F=Ma_{CM}, Σ M=Iα y la ligadura a=α R (rodadura) o a=α R para una cuerda que no desliza. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2481,7 +2698,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema de examen n.º 2) Dos poleas acopladas (radios 8 cm y 5 cm, I=0,006 kg·m²); de la grande cuelgan 20…",
 "d": 6,
-"cap": "Enunciado (Problema de examen n.º 2) Dos poleas acopladas (radios 8 cm y 5 cm, I=0,006 kg·m²); de la grande cuelgan 20 kg y de la pequeña 30 kg en…"
+"cap": "Enunciado (Problema de examen n.º 2) Dos poleas acopladas (radios 8 cm y 5 cm, I=0,006 kg·m²); de la grande cuelgan 20 kg y de la pequeña 30 kg en…",
+"say": "Vamos con problema tipo. Enunciado (Problema de examen n.º 2) Dos poleas acopladas (radios 8 cm y 5 cm, I=0,006 kg·m²); de la grande cuelgan 20 kg y de la pequeña 30 kg en sentidos opuestos. Calcula α, las aceleraciones y las tensiones."
 },
 {
 "t": "steps",
@@ -2492,7 +2710,8 @@ window.REELS = [
 "(Problema de examen n.º 11) Cilindro (m, R) tirado por una cuerda arrollada en un tambor de…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema de examen n.º 2) Dos poleas acopladas (radios 8 cm y 5 cm, I=0,006 kg·m²); de la grande cuelgan 20 kg y de la pequeña 30 kg en sentidos opuestos. La segunda: calcula α, las aceleraciones y las tensiones. Y la tercera: (Problema de examen n.º 11) Cilindro (m, R) tirado por una cuerda arrollada en un tambor de radio r con fuerza T; rueda sin deslizar. a) Rozamiento y aceleración del centro. b) ¿Puede ser a>T/m? ✓ Ver solución paso a paso Poleas: momentos 20g·0,08=15,7 N·m > 30g·0,05=14,7 N·m: gira hacia la masa de 20 kg."
 },
 {
 "t": "end",
@@ -2501,7 +2720,8 @@ window.REELS = [
 "Calcula α, las aceleraciones y las tensiones.",
 "(Problema de examen n.º 11) Cilindro (m, R) tirado por una cuerda arrollada en un…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema de examen n.º 2) Dos poleas acopladas (radios 8 cm y 5 cm, I=0,006 kg·m²); de la grande cuelgan 20 kg y de la pequeña 30 kg en sentidos opuestos. Calcula α, las aceleraciones y las tensiones. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -2517,7 +2737,8 @@ window.REELS = [
 "text": "Estática del sólido rígido en 30 s",
 "sub": "Objetivo: Calcular reacciones en apoyos y equilibrar sólidos sometidos a fuerzas y pares.",
 "d": 6,
-"cap": "Objetivo: Calcular reacciones en apoyos y equilibrar sólidos sometidos a fuerzas y pares."
+"cap": "Objetivo: Calcular reacciones en apoyos y equilibrar sólidos sometidos a fuerzas y pares.",
+"say": "En un minuto, lo esencial de estática del sólido rígido. Objetivo: Calcular reacciones en apoyos y equilibrar sólidos sometidos a fuerzas y pares. La estática es el caso particular de la dinámica con ΣF=0 y ΣM=0 (fuerzas y momentos externos)."
 },
 {
 "t": "steps",
@@ -2528,7 +2749,8 @@ window.REELS = [
 "Es básica en estructuras, por eso se estudia aparte."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Calcular reacciones en apoyos y equilibrar sólidos sometidos a fuerzas y pares. La segunda: la estática es el caso particular de la dinámica con ΣF=0 y ΣM=0 (fuerzas y momentos externos). Y la tercera: es básica en estructuras, por eso se estudia aparte."
 },
 {
 "t": "end",
@@ -2537,7 +2759,8 @@ window.REELS = [
 "La estática es el caso particular de la dinámica con ΣF=0 y ΣM=0 (fuerzas y momentos…",
 "Es básica en estructuras, por eso se estudia aparte."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Calcular reacciones en apoyos y equilibrar sólidos sometidos a fuerzas y pares. La estática es el caso particular de la dinámica con ΣF=0 y ΣM=0 (fuerzas y momentos externos). Con esto ya tienes lo importante de estática del sólido rígido."
 }
 ]
 },
@@ -2553,7 +2776,8 @@ window.REELS = [
 "text": "Equilibrio: dos condiciones",
 "sub": "Un sólido rígido está en equilibrio estático si ΣF=0 (no se traslada) y Στ=0 respecto a cualquier punto (no gira).",
 "d": 6,
-"cap": "Un sólido rígido está en equilibrio estático si ΣF=0 (no se traslada) y Στ=0 respecto a cualquier punto (no gira)."
+"cap": "Un sólido rígido está en equilibrio estático si ΣF=0 (no se traslada) y Στ=0 respecto a cualquier punto (no gira).",
+"say": "Vamos con equilibrio: dos condiciones. Un sólido rígido está en equilibrio estático si ΣF=0 (no se traslada) y Στ=0 respecto a cualquier punto (no gira). En 2D son tres ecuaciones: Σ F_{x}=0, Σ F_{y}=0 y Σ M=0."
 },
 {
 "t": "steps",
@@ -2564,7 +2788,8 @@ window.REELS = [
 "Truco: toma momentos respecto al punto donde se cruzan más fuerzas desconocidas; así esas…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un sólido rígido está en equilibrio estático si ΣF=0 (no se traslada) y Στ=0 respecto a cualquier punto (no gira). La segunda: en 2D son tres ecuaciones: Σ F_{x}=0, Σ F_{y}=0 y Σ M=0. Y la tercera: truco: toma momentos respecto al punto donde se cruzan más fuerzas desconocidas; así esas fuerzas no aparecen y la ecuación sale directa."
 },
 {
 "t": "end",
@@ -2573,7 +2798,8 @@ window.REELS = [
 "En 2D son tres ecuaciones: Σ F_{x}=0, Σ F_{y}=0 y Σ M=0.",
 "Truco: toma momentos respecto al punto donde se cruzan más fuerzas desconocidas; así…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un sólido rígido está en equilibrio estático si ΣF=0 (no se traslada) y Στ=0 respecto a cualquier punto (no gira). En 2D son tres ecuaciones: Σ F_{x}=0, Σ F_{y}=0 y Σ M=0. Con esto ya tienes lo importante de equilibrio: dos condiciones."
 }
 ]
 },
@@ -2589,7 +2815,8 @@ window.REELS = [
 "text": "Apoyos, articulaciones y rozamiento",
 "sub": "Cada tipo de ligadura aporta reacciones concretas: un apoyo liso da una fuerza perpendicular a la superficie; una…",
 "d": 6,
-"cap": "Cada tipo de ligadura aporta reacciones concretas: un apoyo liso da una fuerza perpendicular a la superficie; una articulación da dos componentes; un…"
+"cap": "Cada tipo de ligadura aporta reacciones concretas: un apoyo liso da una fuerza perpendicular a la superficie; una articulación da dos componentes; un…",
+"say": "Vamos con apoyos, articulaciones y rozamiento. Cada tipo de ligadura aporta reacciones concretas: un apoyo liso da una fuerza perpendicular a la superficie; una articulación da dos componentes; un empotramiento da dos fuerzas y un momento; un cable da una tensión a lo largo suya. Un peso uniforme actúa en el centro de la pieza."
 },
 {
 "t": "steps",
@@ -2600,7 +2827,8 @@ window.REELS = [
 "Cuando hay rozamiento estático, la fuerza de rozamiento es la que necesita el equilibrio…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: cada tipo de ligadura aporta reacciones concretas: un apoyo liso da una fuerza perpendicular a la superficie; una articulación da dos componentes; un empotramiento da dos fuerzas y un momento; un cable da una tensión a lo largo suya. La segunda: un peso uniforme actúa en el centro de la pieza. Y la tercera: cuando hay rozamiento estático, la fuerza de rozamiento es la que necesita el equilibrio, siempre que no supere μ N; el valor límite define el ángulo mínimo o la posición máxima."
 },
 {
 "t": "end",
@@ -2609,7 +2837,8 @@ window.REELS = [
 "Un peso uniforme actúa en el centro de la pieza.",
 "Cuando hay rozamiento estático, la fuerza de rozamiento es la que necesita el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un peso uniforme actúa en el centro de la pieza. Cuando hay rozamiento estático, la fuerza de rozamiento es la que necesita el equilibrio, siempre que no supere μ N; el valor límite define el ángulo mínimo o la posición máxima. Con esto ya tienes lo importante de apoyos, articulaciones y rozamiento."
 }
 ]
 },
@@ -2625,7 +2854,8 @@ window.REELS = [
 "text": "Condiciones de equilibrio",
 "sub": "Puedes tomar momentos respecto a cualquier punto .",
 "d": 6,
-"cap": "Puedes tomar momentos respecto a cualquier punto ."
+"cap": "Puedes tomar momentos respecto a cualquier punto .",
+"say": "Vamos con condiciones de equilibrio. Puedes tomar momentos respecto a cualquier punto. Conviene elegir el que elimine más incógnitas."
 },
 {
 "t": "tex",
@@ -2636,14 +2866,16 @@ window.REELS = [
 "alt": "ΣF=0, ΣM=0",
 "note": "Puedes tomar momentos respecto a cualquier punto .",
 "d": 9,
-"cap": "Conviene elegir el que elimine más incógnitas."
+"cap": "Conviene elegir el que elimine más incógnitas.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ΣF=0, ΣM=0. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Por qué da igual el punto elegido",
 "body": "El momento respecto a O' es M_{O'}=M_{O}-r_{O'}×ΣF_{i}.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? El momento respecto a O' es M_{O'}=M_{O}-r_{O'}×ΣF_{i}. Si ΣF=0, el segundo término desaparece: M_{O'}=M_{O}. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2652,7 +2884,8 @@ window.REELS = [
 "Puedes tomar momentos respecto a cualquier punto .",
 "Conviene elegir el que elimine más incógnitas."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Puedes tomar momentos respecto a cualquier punto. Conviene elegir el que elimine más incógnitas. Con esto ya tienes lo importante de condiciones de equilibrio."
 }
 ]
 },
@@ -2668,7 +2901,8 @@ window.REELS = [
 "text": "Centro de gravedad y centroides",
 "sub": "Coincide con el centro de masas mientras g sea uniforme.",
 "d": 6,
-"cap": "Coincide con el centro de masas mientras g sea uniforme."
+"cap": "Coincide con el centro de masas mientras g sea uniforme.",
+"say": "Vamos con centro de gravedad y centroides. Coincide con el centro de masas mientras g sea uniforme."
 },
 {
 "t": "tex",
@@ -2679,7 +2913,8 @@ window.REELS = [
 "alt": "y=(∫_{0}^{h} ywdy)/(∫_{0}^{h}…",
 "note": "Coincide con el centro de masas mientras g sea uniforme.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2689,14 +2924,16 @@ window.REELS = [
 "Equivale al de una sola fuerza Mg aplicada en el centro de gravedad ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, momento total de los pesos: Σr_{i}× m_{i}g=(Σ m_{i}r_{i})×g=Mr_{cm}×g. Y por último, equivale al de una sola fuerza Mg aplicada en el centro de gravedad."
 },
 {
 "t": "text",
 "head": "Centroide de un triángulo",
 "body": "Triángulo de base b y altura h.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Triángulo de base b y altura h. La franja a altura y tiene ancho w(y)=b(1-y/h). medido desde la base. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2705,7 +2942,8 @@ window.REELS = [
 "Coincide con el centro de masas mientras g sea uniforme.",
 "Momento total de los pesos: Σr_{i}× m_{i}g=(Σ m_{i}r_{i})×g=Mr_{cm}×g."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Coincide con el centro de masas mientras g sea uniforme. Momento total de los pesos: Σr_{i}× m_{i}g=(Σ m_{i}r_{i})×g=Mr_{cm}×g. Con esto ya tienes lo importante de centro de gravedad y centroides."
 }
 ]
 },
@@ -2721,7 +2959,8 @@ window.REELS = [
 "text": "Apoyos y ligaduras",
 "sub": "En el plano hay 3 ecuaciones.",
 "d": 6,
-"cap": "En el plano hay 3 ecuaciones."
+"cap": "En el plano hay 3 ecuaciones.",
+"say": "Vamos con apoyos y ligaduras. En el plano hay 3 ecuaciones. Si las incógnitas son iguales a las ecuaciones, el problema es isostático; si hay más, es hiperestático y hacen falta las deformaciones (resistencia de materiales)."
 },
 {
 "t": "tex",
@@ -2732,7 +2971,8 @@ window.REELS = [
 "alt": "tanθ≥1/2μ",
 "note": "En el plano hay 3 ecuaciones.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que tanθ≥1/2μ. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2743,14 +2983,16 @@ window.REELS = [
 "Empotramiento: 3 incógnitas (dos fuerzas y un momento)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, rodillo o superficie lisa: 1 incógnita (fuerza perpendicular). Después, articulación: 2 incógnitas (componentes de la fuerza). Y por último, empotramiento: 3 incógnitas (dos fuerzas y un momento)."
 },
 {
 "t": "text",
 "head": "Escalera apoyada: ¿cuándo resbala?",
 "body": "Escalera de peso W y longitud L, ángulo θ con el suelo, pared lisa y rozamiento μ en el suelo.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Escalera de peso W y longitud L, ángulo θ con el suelo, pared lisa y rozamiento μ en el suelo. Verticales: N_{s}=W. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2759,7 +3001,8 @@ window.REELS = [
 "En el plano hay 3 ecuaciones.",
 "Rodillo o superficie lisa: 1 incógnita (fuerza perpendicular)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En el plano hay 3 ecuaciones. Rodillo o superficie lisa: 1 incógnita (fuerza perpendicular). Con esto ya tienes lo importante de apoyos y ligaduras."
 }
 ]
 },
@@ -2775,7 +3018,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2787,14 +3031,16 @@ window.REELS = [
 "En 3D, usa productos vectoriales para los momentos de cables y cargas."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, aísla cada sólido y dibuja todas las fuerzas (incluidas las reacciones según el tipo de apoyo). Después, toma momentos en el punto por el que pasen más incógnitas. Luego, si hay rozamiento y piden valores máximos, impón F_{r}=μ_{e}N solo en el cuerpo que está a punto de deslizar. Y por último, en 3D, usa productos vectoriales para los momentos de cables y cargas."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Poner reacciones que el apoyo no puede dar (p. ej. una componente horizontal en un rodillo). Olvidar el peso propio de la barra, aplicado en su centro. Dar F_{r}=μ N cuando el sistema está en equilibrio con…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Poner reacciones que el apoyo no puede dar (p. ej. una componente horizontal en un rodillo). Olvidar el peso propio de la barra, aplicado en su centro."
 },
 {
 "t": "end",
@@ -2803,7 +3049,8 @@ window.REELS = [
 "Toma momentos en el punto por el que pasen más incógnitas.",
 "Si hay rozamiento y piden valores máximos, impón F_{r}=μ_{e}N solo en el cuerpo que…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Aísla cada sólido y dibuja todas las fuerzas (incluidas las reacciones según el tipo de apoyo). Toma momentos en el punto por el que pasen más incógnitas. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2819,7 +3066,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Recopilación 1.7, n.º 6) Una viga homogénea OB de 200 N y 12 m está articulada en O (suelo) y sujeta por un…",
 "d": 6,
-"cap": "Enunciado (Recopilación 1.7, n.º 6) Una viga homogénea OB de 200 N y 12 m está articulada en O (suelo) y sujeta por un cable AB a la pared; la viga…"
+"cap": "Enunciado (Recopilación 1.7, n.º 6) Una viga homogénea OB de 200 N y 12 m está articulada en O (suelo) y sujeta por un cable AB a la pared; la viga…",
+"say": "Vamos con problema tipo. Enunciado (Recopilación 1.7, n.º 6) Una viga homogénea OB de 200 N y 12 m está articulada en O (suelo) y sujeta por un cable AB a la pared; la viga forma 60° con el suelo y el cable es horizontal. Tensión del cable y reacciones en O. ✓ Ver solución paso a paso Momentos respecto a O: el peso (200 N en el centro) tiene brazo 6cos60=3 m; la tensión horizontal en B tiene brazo 12sin60=10,39 m."
 },
 {
 "t": "steps",
@@ -2830,7 +3078,8 @@ window.REELS = [
 "T·10,39=200·3⇒ T=57,7 N."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Recopilación 1.7, n.º 6) Una viga homogénea OB de 200 N y 12 m está articulada en O (suelo) y sujeta por un cable AB a la pared; la viga forma 60° con el suelo y el cable es horizontal. La segunda: tensión del cable y reacciones en O. ✓ Ver solución paso a paso Momentos respecto a O: el peso (200 N en el centro) tiene brazo 6cos60=3 m; la tensión horizontal en B tiene brazo 12sin60=10,39 m. Y la tercera: T·10,39=200·3⇒ T=57,7 N."
 },
 {
 "t": "end",
@@ -2839,7 +3088,8 @@ window.REELS = [
 "Tensión del cable y reacciones en O. ✓ Ver solución paso a paso Momentos respecto a O…",
 "T·10,39=200·3⇒ T=57,7 N."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Recopilación 1.7, n.º 6) Una viga homogénea OB de 200 N y 12 m está articulada en O (suelo) y sujeta por un cable AB a la pared; la viga forma 60° con el suelo y el cable es horizontal. Tensión del cable y reacciones en O. ✓ Ver solución paso a paso Momentos respecto a O: el peso (200 N en el centro) tiene brazo 6cos60=3 m; la tensión horizontal en B tiene brazo 12sin60=10,39 m. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -2855,7 +3105,8 @@ window.REELS = [
 "text": "Estática de fluidos en 30 s",
 "sub": "Objetivo: Calcular presiones, fuerzas sobre superficies y el empuje de Arquímedes.",
 "d": 6,
-"cap": "Objetivo: Calcular presiones, fuerzas sobre superficies y el empuje de Arquímedes."
+"cap": "Objetivo: Calcular presiones, fuerzas sobre superficies y el empuje de Arquímedes.",
+"say": "En un minuto, lo esencial de estática de fluidos. Objetivo: Calcular presiones, fuerzas sobre superficies y el empuje de Arquímedes. La presión es la fuerza normal por unidad de superficie que un fluido en reposo ejerce sobre cualquier superficie; se mide en Pa (1 atm = 101 325 Pa = 760 mmHg = 1,013 bar)."
 },
 {
 "t": "steps",
@@ -2866,7 +3117,8 @@ window.REELS = [
 "Aunque se debe al peso de la columna de fluido, actúa en todas direcciones."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Calcular presiones, fuerzas sobre superficies y el empuje de Arquímedes. La segunda: la presión es la fuerza normal por unidad de superficie que un fluido en reposo ejerce sobre cualquier superficie; se mide en Pa (1 atm = 101 325 Pa = 760 mmHg = 1,013 bar). Y la tercera: aunque se debe al peso de la columna de fluido, actúa en todas direcciones."
 },
 {
 "t": "end",
@@ -2875,7 +3127,8 @@ window.REELS = [
 "La presión es la fuerza normal por unidad de superficie que un fluido en reposo ejerce…",
 "Aunque se debe al peso de la columna de fluido, actúa en todas direcciones."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Calcular presiones, fuerzas sobre superficies y el empuje de Arquímedes. La presión es la fuerza normal por unidad de superficie que un fluido en reposo ejerce sobre cualquier superficie; se mide en Pa (1 atm = 101 325 Pa = 760 mmHg = 1,013 bar). Con esto ya tienes lo importante de estática de fluidos."
 }
 ]
 },
@@ -2891,7 +3144,8 @@ window.REELS = [
 "text": "Presión y principio fundamental de la hidrostática",
 "sub": "La presión es fuerza por unidad de área, p=F/A (pascal).",
 "d": 6,
-"cap": "La presión es fuerza por unidad de área, p=F/A (pascal)."
+"cap": "La presión es fuerza por unidad de área, p=F/A (pascal).",
+"say": "Vamos con presión y principio fundamental de la hidrostática. La presión es fuerza por unidad de área, p=F/A (pascal). En un fluido en reposo, aumenta con la profundidad: p=p_{0}+ρ g h."
 },
 {
 "t": "steps",
@@ -2902,7 +3156,8 @@ window.REELS = [
 "Dos consecuencias: (1) todos los puntos a la misma profundidad y en el mismo fluido tienen la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la presión es fuerza por unidad de área, p=F/A (pascal). La segunda: en un fluido en reposo, aumenta con la profundidad: p=p_{0}+ρ g h. Y la tercera: dos consecuencias: (1) todos los puntos a la misma profundidad y en el mismo fluido tienen la misma presión, sea cual sea la forma del recipiente; (2) la presión no depende del volumen total, solo de la altura de la columna."
 },
 {
 "t": "end",
@@ -2911,7 +3166,8 @@ window.REELS = [
 "En un fluido en reposo, aumenta con la profundidad: p=p_{0}+ρ g h.",
 "Dos consecuencias: (1) todos los puntos a la misma profundidad y en el mismo fluido…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La presión es fuerza por unidad de área, p=F/A (pascal). En un fluido en reposo, aumenta con la profundidad: p=p_{0}+ρ g h. Con esto ya tienes lo importante de presión y principio fundamental de la hidrostática."
 }
 ]
 },
@@ -2927,7 +3183,8 @@ window.REELS = [
 "text": "Pascal y Arquímedes",
 "sub": "Pascal: un aumento de presión en un fluido encerrado se transmite íntegro a todos sus puntos: de ahí la prensa…",
 "d": 6,
-"cap": "Pascal: un aumento de presión en un fluido encerrado se transmite íntegro a todos sus puntos: de ahí la prensa hidráulica, F_{2}=F_{1}A_{2}/A_{1}…"
+"cap": "Pascal: un aumento de presión en un fluido encerrado se transmite íntegro a todos sus puntos: de ahí la prensa hidráulica, F_{2}=F_{1}A_{2}/A_{1}…",
+"say": "Vamos con pascal y Arquímedes. Pascal: un aumento de presión en un fluido encerrado se transmite íntegro a todos sus puntos: de ahí la prensa hidráulica, F_{2}=F_{1}A_{2}/A_{1} (con desplazamientos inversos, de modo que el trabajo se conserva). Arquímedes: todo cuerpo sumergido recibe un empuje vertical igual al peso del fluido desalojado, E=ρ_{fl}V_{sum}g."
 },
 {
 "t": "steps",
@@ -2938,7 +3195,8 @@ window.REELS = [
 "Si la densidad del cuerpo es menor que la del fluido, flota con una fracción sumergida…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: pascal: un aumento de presión en un fluido encerrado se transmite íntegro a todos sus puntos: de ahí la prensa hidráulica, F_{2}=F_{1}A_{2}/A_{1} (con desplazamientos inversos, de modo que el trabajo se conserva). La segunda: arquímedes: todo cuerpo sumergido recibe un empuje vertical igual al peso del fluido desalojado, E=ρ_{fl}V_{sum}g. Y la tercera: si la densidad del cuerpo es menor que la del fluido, flota con una fracción sumergida ρ_{cuerpo}/ρ_{fl}."
 },
 {
 "t": "end",
@@ -2947,7 +3205,8 @@ window.REELS = [
 "Arquímedes: todo cuerpo sumergido recibe un empuje vertical igual al peso del fluido…",
 "Si la densidad del cuerpo es menor que la del fluido, flota con una fracción sumergida…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Arquímedes: todo cuerpo sumergido recibe un empuje vertical igual al peso del fluido desalojado, E=ρ_{fl}V_{sum}g. Si la densidad del cuerpo es menor que la del fluido, flota con una fracción sumergida ρ_{cuerpo}/ρ_{fl}. Con esto ya tienes lo importante de pascal y Arquímedes."
 }
 ]
 },
@@ -2963,7 +3222,8 @@ window.REELS = [
 "text": "Presión y principio de Pascal",
 "sub": "La presión es fuerza normal por unidad de área.",
 "d": 6,
-"cap": "La presión es fuerza normal por unidad de área."
+"cap": "La presión es fuerza normal por unidad de área.",
+"say": "Vamos con presión y principio de Pascal. La presión es fuerza normal por unidad de área. En un fluido en reposo es la misma en todas las direcciones : no hay fuerzas tangenciales, y las normales sobre un elemento triangular infinitesimal deben compensarse en cualquier orientación."
 },
 {
 "t": "tex",
@@ -2975,14 +3235,16 @@ window.REELS = [
 "alt": "dp/dz=-ρ g",
 "note": "La presión es fuerza normal por unidad de área.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que dp/dz=-ρ g. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Atmósfera isoterma",
 "body": "Gas ideal: ρ=pM/RT.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Gas ideal: ρ=pM/RT. Sustituimos: dp/p=-Mg/RTdz. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2991,7 +3253,8 @@ window.REELS = [
 "La presión es fuerza normal por unidad de área.",
 "En un fluido en reposo es la misma en todas las direcciones : no hay fuerzas…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La presión es fuerza normal por unidad de área. En un fluido en reposo es la misma en todas las direcciones : no hay fuerzas tangenciales, y las normales sobre un elemento triangular infinitesimal deben compensarse en cualquier orientación. Con esto ya tienes lo importante de presión y principio de Pascal."
 }
 ]
 },
@@ -3007,7 +3270,8 @@ window.REELS = [
 "text": "Empuje de Arquímedes",
 "sub": "El empuje es igual al peso del fluido desalojado.",
 "d": 6,
-"cap": "Se aplica en el centro de gravedad del fluido desalojado (centro de carena)."
+"cap": "Se aplica en el centro de gravedad del fluido desalojado (centro de carena).",
+"say": "Vamos con empuje de Arquímedes. El empuje es igual al peso del fluido desalojado. Se aplica en el centro de gravedad del fluido desalojado (centro de carena)."
 },
 {
 "t": "tex",
@@ -3018,7 +3282,8 @@ window.REELS = [
 "alt": "E=ρ_{f}V_{sum}g",
 "note": "Se aplica en el centro de gravedad del fluido desalojado (centro de carena).",
 "d": 9,
-"cap": "Si flota, V_{sum}/V=ρ_{c}/ρ_{f}."
+"cap": "Si flota, V_{sum}/V=ρ_{c}/ρ_{f}.",
+"say": "Ahora, la fórmula que tienes que dominar. Si flota, V_{sum}/V=ρ_{c}/ρ_{f}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3028,7 +3293,8 @@ window.REELS = [
 "Ese trozo de fluido estaba en equilibrio, así que el empuje compensa su peso."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, la presión sobre la superficie del cuerpo es la misma que si el cuerpo fuese sustituido por fluido. Y por último, ese trozo de fluido estaba en equilibrio, así que el empuje compensa su peso."
 },
 {
 "t": "end",
@@ -3037,7 +3303,8 @@ window.REELS = [
 "El empuje es igual al peso del fluido desalojado.",
 "La presión sobre la superficie del cuerpo es la misma que si el cuerpo fuese sustituido…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El empuje es igual al peso del fluido desalojado. La presión sobre la superficie del cuerpo es la misma que si el cuerpo fuese sustituido por fluido. Con esto ya tienes lo importante de empuje de Arquímedes."
 }
 ]
 },
@@ -3053,7 +3320,8 @@ window.REELS = [
 "text": "Fuerza sobre una pared plana sumergida",
 "sub": "La presión crece con la profundidad, así que la resultante no se aplica en el centro.",
 "d": 6,
-"cap": "La presión crece con la profundidad, así que la resultante no se aplica en el centro."
+"cap": "La presión crece con la profundidad, así que la resultante no se aplica en el centro.",
+"say": "Vamos con fuerza sobre una pared plana sumergida. La presión crece con la profundidad, así que la resultante no se aplica en el centro."
 },
 {
 "t": "tex",
@@ -3064,14 +3332,16 @@ window.REELS = [
 "alt": "y_{cp}=y_{cg}+(I_{cg})/(y_{cg}A)",
 "note": "La presión crece con la profundidad, así que la resultante no se aplica en el centro.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que y_{cp}=y_{cg}+(I_{cg})/(y_{cg}A). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Fuerza y centro de presiones",
 "body": "Con y medido a lo largo de la pared desde la superficie: F=∫ρ gysinαdA=ρ gh_{cg}A.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Con y medido a lo largo de la pared desde la superficie: F=∫ρ gysinαdA=ρ gh_{cg}A. Es decir, presión en el centroide por el área. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3079,7 +3349,8 @@ window.REELS = [
 "y_{cp}=y_{cg}+(I_{cg})/(y_{cg}A)",
 "La presión crece con la profundidad, así que la resultante no se aplica en el centro."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La presión crece con la profundidad, así que la resultante no se aplica en el centro. Con esto ya tienes lo importante de fuerza sobre una pared plana sumergida."
 }
 ]
 },
@@ -3095,7 +3366,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -3106,14 +3378,16 @@ window.REELS = [
 "Flotación: iguala peso y empuje; si está totalmente sumergido, V_{sum}=V."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, identifica profundidades desde la superficie libre; usa presión manométrica salvo que pidan absoluta. Después, para fuerzas sobre superficies, presión en el centro de gravedad por el área (o integra). Y por último, flotación: iguala peso y empuje; si está totalmente sumergido, V_{sum}=V."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Olvidar la presión atmosférica cuando piden presión absoluta. Usar el volumen total en lugar del sumergido en el empuje. Mezclar g/cm³ y kg/m³ (×1000).",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Olvidar la presión atmosférica cuando piden presión absoluta. Usar el volumen total en lugar del sumergido en el empuje."
 },
 {
 "t": "end",
@@ -3122,7 +3396,8 @@ window.REELS = [
 "Para fuerzas sobre superficies, presión en el centro de gravedad por el área (o…",
 "Flotación: iguala peso y empuje; si está totalmente sumergido, V_{sum}=V."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Identifica profundidades desde la superficie libre; usa presión manométrica salvo que pidan absoluta. Para fuerzas sobre superficies, presión en el centro de gravedad por el área (o integra). Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -3138,7 +3413,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Recopilación 1.8, n.º 7 y n.º 6) ¿Qué fracción de un iceberg sobresale (ρ_{mar}=1,03, ρ_{hielo}=0,92 g/cm³)?",
 "d": 6,
-"cap": "Enunciado (Recopilación 1.8, n.º 7 y n.º 6) ¿Qué fracción de un iceberg sobresale (ρ_{mar}=1,03, ρ_{hielo}=0,92 g/cm³)?"
+"cap": "Enunciado (Recopilación 1.8, n.º 7 y n.º 6) ¿Qué fracción de un iceberg sobresale (ρ_{mar}=1,03, ρ_{hielo}=0,92 g/cm³)?",
+"say": "Vamos con problema tipo. Enunciado (Recopilación 1.8, n.º 7 y n.º 6) ¿Qué fracción de un iceberg sobresale (ρ_{mar}=1,03, ρ_{hielo}=0,92 g/cm³)? Y: un cuerpo pesa 130 g en aire y 97 g en agua: densidad y volumen. ✓ Ver solución paso a paso Iceberg: fracción sumergida 0,92/1,03=0,893; sobresale el 10,7 %."
 },
 {
 "t": "steps",
@@ -3149,7 +3425,8 @@ window.REELS = [
 "Cuerpo: el empuje equivale a 130-97=33 g de agua, luego V=33 cm³ y ρ=130/33=3,94 g/cm³."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Recopilación 1.8, n.º 7 y n.º 6) ¿Qué fracción de un iceberg sobresale (ρ_{mar}=1,03, ρ_{hielo}=0,92 g/cm³)? La segunda: Y: un cuerpo pesa 130 g en aire y 97 g en agua: densidad y volumen. ✓ Ver solución paso a paso Iceberg: fracción sumergida 0,92/1,03=0,893; sobresale el 10,7 %. Y la tercera: cuerpo: el empuje equivale a 130-97=33 g de agua, luego V=33 cm³ y ρ=130/33=3,94 g/cm³."
 },
 {
 "t": "end",
@@ -3158,7 +3435,8 @@ window.REELS = [
 "Y: un cuerpo pesa 130 g en aire y 97 g en agua: densidad y volumen. ✓ Ver solución paso…",
 "Cuerpo: el empuje equivale a 130-97=33 g de agua, luego V=33 cm³ y ρ=130/33=3,94 g/cm³."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Recopilación 1.8, n.º 7 y n.º 6) ¿Qué fracción de un iceberg sobresale (ρ_{mar}=1,03, ρ_{hielo}=0,92 g/cm³)? Y: un cuerpo pesa 130 g en aire y 97 g en agua: densidad y volumen. ✓ Ver solución paso a paso Iceberg: fracción sumergida 0,92/1,03=0,893; sobresale el 10,7 %. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -3174,7 +3452,8 @@ window.REELS = [
 "text": "Equilibrio termodinámico y temperatura en 30 s",
 "sub": "Objetivo: Manejar escalas de temperatura, el gas ideal y la energía cinética media de las moléculas.",
 "d": 6,
-"cap": "Objetivo: Manejar escalas de temperatura, el gas ideal y la energía cinética media de las moléculas."
+"cap": "Objetivo: Manejar escalas de temperatura, el gas ideal y la energía cinética media de las moléculas.",
+"say": "En un minuto, lo esencial de equilibrio termodinámico y temperatura. Objetivo: Manejar escalas de temperatura, el gas ideal y la energía cinética media de las moléculas. Un sistema termodinámico puede ser abierto, cerrado, térmicamente aislado o aislado; sus paredes, adiabáticas/diatérmanas, rígidas/deformables, permeables/impermeables."
 },
 {
 "t": "steps",
@@ -3185,7 +3464,8 @@ window.REELS = [
 "El sistema de Joule midió el equivalente mecánico del calor."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Manejar escalas de temperatura, el gas ideal y la energía cinética media de las moléculas. La segunda: un sistema termodinámico puede ser abierto, cerrado, térmicamente aislado o aislado; sus paredes, adiabáticas/diatérmanas, rígidas/deformables, permeables/impermeables. Y la tercera: el sistema de Joule midió el equivalente mecánico del calor."
 },
 {
 "t": "end",
@@ -3194,7 +3474,8 @@ window.REELS = [
 "Un sistema termodinámico puede ser abierto, cerrado, térmicamente aislado o aislado…",
 "El sistema de Joule midió el equivalente mecánico del calor."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Manejar escalas de temperatura, el gas ideal y la energía cinética media de las moléculas. Un sistema termodinámico puede ser abierto, cerrado, térmicamente aislado o aislado; sus paredes, adiabáticas/diatérmanas, rígidas/deformables, permeables/impermeables. Con esto ya tienes lo importante de equilibrio termodinámico y temperatura."
 }
 ]
 },
@@ -3210,7 +3491,8 @@ window.REELS = [
 "text": "Temperatura, calor y equilibrio térmico",
 "sub": "La temperatura mide el estado térmico de un sistema; dos sistemas están en equilibrio térmico si tienen la misma…",
 "d": 6,
-"cap": "La temperatura mide el estado térmico de un sistema; dos sistemas están en equilibrio térmico si tienen la misma (principio cero)."
+"cap": "La temperatura mide el estado térmico de un sistema; dos sistemas están en equilibrio térmico si tienen la misma (principio cero).",
+"say": "Vamos con temperatura, calor y equilibrio térmico. La temperatura mide el estado térmico de un sistema; dos sistemas están en equilibrio térmico si tienen la misma (principio cero). El calor no es una propiedad: es energía que se transfiere por una diferencia de temperatura."
 },
 {
 "t": "steps",
@@ -3221,7 +3503,8 @@ window.REELS = [
 "Para pasar entre escalas: T(K)=T(^{°}C)+273,15, y T(^{°}F)=9/5T(^{°}C)+32."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la temperatura mide el estado térmico de un sistema; dos sistemas están en equilibrio térmico si tienen la misma (principio cero). La segunda: el calor no es una propiedad: es energía que se transfiere por una diferencia de temperatura. Y la tercera: para pasar entre escalas: T(K)=T(^{°}C)+273,15, y T(^{°}F)=9/5T(^{°}C)+32."
 },
 {
 "t": "end",
@@ -3230,7 +3513,8 @@ window.REELS = [
 "El calor no es una propiedad: es energía que se transfiere por una diferencia de…",
 "Para pasar entre escalas: T(K)=T(^{°}C)+273,15, y T(^{°}F)=9/5T(^{°}C)+32."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La temperatura mide el estado térmico de un sistema; dos sistemas están en equilibrio térmico si tienen la misma (principio cero). El calor no es una propiedad: es energía que se transfiere por una diferencia de temperatura. Con esto ya tienes lo importante de temperatura, calor y equilibrio térmico."
 }
 ]
 },
@@ -3246,7 +3530,8 @@ window.REELS = [
 "text": "Dilatación y gas ideal",
 "sub": "Los sólidos se dilatan: Δ L=α L_{0}Δ T (lineal), Δ V=β V_{0}Δ T con β≈3α.",
 "d": 6,
-"cap": "Los sólidos se dilatan: Δ L=α L_{0}Δ T (lineal), Δ V=β V_{0}Δ T con β≈3α."
+"cap": "Los sólidos se dilatan: Δ L=α L_{0}Δ T (lineal), Δ V=β V_{0}Δ T con β≈3α.",
+"say": "Vamos con dilatación y gas ideal. Los sólidos se dilatan: Δ L=α L_{0}Δ T (lineal), Δ V=β V_{0}Δ T con β≈3α. Un gas ideal sigue pV=nRT con R=8,314 J/mol·K; sus casos particulares son: isobaro (V/T = cte), isocoro (p/T = cte) e isotermo (pV = cte)."
 },
 {
 "t": "steps",
@@ -3257,7 +3542,8 @@ window.REELS = [
 "Con las unidades del SI (Pa, m³, K) R no necesita conversión: un error muy común es meter…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: los sólidos se dilatan: Δ L=α L_{0}Δ T (lineal), Δ V=β V_{0}Δ T con β≈3α. La segunda: un gas ideal sigue pV=nRT con R=8,314 J/mol·K; sus casos particulares son: isobaro (V/T = cte), isocoro (p/T = cte) e isotermo (pV = cte). Y la tercera: con las unidades del SI (Pa, m³, K) R no necesita conversión: un error muy común es meter litros o atmósferas sin cambiar la constante."
 },
 {
 "t": "end",
@@ -3266,7 +3552,8 @@ window.REELS = [
 "Un gas ideal sigue pV=nRT con R=8,314 J/mol·K; sus casos particulares son: isobaro (V/T…",
 "Con las unidades del SI (Pa, m³, K) R no necesita conversión: un error muy común es…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Los sólidos se dilatan: Δ L=α L_{0}Δ T (lineal), Δ V=β V_{0}Δ T con β≈3α. Un gas ideal sigue pV=nRT con R=8,314 J/mol·K; sus casos particulares son: isobaro (V/T = cte), isocoro (p/T = cte) e isotermo (pV = cte). Con esto ya tienes lo importante de dilatación y gas ideal."
 }
 ]
 },
@@ -3282,7 +3569,8 @@ window.REELS = [
 "text": "Temperatura y principio cero",
 "sub": "Si A está en equilibrio térmico con C y B también, A y B lo están entre sí.",
 "d": 6,
-"cap": "Eso permite definir una propiedad común a los cuerpos en equilibrio, la temperatura , y construir termómetros: se elige una propiedad que varía con…"
+"cap": "Eso permite definir una propiedad común a los cuerpos en equilibrio, la temperatura , y construir termómetros: se elige una propiedad que varía con…",
+"say": "Vamos con temperatura y principio cero. Si A está en equilibrio térmico con C y B también, A y B lo están entre sí. Eso permite definir una propiedad común a los cuerpos en equilibrio, la temperatura, y construir termómetros: se elige una propiedad que varía con ella (altura de un líquido, presión de un gas a volumen constante) y se calibra."
 },
 {
 "t": "steps",
@@ -3292,7 +3580,8 @@ window.REELS = [
 "El termómetro de gas diluido da la escala absoluta, en la que pV=nRT."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: eso permite definir una propiedad común a los cuerpos en equilibrio, la temperatura, y construir termómetros: se elige una propiedad que varía con ella (altura de un líquido, presión de un gas a volumen constante) y se calibra. La segunda: el termómetro de gas diluido da la escala absoluta, en la que pV=nRT."
 },
 {
 "t": "end",
@@ -3301,7 +3590,8 @@ window.REELS = [
 "Eso permite definir una propiedad común a los cuerpos en equilibrio, la temperatura , y…",
 "El termómetro de gas diluido da la escala absoluta, en la que pV=nRT."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si A está en equilibrio térmico con C y B también, A y B lo están entre sí. El termómetro de gas diluido da la escala absoluta, en la que pV=nRT. Con esto ya tienes lo importante de temperatura y principio cero."
 }
 ]
 },
@@ -3317,7 +3607,8 @@ window.REELS = [
 "text": "Teoría cinética: qué es la temperatura por dentro",
 "sub": "Si un gas son muchísimas moléculas que chocan elásticamente con las paredes, la presión es el promedio de esos choques.",
 "d": 6,
-"cap": "Si un gas son muchísimas moléculas que chocan elásticamente con las paredes, la presión es el promedio de esos choques."
+"cap": "Si un gas son muchísimas moléculas que chocan elásticamente con las paredes, la presión es el promedio de esos choques.",
+"say": "Vamos con teoría cinética: qué es la temperatura por dentro. Si un gas son muchísimas moléculas que chocan elásticamente con las paredes, la presión es el promedio de esos choques."
 },
 {
 "t": "tex",
@@ -3328,14 +3619,16 @@ window.REELS = [
 "alt": "⟨ K⟩=3/2kT, v_{rms}=√(3kT/m)",
 "note": "Si un gas son muchísimas moléculas que chocan elásticamente con las paredes, la presión es el promedio de esos choques.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ⟨ K⟩=3/2kT, v_{rms}=√(3kT/m). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "De los choques a pV=NkT",
 "body": "Una molécula que rebota contra una pared cambia su momento en 2mv_{x}.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Una molécula que rebota contra una pared cambia su momento en 2mv_{x}. Va y viene en un recipiente de lado L y golpea la pared cada 2L/v_{x}: fuerza media mv_{x}^{2}/L. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3343,7 +3636,8 @@ window.REELS = [
 "⟨ K⟩=3/2kT, v_{rms}=√(3kT/m)",
 "Si un gas son muchísimas moléculas que chocan elásticamente con las paredes, la presión…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si un gas son muchísimas moléculas que chocan elásticamente con las paredes, la presión es el promedio de esos choques. Con esto ya tienes lo importante de teoría cinética: qué es la temperatura por dentro."
 }
 ]
 },
@@ -3359,7 +3653,8 @@ window.REELS = [
 "text": "Dilatación y calorimetría",
 "sub": "En una mezcla aislada, Σ Q=0.",
 "d": 6,
-"cap": "En una mezcla aislada, Σ Q=0."
+"cap": "En una mezcla aislada, Σ Q=0.",
+"say": "Vamos con dilatación y calorimetría. En una mezcla aislada, Σ Q=0."
 },
 {
 "t": "tex",
@@ -3370,7 +3665,8 @@ window.REELS = [
 "alt": "T_{f}=(Σ m_{i}c_{i}T_{i})/(Σ m_{i}c_{i})",
 "note": "En una mezcla aislada, Σ Q=0.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que T_{f}=(Σ m_{i}c_{i}T_{i})/(Σ m_{i}c_{i}). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3381,14 +3677,16 @@ window.REELS = [
 "Cambio de fase (a T constante): Q=mL."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dilatación lineal: Δ L=α L_{0}Δ T. En volumen, (1+αΔ T)^{3}≈1+3αΔ T, luego β≈3α. Después, calor sensible: Q=mcΔ T. Y por último, cambio de fase (a T constante): Q=mL."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Si puede haber cambio de fase, comprueba primero si el calor disponible basta para completarlo.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Si puede haber cambio de fase, comprueba primero si el calor disponible basta para completarlo."
 },
 {
 "t": "end",
@@ -3397,7 +3695,8 @@ window.REELS = [
 "En una mezcla aislada, Σ Q=0.",
 "Dilatación lineal: Δ L=α L_{0}Δ T. En volumen, (1+αΔ T)^{3}≈1+3αΔ T, luego β≈3α."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En una mezcla aislada, Σ Q=0. Dilatación lineal: Δ L=α L_{0}Δ T. En volumen, (1+αΔ T)^{3}≈1+3αΔ T, luego β≈3α. Con esto ya tienes lo importante de dilatación y calorimetría."
 }
 ]
 },
@@ -3413,7 +3712,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -3424,14 +3724,16 @@ window.REELS = [
 "Si el problema dice «aire», toma γ=1,4, M = 28,9 g/mol."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, pasa todo a SI: K, Pa, m³, mol (usa M molar para masas de gas). Después, con tres de las cuatro variables p, V, T, n obtén la cuarta con pV=nRT. Y por último, si el problema dice «aire», toma γ=1,4, M = 28,9 g/mol."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Usar °C en pV=nRT o en rendimientos. Confundir C_{v} con C_{p}: Δ U siempre con C_{v}, aunque el proceso no sea isócoro. Olvidar que 1 L = 10⁻³ m³ y 1 atm·L = 101,3 J.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Usar °C en pV=nRT o en rendimientos. Confundir C_{v} con C_{p}: Δ U siempre con C_{v}, aunque el proceso no sea isócoro."
 },
 {
 "t": "end",
@@ -3440,7 +3742,8 @@ window.REELS = [
 "Con tres de las cuatro variables p, V, T, n obtén la cuarta con pV=nRT.",
 "Si el problema dice «aire», toma γ=1,4, M = 28,9 g/mol."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Pasa todo a SI: K, Pa, m³, mol (usa M molar para masas de gas). Con tres de las cuatro variables p, V, T, n obtén la cuarta con pV=nRT. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -3456,7 +3759,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Recopilación 1.9, n.º 2) Un recipiente de 90 m³ contiene aire a 1 atm y 300 K.",
 "d": 6,
-"cap": "Enunciado (Recopilación 1.9, n.º 2) Un recipiente de 90 m³ contiene aire a 1 atm y 300 K."
+"cap": "Enunciado (Recopilación 1.9, n.º 2) Un recipiente de 90 m³ contiene aire a 1 atm y 300 K.",
+"say": "Vamos con problema tipo. Enunciado (Recopilación 1.9, n.º 2) Un recipiente de 90 m³ contiene aire a 1 atm y 300 K. Si la temperatura sube 5 K a presión constante, ¿cuántos moles salen? ✓ Ver solución paso a paso n_{1}=pV/(RT_{1})=(101325·90)/(8,314·300)=3656 mol; n_{2}=n_{1}300/305=3596 mol; salen Δ n=60 mol."
 },
 {
 "t": "steps",
@@ -3467,7 +3771,8 @@ window.REELS = [
 "Oficial: 60 moles."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Recopilación 1.9, n.º 2) Un recipiente de 90 m³ contiene aire a 1 atm y 300 K. La segunda: si la temperatura sube 5 K a presión constante, ¿cuántos moles salen? ✓ Ver solución paso a paso n_{1}=pV/(RT_{1})=(101325·90)/(8,314·300)=3656 mol; n_{2}=n_{1}300/305=3596 mol; salen Δ n=60 mol. Y la tercera: oficial: 60 moles."
 },
 {
 "t": "end",
@@ -3476,7 +3781,8 @@ window.REELS = [
 "Si la temperatura sube 5 K a presión constante, ¿cuántos moles salen? ✓ Ver solución…",
 "Oficial: 60 moles."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Recopilación 1.9, n.º 2) Un recipiente de 90 m³ contiene aire a 1 atm y 300 K. Si la temperatura sube 5 K a presión constante, ¿cuántos moles salen? ✓ Ver solución paso a paso n_{1}=pV/(RT_{1})=(101325·90)/(8,314·300)=3656 mol; n_{2}=n_{1}300/305=3596 mol; salen Δ n=60 mol. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -3492,7 +3798,8 @@ window.REELS = [
 "text": "Primer y segundo principio de la termodinámica en 30 s",
 "sub": "Objetivo: Aplicar el primer principio a procesos del gas ideal, calcular rendimientos y usar la entropía.",
 "d": 6,
-"cap": "Objetivo: Aplicar el primer principio a procesos del gas ideal, calcular rendimientos y usar la entropía."
+"cap": "Objetivo: Aplicar el primer principio a procesos del gas ideal, calcular rendimientos y usar la entropía.",
+"say": "En un minuto, lo esencial de primer y segundo principio de la termodinámica. Objetivo: Aplicar el primer principio a procesos del gas ideal, calcular rendimientos y usar la entropía. Primer principio: Δ U=Q-W, con W el trabajo hecho por el gas (W=∫ pdV, área bajo la curva en p-V; positivo al expandirse)."
 },
 {
 "t": "steps",
@@ -3503,7 +3810,8 @@ window.REELS = [
 "U es función de estado: en un ciclo Δ U=0 y W_{ciclo}=Q_{ciclo} = área encerrada (positivo si…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Aplicar el primer principio a procesos del gas ideal, calcular rendimientos y usar la entropía. La segunda: primer principio: Δ U=Q-W, con W el trabajo hecho por el gas (W=∫ pdV, área bajo la curva en p-V; positivo al expandirse). Y la tercera: U es función de estado: en un ciclo Δ U=0 y W_{ciclo}=Q_{ciclo} = área encerrada (positivo si el ciclo se recorre en sentido horario; negativo si antihorario, cuestión oficial 10)."
 },
 {
 "t": "end",
@@ -3512,7 +3820,8 @@ window.REELS = [
 "Primer principio: Δ U=Q-W, con W el trabajo hecho por el gas (W=∫ pdV, área bajo la…",
 "U es función de estado: en un ciclo Δ U=0 y W_{ciclo}=Q_{ciclo} = área encerrada…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Aplicar el primer principio a procesos del gas ideal, calcular rendimientos y usar la entropía. Primer principio: Δ U=Q-W, con W el trabajo hecho por el gas (W=∫ pdV, área bajo la curva en p-V; positivo al expandirse). Con esto ya tienes lo importante de primer y segundo principio de la termodinámica."
 }
 ]
 },
@@ -3528,7 +3837,8 @@ window.REELS = [
 "text": "Primer principio: la energía se conserva",
 "sub": "Δ U=Q-W con el convenio de este curso: Q>0 si el sistema recibe calor y W>0 si realiza trabajo (los libros que definen…",
 "d": 6,
-"cap": "Δ U=Q-W con el convenio de este curso: Q>0 si el sistema recibe calor y W>0 si realiza trabajo (los libros que definen W sobre el sistema escriben Δ…"
+"cap": "Δ U=Q-W con el convenio de este curso: Q>0 si el sistema recibe calor y W>0 si realiza trabajo (los libros que definen W sobre el sistema escriben Δ…",
+"say": "Vamos con primer principio: la energía se conserva. Δ U=Q-W con el convenio de este curso: Q>0 si el sistema recibe calor y W>0 si realiza trabajo (los libros que definen W sobre el sistema escriben Δ U=Q+W; comprueba siempre el convenio). La energía interna de un gas ideal solo depende de T: Δ U=nc_{v}Δ T."
 },
 {
 "t": "steps",
@@ -3539,7 +3849,8 @@ window.REELS = [
 "Casos: isocoro (W=0), isobaro (W=pΔ V), isotermo (Δ U=0 y Q=W=nRTln(V_{2}/V_{1})), adiabático…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: δ U=Q-W con el convenio de este curso: Q>0 si el sistema recibe calor y W>0 si realiza trabajo (los libros que definen W sobre el sistema escriben Δ U=Q+W; comprueba siempre el convenio). La segunda: la energía interna de un gas ideal solo depende de T: Δ U=nc_{v}Δ T. Y la tercera: casos: isocoro (W=0), isobaro (W=pΔ V), isotermo (Δ U=0 y Q=W=nRTln(V_{2}/V_{1})), adiabático (Q=0)."
 },
 {
 "t": "end",
@@ -3548,7 +3859,8 @@ window.REELS = [
 "La energía interna de un gas ideal solo depende de T: Δ U=nc_{v}Δ T.",
 "Casos: isocoro (W=0), isobaro (W=pΔ V), isotermo (Δ U=0 y Q=W=nRTln(V_{2}/V_{1}))…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Δ U=Q-W con el convenio de este curso: Q>0 si el sistema recibe calor y W>0 si realiza trabajo (los libros que definen W sobre el sistema escriben Δ U=Q+W; comprueba siempre el convenio). La energía interna de un gas ideal solo depende de T: Δ U=nc_{v}Δ T. Con esto ya tienes lo importante de primer principio: la energía se conserva."
 }
 ]
 },
@@ -3564,7 +3876,8 @@ window.REELS = [
 "text": "Segundo principio: máquinas y entropía",
 "sub": "No se puede convertir todo el calor en trabajo (Kelvin–Planck) ni pasar calor espontáneamente de un foco frío a otro…",
 "d": 6,
-"cap": "No se puede convertir todo el calor en trabajo (Kelvin–Planck) ni pasar calor espontáneamente de un foco frío a otro caliente (Clausius)."
+"cap": "No se puede convertir todo el calor en trabajo (Kelvin–Planck) ni pasar calor espontáneamente de un foco frío a otro caliente (Clausius).",
+"say": "Vamos con segundo principio: máquinas y entropía. No se puede convertir todo el calor en trabajo (Kelvin–Planck) ni pasar calor espontáneamente de un foco frío a otro caliente (Clausius). El mejor rendimiento posible entre dos focos es el de Carnot, η=1-T_{C}/T_{H} (en kelvin)."
 },
 {
 "t": "steps",
@@ -3575,7 +3888,8 @@ window.REELS = [
 "En un frigorífico, la eficiencia es ε=Q_{C}/W."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: no se puede convertir todo el calor en trabajo (Kelvin–Planck) ni pasar calor espontáneamente de un foco frío a otro caliente (Clausius). La segunda: el mejor rendimiento posible entre dos focos es el de Carnot, η=1-T_{C}/T_{H} (en kelvin). Y la tercera: en un frigorífico, la eficiencia es ε=Q_{C}/W."
 },
 {
 "t": "end",
@@ -3584,7 +3898,8 @@ window.REELS = [
 "El mejor rendimiento posible entre dos focos es el de Carnot, η=1-T_{C}/T_{H} (en…",
 "En un frigorífico, la eficiencia es ε=Q_{C}/W."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. No se puede convertir todo el calor en trabajo (Kelvin–Planck) ni pasar calor espontáneamente de un foco frío a otro caliente (Clausius). El mejor rendimiento posible entre dos focos es el de Carnot, η=1-T_{C}/T_{H} (en kelvin). Con esto ya tienes lo importante de segundo principio: máquinas y entropía."
 }
 ]
 },
@@ -3600,7 +3915,8 @@ window.REELS = [
 "text": "Primer principio",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con primer principio."
 },
 {
 "t": "tex",
@@ -3612,7 +3928,8 @@ window.REELS = [
 "alt": "C_{p}=C_{v}+R γ=(C_{p})/(C_{v}) (5/3monoatómico…",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que C_{p}=C_{v}+R γ=(C_{p})/(C_{v}) (5/3monoatómico, 7/5diatómico). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3623,7 +3940,8 @@ window.REELS = [
 "En una expansión, W=∫ pdV es el área bajo la curva en el diagrama p–V."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, U es función de estado : solo depende del estado inicial y del final. Después, Q y W dependen del camino. Y por último, en una expansión, W=∫ pdV es el área bajo la curva en el diagrama p–V."
 },
 {
 "t": "tex",
@@ -3633,14 +3951,16 @@ window.REELS = [
 ],
 "alt": "Δ U=Q-W (W: trabajo hecho por el sistema)",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras."
 },
 {
 "t": "text",
 "head": "Adiabática reversible: pV^{γ}= cte",
 "body": "Sin calor: nC_{v}dT=-pdV.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Sin calor: nC_{v}dT=-pdV. Diferenciando pV=nRT: pdV+Vdp=nRdT=-()/RC_{v}pdV. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3649,7 +3969,8 @@ window.REELS = [
 "U es función de estado : solo depende del estado inicial y del final.",
 "Q y W dependen del camino ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. U es función de estado : solo depende del estado inicial y del final. Q y W dependen del camino. Con esto ya tienes lo importante de primer principio."
 }
 ]
 },
@@ -3665,7 +3986,8 @@ window.REELS = [
 "text": "Segundo principio",
 "sub": "El primer principio permitiría que el calor fluyese de frío a caliente, o que un motor convirtiese todo el calor en…",
 "d": 6,
-"cap": "El primer principio permitiría que el calor fluyese de frío a caliente, o que un motor convirtiese todo el calor en trabajo."
+"cap": "El primer principio permitiría que el calor fluyese de frío a caliente, o que un motor convirtiese todo el calor en trabajo.",
+"say": "Vamos con segundo principio. El primer principio permitiría que el calor fluyese de frío a caliente, o que un motor convirtiese todo el calor en trabajo. La experiencia dice que no."
 },
 {
 "t": "tex",
@@ -3676,7 +3998,8 @@ window.REELS = [
 "alt": "η=1-(Q_{c})/(Q_{h})=1-(T_{c})/(T_{h})",
 "note": "El primer principio permitiría que el calor fluyese de frío a caliente, o que un motor convirtiese todo el calor en trabajo.",
 "d": 9,
-"cap": "La experiencia dice que no."
+"cap": "La experiencia dice que no.",
+"say": "Ahora, la fórmula que tienes que dominar. Si se violase uno, se podría construir un dispositivo que violase el otro. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3686,14 +4009,16 @@ window.REELS = [
 "Kelvin-Planck: ninguna máquina cíclica convierte todo el calor de un foco en trabajo."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, clausius: el calor no pasa espontáneamente de un cuerpo frío a uno caliente. Y por último, kelvin-Planck: ninguna máquina cíclica convierte todo el calor de un foco en trabajo."
 },
 {
 "t": "text",
 "head": "Rendimiento de Carnot",
 "body": "Ciclo de Carnot de gas ideal: isoterma a T_{h} (V_{1}→ V_{2}), adiabática, isoterma a T_{c} (V_{3}→ V_{4}) y adiabática.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Ciclo de Carnot de gas ideal: isoterma a T_{h} (V_{1}→ V_{2}), adiabática, isoterma a T_{c} (V_{3}→ V_{4}) y adiabática. Calor absorbido: Q_{h}=nRT_{h}ln(V_{2})/(V_{1}). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3702,7 +4027,8 @@ window.REELS = [
 "El primer principio permitiría que el calor fluyese de frío a caliente, o que un motor…",
 "Clausius: el calor no pasa espontáneamente de un cuerpo frío a uno caliente."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El primer principio permitiría que el calor fluyese de frío a caliente, o que un motor convirtiese todo el calor en trabajo. Clausius: el calor no pasa espontáneamente de un cuerpo frío a uno caliente. Con esto ya tienes lo importante de segundo principio."
 }
 ]
 },
@@ -3718,7 +4044,8 @@ window.REELS = [
 "text": "Entropía",
 "sub": "DS=δ Q_{rev}/T.",
 "d": 6,
-"cap": "Es función de estado: Δ S se calcula con cualquier camino reversible entre los mismos estados, aunque el proceso real sea irreversible."
+"cap": "Es función de estado: Δ S se calcula con cualquier camino reversible entre los mismos estados, aunque el proceso real sea irreversible.",
+"say": "Vamos con entropía. DS=δ Q_{rev}/T. Es función de estado: Δ S se calcula con cualquier camino reversible entre los mismos estados, aunque el proceso real sea irreversible."
 },
 {
 "t": "tex",
@@ -3729,14 +4056,16 @@ window.REELS = [
 "alt": "Δ S_{gas ideal}=nC_{v}ln(T_{2})/(T_{1})+nRln(V_{2})/(V_{1})",
 "note": "Criterio de espontaneidad (Clausius): Δ S_{universo}≥0, con igualdad solo en procesos reversibles.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Criterio de espontaneidad (Clausius): Δ S_{universo}≥0, con igualdad solo en procesos reversibles. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Dos ejemplos de producción de entropía",
 "body": "Calor entre dos focos: pasa Q de T_{h} a T_{c}. Δ S=-()/QT_{h}+()/QT_{c}=Q(T_{h}-T_{c})/(T_{h}T_{c})>0.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Calor entre dos focos: pasa Q de T_{h} a T_{c}. Δ S=-()/QT_{h}+()/QT_{c}=Q(T_{h}-T_{c})/(T_{h}T_{c})>0. Por eso solo ocurre en ese sentido. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3745,7 +4074,8 @@ window.REELS = [
 "DS=δ Q_{rev}/T.",
 "Criterio de espontaneidad (Clausius): Δ S_{universo}≥0, con igualdad solo en procesos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. DS=δ Q_{rev}/T. Criterio de espontaneidad (Clausius): Δ S_{universo}≥0, con igualdad solo en procesos reversibles. Con esto ya tienes lo importante de entropía."
 }
 ]
 },
@@ -3761,7 +4091,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -3773,14 +4104,16 @@ window.REELS = [
 "Suma: Δ U_{ciclo}=Δ H_{ciclo}=0 y W_{ciclo}=Q_{ciclo} (comprobación del primer principio).…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, tabla de estados: para cada vértice del ciclo calcula p, V, T con pV=nRT y las relaciones del proceso que lo une al anterior (adiabáticas: pV^{γ}). Después, dibuja el ciclo en p-V (te lo piden casi siempre). Luego, para cada tramo: W por su fórmula, Δ U=nC_{v}Δ T, Q=Δ U+W, Δ H=nC_{p}Δ T. Y por último, suma: Δ U_{ciclo}=Δ H_{ciclo}=0 y W_{ciclo}=Q_{ciclo} (comprobación del primer principio). Rendimiento: W_{ciclo}/Q_{absorbido} (solo los Q positivos)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Cambiar la convención de signos de W a mitad de problema. Usar C_{p} en Δ U. Dividir W entre todo el calor intercambiado en vez de entre el calor absorbido. Poner la adiabática menos pendiente que la isoterma…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Cambiar la convención de signos de W a mitad de problema. Usar C_{p} en Δ U."
 },
 {
 "t": "end",
@@ -3789,7 +4122,8 @@ window.REELS = [
 "Dibuja el ciclo en p-V (te lo piden casi siempre).",
 "Para cada tramo: W por su fórmula, Δ U=nC_{v}Δ T, Q=Δ U+W, Δ H=nC_{p}Δ T."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Tabla de estados: para cada vértice del ciclo calcula p, V, T con pV=nRT y las relaciones del proceso que lo une al anterior (adiabáticas: pV^{γ}). Dibuja el ciclo en p-V (te lo piden casi siempre). Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -3805,7 +4139,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema de examen n.º 8) Gas monoatómico a 400 K, 2 atm y 50 L sufre: compresión adiabática hasta 3 atm…",
 "d": 6,
-"cap": "Enunciado (Problema de examen n.º 8) Gas monoatómico a 400 K, 2 atm y 50 L sufre: compresión adiabática hasta 3 atm; expansión isobárica; vuelta al…"
+"cap": "Enunciado (Problema de examen n.º 8) Gas monoatómico a 400 K, 2 atm y 50 L sufre: compresión adiabática hasta 3 atm; expansión isobárica; vuelta al…",
+"say": "Vamos con problema tipo. Enunciado (Problema de examen n.º 8) Gas monoatómico a 400 K, 2 atm y 50 L sufre: compresión adiabática hasta 3 atm; expansión isobárica; vuelta al estado inicial por un proceso isócoro. a) p, V, T de cada estado y diagrama. b) Q, W y Δ U en cada proceso y en el ciclo. ✓ Ver solución paso a paso n=pV/RT=3,05 mol; γ=5/3, C_{v}=3/2R. Estado 1 : 2 atm, 50 L, 400 K."
 },
 {
 "t": "steps",
@@ -3816,7 +4151,8 @@ window.REELS = [
 "Estado 2 (adiabática): V_{2}=V_{1}(p_{1}/p_{2})^{1/γ}=50·(2/3)^{0,6}=39,2 L…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema de examen n.º 8) Gas monoatómico a 400 K, 2 atm y 50 L sufre: compresión adiabática hasta 3 atm; expansión isobárica; vuelta al estado inicial por un proceso isócoro. a) p, V, T de cada estado y diagrama. b) Q, W y Δ U en cada proceso y en el ciclo. ✓ Ver solución paso a paso n=pV/RT=3,05 mol; γ=5/3, C_{v}=3/2R. La segunda: estado 1 : 2 atm, 50 L, 400 K. Y la tercera: estado 2 (adiabática): V_{2}=V_{1}(p_{1}/p_{2})^{1/γ}=50·(2/3)^{0,6}=39,2 L; T_{2}=T_{1}(p_{2}/p_{1})^{(γ-1)/γ}=470,4 K."
 },
 {
 "t": "end",
@@ -3825,7 +4161,8 @@ window.REELS = [
 "Estado 1 : 2 atm, 50 L, 400 K.",
 "Estado 2 (adiabática): V_{2}=V_{1}(p_{1}/p_{2})^{1/γ}=50·(2/3)^{0,6}=39,2 L…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Estado 1 : 2 atm, 50 L, 400 K. Estado 2 (adiabática): V_{2}=V_{1}(p_{1}/p_{2})^{1/γ}=50·(2/3)^{0,6}=39,2 L; T_{2}=T_{1}(p_{2}/p_{1})^{(γ-1)/γ}=470,4 K. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 }

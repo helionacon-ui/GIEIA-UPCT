@@ -12,7 +12,8 @@ window.REELS = [
 "text": "Campo electrostático en 30 s",
 "sub": "Objetivo: Usar la ley de Coulomb, calcular campos de distribuciones discretas y continuas y aplicar la ley de Gauss a…",
 "d": 6,
-"cap": "Objetivo: Usar la ley de Coulomb, calcular campos de distribuciones discretas y continuas y aplicar la ley de Gauss a esferas, cilindros y planos."
+"cap": "Objetivo: Usar la ley de Coulomb, calcular campos de distribuciones discretas y continuas y aplicar la ley de Gauss a esferas, cilindros y planos.",
+"say": "En un minuto, lo esencial de campo electrostático. Objetivo: Usar la ley de Coulomb, calcular campos de distribuciones discretas y continuas y aplicar la ley de Gauss a esferas, cilindros y planos. La carga está cuantizada (Q=Ne, e=1,602×10^{-19} C) y se conserva."
 },
 {
 "t": "steps",
@@ -24,7 +25,8 @@ window.REELS = [
 "Plano : E=σ/2ε_{0} a cada lado; dos planos con cargas opuestas (condensador): E=σ/ε_{0} entre…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, esfera uniforme de carga Q y radio R: fuera E=kQ/r^{2} (como puntual); dentro E=kQr/R^{3} (crece lineal). Después, corteza esférica : dentro E=0; fuera como puntual. Si ρ=Ar entre a y b (problema 3 de la hoja): Q=π A(b^{4}-a^{4}), E=(A(r^{4}-a^{4}))/(4ε_{0} r^{2}) entre a y b. Luego, cilindro/hilo : E=λ/2πε_{0} r=2kλ/r fuera; corteza cilíndrica: dentro 0. Y por último, plano : E=σ/2ε_{0} a cada lado; dos planos con cargas opuestas (condensador): E=σ/ε_{0} entre ellos, 0 fuera."
 },
 {
 "t": "end",
@@ -33,7 +35,8 @@ window.REELS = [
 "Esfera uniforme de carga Q y radio R: fuera E=kQ/r^{2} (como puntual); dentro…",
 "Corteza esférica : dentro E=0; fuera como puntual. Si ρ=Ar entre a y b (problema 3 de…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Usar la ley de Coulomb, calcular campos de distribuciones discretas y continuas y aplicar la ley de Gauss a esferas, cilindros y planos. Esfera uniforme de carga Q y radio R: fuera E=kQ/r^{2} (como puntual); dentro E=kQr/R^{3} (crece lineal). Con esto ya tienes lo importante de campo electrostático."
 }
 ]
 },
@@ -49,7 +52,8 @@ window.REELS = [
 "text": "El campo como «mapa de fuerzas»",
 "sub": "Una carga Q altera el espacio que la rodea.",
 "d": 6,
-"cap": "Una carga Q altera el espacio que la rodea."
+"cap": "Una carga Q altera el espacio que la rodea.",
+"say": "Vamos con el campo como «mapa de fuerzas». Una carga Q altera el espacio que la rodea. Lo que hace cada punto de ese espacio es «avisar» de la fuerza que sentiría una carga de prueba positiva de 1 C colocada allí."
 },
 {
 "t": "steps",
@@ -60,7 +64,8 @@ window.REELS = [
 "Eso es el campo: E=F/q."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una carga Q altera el espacio que la rodea. La segunda: lo que hace cada punto de ese espacio es «avisar» de la fuerza que sentiría una carga de prueba positiva de 1 C colocada allí. Y la tercera: eso es el campo: E=F/q."
 },
 {
 "t": "end",
@@ -69,7 +74,8 @@ window.REELS = [
 "Lo que hace cada punto de ese espacio es «avisar» de la fuerza que sentiría una carga…",
 "Eso es el campo: E=F/q."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una carga Q altera el espacio que la rodea. Lo que hace cada punto de ese espacio es «avisar» de la fuerza que sentiría una carga de prueba positiva de 1 C colocada allí. Con esto ya tienes lo importante de el campo como «mapa de fuerzas»."
 }
 ]
 },
@@ -85,7 +91,8 @@ window.REELS = [
 "text": "Gauss: cuándo usarlo y cómo elegir la superficie",
 "sub": "La ley de Gauss ∮E· dA=Q_{int}/ε_{0} es siempre cierta, pero solo es útil cuando la simetría te permite sacar E fuera…",
 "d": 6,
-"cap": "La ley de Gauss ∮E· dA=Q_{int}/ε_{0} es siempre cierta, pero solo es útil cuando la simetría te permite sacar E fuera de la integral."
+"cap": "La ley de Gauss ∮E· dA=Q_{int}/ε_{0} es siempre cierta, pero solo es útil cuando la simetría te permite sacar E fuera de la integral.",
+"say": "Vamos con gauss: cuándo usarlo y cómo elegir la superficie. La ley de Gauss ∮E· dA=Q_{int}/ε_{0} es siempre cierta, pero solo es útil cuando la simetría te permite sacar E fuera de la integral."
 },
 {
 "t": "steps",
@@ -96,7 +103,8 @@ window.REELS = [
 "Plano infinito : caja plana (pastilla) que atraviesa el plano; E=σ/2ε_{0} a cada lado."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, esfera (carga puntual, esfera uniforme o con corteza): superficie gaussiana esférica, A=4π r^{2}. Después, cilindro infinito (hilo, cilindro cargado): superficie cilíndrica coaxial, A=2π r L; las tapas no cuentan porque E es radial. Y por último, plano infinito : caja plana (pastilla) que atraviesa el plano; E=σ/2ε_{0} a cada lado."
 },
 {
 "t": "end",
@@ -105,7 +113,8 @@ window.REELS = [
 "Esfera (carga puntual, esfera uniforme o con corteza): superficie gaussiana esférica…",
 "Cilindro infinito (hilo, cilindro cargado): superficie cilíndrica coaxial, A=2π r L…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La ley de Gauss ∮E· dA=Q_{int}/ε_{0} es siempre cierta, pero solo es útil cuando la simetría te permite sacar E fuera de la integral. Esfera (carga puntual, esfera uniforme o con corteza): superficie gaussiana esférica, A=4π r^{2}. Con esto ya tienes lo importante de gauss: cuándo usarlo y cómo elegir la superficie."
 }
 ]
 },
@@ -121,7 +130,8 @@ window.REELS = [
 "text": "Ley de Coulomb y campo eléctrico",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con ley de Coulomb y campo eléctrico."
 },
 {
 "t": "tex",
@@ -133,7 +143,8 @@ window.REELS = [
 "alt": "F=k(q_{1}q_{2})/(r^{2})r, k=1/(4πε_{0})≈9·10^{9}…",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -144,7 +155,8 @@ window.REELS = [
 "Superposición: la fuerza sobre una carga es la suma vectorial de las fuerzas de cada una de…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, fuerza repulsiva si las cargas tienen el mismo signo y atractiva si son opuestas. Después, es una ley del inverso del cuadrado, como la gravitación, pero con una diferencia: la carga puede ser positiva o negativa, así que las fuerzas se pueden compensar. Y por último, superposición: la fuerza sobre una carga es la suma vectorial de las fuerzas de cada una de las demás."
 },
 {
 "t": "end",
@@ -153,7 +165,8 @@ window.REELS = [
 "Fuerza repulsiva si las cargas tienen el mismo signo y atractiva si son opuestas.",
 "Es una ley del inverso del cuadrado, como la gravitación, pero con una diferencia: la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Fuerza repulsiva si las cargas tienen el mismo signo y atractiva si son opuestas. Es una ley del inverso del cuadrado, como la gravitación, pero con una diferencia: la carga puede ser positiva o negativa, así que las fuerzas se pueden compensar. Con esto ya tienes lo importante de ley de Coulomb y campo eléctrico."
 }
 ]
 },
@@ -169,7 +182,8 @@ window.REELS = [
 "text": "Ley de Gauss",
 "sub": "El flujo del campo a través de una superficie cerrada solo depende de la carga que hay dentro.",
 "d": 6,
-"cap": "Es siempre cierta, pero solo permite calcular E cuando la simetría permite sacar E fuera de la integral."
+"cap": "Es siempre cierta, pero solo permite calcular E cuando la simetría permite sacar E fuera de la integral.",
+"say": "Vamos con ley de Gauss. El flujo del campo a través de una superficie cerrada solo depende de la carga que hay dentro. Es siempre cierta, pero solo permite calcular E cuando la simetría permite sacar E fuera de la integral."
 },
 {
 "t": "tex",
@@ -180,14 +194,16 @@ window.REELS = [
 "alt": "∮E·dS=(Q_{int})/(ε_{0})",
 "note": "Es siempre cierta, pero solo permite calcular E cuando la simetría permite sacar E fuera de la integral.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ∮E·dS=(Q_{int})/(ε_{0}). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Método de Gauss y los tres resultados que debes saber",
 "body": "Identifica la simetría (esférica, cilíndrica o plana) y dibuja la superficie gaussiana donde E es constante y perpendicular a ella.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Identifica la simetría (esférica, cilíndrica o plana) y dibuja la superficie gaussiana donde E es constante y perpendicular a ella. Calcula el flujo: E· S. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -196,7 +212,8 @@ window.REELS = [
 "El flujo del campo a través de una superficie cerrada solo depende de la carga que hay…",
 "Es siempre cierta, pero solo permite calcular E cuando la simetría permite sacar E…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El flujo del campo a través de una superficie cerrada solo depende de la carga que hay dentro. Es siempre cierta, pero solo permite calcular E cuando la simetría permite sacar E fuera de la integral. Con esto ya tienes lo importante de ley de Gauss."
 }
 ]
 },
@@ -212,7 +229,8 @@ window.REELS = [
 "text": "Cómo calcular un campo por integración",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo calcular un campo por integración."
 },
 {
 "t": "tex",
@@ -223,7 +241,8 @@ window.REELS = [
 "alt": "E=∫kdq/(r^{2})r",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que E=∫kdq/(r^{2})r. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -235,7 +254,8 @@ window.REELS = [
 "Integra lo que queda."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, divide el cuerpo en elementos dq=λdl (o σdS, ρdV). Después, escribe la distancia y la dirección de cada uno. Luego, aprovecha la simetría para anular componentes (por ejemplo, en un anillo solo sobrevive la componente axial). Y por último, integra lo que queda."
 },
 {
 "t": "end",
@@ -244,7 +264,8 @@ window.REELS = [
 "Divide el cuerpo en elementos dq=λdl (o σdS, ρdV).",
 "Escribe la distancia y la dirección de cada uno."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Divide el cuerpo en elementos dq=λdl (o σdS, ρdV). Escribe la distancia y la dirección de cada uno. Con esto ya tienes lo importante de cómo calcular un campo por integración."
 }
 ]
 },
@@ -260,7 +281,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -271,14 +293,16 @@ window.REELS = [
 "Comprueba los límites: lejos debe parecer una carga puntual; dentro de un conductor, E = 0."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dibuja las cargas y los vectores campo/fuerza EN el punto: suma por componentes. Después, ¿Hay simetría esférica, cilíndrica o plana? → Gauss con la superficie adecuada; si no, integra dq. Y por último, comprueba los límites: lejos debe parecer una carga puntual; dentro de un conductor, E = 0."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Sumar módulos de campos en vez de vectores. Usar kQ/r^{2} dentro de una esfera uniforme (dentro crece como r, no decrece). Olvidar que la carga de la gaussiana es solo la ENCERRADA. En el test: decir que el…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Sumar módulos de campos en vez de vectores. Usar kQ/r^{2} dentro de una esfera uniforme (dentro crece como r, no decrece)."
 },
 {
 "t": "end",
@@ -287,7 +311,8 @@ window.REELS = [
 "¿Hay simetría esférica, cilíndrica o plana? → Gauss con la superficie adecuada; si no…",
 "Comprueba los límites: lejos debe parecer una carga puntual; dentro de un conductor, E…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dibuja las cargas y los vectores campo/fuerza EN el punto: suma por componentes. ¿Hay simetría esférica, cilíndrica o plana? → Gauss con la superficie adecuada; si no, integra dq. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -303,21 +328,24 @@ window.REELS = [
 "text": "La ley de Gauss paso a paso",
 "sub": "Con simetría suficiente, la ley de Gauss da el campo sin integrar: se elige una superficie que tenga la misma simetría…",
 "d": 6,
-"cap": "Con simetría suficiente, la ley de Gauss da el campo sin integrar: se elige una superficie que tenga la misma simetría que la distribución, se…"
+"cap": "Con simetría suficiente, la ley de Gauss da el campo sin integrar: se elige una superficie que tenga la misma simetría que la distribución, se…",
+"say": "Vamos con la ley de Gauss paso a paso. Con simetría suficiente, la ley de Gauss da el campo sin integrar: se elige una superficie que tenga la misma simetría que la distribución, se calcula el flujo y la carga encerrada, y se despeja E."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Elegir una superficie que no tenga la simetría de la distribución: el campo no sale constante sobre ella. Tomar como carga encerrada toda la carga cuando r < R: solo cuenta la carga dentro de la superficie.…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Elegir una superficie que no tenga la simetría de la distribución: el campo no sale constante sobre ella. Tomar como carga encerrada toda la carga cuando r < R: solo cuenta la carga dentro de la superficie."
 },
 {
 "t": "end",
 "items": [
 "Con simetría suficiente, la ley de Gauss da el campo sin integrar: se elige una…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con simetría suficiente, la ley de Gauss da el campo sin integrar: se elige una superficie que tenga la misma simetría que la distribución, se calcula el flujo y la carga encerrada, y se despeja E. Con esto ya tienes lo importante de la ley de Gauss paso a paso."
 }
 ]
 },
@@ -333,7 +361,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 2 de la hoja de temas 1-2) Dos esferas de masa m = 10 g cuelgan de cuerdas de L = 50 cm desde un…",
 "d": 6,
-"cap": "Enunciado (Problema 2 de la hoja de temas 1-2) Dos esferas de masa m = 10 g cuelgan de cuerdas de L = 50 cm desde un punto común; cargadas con q cada…"
+"cap": "Enunciado (Problema 2 de la hoja de temas 1-2) Dos esferas de masa m = 10 g cuelgan de cuerdas de L = 50 cm desde un punto común; cargadas con q cada…",
+"say": "Vamos con problema tipo. Enunciado (Problema 2 de la hoja de temas 1-2) Dos esferas de masa m = 10 g cuelgan de cuerdas de L = 50 cm desde un punto común; cargadas con q cada una, las cuerdas forman θ = 10° con la vertical. Demostrar q=2Lsenθ√(mgtanθ/k) y calcular q. ✓ Ver solución paso a paso Equilibrio de cada esfera: Tcosθ=mg y Tsenθ=F_{e}=(kq^{2})/(d^{2}) con d=2Lsenθ (separación entre cargas)."
 },
 {
 "t": "steps",
@@ -344,7 +373,8 @@ window.REELS = [
 "Dividiendo: tanθ=(kq^{2})/(mgd^{2})⇒ q=d√(mgtanθ/k)=2Lsenθ√(mgtanθ/k)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema 2 de la hoja de temas 1-2) Dos esferas de masa m = 10 g cuelgan de cuerdas de L = 50 cm desde un punto común; cargadas con q cada una, las cuerdas forman θ = 10° con la vertical. La segunda: demostrar q=2Lsenθ√(mgtanθ/k) y calcular q. ✓ Ver solución paso a paso Equilibrio de cada esfera: Tcosθ=mg y Tsenθ=F_{e}=(kq^{2})/(d^{2}) con d=2Lsenθ (separación entre cargas). Y la tercera: dividiendo: tanθ=(kq^{2})/(mgd^{2})⇒ q=d√(mgtanθ/k)=2Lsenθ√(mgtanθ/k)."
 },
 {
 "t": "end",
@@ -353,7 +383,8 @@ window.REELS = [
 "Demostrar q=2Lsenθ√(mgtanθ/k) y calcular q. ✓ Ver solución paso a paso Equilibrio de…",
 "Dividiendo: tanθ=(kq^{2})/(mgd^{2})⇒ q=d√(mgtanθ/k)=2Lsenθ√(mgtanθ/k)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema 2 de la hoja de temas 1-2) Dos esferas de masa m = 10 g cuelgan de cuerdas de L = 50 cm desde un punto común; cargadas con q cada una, las cuerdas forman θ = 10° con la vertical. Demostrar q=2Lsenθ√(mgtanθ/k) y calcular q. ✓ Ver solución paso a paso Equilibrio de cada esfera: Tcosθ=mg y Tsenθ=F_{e}=(kq^{2})/(d^{2}) con d=2Lsenθ (separación entre cargas). Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -369,7 +400,8 @@ window.REELS = [
 "text": "Potencial electrostático y energía en 30 s",
 "sub": "Objetivo: Calcular potenciales de cargas y distribuciones, relacionar V con E, aplicar el trabajo W = qΔV y la energía…",
 "d": 6,
-"cap": "Objetivo: Calcular potenciales de cargas y distribuciones, relacionar V con E, aplicar el trabajo W = qΔV y la energía de configuraciones."
+"cap": "Objetivo: Calcular potenciales de cargas y distribuciones, relacionar V con E, aplicar el trabajo W = qΔV y la energía de configuraciones.",
+"say": "En un minuto, lo esencial de potencial electrostático y energía. Objetivo: Calcular potenciales de cargas y distribuciones, relacionar V con E, aplicar el trabajo W = qΔV y la energía de configuraciones. El campo electrostático es conservativo: se define el potencial V tal que W_{A→ B}=q(V_{A}-V_{B}) y E=-∇ V (E_{x}=-dV/dx); en una dimensión V_{A}-V_{B}=∫_{A}^{B}E· dl."
 },
 {
 "t": "steps",
@@ -380,7 +412,8 @@ window.REELS = [
 "Unidad: voltio."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Calcular potenciales de cargas y distribuciones, relacionar V con E, aplicar el trabajo W = qΔV y la energía de configuraciones. La segunda: el campo electrostático es conservativo: se define el potencial V tal que W_{A→ B}=q(V_{A}-V_{B}) y E=-∇ V (E_{x}=-dV/dx); en una dimensión V_{A}-V_{B}=∫_{A}^{B}E· dl. Y la tercera: unidad: voltio."
 },
 {
 "t": "end",
@@ -389,7 +422,8 @@ window.REELS = [
 "El campo electrostático es conservativo: se define el potencial V tal que W_{A→…",
 "Unidad: voltio."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Calcular potenciales de cargas y distribuciones, relacionar V con E, aplicar el trabajo W = qΔV y la energía de configuraciones. El campo electrostático es conservativo: se define el potencial V tal que W_{A→ B}=q(V_{A}-V_{B}) y E=-∇ V (E_{x}=-dV/dx); en una dimensión V_{A}-V_{B}=∫_{A}^{B}E· dl. Con esto ya tienes lo importante de potencial electrostático y energía."
 }
 ]
 },
@@ -405,7 +439,8 @@ window.REELS = [
 "text": "Potencial: un número en cada punto, no una flecha",
 "sub": "El campo es un vector y a veces es incómodo.",
 "d": 6,
-"cap": "El campo es un vector y a veces es incómodo."
+"cap": "El campo es un vector y a veces es incómodo.",
+"say": "Vamos con potencial: un número en cada punto, no una flecha. El campo es un vector y a veces es incómodo. El potencial V es un escalar : un único número por punto, medido en voltios."
 },
 {
 "t": "steps",
@@ -416,7 +451,8 @@ window.REELS = [
 "Piensa en el relieve de un paisaje: V es la «altura» y E apunta cuesta abajo, con módulo igual…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el campo es un vector y a veces es incómodo. La segunda: el potencial V es un escalar : un único número por punto, medido en voltios. Y la tercera: piensa en el relieve de un paisaje: V es la «altura» y E apunta cuesta abajo, con módulo igual a la pendiente: E=-∇ V."
 },
 {
 "t": "end",
@@ -425,7 +461,8 @@ window.REELS = [
 "El potencial V es un escalar : un único número por punto, medido en voltios.",
 "Piensa en el relieve de un paisaje: V es la «altura» y E apunta cuesta abajo, con…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El campo es un vector y a veces es incómodo. El potencial V es un escalar : un único número por punto, medido en voltios. Con esto ya tienes lo importante de potencial: un número en cada punto, no una flecha."
 }
 ]
 },
@@ -441,7 +478,8 @@ window.REELS = [
 "text": "Energía de un sistema de cargas",
 "sub": "La energía potencial de un sistema es el trabajo que cuesta montarlo trayendo las cargas una a una desde el infinito.",
 "d": 6,
-"cap": "La energía potencial de un sistema es el trabajo que cuesta montarlo trayendo las cargas una a una desde el infinito."
+"cap": "La energía potencial de un sistema es el trabajo que cuesta montarlo trayendo las cargas una a una desde el infinito.",
+"say": "Vamos con energía de un sistema de cargas. La energía potencial de un sistema es el trabajo que cuesta montarlo trayendo las cargas una a una desde el infinito. La primera es gratis; la segunda paga la interacción con la primera; la tercera, con las dos anteriores…."
 },
 {
 "t": "steps",
@@ -452,7 +490,8 @@ window.REELS = [
 "El resultado es la suma sobre pares : U=Σ_{i Para una carga que se acelera entre dos puntos…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la energía potencial de un sistema es el trabajo que cuesta montarlo trayendo las cargas una a una desde el infinito. La segunda: la primera es gratis; la segunda paga la interacción con la primera; la tercera, con las dos anteriores…. Y la tercera: el resultado es la suma sobre pares : U=Σ_{i Para una carga que se acelera entre dos puntos, la conservación de energía lo resuelve todo: (1/2mv^{2}=qΔ V} (si parte del reposo)."
 },
 {
 "t": "end",
@@ -461,7 +500,8 @@ window.REELS = [
 "La primera es gratis; la segunda paga la interacción con la primera; la tercera, con…",
 "El resultado es la suma sobre pares : U=Σ_{i Para una carga que se acelera entre dos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La energía potencial de un sistema es el trabajo que cuesta montarlo trayendo las cargas una a una desde el infinito. La primera es gratis; la segunda paga la interacción con la primera; la tercera, con las dos anteriores…. Con esto ya tienes lo importante de energía de un sistema de cargas."
 }
 ]
 },
@@ -477,7 +517,8 @@ window.REELS = [
 "text": "De la fuerza al potencial",
 "sub": "El campo electrostático es conservativo : el trabajo para mover una carga no depende del camino.",
 "d": 6,
-"cap": "Por eso existe el potencial."
+"cap": "Por eso existe el potencial.",
+"say": "Vamos con de la fuerza al potencial. El campo electrostático es conservativo : el trabajo para mover una carga no depende del camino. Por eso existe el potencial."
 },
 {
 "t": "tex",
@@ -488,7 +529,8 @@ window.REELS = [
 "alt": "V_{B}-V_{A}=-∫_{A}^{B}E·dl Longleftrightarrow E=-∇ V",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -499,14 +541,16 @@ window.REELS = [
 "Para una carga puntual, V=kq/r (con cero en el infinito)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el potencial es la energía potencial por unidad de carga : U=qV. Después, el campo apunta hacia donde el potencial disminuye. Y por último, para una carga puntual, V=kq/r (con cero en el infinito)."
 },
 {
 "t": "text",
 "head": "Trabajo, energía y diferencia de potencial",
 "body": "El trabajo que hace el campo al llevar q de A a B es W=q(V_{A}-V_{B}).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? El trabajo que hace el campo al llevar q de A a B es W=q(V_{A}-V_{B}). Un electrón acelerado a través de Δ V gana una energía cinética eΔ V. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -515,7 +559,8 @@ window.REELS = [
 "El campo electrostático es conservativo : el trabajo para mover una carga no depende…",
 "El potencial es la energía potencial por unidad de carga : U=qV."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El campo electrostático es conservativo : el trabajo para mover una carga no depende del camino. El potencial es la energía potencial por unidad de carga : U=qV. Con esto ya tienes lo importante de de la fuerza al potencial."
 }
 ]
 },
@@ -531,7 +576,8 @@ window.REELS = [
 "text": "Superficies equipotenciales",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con superficies equipotenciales."
 },
 {
 "t": "steps",
@@ -542,7 +588,8 @@ window.REELS = [
 "Donde están más juntas, el campo es más intenso (E=|Δ V|/Δ l)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, en una superficie equipotencial el potencial es constante: no se hace trabajo al moverse sobre ella. Después, por tanto, el campo es perpendicular a ellas en todo punto. Y por último, donde están más juntas, el campo es más intenso (E=|Δ V|/Δ l)."
 },
 {
 "t": "end",
@@ -551,7 +598,8 @@ window.REELS = [
 "Por tanto, el campo es perpendicular a ellas en todo punto.",
 "Donde están más juntas, el campo es más intenso (E=|Δ V|/Δ l)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En una superficie equipotencial el potencial es constante: no se hace trabajo al moverse sobre ella. Por tanto, el campo es perpendicular a ellas en todo punto. Con esto ya tienes lo importante de superficies equipotenciales."
 }
 ]
 },
@@ -567,7 +615,8 @@ window.REELS = [
 "text": "Cómo calcular el potencial",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo calcular el potencial."
 },
 {
 "t": "steps",
@@ -578,14 +627,16 @@ window.REELS = [
 "Con simetría: calcula E con Gauss y luego integra V=-∫ Edr."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, cargas discretas: suma de escalares V=Σ kq_{i}/r_{i}. Es más fácil que el campo, porque no hay que sumar vectores. Después, distribución continua: V=∫ kdq/r. Y por último, con simetría: calcula E con Gauss y luego integra V=-∫ Edr."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "El origen de potenciales es arbitrario: solo las diferencias tienen significado físico.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. El origen de potenciales es arbitrario: solo las diferencias tienen significado físico."
 },
 {
 "t": "end",
@@ -594,7 +645,8 @@ window.REELS = [
 "Distribución continua: V=∫ kdq/r.",
 "Con simetría: calcula E con Gauss y luego integra V=-∫ Edr."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cargas discretas: suma de escalares V=Σ kq_{i}/r_{i}. Es más fácil que el campo, porque no hay que sumar vectores. Distribución continua: V=∫ kdq/r. Con esto ya tienes lo importante de cómo calcular el potencial."
 }
 ]
 },
@@ -610,7 +662,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -621,14 +674,16 @@ window.REELS = [
 "Energías de configuración: cuenta TODOS los pares una sola vez; para «soltar» cargas, resta…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, para V de varias cargas: suma escalar con signos (más fácil que el campo). Después, de E a V: integra desde la referencia; de V a E: deriva y cambia el signo. Y por último, energías de configuración: cuenta TODOS los pares una sola vez; para «soltar» cargas, resta configuraciones antes/después."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Sumar potenciales vectorialmente o campos escalarmente. Olvidar que dentro de una esfera conductora V es constante (no cero). Confundir energía potencial de una carga (qV de las demás) con la energía total de…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Sumar potenciales vectorialmente o campos escalarmente. Olvidar que dentro de una esfera conductora V es constante (no cero)."
 },
 {
 "t": "end",
@@ -637,7 +692,8 @@ window.REELS = [
 "De E a V: integra desde la referencia; de V a E: deriva y cambia el signo.",
 "Energías de configuración: cuenta TODOS los pares una sola vez; para «soltar» cargas…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para V de varias cargas: suma escalar con signos (más fácil que el campo). De E a V: integra desde la referencia; de V a E: deriva y cambia el signo. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -653,7 +709,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 6 de la hoja, modelo del examen de marzo de 2024) Dos cortezas metálicas concéntricas de radios a y…",
 "d": 6,
-"cap": "Enunciado (Problema 6 de la hoja, modelo del examen de marzo de 2024) Dos cortezas metálicas concéntricas de radios a y b (b > a); la exterior tiene…"
+"cap": "Enunciado (Problema 6 de la hoja, modelo del examen de marzo de 2024) Dos cortezas metálicas concéntricas de radios a y b (b > a); la exterior tiene…",
+"say": "Vamos con problema tipo. Enunciado (Problema 6 de la hoja, modelo del examen de marzo de 2024) Dos cortezas metálicas concéntricas de radios a y b (b > a); la exterior tiene carga Q y la interior está conectada a tierra (V = 0). El campo entre cortezas es kq/r^{2} (solo la interior encierra), y fuera k(q+Q)/r^{2}."
 },
 {
 "t": "steps",
@@ -664,7 +721,8 @@ window.REELS = [
 "El campo entre cortezas es kq/r^{2} (solo la interior encierra), y fuera k(q+Q)/r^{2}."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema 6 de la hoja, modelo del examen de marzo de 2024) Dos cortezas metálicas concéntricas de radios a y b (b > a); la exterior tiene carga Q y la interior está conectada a tierra (V = 0). La segunda: calcular la carga q de la corteza interior. ✓ Ver solución paso a paso El potencial de la corteza interior es la suma del creado por su propia carga q (kq/a) y el de la exterior (kQ/b, constante en su interior): V_{a}=kq/a+kQ/b=0⇒boxedq=-a/bQ (resultado oficial). Y la tercera: el campo entre cortezas es kq/r^{2} (solo la interior encierra), y fuera k(q+Q)/r^{2}."
 },
 {
 "t": "end",
@@ -673,7 +731,8 @@ window.REELS = [
 "Calcular la carga q de la corteza interior. ✓ Ver solución paso a paso El potencial de…",
 "El campo entre cortezas es kq/r^{2} (solo la interior encierra), y fuera k(q+Q)/r^{2}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El campo entre cortezas es kq/r^{2} (solo la interior encierra), y fuera k(q+Q)/r^{2}. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -689,7 +748,8 @@ window.REELS = [
 "text": "Conductores, condensadores y dieléctricos en 30 s",
 "sub": "Objetivo: Aplicar las propiedades del conductor en equilibrio, calcular capacidades (plano, esférico, cilíndrico)…",
 "d": 6,
-"cap": "Objetivo: Aplicar las propiedades del conductor en equilibrio, calcular capacidades (plano, esférico, cilíndrico), asociar condensadores, y analizar…"
+"cap": "Objetivo: Aplicar las propiedades del conductor en equilibrio, calcular capacidades (plano, esférico, cilíndrico), asociar condensadores, y analizar…",
+"say": "En un minuto, lo esencial de conductores, condensadores y dieléctricos. Objetivo: Aplicar las propiedades del conductor en equilibrio, calcular capacidades (plano, esférico, cilíndrico), asociar condensadores, y analizar el efecto de un dieléctrico con la batería conectada o desconectada. Conductor en equilibrio: E = 0 en el interior; la carga se reparte por la superficie; E perpendicular a la superficie y de valor σ/ε_{0} junto a ella; el conductor es un volumen equipotencial."
 },
 {
 "t": "steps",
@@ -700,7 +760,8 @@ window.REELS = [
 "La densidad de carga es mayor donde el radio de curvatura es menor ( efecto de las puntas …"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Aplicar las propiedades del conductor en equilibrio, calcular capacidades (plano, esférico, cilíndrico), asociar condensadores, y analizar el efecto de un dieléctrico con la batería conectada o desconectada. La segunda: conductor en equilibrio: E = 0 en el interior; la carga se reparte por la superficie; E perpendicular a la superficie y de valor σ/ε_{0} junto a ella; el conductor es un volumen equipotencial. Y la tercera: la densidad de carga es mayor donde el radio de curvatura es menor ( efecto de las puntas, σ_{1}/σ_{2}=r_{2}/r_{1})."
 },
 {
 "t": "end",
@@ -709,7 +770,8 @@ window.REELS = [
 "Conductor en equilibrio: E = 0 en el interior; la carga se reparte por la superficie; E…",
 "La densidad de carga es mayor donde el radio de curvatura es menor ( efecto de las…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Conductor en equilibrio: E = 0 en el interior; la carga se reparte por la superficie; E perpendicular a la superficie y de valor σ/ε_{0} junto a ella; el conductor es un volumen equipotencial. La densidad de carga es mayor donde el radio de curvatura es menor ( efecto de las puntas, σ_{1}/σ_{2}=r_{2}/r_{1}). Con esto ya tienes lo importante de conductores, condensadores y dieléctricos."
 }
 ]
 },
@@ -725,7 +787,8 @@ window.REELS = [
 "text": "Conductores en equilibrio: tres reglas",
 "sub": "Un conductor tiene cargas libres que se mueven hasta que dejan de sentir fuerza neta.",
 "d": 6,
-"cap": "Un conductor tiene cargas libres que se mueven hasta que dejan de sentir fuerza neta."
+"cap": "Un conductor tiene cargas libres que se mueven hasta que dejan de sentir fuerza neta.",
+"say": "Vamos con conductores en equilibrio: tres reglas. Un conductor tiene cargas libres que se mueven hasta que dejan de sentir fuerza neta."
 },
 {
 "t": "steps",
@@ -736,7 +799,8 @@ window.REELS = [
 "Todo el conductor está al mismo potencial (volumen y superficie)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el campo dentro del material es cero. Después, toda la carga neta está en la superficie, y el campo justo fuera es perpendicular a ella con valor E=σ/ε_{0}. Y por último, todo el conductor está al mismo potencial (volumen y superficie)."
 },
 {
 "t": "end",
@@ -745,7 +809,8 @@ window.REELS = [
 "El campo dentro del material es cero.",
 "Toda la carga neta está en la superficie , y el campo justo fuera es perpendicular a…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un conductor tiene cargas libres que se mueven hasta que dejan de sentir fuerza neta. El campo dentro del material es cero. Con esto ya tienes lo importante de conductores en equilibrio: tres reglas."
 }
 ]
 },
@@ -761,7 +826,8 @@ window.REELS = [
 "text": "El condensador y qué cambia al meter un dieléctrico",
 "sub": "Un condensador almacena carga: Q=CV.",
 "d": 6,
-"cap": "Un condensador almacena carga: Q=CV."
+"cap": "Un condensador almacena carga: Q=CV.",
+"say": "Vamos con el condensador y qué cambia al meter un dieléctrico. Un condensador almacena carga: Q=CV. Para placas planas, C=ε_{0}S/d; crece con el área y disminuye con la separación."
 },
 {
 "t": "steps",
@@ -771,7 +837,8 @@ window.REELS = [
 "Aislado (Q constante): V y U se dividen por ε_{r}."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, conectado a la batería (V constante): Q y U se multiplican por ε_{r}. Y por último, aislado (Q constante): V y U se dividen por ε_{r}."
 },
 {
 "t": "end",
@@ -780,7 +847,8 @@ window.REELS = [
 "Conectado a la batería (V constante): Q y U se multiplican por ε_{r}.",
 "Aislado (Q constante): V y U se dividen por ε_{r}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un condensador almacena carga: Q=CV. Conectado a la batería (V constante): Q y U se multiplican por ε_{r}. Con esto ya tienes lo importante de el condensador y qué cambia al meter un dieléctrico."
 }
 ]
 },
@@ -796,7 +864,8 @@ window.REELS = [
 "text": "Conductores en equilibrio electrostático",
 "sub": "Una cavidad dentro de un conductor queda protegida del exterior: es el principio de la jaula de Faraday .",
 "d": 6,
-"cap": "Una cavidad dentro de un conductor queda protegida del exterior: es el principio de la jaula de Faraday ."
+"cap": "Una cavidad dentro de un conductor queda protegida del exterior: es el principio de la jaula de Faraday .",
+"say": "Vamos con conductores en equilibrio electrostático. Una cavidad dentro de un conductor queda protegida del exterior: es el principio de la jaula de Faraday."
 },
 {
 "t": "steps",
@@ -808,7 +877,8 @@ window.REELS = [
 "Justo fuera de la superficie, el campo es perpendicular y vale E=σ/ε_{0}."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el campo en el interior del conductor es cero (si no, las cargas se moverían). Después, todo el conductor está al mismo potencial, y su superficie es equipotencial. Luego, la carga neta se reparte por la superficie. Y por último, justo fuera de la superficie, el campo es perpendicular y vale E=σ/ε_{0}."
 },
 {
 "t": "end",
@@ -817,7 +887,8 @@ window.REELS = [
 "El campo en el interior del conductor es cero (si no, las cargas se moverían).",
 "Todo el conductor está al mismo potencial , y su superficie es equipotencial."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una cavidad dentro de un conductor queda protegida del exterior: es el principio de la jaula de Faraday. El campo en el interior del conductor es cero (si no, las cargas se moverían). Con esto ya tienes lo importante de conductores en equilibrio electrostático."
 }
 ]
 },
@@ -833,7 +904,8 @@ window.REELS = [
 "text": "Condensadores",
 "sub": "Un condensador almacena carga y energía: Q=CV.",
 "d": 6,
-"cap": "La capacidad C depende solo de la geometría (y del dieléctrico)."
+"cap": "La capacidad C depende solo de la geometría (y del dieléctrico).",
+"say": "Vamos con condensadores. Un condensador almacena carga y energía: Q=CV. La capacidad C depende solo de la geometría (y del dieléctrico)."
 },
 {
 "t": "tex",
@@ -845,14 +917,16 @@ window.REELS = [
 "alt": "C=Q/V=(ε_{0}A)/d",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que C=Q/V=(ε_{0}A)/d. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Condensador plano: de dónde sale C=ε_{0}A/d",
 "body": "Entre dos placas con carga ± Q: E=σ/ε_{0}=Q/(ε_{0}A).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Entre dos placas con carga ± Q: E=σ/ε_{0}=Q/(ε_{0}A). Diferencia de potencial: V=Ed=Qd/(ε_{0}A). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -860,7 +934,8 @@ window.REELS = [
 "C=Q/V=(ε_{0}A)/d",
 "Un condensador almacena carga y energía: Q=CV."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un condensador almacena carga y energía: Q=CV. Con esto ya tienes lo importante de condensadores."
 }
 ]
 },
@@ -876,7 +951,8 @@ window.REELS = [
 "text": "Asociación de condensadores",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con asociación de condensadores."
 },
 {
 "t": "steps",
@@ -886,21 +962,24 @@ window.REELS = [
 "Serie: misma carga, las tensiones se suman: 1/(C_{eq})=1/(C_{1})+1/(C_{2})."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, paralelo: misma tensión, las cargas se suman: C_{eq}=C_{1}+C_{2}. Y por último, serie: misma carga, las tensiones se suman: 1/(C_{eq})=1/(C_{1})+1/(C_{2})."
 },
 {
 "t": "text",
 "head": "Energía del campo y qué pasa al introducir un dieléctrico",
 "body": "Densidad de energía del campo: u=1/2ε_{0}E^{2} (en dieléctrico, 1/2ε E^{2}).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Densidad de energía del campo: u=1/2ε_{0}E^{2} (en dieléctrico, 1/2ε E^{2}). Con la batería conectada, V es constante: al meter dieléctrico C sube, Q=CV sube y llega carga de la batería. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Es lo contrario que en las resistencias. Si te cuesta recordarlo: en paralelo hay más superficie de placa, y por eso suma.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Es lo contrario que en las resistencias. Si te cuesta recordarlo: en paralelo hay más superficie de placa, y por eso suma."
 },
 {
 "t": "end",
@@ -908,7 +987,8 @@ window.REELS = [
 "Paralelo: misma tensión, las cargas se suman: C_{eq}=C_{1}+C_{2}.",
 "Serie: misma carga, las tensiones se suman: 1/(C_{eq})=1/(C_{1})+1/(C_{2})."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Paralelo: misma tensión, las cargas se suman: C_{eq}=C_{1}+C_{2}. Serie: misma carga, las tensiones se suman: 1/(C_{eq})=1/(C_{1})+1/(C_{2}). Con esto ya tienes lo importante de asociación de condensadores."
 }
 ]
 },
@@ -924,7 +1004,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -935,14 +1016,16 @@ window.REELS = [
 "Trabajo para insertar/sacar dieléctrico: W=Δ U (+ energía de la batería si está conectada)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, reduce la red de condensadores por pasos (serie/paralelo) hasta la C equivalente; después «deshaz» para repartir Q y V. Después, pregúntate SIEMPRE: ¿batería conectada (V cte) o desconectada (Q cte)? Esa decisión gobierna todo el problema con dieléctricos. Y por último, trabajo para insertar/sacar dieléctrico: W=Δ U (+ energía de la batería si está conectada)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Sumar capacidades en serie como si fueran resistencias en serie (es al revés: en serie se suman los inversos). Mantener Q constante con la batería conectada (lo constante es V). Olvidar que al conectar dos…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Sumar capacidades en serie como si fueran resistencias en serie (es al revés: en serie se suman los inversos). Mantener Q constante con la batería conectada (lo constante es V)."
 },
 {
 "t": "end",
@@ -951,7 +1034,8 @@ window.REELS = [
 "Pregúntate SIEMPRE: ¿batería conectada (V cte) o desconectada (Q cte)? Esa decisión…",
 "Trabajo para insertar/sacar dieléctrico: W=Δ U (+ energía de la batería si está…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Reduce la red de condensadores por pasos (serie/paralelo) hasta la C equivalente; después «deshaz» para repartir Q y V. Pregúntate SIEMPRE: ¿batería conectada (V cte) o desconectada (Q cte)? Esa decisión gobierna todo el problema con dieléctricos. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -967,7 +1051,8 @@ window.REELS = [
 "text": "Corriente continua y circuitos en 30 s",
 "sub": "Objetivo: Manejar resistividad y resistencia, la ley de Ohm, potencia y ley de Joule, fem con resistencia interna…",
 "d": 6,
-"cap": "Objetivo: Manejar resistividad y resistencia, la ley de Ohm, potencia y ley de Joule, fem con resistencia interna, leyes de Kirchhoff y transitorios…"
+"cap": "Objetivo: Manejar resistividad y resistencia, la ley de Ohm, potencia y ley de Joule, fem con resistencia interna, leyes de Kirchhoff y transitorios…",
+"say": "En un minuto, lo esencial de corriente continua y circuitos. Objetivo: Manejar resistividad y resistencia, la ley de Ohm, potencia y ley de Joule, fem con resistencia interna, leyes de Kirchhoff y transitorios RC. Corriente: I=dQ/dt; densidad J=I/A=nev_{d} (modelo clásico: los electrones sufren choques y se mueven con velocidad de arrastre constante v_{d} — pregunta 5 del test)."
 },
 {
 "t": "steps",
@@ -978,7 +1063,8 @@ window.REELS = [
 "Resistencia : R=ρ L/A; la resistividad depende del material y la temperatura…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Manejar resistividad y resistencia, la ley de Ohm, potencia y ley de Joule, fem con resistencia interna, leyes de Kirchhoff y transitorios RC. La segunda: corriente: I=dQ/dt; densidad J=I/A=nev_{d} (modelo clásico: los electrones sufren choques y se mueven con velocidad de arrastre constante v_{d} — pregunta 5 del test). Y la tercera: resistencia : R=ρ L/A; la resistividad depende del material y la temperatura ρ=ρ_{0}[1+α(T-T_{0})]."
 },
 {
 "t": "end",
@@ -987,7 +1073,8 @@ window.REELS = [
 "Corriente: I=dQ/dt; densidad J=I/A=nev_{d} (modelo clásico: los electrones sufren…",
 "Resistencia : R=ρ L/A; la resistividad depende del material y la temperatura…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Manejar resistividad y resistencia, la ley de Ohm, potencia y ley de Joule, fem con resistencia interna, leyes de Kirchhoff y transitorios RC. Corriente: I=dQ/dt; densidad J=I/A=nev_{d} (modelo clásico: los electrones sufren choques y se mueven con velocidad de arrastre constante v_{d} — pregunta 5 del test). Con esto ya tienes lo importante de corriente continua y circuitos."
 }
 ]
 },
@@ -1003,7 +1090,8 @@ window.REELS = [
 "text": "Ohm, potencia y por qué la corriente «se queda» en un hilo",
 "sub": "La intensidad es carga por unidad de tiempo: I=dQ/dt.",
 "d": 6,
-"cap": "La intensidad es carga por unidad de tiempo: I=dQ/dt."
+"cap": "La intensidad es carga por unidad de tiempo: I=dQ/dt.",
+"say": "Vamos con ohm, potencia y por qué la corriente «se queda» en un hilo. La intensidad es carga por unidad de tiempo: I=dQ/dt. En un conductor óhmico, V=IR con R=ρ L/S: más largo, más resistencia; más grueso, menos."
 },
 {
 "t": "steps",
@@ -1014,7 +1102,8 @@ window.REELS = [
 "Una resistencia siempre disipa la potencia P=VI=I^{2}R=V^{2}/R en forma de calor (efecto…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la intensidad es carga por unidad de tiempo: I=dQ/dt. La segunda: en un conductor óhmico, V=IR con R=ρ L/S: más largo, más resistencia; más grueso, menos. Y la tercera: una resistencia siempre disipa la potencia P=VI=I^{2}R=V^{2}/R en forma de calor (efecto Joule)."
 },
 {
 "t": "end",
@@ -1023,7 +1112,8 @@ window.REELS = [
 "En un conductor óhmico, V=IR con R=ρ L/S: más largo, más resistencia; más grueso, menos.",
 "Una resistencia siempre disipa la potencia P=VI=I^{2}R=V^{2}/R en forma de calor…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La intensidad es carga por unidad de tiempo: I=dQ/dt. En un conductor óhmico, V=IR con R=ρ L/S: más largo, más resistencia; más grueso, menos. Con esto ya tienes lo importante de ohm, potencia y por qué la corriente «se queda» en un hilo."
 }
 ]
 },
@@ -1039,7 +1129,8 @@ window.REELS = [
 "text": "Leyes de Kirchhoff sin perderse",
 "sub": "Método: (1) elige un sentido para cada corriente de rama (el que quieras), (2) escribe una ecuación de nudo y las de…",
 "d": 6,
-"cap": "Método: (1) elige un sentido para cada corriente de rama (el que quieras), (2) escribe una ecuación de nudo y las de malla necesarias hasta tener…"
+"cap": "Método: (1) elige un sentido para cada corriente de rama (el que quieras), (2) escribe una ecuación de nudo y las de malla necesarias hasta tener…",
+"say": "Vamos con leyes de Kirchhoff sin perderse. Método: (1) elige un sentido para cada corriente de rama (el que quieras), (2) escribe una ecuación de nudo y las de malla necesarias hasta tener tantas ecuaciones como incógnitas, (3) resuelve. Si una corriente sale negativa no pasa nada: simplemente circula en sentido contrario al que supusiste."
 },
 {
 "t": "steps",
@@ -1049,7 +1140,8 @@ window.REELS = [
 "Mallas: al dar una vuelta completa, las subidas y bajadas de potencial se compensan, Σ V=0."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, nudos: la corriente que entra es la que sale, Σ I=0. Y por último, mallas: al dar una vuelta completa, las subidas y bajadas de potencial se compensan, Σ V=0."
 },
 {
 "t": "end",
@@ -1058,7 +1150,8 @@ window.REELS = [
 "Nudos: la corriente que entra es la que sale, Σ I=0.",
 "Mallas: al dar una vuelta completa, las subidas y bajadas de potencial se compensan, Σ…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Método: (1) elige un sentido para cada corriente de rama (el que quieras), (2) escribe una ecuación de nudo y las de malla necesarias hasta tener tantas ecuaciones como incógnitas, (3) resuelve. Nudos: la corriente que entra es la que sale, Σ I=0. Con esto ya tienes lo importante de leyes de Kirchhoff sin perderse."
 }
 ]
 },
@@ -1074,7 +1167,8 @@ window.REELS = [
 "text": "Corriente y ley de Ohm",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con corriente y ley de Ohm."
 },
 {
 "t": "tex",
@@ -1085,7 +1179,8 @@ window.REELS = [
 "alt": "P=VI=I^{2}R=(V^{2})/R",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que P=VI=I^{2}R=(V^{2})/R. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1096,7 +1191,8 @@ window.REELS = [
 "Ley de Ohm: V=IR, con R=ρ L/A."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, intensidad: I=dQ/dt, carga que atraviesa una sección por unidad de tiempo. Se toma en el sentido de las cargas positivas. Después, densidad de corriente: J=I/A=nqv_{d}. La velocidad de arrastre v_{d} es minúscula (mm/s), aunque el efecto se propague casi a la velocidad de la luz. Y por último, ley de Ohm: V=IR, con R=ρ L/A."
 },
 {
 "t": "end",
@@ -1105,7 +1201,8 @@ window.REELS = [
 "Intensidad: I=dQ/dt, carga que atraviesa una sección por unidad de tiempo. Se toma en…",
 "Densidad de corriente: J=I/A=nqv_{d}. La velocidad de arrastre v_{d} es minúscula…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Intensidad: I=dQ/dt, carga que atraviesa una sección por unidad de tiempo. Se toma en el sentido de las cargas positivas. Densidad de corriente: J=I/A=nqv_{d}. La velocidad de arrastre v_{d} es minúscula (mm/s), aunque el efecto se propague casi a la velocidad de la luz. Con esto ya tienes lo importante de corriente y ley de Ohm."
 }
 ]
 },
@@ -1121,7 +1218,8 @@ window.REELS = [
 "text": "Las dos leyes de Kirchhoff",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con las dos leyes de Kirchhoff."
 },
 {
 "t": "steps",
@@ -1131,14 +1229,16 @@ window.REELS = [
 "Mallas: la suma de tensiones alrededor de una malla cerrada es cero. Expresa la conservación…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, nudos: la suma de corrientes que entran es igual a la que sale. Expresa la conservación de la carga. Y por último, mallas: la suma de tensiones alrededor de una malla cerrada es cero. Expresa la conservación de la energía (el campo es conservativo)."
 },
 {
 "t": "text",
 "head": "Método de las mallas, paso a paso",
 "body": "Dibuja una corriente de malla por cada lazo independiente, todas en el mismo sentido.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Dibuja una corriente de malla por cada lazo independiente, todas en el mismo sentido. Escribe la ley de las mallas para cada una: Σ R· I propia menos Σ R· I vecinas =Σε. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1146,7 +1246,8 @@ window.REELS = [
 "Nudos: la suma de corrientes que entran es igual a la que sale. Expresa la conservación…",
 "Mallas: la suma de tensiones alrededor de una malla cerrada es cero. Expresa la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Nudos: la suma de corrientes que entran es igual a la que sale. Expresa la conservación de la carga. Mallas: la suma de tensiones alrededor de una malla cerrada es cero. Expresa la conservación de la energía (el campo es conservativo). Con esto ya tienes lo importante de las dos leyes de Kirchhoff."
 }
 ]
 },
@@ -1162,7 +1263,8 @@ window.REELS = [
 "text": "Asociación de resistencias y divisores",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con asociación de resistencias y divisores."
 },
 {
 "t": "tex",
@@ -1174,7 +1276,8 @@ window.REELS = [
 "alt": "V_{C}(t)=V_{0}e^{-t/τ}, τ=RC",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que V_{C}(t)=V_{0}e^{-t/τ}, τ=RC. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1184,14 +1287,16 @@ window.REELS = [
 "Paralelo: 1/(R_{eq})=Σ1/(R_{i}); la corriente se reparte al revés, más por la menor…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, serie: R_{eq}=Σ R_{i}; la tensión se reparte en proporción a cada R. Y por último, paralelo: 1/(R_{eq})=Σ1/(R_{i}); la corriente se reparte al revés, más por la menor resistencia."
 },
 {
 "t": "text",
 "head": "Carga y descarga de un condensador (circuito RC)",
 "body": "Descarga: V_{C}=-RC(dV_{C})/dt, es decir, una exponencial.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Descarga: V_{C}=-RC(dV_{C})/dt, es decir, una exponencial. Solución: Carga desde una fuente ε: V_{C}=ε(1-e^{-t/τ}). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1200,7 +1305,8 @@ window.REELS = [
 "Serie: R_{eq}=Σ R_{i}; la tensión se reparte en proporción a cada R.",
 "Paralelo: 1/(R_{eq})=Σ1/(R_{i}); la corriente se reparte al revés, más por la menor…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Serie: R_{eq}=Σ R_{i}; la tensión se reparte en proporción a cada R. Paralelo: 1/(R_{eq})=Σ1/(R_{i}); la corriente se reparte al revés, más por la menor resistencia. Con esto ya tienes lo importante de asociación de resistencias y divisores."
 }
 ]
 },
@@ -1216,7 +1322,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1227,14 +1334,16 @@ window.REELS = [
 "Comprueba el balance de potencias: Σ P_{fem}=Σ I^{2}R (una fem recorrida contra corriente…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, reduce resistencias por pasos; con varias fems, Kirchhoff por mallas con sentidos claros. Después, en RC: dibuja el circuito en t = 0 (condensador = cable) y en t = ∞ (condensador = abierto); entre medias, exponenciales con τ = R vista ·C. Y por último, comprueba el balance de potencias: Σ P_{fem}=Σ I^{2}R (una fem recorrida contra corriente absorbe, problema 5)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Olvidar la resistencia interna: la V en bornes no es la fem si circula corriente. En RC, usar como R de τ la total del circuito en vez de la que «ve» el condensador. Signos de Kirchhoff inconsistentes: fija un…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Olvidar la resistencia interna: la V en bornes no es la fem si circula corriente. En RC, usar como R de τ la total del circuito en vez de la que «ve» el condensador."
 },
 {
 "t": "end",
@@ -1243,7 +1352,8 @@ window.REELS = [
 "En RC: dibuja el circuito en t = 0 (condensador = cable) y en t = ∞ (condensador =…",
 "Comprueba el balance de potencias: Σ P_{fem}=Σ I^{2}R (una fem recorrida contra…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Reduce resistencias por pasos; con varias fems, Kirchhoff por mallas con sentidos claros. En RC: dibuja el circuito en t = 0 (condensador = cable) y en t = ∞ (condensador = abierto); entre medias, exponenciales con τ = R vista ·C. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1259,7 +1369,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 2 del examen del 11/03/2024, resuelto) R = 100 Ω, V = 12 V, C₁ = C₂ = C₃ = 6 µF.",
 "d": 6,
-"cap": "Enunciado (Problema 2 del examen del 11/03/2024, resuelto) R = 100 Ω, V = 12 V, C₁ = C₂ = C₃ = 6 µF."
+"cap": "Enunciado (Problema 2 del examen del 11/03/2024, resuelto) R = 100 Ω, V = 12 V, C₁ = C₂ = C₃ = 6 µF.",
+"say": "Vamos con problema tipo. Enunciado (Problema 2 del examen del 11/03/2024, resuelto) R = 100 Ω, V = 12 V, C₁ = C₂ = C₃ = 6 µF. (Interpretación del circuito según la figura del examen; el método — τ, ln 10, reparto de cargas, balance de energía — es lo que puntúa.)."
 },
 {
 "t": "steps",
@@ -1270,7 +1381,8 @@ window.REELS = [
 "(Interpretación del circuito según la figura del examen; el método — τ, ln 10, reparto de…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema 2 del examen del 11/03/2024, resuelto) R = 100 Ω, V = 12 V, C₁ = C₂ = C₃ = 6 µF. La segunda: con el interruptor a cerrado la fuente carga C₁∥C₃ a través de R; C₂ se conecta con b. a) ¿Tiempo para cargar al 90 %? b) ¿Carga y potencial finales? c) Se abre a y se cierra b: ¿I₀ por R? d) ¿Tiempo para que I caiga a la mitad? e) ¿Energía disipada? ✓ Ver solución paso a paso a) C_{eq}=C_{1}+C_{3}=12 µF; τ=RC_{eq}=1,2 ms; q=Q_{f}(1-e^{-t/τ})=0,9Q_{f}⇒ t=τln10= 2,76 ms. b) V=12 V en cada uno; Q_{1}=Q_{3}=72 µC (total 144 µC). c) Al conectar C₂ (descargado) a través de R, la corriente inicial la fija la tensión del grupo cargado: I_{0}=12/100= 0,12 A. d) La descarga ve C'=(C_{12}· C_{2})/(C_{12}+C_{2})=(12·6)/18=4 µF ⇒ τ'=0,4 ms; t_{1/2}=τ'ln2= 0,28 ms. e) Equilibrio final: los 144 µC se reparten a V común =144/18=8 V; U_{i}=1/2·12μ·12^{2}=864 µJ, U_{f}=1/2·18μ·8^{2}=576 µJ: se disipan 288 µJ en R. Y la tercera: (Interpretación del circuito según la figura del examen; el método — τ, ln 10, reparto de cargas, balance de energía — es lo que puntúa.)."
 },
 {
 "t": "end",
@@ -1279,7 +1391,8 @@ window.REELS = [
 "Con el interruptor a cerrado la fuente carga C₁∥C₃ a través de R; C₂ se conecta con b.…",
 "(Interpretación del circuito según la figura del examen; el método — τ, ln 10, reparto…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema 2 del examen del 11/03/2024, resuelto) R = 100 Ω, V = 12 V, C₁ = C₂ = C₃ = 6 µF. (Interpretación del circuito según la figura del examen; el método — τ, ln 10, reparto de cargas, balance de energía — es lo que puntúa.). Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1295,7 +1408,8 @@ window.REELS = [
 "text": "Circuito serie-paralelo resuelto paso a paso",
 "sub": "Se reduce el circuito a una resistencia equivalente y se deshace el camino para hallar cada corriente.",
 "d": 6,
-"cap": "Se reduce el circuito a una resistencia equivalente y se deshace el camino para hallar cada corriente."
+"cap": "Se reduce el circuito a una resistencia equivalente y se deshace el camino para hallar cada corriente.",
+"say": "Vamos con circuito serie-paralelo resuelto paso a paso. Se reduce el circuito a una resistencia equivalente y se deshace el camino para hallar cada corriente. Vídeos para aprender y practicar."
 },
 {
 "t": "steps",
@@ -1306,7 +1420,8 @@ window.REELS = [
 "Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: se reduce el circuito a una resistencia equivalente y se deshace el camino para hallar cada corriente. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
 },
 {
 "t": "end",
@@ -1315,7 +1430,8 @@ window.REELS = [
 "Vídeos para aprender y practicar",
 "Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Se reduce el circuito a una resistencia equivalente y se deshace el camino para hallar cada corriente. Vídeos para aprender y practicar. Con esto ya tienes lo importante de circuito serie-paralelo resuelto paso a paso."
 }
 ]
 },
@@ -1331,7 +1447,8 @@ window.REELS = [
 "text": "Campo magnético en 30 s",
 "sub": "Objetivo: Calcular fuerzas magnéticas sobre cargas y corrientes, momentos sobre espiras, y campos creados por…",
 "d": 6,
-"cap": "Objetivo: Calcular fuerzas magnéticas sobre cargas y corrientes, momentos sobre espiras, y campos creados por corrientes con Biot-Savart y Ampère."
+"cap": "Objetivo: Calcular fuerzas magnéticas sobre cargas y corrientes, momentos sobre espiras, y campos creados por corrientes con Biot-Savart y Ampère.",
+"say": "En un minuto, lo esencial de campo magnético. Objetivo: Calcular fuerzas magnéticas sobre cargas y corrientes, momentos sobre espiras, y campos creados por corrientes con Biot-Savart y Ampère. Fuerza sobre carga: F=qv×B (perpendicular a v y B; no hace trabajo)."
 },
 {
 "t": "steps",
@@ -1342,7 +1459,8 @@ window.REELS = [
 "Una carga en B uniforme describe una circunferencia : r=mv/qB, período T=2π m/qB independiente…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Calcular fuerzas magnéticas sobre cargas y corrientes, momentos sobre espiras, y campos creados por corrientes con Biot-Savart y Ampère. La segunda: fuerza sobre carga: F=qv×B (perpendicular a v y B; no hace trabajo). Y la tercera: una carga en B uniforme describe una circunferencia : r=mv/qB, período T=2π m/qB independiente de v (ciclotrón)."
 },
 {
 "t": "end",
@@ -1351,7 +1469,8 @@ window.REELS = [
 "Fuerza sobre carga: F=qv×B (perpendicular a v y B; no hace trabajo).",
 "Una carga en B uniforme describe una circunferencia : r=mv/qB, período T=2π m/qB…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Calcular fuerzas magnéticas sobre cargas y corrientes, momentos sobre espiras, y campos creados por corrientes con Biot-Savart y Ampère. Fuerza sobre carga: F=qv×B (perpendicular a v y B; no hace trabajo). Con esto ya tienes lo importante de campo magnético."
 }
 ]
 },
@@ -1367,7 +1486,8 @@ window.REELS = [
 "text": "La fuerza magnética no trabaja",
 "sub": "Una carga que se mueve con velocidad v en un campo B sufre F=qv×B.",
 "d": 6,
-"cap": "Una carga que se mueve con velocidad v en un campo B sufre F=qv×B."
+"cap": "Una carga que se mueve con velocidad v en un campo B sufre F=qv×B.",
+"say": "Vamos con la fuerza magnética no trabaja. Una carga que se mueve con velocidad v en un campo B sufre F=qv×B. Esa fuerza es perpendicular a v, así que no cambia el módulo de la velocidad: solo la dirección."
 },
 {
 "t": "steps",
@@ -1378,7 +1498,8 @@ window.REELS = [
 "Resultado: movimiento circular uniforme si v⊥B, con radio r=mv/(|q|B) y periodo T=(2π…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una carga que se mueve con velocidad v en un campo B sufre F=qv×B. La segunda: esa fuerza es perpendicular a v, así que no cambia el módulo de la velocidad: solo la dirección. Y la tercera: resultado: movimiento circular uniforme si v⊥B, con radio r=mv/(|q|B) y periodo T=(2π m)/(|q|B), que no depende de la velocidad (el principio del ciclotrón)."
 },
 {
 "t": "end",
@@ -1387,7 +1508,8 @@ window.REELS = [
 "Esa fuerza es perpendicular a v , así que no cambia el módulo de la velocidad: solo la…",
 "Resultado: movimiento circular uniforme si v⊥B, con radio r=mv/(|q|B) y periodo T=(2π…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una carga que se mueve con velocidad v en un campo B sufre F=qv×B. Esa fuerza es perpendicular a v, así que no cambia el módulo de la velocidad: solo la dirección. Con esto ya tienes lo importante de la fuerza magnética no trabaja."
 }
 ]
 },
@@ -1403,7 +1525,8 @@ window.REELS = [
 "text": "Quién crea el campo: Biot–Savart, Ampère y los casos que…",
 "sub": "Las corrientes crean campo.",
 "d": 6,
-"cap": "Las corrientes crean campo."
+"cap": "Las corrientes crean campo.",
+"say": "Vamos con quién crea el campo: Biot–Savart, Ampère y los casos que hay que saber. Las corrientes crean campo. Para decidir entre Biot–Savart y Ampère: si hay simetría (hilo, solenoide, toroide), usa Ampère ∮B· dl=μ_{0}I_{enc}, igual que Gauss en electrostática."
 },
 {
 "t": "steps",
@@ -1414,7 +1537,8 @@ window.REELS = [
 "Espira, en su centro: B=μ_{0}I/2R."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, hilo infinito: B=(μ_{0}I)/(2π r), con líneas circulares (regla del pulgar). Después, solenoide largo: B=μ_{0}nI dentro (con n=N/l) y ≈ 0 fuera. Y por último, espira, en su centro: B=μ_{0}I/2R."
 },
 {
 "t": "end",
@@ -1423,7 +1547,8 @@ window.REELS = [
 "Hilo infinito: B=(μ_{0}I)/(2π r), con líneas circulares (regla del pulgar).",
 "Solenoide largo: B=μ_{0}nI dentro (con n=N/l) y ≈ 0 fuera."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Las corrientes crean campo. Hilo infinito: B=(μ_{0}I)/(2π r), con líneas circulares (regla del pulgar). Con esto ya tienes lo importante de quién crea el campo: Biot–Savart, Ampère y los casos que hay que saber."
 }
 ]
 },
@@ -1439,7 +1564,8 @@ window.REELS = [
 "text": "Fuerza magnética sobre una carga",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con fuerza magnética sobre una carga."
 },
 {
 "t": "tex",
@@ -1451,7 +1577,8 @@ window.REELS = [
 "alt": "R=mv/qB, ω=qB/m, T=(2π m)/qB",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que R=mv/qB, ω=qB/m, T=(2π m)/qB. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1462,14 +1589,16 @@ window.REELS = [
 "Con campo eléctrico además: fuerza de Lorentz F=q(E+v×B)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, la fuerza es perpendicular a v: no hace trabajo y no cambia el módulo de la velocidad, solo su dirección. Después, si la carga está en reposo, no hay fuerza magnética. Y por último, con campo eléctrico además: fuerza de Lorentz F=q(E+v×B)."
 },
 {
 "t": "text",
 "head": "Movimiento circular de una partícula en un campo uniforme",
 "body": "Con v⊥B, la fuerza magnética es la fuerza centrípeta: qvB=(mv^{2})/R.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Con v⊥B, la fuerza magnética es la fuerza centrípeta: qvB=(mv^{2})/R. Radio: El periodo no depende de la velocidad : es el principio del ciclotrón. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1478,7 +1607,8 @@ window.REELS = [
 "La fuerza es perpendicular a v: no hace trabajo y no cambia el módulo de la velocidad…",
 "Si la carga está en reposo, no hay fuerza magnética."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La fuerza es perpendicular a v: no hace trabajo y no cambia el módulo de la velocidad, solo su dirección. Si la carga está en reposo, no hay fuerza magnética. Con esto ya tienes lo importante de fuerza magnética sobre una carga."
 }
 ]
 },
@@ -1494,7 +1624,8 @@ window.REELS = [
 "text": "Fuentes del campo: Biot-Savart y Ampère",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con fuentes del campo: Biot-Savart y Ampère."
 },
 {
 "t": "tex",
@@ -1506,21 +1637,24 @@ window.REELS = [
 "alt": "dB=(μ_{0})/4π(Idl×r)/(r^{2})",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que dB=(μ_{0})/4π(Idl×r)/(r^{2}). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Los resultados que más se usan",
 "body": "Hilo infinito: B=(μ_{0}I)/(2π r) (las líneas de campo son círculos alrededor).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Hilo infinito: B=(μ_{0}I)/(2π r) (las líneas de campo son círculos alrededor). Centro de una espira circular: B=(μ_{0}I)/2R. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
 "items": [
 "dB=(μ_{0})/4π(Idl×r)/(r^{2})"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con esto ya tienes lo importante de fuentes del campo: Biot-Savart y Ampère."
 }
 ]
 },
@@ -1536,7 +1670,8 @@ window.REELS = [
 "text": "Fuerza y momento sobre una corriente",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con fuerza y momento sobre una corriente."
 },
 {
 "t": "steps",
@@ -1546,7 +1681,8 @@ window.REELS = [
 "Sobre una espira, el momento magnético m=IAn siente un par τ=m×B: es el principio del motor."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, sobre un tramo recto: F=IL×B. Y por último, sobre una espira, el momento magnético m=IAn siente un par τ=m×B: es el principio del motor."
 },
 {
 "t": "end",
@@ -1554,7 +1690,8 @@ window.REELS = [
 "Sobre un tramo recto: F=IL×B.",
 "Sobre una espira, el momento magnético m=IAn siente un par τ=m×B: es el principio del…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Sobre un tramo recto: F=IL×B. Sobre una espira, el momento magnético m=IAn siente un par τ=m×B: es el principio del motor. Con esto ya tienes lo importante de fuerza y momento sobre una corriente."
 }
 ]
 },
@@ -1570,7 +1707,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1581,14 +1719,16 @@ window.REELS = [
 "Ampère solo con simetría; si no, Biot-Savart por tramos."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, regla de la mano derecha SIEMPRE dibujada: v×B, IL×B, sentido de B alrededor de un hilo. Después, para campos de circuitos compuestos (problemas 5 y 6): superpón tramos conocidos (rectas semiinfinitas = mitad del hilo, arcos = fracción de espira). Y por último, ampère solo con simetría; si no, Biot-Savart por tramos."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Olvidar que la fuerza magnética no hace trabajo (no cambia el módulo de v). Usar la fórmula del hilo infinito para un segmento finito. Confundir el radio de la órbita (mv/qB) con el período (2π m/qB, sin v).",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Olvidar que la fuerza magnética no hace trabajo (no cambia el módulo de v). Usar la fórmula del hilo infinito para un segmento finito."
 },
 {
 "t": "end",
@@ -1597,7 +1737,8 @@ window.REELS = [
 "Para campos de circuitos compuestos (problemas 5 y 6): superpón tramos conocidos…",
 "Ampère solo con simetría; si no, Biot-Savart por tramos."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Regla de la mano derecha SIEMPRE dibujada: v×B, IL×B, sentido de B alrededor de un hilo. Para campos de circuitos compuestos (problemas 5 y 6): superpón tramos conocidos (rectas semiinfinitas = mitad del hilo, arcos = fracción de espira). Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1613,7 +1754,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 6 de la hoja) Hallar el campo en el centro común P de dos semicircunferencias de radios R₁ y R₂…",
 "d": 6,
-"cap": "Enunciado (Problema 6 de la hoja) Hallar el campo en el centro común P de dos semicircunferencias de radios R₁ y R₂ unidas por tramos radiales. ✓ Ver…"
+"cap": "Enunciado (Problema 6 de la hoja) Hallar el campo en el centro común P de dos semicircunferencias de radios R₁ y R₂ unidas por tramos radiales. ✓ Ver…",
+"say": "Vamos con problema tipo. Enunciado (Problema 6 de la hoja) Hallar el campo en el centro común P de dos semicircunferencias de radios R₁ y R₂ unidas por tramos radiales. ✓ Ver solución paso a paso Los tramos radiales pasan por P (dl∥r): no aportan. Cada semicircunferencia aporta la mitad del campo de una espira: B=1/2(μ_{0}I)/2R=(μ_{0}I)/4R."
 },
 {
 "t": "steps",
@@ -1624,7 +1766,8 @@ window.REELS = [
 "Con sentidos: la interior (R₁) domina y la exterior resta (según el recorrido de la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema 6 de la hoja) Hallar el campo en el centro común P de dos semicircunferencias de radios R₁ y R₂ unidas por tramos radiales. ✓ Ver solución paso a paso Los tramos radiales pasan por P (dl∥r): no aportan. La segunda: cada semicircunferencia aporta la mitad del campo de una espira: B=1/2(μ_{0}I)/2R=(μ_{0}I)/4R. Y la tercera: con sentidos: la interior (R₁) domina y la exterior resta (según el recorrido de la corriente): boxedB=(μ_{0}I)/4(1/(R_{1})-1/(R_{2})) saliente/entrante según el giro (resultado oficial)."
 },
 {
 "t": "end",
@@ -1633,7 +1776,8 @@ window.REELS = [
 "Cada semicircunferencia aporta la mitad del campo de una espira…",
 "Con sentidos: la interior (R₁) domina y la exterior resta (según el recorrido de la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cada semicircunferencia aporta la mitad del campo de una espira: B=1/2(μ_{0}I)/2R=(μ_{0}I)/4R. Con sentidos: la interior (R₁) domina y la exterior resta (según el recorrido de la corriente): boxedB=(μ_{0}I)/4(1/(R_{1})-1/(R_{2})) saliente/entrante según el giro (resultado oficial). Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1649,7 +1793,8 @@ window.REELS = [
 "text": "Inducción electromagnética en 30 s",
 "sub": "Objetivo: Aplicar Faraday y Lenz, fem de movimiento, autoinducción e inducción mutua, transitorios RL y energía…",
 "d": 6,
-"cap": "Objetivo: Aplicar Faraday y Lenz, fem de movimiento, autoinducción e inducción mutua, transitorios RL y energía magnética."
+"cap": "Objetivo: Aplicar Faraday y Lenz, fem de movimiento, autoinducción e inducción mutua, transitorios RL y energía magnética.",
+"say": "En un minuto, lo esencial de inducción electromagnética. Objetivo: Aplicar Faraday y Lenz, fem de movimiento, autoinducción e inducción mutua, transitorios RL y energía magnética. Ley de Faraday: ε=-(dΦ_{m})/dt con Φ_{m}=∫B· dA (por espira; con N vueltas, N veces)."
 },
 {
 "t": "steps",
@@ -1660,7 +1805,8 @@ window.REELS = [
 "Ley de Lenz : el sentido inducido se opone a la variación de flujo (signo menos)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Aplicar Faraday y Lenz, fem de movimiento, autoinducción e inducción mutua, transitorios RL y energía magnética. La segunda: ley de Faraday: ε=-(dΦ_{m})/dt con Φ_{m}=∫B· dA (por espira; con N vueltas, N veces). Y la tercera: ley de Lenz : el sentido inducido se opone a la variación de flujo (signo menos)."
 },
 {
 "t": "end",
@@ -1669,7 +1815,8 @@ window.REELS = [
 "Ley de Faraday: ε=-(dΦ_{m})/dt con Φ_{m}=∫B· dA (por espira; con N vueltas, N veces).",
 "Ley de Lenz : el sentido inducido se opone a la variación de flujo (signo menos)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Aplicar Faraday y Lenz, fem de movimiento, autoinducción e inducción mutua, transitorios RL y energía magnética. Ley de Faraday: ε=-(dΦ_{m})/dt con Φ_{m}=∫B· dA (por espira; con N vueltas, N veces). Con esto ya tienes lo importante de inducción electromagnética."
 }
 ]
 },
@@ -1685,7 +1832,8 @@ window.REELS = [
 "text": "Faraday y Lenz: la fem y el signo",
 "sub": "Si el flujo magnético Φ=∫B· dA a través de un circuito cambia, aparece una fem: ε=-dΦ/dt.",
 "d": 6,
-"cap": "Si el flujo magnético Φ=∫B· dA a través de un circuito cambia, aparece una fem: ε=-dΦ/dt."
+"cap": "Si el flujo magnético Φ=∫B· dA a través de un circuito cambia, aparece una fem: ε=-dΦ/dt.",
+"say": "Vamos con faraday y Lenz: la fem y el signo. Si el flujo magnético Φ=∫B· dA a través de un circuito cambia, aparece una fem: ε=-dΦ/dt. El flujo puede cambiar de tres maneras: cambia B, cambia el área o cambia el ángulo entre ambos."
 },
 {
 "t": "steps",
@@ -1696,7 +1844,8 @@ window.REELS = [
 "El signo menos es la ley de Lenz : la corriente inducida crea un campo que se opone al cambio…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: si el flujo magnético Φ=∫B· dA a través de un circuito cambia, aparece una fem: ε=-dΦ/dt. La segunda: el flujo puede cambiar de tres maneras: cambia B, cambia el área o cambia el ángulo entre ambos. Y la tercera: el signo menos es la ley de Lenz : la corriente inducida crea un campo que se opone al cambio de flujo."
 },
 {
 "t": "end",
@@ -1705,7 +1854,8 @@ window.REELS = [
 "El flujo puede cambiar de tres maneras: cambia B, cambia el área o cambia el ángulo…",
 "El signo menos es la ley de Lenz : la corriente inducida crea un campo que se opone al…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si el flujo magnético Φ=∫B· dA a través de un circuito cambia, aparece una fem: ε=-dΦ/dt. El flujo puede cambiar de tres maneras: cambia B, cambia el área o cambia el ángulo entre ambos. Con esto ya tienes lo importante de faraday y Lenz: la fem y el signo."
 }
 ]
 },
@@ -1721,7 +1871,8 @@ window.REELS = [
 "text": "Fem de movimiento y autoinducción",
 "sub": "Una barra de longitud l que se mueve con velocidad v perpendicular a B genera ε=Blv.",
 "d": 6,
-"cap": "Una barra de longitud l que se mueve con velocidad v perpendicular a B genera ε=Blv."
+"cap": "Una barra de longitud l que se mueve con velocidad v perpendicular a B genera ε=Blv.",
+"say": "Vamos con fem de movimiento y autoinducción. Una barra de longitud l que se mueve con velocidad v perpendicular a B genera ε=Blv. La corriente que circula (I=ε/R) sufre una fuerza magnética F=BIl que frena la barra: la potencia mecánica gastada coincide con la eléctrica disipada, Fv=I^{2}R."
 },
 {
 "t": "steps",
@@ -1732,7 +1883,8 @@ window.REELS = [
 "Una bobina se opone a que cambie su propia corriente: ε=-LdI/dt."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una barra de longitud l que se mueve con velocidad v perpendicular a B genera ε=Blv. La segunda: la corriente que circula (I=ε/R) sufre una fuerza magnética F=BIl que frena la barra: la potencia mecánica gastada coincide con la eléctrica disipada, Fv=I^{2}R. Y la tercera: una bobina se opone a que cambie su propia corriente: ε=-LdI/dt."
 },
 {
 "t": "end",
@@ -1741,7 +1893,8 @@ window.REELS = [
 "La corriente que circula (I=ε/R) sufre una fuerza magnética F=BIl que frena la barra…",
 "Una bobina se opone a que cambie su propia corriente: ε=-LdI/dt."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una barra de longitud l que se mueve con velocidad v perpendicular a B genera ε=Blv. La corriente que circula (I=ε/R) sufre una fuerza magnética F=BIl que frena la barra: la potencia mecánica gastada coincide con la eléctrica disipada, Fv=I^{2}R. Con esto ya tienes lo importante de fem de movimiento y autoinducción."
 }
 ]
 },
@@ -1757,7 +1910,8 @@ window.REELS = [
 "text": "Ley de Faraday-Lenz",
 "sub": "Una variación del flujo magnético a través de un circuito induce una fem.",
 "d": 6,
-"cap": "Una variación del flujo magnético a través de un circuito induce una fem."
+"cap": "Una variación del flujo magnético a través de un circuito induce una fem.",
+"say": "Vamos con ley de Faraday-Lenz. Una variación del flujo magnético a través de un circuito induce una fem."
 },
 {
 "t": "tex",
@@ -1768,7 +1922,8 @@ window.REELS = [
 "alt": "ε=-dΦ/dt, Φ=∫B·dS",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ε=-dΦ/dt, Φ=∫B·dS. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1778,14 +1933,16 @@ window.REELS = [
 "Lenz (el signo menos): la corriente inducida se opone a la variación que la produce."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el flujo puede variar porque cambia B, cambia el área o cambia el ángulo entre ambos. Y por último, lenz (el signo menos): la corriente inducida se opone a la variación que la produce."
 },
 {
 "t": "text",
 "head": "Cómo aplicar Lenz sin equivocarte de sentido",
 "body": "Mira si el flujo a través de la espira aumenta o disminuye .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Mira si el flujo a través de la espira aumenta o disminuye. La corriente inducida crea un campo que se opone a ese cambio: si el flujo aumenta, su campo va en sentido contrario; si disminuye, en el mismo sentido. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1794,7 +1951,8 @@ window.REELS = [
 "Una variación del flujo magnético a través de un circuito induce una fem.",
 "El flujo puede variar porque cambia B, cambia el área o cambia el ángulo entre ambos."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una variación del flujo magnético a través de un circuito induce una fem. El flujo puede variar porque cambia B, cambia el área o cambia el ángulo entre ambos. Con esto ya tienes lo importante de ley de Faraday-Lenz."
 }
 ]
 },
@@ -1810,7 +1968,8 @@ window.REELS = [
 "text": "Varilla móvil y espira que gira",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con varilla móvil y espira que gira."
 },
 {
 "t": "tex",
@@ -1821,7 +1980,8 @@ window.REELS = [
 "alt": "U=1/2LI^{2}, u=(B^{2})/(2μ_{0})",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que U=1/2LI^{2}, u=(B^{2})/(2μ_{0}). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1831,14 +1991,16 @@ window.REELS = [
 "Espira que gira con ω: Φ=BAcosω t⇒ε=BAωsinω t. Es un generador de corriente alterna ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, varilla de longitud L que se mueve con v perpendicular a B: ε=BLv. Y por último, espira que gira con ω: Φ=BAcosω t⇒ε=BAωsinω t. Es un generador de corriente alterna."
 },
 {
 "t": "text",
 "head": "Autoinducción y energía magnética",
 "body": "Una bobina que crea su propio flujo Φ=LI induce una fem ε=-LdI/dt.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Una bobina que crea su propio flujo Φ=LI induce una fem ε=-LdI/dt. Se opone a los cambios de corriente, como la inercia: una bobina no permite saltos bruscos de I. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1847,7 +2009,8 @@ window.REELS = [
 "Varilla de longitud L que se mueve con v perpendicular a B: ε=BLv.",
 "Espira que gira con ω: Φ=BAcosω t⇒ε=BAωsinω t. Es un generador de corriente alterna ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Varilla de longitud L que se mueve con v perpendicular a B: ε=BLv. Espira que gira con ω: Φ=BAcosω t⇒ε=BAωsinω t. Es un generador de corriente alterna. Con esto ya tienes lo importante de varilla móvil y espira que gira."
 }
 ]
 },
@@ -1863,7 +2026,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1874,14 +2038,16 @@ window.REELS = [
 "Haz el balance de energía: potencia mecánica = disipada (raíles); energía de la bobina =…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, calcula el flujo (integra si B no es uniforme), deriva y pon el sentido con Lenz. Después, en transitorios RL: bobina en t = 0 mantiene su corriente previa (recién cerrado: 0; recién abierto: la que llevaba); en t = ∞ es un cable. Y por último, haz el balance de energía: potencia mecánica = disipada (raíles); energía de la bobina = disipada tras abrir."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Olvidar el signo de Lenz o razonarlo con el flujo en vez de con su VARIACIÓN. En RL, usar τ = RC en vez de L/R, o pensar que la corriente de una bobina puede saltar bruscamente (lo que no salta es I en L, ni V…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Olvidar el signo de Lenz o razonarlo con el flujo en vez de con su VARIACIÓN. En RL, usar τ = RC en vez de L/R, o pensar que la corriente de una bobina puede saltar bruscamente (lo que no salta es I en L, ni V en C)."
 },
 {
 "t": "end",
@@ -1890,7 +2056,8 @@ window.REELS = [
 "En transitorios RL: bobina en t = 0 mantiene su corriente previa (recién cerrado: 0…",
 "Haz el balance de energía: potencia mecánica = disipada (raíles); energía de la bobina…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Calcula el flujo (integra si B no es uniforme), deriva y pon el sentido con Lenz. En transitorios RL: bobina en t = 0 mantiene su corriente previa (recién cerrado: 0; recién abierto: la que llevaba); en t = ∞ es un cable. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1906,7 +2073,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 4 de la hoja) Batería de 100 V con R₁ = 100 Ω; en paralelo, rama con bobina superconductora L = 2 H…",
 "d": 6,
-"cap": "Enunciado (Problema 4 de la hoja) Batería de 100 V con R₁ = 100 Ω; en paralelo, rama con bobina superconductora L = 2 H y R₂ = 100 Ω…"
+"cap": "Enunciado (Problema 4 de la hoja) Batería de 100 V con R₁ = 100 Ω; en paralelo, rama con bobina superconductora L = 2 H y R₂ = 100 Ω…",
+"say": "Vamos con problema tipo. Enunciado (Problema 4 de la hoja) Batería de 100 V con R₁ = 100 Ω; en paralelo, rama con bobina superconductora L = 2 H y R₂ = 100 Ω…. La energía 1/2LI^{2}=1 J se disipa íntegra en la resistencia."
 },
 {
 "t": "steps",
@@ -1917,7 +2085,8 @@ window.REELS = [
 "La energía 1/2LI^{2}=1 J se disipa íntegra en la resistencia."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema 4 de la hoja) Batería de 100 V con R₁ = 100 Ω; en paralelo, rama con bobina superconductora L = 2 H y R₂ = 100 Ω…. La segunda: (circuito de la figura; S cerrado mucho tiempo). a) Corrientes estacionarias. b) Tensión inicial en la bobina al abrir S. c) I(t) tras abrir. ✓ Ver solución paso a paso a) En régimen estacionario la bobina es un cable: toda la corriente de la batería pasa por ella: I_{bat}=I_{L}=1 A y por la resistencia en paralelo con la bobina no circula nada (0 A). b) Al abrir S, la bobina mantiene su 1 A, que ahora se cierra por la resistencia de 100 Ω: V_{L}=1·100= 100 V (¡mayor que la propia batería!). c) τ=L/R=2/100=0,02 s ⇒ I(t)=e^{-50t} A (resultado oficial). Y la tercera: la energía 1/2LI^{2}=1 J se disipa íntegra en la resistencia."
 },
 {
 "t": "end",
@@ -1926,7 +2095,8 @@ window.REELS = [
 "(circuito de la figura; S cerrado mucho tiempo). a) Corrientes estacionarias. b)…",
 "La energía 1/2LI^{2}=1 J se disipa íntegra en la resistencia."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema 4 de la hoja) Batería de 100 V con R₁ = 100 Ω; en paralelo, rama con bobina superconductora L = 2 H y R₂ = 100 Ω…. La energía 1/2LI^{2}=1 J se disipa íntegra en la resistencia. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1942,7 +2112,8 @@ window.REELS = [
 "text": "Magnetismo en la materia en 30 s",
 "sub": "Objetivo: Distinguir materiales dia-, para- y ferromagnéticos, trabajar con M, H, susceptibilidad y permeabilidad, e…",
 "d": 6,
-"cap": "Objetivo: Distinguir materiales dia-, para- y ferromagnéticos, trabajar con M, H, susceptibilidad y permeabilidad, e interpretar el ciclo de…"
+"cap": "Objetivo: Distinguir materiales dia-, para- y ferromagnéticos, trabajar con M, H, susceptibilidad y permeabilidad, e interpretar el ciclo de…",
+"say": "En un minuto, lo esencial de magnetismo en la materia. Objetivo: Distinguir materiales dia-, para- y ferromagnéticos, trabajar con M, H, susceptibilidad y permeabilidad, e interpretar el ciclo de histéresis. En presencia de materia, el campo total es B=μ_{0}(H+M): H lo crean las corrientes libres (H=nI en un solenoide) y M (magnetización, momento magnético por unidad de volumen) la respuesta del material."
 },
 {
 "t": "steps",
@@ -1953,7 +2124,8 @@ window.REELS = [
 "Ferromagnéticos (Fe, Ni, Co): μ_{r} grande (centenares o miles) y NO lineal: ciclo de…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, diamagnéticos (χ_{m}<0, ~−10⁻⁵): se oponen débilmente; el problema 1 (el líquido que REDUCE B un 0,004 %) tiene χ_{m}=-4×10^{-5}. Después, paramagnéticos (χ_{m}>0, pequeño): se alinean débilmente con el campo; dependen de T (ley de Curie). Y por último, ferromagnéticos (Fe, Ni, Co): μ_{r} grande (centenares o miles) y NO lineal: ciclo de histéresis con magnetización remanente (imanes permanentes) y campo coercitivo. Materiales blandos (ciclo estrecho: núcleos de transformador, poca pérdida por ciclo) y duros (ciclo ancho: imanes). La magnetización equivale a corrientes de Ampère superficiales (problema 4: un disco imantado equivale a una corriente superficial I=Mt)."
 },
 {
 "t": "end",
@@ -1962,7 +2134,8 @@ window.REELS = [
 "Diamagnéticos (χ_{m}<0, ~−10⁻⁵): se oponen débilmente; el problema 1 (el líquido que…",
 "Paramagnéticos (χ_{m}>0, pequeño): se alinean débilmente con el campo; dependen de T…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Distinguir materiales dia-, para- y ferromagnéticos, trabajar con M, H, susceptibilidad y permeabilidad, e interpretar el ciclo de histéresis. Diamagnéticos (χ_{m}<0, ~−10⁻⁵): se oponen débilmente; el problema 1 (el líquido que REDUCE B un 0,004 %) tiene χ_{m}=-4×10^{-5}. Con esto ya tienes lo importante de magnetismo en la materia."
 }
 ]
 },
@@ -1978,7 +2151,8 @@ window.REELS = [
 "text": "H, M y B: tres campos y cuál manda",
 "sub": "En el vacío solo hay B=μ_{0}H.",
 "d": 6,
-"cap": "En el vacío solo hay B=μ_{0}H."
+"cap": "En el vacío solo hay B=μ_{0}H.",
+"say": "Vamos con H, M y B: tres campos y cuál manda. En el vacío solo hay B=μ_{0}H. Dentro de un material, los átomos se comportan como pequeños imanes y el material se magnetiza : aparece la imanación M (momento magnético por unidad de volumen)."
 },
 {
 "t": "steps",
@@ -1989,7 +2163,8 @@ window.REELS = [
 "Las tres magnitudes se relacionan con B=μ_{0}(H+M)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en el vacío solo hay B=μ_{0}H. La segunda: dentro de un material, los átomos se comportan como pequeños imanes y el material se magnetiza : aparece la imanación M (momento magnético por unidad de volumen). Y la tercera: las tres magnitudes se relacionan con B=μ_{0}(H+M)."
 },
 {
 "t": "end",
@@ -1998,7 +2173,8 @@ window.REELS = [
 "Dentro de un material, los átomos se comportan como pequeños imanes y el material se…",
 "Las tres magnitudes se relacionan con B=μ_{0}(H+M)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En el vacío solo hay B=μ_{0}H. Dentro de un material, los átomos se comportan como pequeños imanes y el material se magnetiza : aparece la imanación M (momento magnético por unidad de volumen). Con esto ya tienes lo importante de H, M y B: tres campos y cuál manda."
 }
 ]
 },
@@ -2014,7 +2190,8 @@ window.REELS = [
 "text": "Diamagnético, paramagnético y ferromagnético",
 "sub": "Por encima de la temperatura de Curie, un ferromagnético se vuelve paramagnético.",
 "d": 6,
-"cap": "Por encima de la temperatura de Curie, un ferromagnético se vuelve paramagnético."
+"cap": "Por encima de la temperatura de Curie, un ferromagnético se vuelve paramagnético.",
+"say": "Vamos con diamagnético, paramagnético y ferromagnético. Por encima de la temperatura de Curie, un ferromagnético se vuelve paramagnético."
 },
 {
 "t": "steps",
@@ -2025,7 +2202,8 @@ window.REELS = [
 "Ferromagnéticos : μ_{r} de cientos o miles, no lineales y con memoria: el ciclo de histéresis…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, diamagnéticos : χ_{m}<0 y minúsculo (≈ −10⁻⁵). Se repelen débilmente del campo. Después, paramagnéticos : χ_{m}>0 pequeño (≈ 10⁻⁵ a 10⁻³). Se atraen débilmente y pierden el efecto al subir la temperatura (ley de Curie). Y por último, ferromagnéticos : μ_{r} de cientos o miles, no lineales y con memoria: el ciclo de histéresis muestra que B depende de la historia de H. El área del ciclo es la energía perdida por unidad de volumen y por ciclo, y por eso los núcleos de transformador se hacen de material «blando» (ciclo estrecho)."
 },
 {
 "t": "end",
@@ -2034,7 +2212,8 @@ window.REELS = [
 "Diamagnéticos : χ_{m}<0 y minúsculo (≈ −10⁻⁵). Se repelen débilmente del campo.",
 "Paramagnéticos : χ_{m}>0 pequeño (≈ 10⁻⁵ a 10⁻³). Se atraen débilmente y pierden el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Por encima de la temperatura de Curie, un ferromagnético se vuelve paramagnético. Diamagnéticos : χ_{m}<0 y minúsculo (≈ −10⁻⁵). Se repelen débilmente del campo. Con esto ya tienes lo importante de diamagnético, paramagnético y ferromagnético."
 }
 ]
 },
@@ -2050,7 +2229,8 @@ window.REELS = [
 "text": "Qué cambia dentro de la materia",
 "sub": "Los átomos se comportan como pequeños imanes (momentos magnéticos) por el movimiento de sus electrones.",
 "d": 6,
-"cap": "Los átomos se comportan como pequeños imanes (momentos magnéticos) por el movimiento de sus electrones."
+"cap": "Los átomos se comportan como pequeños imanes (momentos magnéticos) por el movimiento de sus electrones.",
+"say": "Vamos con qué cambia dentro de la materia. Los átomos se comportan como pequeños imanes (momentos magnéticos) por el movimiento de sus electrones."
 },
 {
 "t": "steps",
@@ -2061,7 +2241,8 @@ window.REELS = [
 "Ferromagnéticos: amplifican el campo en un factor de cientos o miles y pueden conservar la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, diamagnéticos: responden débilmente y en contra del campo. χ<0, muy pequeña. Después, paramagnéticos: sus momentos se alinean un poco con el campo. χ>0, pequeña. Y por último, ferromagnéticos: amplifican el campo en un factor de cientos o miles y pueden conservar la imanación."
 },
 {
 "t": "end",
@@ -2070,7 +2251,8 @@ window.REELS = [
 "Diamagnéticos: responden débilmente y en contra del campo. χ<0, muy pequeña.",
 "Paramagnéticos: sus momentos se alinean un poco con el campo. χ>0, pequeña."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Los átomos se comportan como pequeños imanes (momentos magnéticos) por el movimiento de sus electrones. Diamagnéticos: responden débilmente y en contra del campo. χ<0, muy pequeña. Con esto ya tienes lo importante de qué cambia dentro de la materia."
 }
 ]
 },
@@ -2086,7 +2268,8 @@ window.REELS = [
 "text": "Las magnitudes: B, H y M",
 "sub": "En un solenoide con núcleo de permeabilidad relativa μ_{r}: B=μ_{r}μ_{0}nI.",
 "d": 6,
-"cap": "En un solenoide con núcleo de permeabilidad relativa μ_{r}: B=μ_{r}μ_{0}nI."
+"cap": "En un solenoide con núcleo de permeabilidad relativa μ_{r}: B=μ_{r}μ_{0}nI.",
+"say": "Vamos con las magnitudes: B, H y M. En un solenoide con núcleo de permeabilidad relativa μ_{r}: B=μ_{r}μ_{0}nI."
 },
 {
 "t": "tex",
@@ -2097,7 +2280,8 @@ window.REELS = [
 "alt": "B=μ_{0}(H+M), M=χH, μ=μ_{0}(1+χ)",
 "note": "En un solenoide con núcleo de permeabilidad relativa μ_{r}: B=μ_{r}μ_{0}nI.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que B=μ_{0}(H+M), M=χH, μ=μ_{0}(1+χ). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2108,14 +2292,16 @@ window.REELS = [
 "B es el campo total."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, H depende solo de las corrientes «libres», las que tú controlas. Después, M es la imanación: momento magnético por unidad de volumen. Y por último, B es el campo total."
 },
 {
 "t": "text",
 "head": "Ciclo de histéresis",
 "body": "Si se imana un ferromagnético y se reduce H a cero, queda una imanación remanente .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Si se imana un ferromagnético y se reduce H a cero, queda una imanación remanente. Hay que aplicar un campo coercitivo contrario para anularla. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2124,7 +2310,8 @@ window.REELS = [
 "En un solenoide con núcleo de permeabilidad relativa μ_{r}: B=μ_{r}μ_{0}nI.",
 "H depende solo de las corrientes «libres», las que tú controlas."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En un solenoide con núcleo de permeabilidad relativa μ_{r}: B=μ_{r}μ_{0}nI. H depende solo de las corrientes «libres», las que tú controlas. Con esto ya tienes lo importante de las magnitudes: B, H y M."
 }
 ]
 },
@@ -2140,7 +2327,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2151,14 +2339,16 @@ window.REELS = [
 "Histéresis: dibuja el ciclo y marca remanencia (B con H = 0) y coercitividad (H con B = 0)…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, separa SIEMPRE lo que crean las corrientes libres (H, o el B «aplicado» μ₀nI) de la respuesta del material (M). Después, para μr: compara el B medido con el aplicado. Y por último, histéresis: dibuja el ciclo y marca remanencia (B con H = 0) y coercitividad (H con B = 0); área = energía disipada por ciclo."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Aplicar μr fuera del material (el campo exterior no cambia: problema 7). Tratar un ferromagnético como lineal: μr depende del punto del ciclo. Confundir M (A/m) con m (A·m²): M es momento por volumen.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Aplicar μr fuera del material (el campo exterior no cambia: problema 7). Tratar un ferromagnético como lineal: μr depende del punto del ciclo."
 },
 {
 "t": "end",
@@ -2167,7 +2357,8 @@ window.REELS = [
 "Para μr: compara el B medido con el aplicado.",
 "Histéresis: dibuja el ciclo y marca remanencia (B con H = 0) y coercitividad (H con B =…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Separa SIEMPRE lo que crean las corrientes libres (H, o el B «aplicado» μ₀nI) de la respuesta del material (M). Para μr: compara el B medido con el aplicado. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2183,7 +2374,8 @@ window.REELS = [
 "text": "Corriente alterna en 30 s",
 "sub": "Objetivo: Trabajar con valores eficaces y fasores, impedancias de R, L y C, el circuito RLC serie, resonancia, factor…",
 "d": 6,
-"cap": "Objetivo: Trabajar con valores eficaces y fasores, impedancias de R, L y C, el circuito RLC serie, resonancia, factor de potencia y potencias."
+"cap": "Objetivo: Trabajar con valores eficaces y fasores, impedancias de R, L y C, el circuito RLC serie, resonancia, factor de potencia y potencias.",
+"say": "En un minuto, lo esencial de corriente alterna. Objetivo: Trabajar con valores eficaces y fasores, impedancias de R, L y C, el circuito RLC serie, resonancia, factor de potencia y potencias. El generador produce v=V_{0}senω t; los valores eficaces son V_{e}=V_{0}/√2, I_{e}=I_{0}/√2 (los que marcan los polímetros y los que dan las potencias medias)."
 },
 {
 "t": "steps",
@@ -2194,7 +2386,8 @@ window.REELS = [
 "Cada elemento: en R, corriente en fase (V=IR); en L, la corriente se retrasa 90° (X_{L}=ω L)…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Trabajar con valores eficaces y fasores, impedancias de R, L y C, el circuito RLC serie, resonancia, factor de potencia y potencias. La segunda: el generador produce v=V_{0}senω t; los valores eficaces son V_{e}=V_{0}/√2, I_{e}=I_{0}/√2 (los que marcan los polímetros y los que dan las potencias medias). Y la tercera: cada elemento: en R, corriente en fase (V=IR); en L, la corriente se retrasa 90° (X_{L}=ω L); en C, se adelanta 90° (X_{C}=1/ω C)."
 },
 {
 "t": "end",
@@ -2203,7 +2396,8 @@ window.REELS = [
 "El generador produce v=V_{0}senω t; los valores eficaces son V_{e}=V_{0}/√2…",
 "Cada elemento: en R, corriente en fase (V=IR); en L, la corriente se retrasa 90°…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Trabajar con valores eficaces y fasores, impedancias de R, L y C, el circuito RLC serie, resonancia, factor de potencia y potencias. El generador produce v=V_{0}senω t; los valores eficaces son V_{e}=V_{0}/√2, I_{e}=I_{0}/√2 (los que marcan los polímetros y los que dan las potencias medias). Con esto ya tienes lo importante de corriente alterna."
 }
 ]
 },
@@ -2219,7 +2413,8 @@ window.REELS = [
 "text": "Fasores: cómo convertir derivadas en multiplicaciones",
 "sub": "En régimen permanente senoidal cada tensión o corriente es una senoide de la misma frecuencia.",
 "d": 6,
-"cap": "En régimen permanente senoidal cada tensión o corriente es una senoide de la misma frecuencia."
+"cap": "En régimen permanente senoidal cada tensión o corriente es una senoide de la misma frecuencia.",
+"say": "Vamos con fasores: cómo convertir derivadas en multiplicaciones. En régimen permanente senoidal cada tensión o corriente es una senoide de la misma frecuencia. En lugar de manejar senos y cosenos, se representan por un fasor : un número complejo con el valor eficaz y la fase."
 },
 {
 "t": "steps",
@@ -2230,7 +2425,8 @@ window.REELS = [
 "Condensador: Z_{C}=1/(jω C)=-j1/(ω C) (la corriente adelanta 90°)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, resistencia: Z_{R}=R (fase 0). Después, bobina: Z_{L}=jω L (la tensión adelanta 90° a la corriente). Y por último, condensador: Z_{C}=1/(jω C)=-j1/(ω C) (la corriente adelanta 90°)."
 },
 {
 "t": "end",
@@ -2239,7 +2435,8 @@ window.REELS = [
 "Resistencia: Z_{R}=R (fase 0).",
 "Bobina: Z_{L}=jω L (la tensión adelanta 90° a la corriente)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En régimen permanente senoidal cada tensión o corriente es una senoide de la misma frecuencia. Resistencia: Z_{R}=R (fase 0). Con esto ya tienes lo importante de fasores: cómo convertir derivadas en multiplicaciones."
 }
 ]
 },
@@ -2255,7 +2452,8 @@ window.REELS = [
 "text": "Potencia: activa, reactiva, aparente y factor de potencia",
 "sub": "El factor de potencia cosφ=P/S mide el aprovechamiento.",
 "d": 6,
-"cap": "El factor de potencia cosφ=P/S mide el aprovechamiento."
+"cap": "El factor de potencia cosφ=P/S mide el aprovechamiento.",
+"say": "Vamos con potencia: activa, reactiva, aparente y factor de potencia. El factor de potencia cosφ=P/S mide el aprovechamiento. Una carga inductiva con cosφ bajo exige más corriente para la misma P, lo que calienta la línea; se corrige con condensadores en paralelo que aportan reactiva de signo opuesto: Q_{C}=P(tanφ_{1}-tanφ_{2})."
 },
 {
 "t": "steps",
@@ -2266,7 +2464,8 @@ window.REELS = [
 "Aparente S=VI (VA), con S^{2}=P^{2}+Q^{2}."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, activa P=VIcosφ (W): la que se convierte en trabajo o calor. Después, reactiva Q=VIsinφ (var): la que va y viene entre fuente y bobinas/condensadores. Y por último, aparente S=VI (VA), con S^{2}=P^{2}+Q^{2}."
 },
 {
 "t": "end",
@@ -2275,7 +2474,8 @@ window.REELS = [
 "Activa P=VIcosφ (W): la que se convierte en trabajo o calor.",
 "Reactiva Q=VIsinφ (var): la que va y viene entre fuente y bobinas/condensadores."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El factor de potencia cosφ=P/S mide el aprovechamiento. Activa P=VIcosφ (W): la que se convierte en trabajo o calor. Con esto ya tienes lo importante de potencia: activa, reactiva, aparente y factor de potencia."
 }
 ]
 },
@@ -2291,7 +2491,8 @@ window.REELS = [
 "text": "Señales alternas: valor eficaz",
 "sub": "El valor eficaz es la tensión continua que disiparía la misma potencia en una resistencia.",
 "d": 6,
-"cap": "El valor eficaz es la tensión continua que disiparía la misma potencia en una resistencia."
+"cap": "El valor eficaz es la tensión continua que disiparía la misma potencia en una resistencia.",
+"say": "Vamos con señales alternas: valor eficaz. El valor eficaz es la tensión continua que disiparía la misma potencia en una resistencia. Los 230 V de la red son eficaces: la amplitud es 230√2≈325 V."
 },
 {
 "t": "tex",
@@ -2302,7 +2503,8 @@ window.REELS = [
 "alt": "v(t)=V_{m}sin(ω t+φ), V_{ef}=(V_{m})/(√2)",
 "note": "El valor eficaz es la tensión continua que disiparía la misma potencia en una resistencia.",
 "d": 9,
-"cap": "Los 230 V de la red son eficaces: la amplitud es 230√2≈325 V."
+"cap": "Los 230 V de la red son eficaces: la amplitud es 230√2≈325 V.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que v(t)=V_{m}sin(ω t+φ), V_{ef}=(V_{m})/(√2). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "end",
@@ -2311,7 +2513,8 @@ window.REELS = [
 "El valor eficaz es la tensión continua que disiparía la misma potencia en una…",
 "Los 230 V de la red son eficaces: la amplitud es 230√2≈325 V."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El valor eficaz es la tensión continua que disiparía la misma potencia en una resistencia. Los 230 V de la red son eficaces: la amplitud es 230√2≈325 V. Con esto ya tienes lo importante de señales alternas: valor eficaz."
 }
 ]
 },
@@ -2327,7 +2530,8 @@ window.REELS = [
 "text": "Impedancia y fasores",
 "sub": "Una bobina y un condensador no solo ofrecen oposición, también desfasan la corriente respecto a la tensión.",
 "d": 6,
-"cap": "Con fasores, todo el circuito se resuelve como uno de continua, pero con números complejos: V=ZI."
+"cap": "Con fasores, todo el circuito se resuelve como uno de continua, pero con números complejos: V=ZI.",
+"say": "Vamos con impedancia y fasores. Una bobina y un condensador no solo ofrecen oposición, también desfasan la corriente respecto a la tensión. Con fasores, todo el circuito se resuelve como uno de continua, pero con números complejos: V=ZI."
 },
 {
 "t": "tex",
@@ -2338,7 +2542,8 @@ window.REELS = [
 "alt": "ω_{0}=1/(√LC)",
 "note": "Con fasores, todo el circuito se resuelve como uno de continua, pero con números complejos: V=ZI.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ω_{0}=1/(√LC). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2349,14 +2554,16 @@ window.REELS = [
 "Condensador: Z_{C}=1/(jω C). La corriente adelanta 90°."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, resistencia: Z_{R}=R. Tensión y corriente en fase. Después, bobina: Z_{L}=jω L. La corriente retrasa 90°. Y por último, condensador: Z_{C}=1/(jω C). La corriente adelanta 90°."
 },
 {
 "t": "text",
 "head": "Circuito RLC serie y resonancia",
 "body": "Impedancia: Z=R+j(ω L-1/(ω C)), con módulo |Z|=√(R^{2}+(X_{L}-X_{C})^{2}).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Impedancia: Z=R+j(ω L-1/(ω C)), con módulo |Z|=√(R^{2}+(X_{L}-X_{C})^{2}). La resonancia ocurre cuando X_{L}=X_{C}: A esa frecuencia Z=R (mínima) y la corriente es máxima. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2365,7 +2572,8 @@ window.REELS = [
 "Una bobina y un condensador no solo ofrecen oposición, también desfasan la corriente…",
 "Resistencia: Z_{R}=R. Tensión y corriente en fase."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una bobina y un condensador no solo ofrecen oposición, también desfasan la corriente respecto a la tensión. Resistencia: Z_{R}=R. Tensión y corriente en fase. Con esto ya tienes lo importante de impedancia y fasores."
 }
 ]
 },
@@ -2381,7 +2589,8 @@ window.REELS = [
 "text": "Potencia en alterna",
 "sub": "Un factor de potencia bajo obliga a transportar más corriente para la misma potencia útil, y por eso las empresas lo…",
 "d": 6,
-"cap": "Un factor de potencia bajo obliga a transportar más corriente para la misma potencia útil, y por eso las empresas lo corrigen con condensadores."
+"cap": "Un factor de potencia bajo obliga a transportar más corriente para la misma potencia útil, y por eso las empresas lo corrigen con condensadores.",
+"say": "Vamos con potencia en alterna. Un factor de potencia bajo obliga a transportar más corriente para la misma potencia útil, y por eso las empresas lo corrigen con condensadores."
 },
 {
 "t": "steps",
@@ -2393,7 +2602,8 @@ window.REELS = [
 "Factor de potencia: cosφ=P/S."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, activa (la que se consume): P=V_{ef}I_{ef}cosφ, en W. Después, reactiva (intercambio con bobinas y condensadores): Q=V_{ef}I_{ef}sinφ, en var. Luego, aparente: S=V_{ef}I_{ef}, en VA, con S^{2}=P^{2}+Q^{2}. Y por último, factor de potencia: cosφ=P/S."
 },
 {
 "t": "end",
@@ -2402,7 +2612,8 @@ window.REELS = [
 "Activa (la que se consume): P=V_{ef}I_{ef}cosφ, en W.",
 "Reactiva (intercambio con bobinas y condensadores): Q=V_{ef}I_{ef}sinφ, en var."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un factor de potencia bajo obliga a transportar más corriente para la misma potencia útil, y por eso las empresas lo corrigen con condensadores. Activa (la que se consume): P=V_{ef}I_{ef}cosφ, en W. Con esto ya tienes lo importante de potencia en alterna."
 }
 ]
 },
@@ -2418,7 +2629,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2429,14 +2641,16 @@ window.REELS = [
 "Potencia SIEMPRE con cos φ; para factor de potencia 1, iguala X_{L}=X_{C}."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, pasa todo a reactancias con la ω del problema; dibuja el triángulo de impedancias (R horizontal, X vertical). Después, calcula I_{e}=V_{e}/Z y después cada tensión V=IX con su fase (+90° L, −90° C). Y por último, potencia SIEMPRE con cos φ; para factor de potencia 1, iguala X_{L}=X_{C}."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Sumar V_{R}+V_{L}+V_{C} algebraicamente (hay que sumar fasores). Confundir adelanto/retraso: en la bobina la CORRIENTE se retrasa; «ELI the ICE man». Usar valores de pico con fórmulas de eficaces sin el √2.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Sumar V_{R}+V_{L}+V_{C} algebraicamente (hay que sumar fasores). Confundir adelanto/retraso: en la bobina la CORRIENTE se retrasa; «ELI the ICE man»."
 },
 {
 "t": "end",
@@ -2445,7 +2659,8 @@ window.REELS = [
 "Calcula I_{e}=V_{e}/Z y después cada tensión V=IX con su fase (+90° L, −90° C).",
 "Potencia SIEMPRE con cos φ; para factor de potencia 1, iguala X_{L}=X_{C}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Pasa todo a reactancias con la ω del problema; dibuja el triángulo de impedancias (R horizontal, X vertical). Calcula I_{e}=V_{e}/Z y después cada tensión V=IX con su fase (+90° L, −90° C). Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2461,7 +2676,8 @@ window.REELS = [
 "text": "Movimiento ondulatorio y ondas en 30 s",
 "sub": "Objetivo: Describir ondas armónicas, energía e intensidad, sonido y decibelios, ondas estacionarias, efecto Doppler, y…",
 "d": 6,
-"cap": "Objetivo: Describir ondas armónicas, energía e intensidad, sonido y decibelios, ondas estacionarias, efecto Doppler, y las ondas electromagnéticas…"
+"cap": "Objetivo: Describir ondas armónicas, energía e intensidad, sonido y decibelios, ondas estacionarias, efecto Doppler, y las ondas electromagnéticas…",
+"say": "En un minuto, lo esencial de movimiento ondulatorio y ondas. Objetivo: Describir ondas armónicas, energía e intensidad, sonido y decibelios, ondas estacionarias, efecto Doppler, y las ondas electromagnéticas con el vector de Poynting. Una onda transporta energía y cantidad de movimiento sin transporte neto de materia."
 },
 {
 "t": "steps",
@@ -2472,7 +2688,8 @@ window.REELS = [
 "Armónica : y=Asen(kx-ω t) con k=2π/λ, ω=2π f, v=λ f=ω/k."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: Describir ondas armónicas, energía e intensidad, sonido y decibelios, ondas estacionarias, efecto Doppler, y las ondas electromagnéticas con el vector de Poynting. La segunda: una onda transporta energía y cantidad de movimiento sin transporte neto de materia. Y la tercera: armónica : y=Asen(kx-ω t) con k=2π/λ, ω=2π f, v=λ f=ω/k."
 },
 {
 "t": "end",
@@ -2481,7 +2698,8 @@ window.REELS = [
 "Una onda transporta energía y cantidad de movimiento sin transporte neto de materia.",
 "Armónica : y=Asen(kx-ω t) con k=2π/λ, ω=2π f, v=λ f=ω/k."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: Describir ondas armónicas, energía e intensidad, sonido y decibelios, ondas estacionarias, efecto Doppler, y las ondas electromagnéticas con el vector de Poynting. Una onda transporta energía y cantidad de movimiento sin transporte neto de materia. Con esto ya tienes lo importante de movimiento ondulatorio y ondas."
 }
 ]
 },
@@ -2497,7 +2715,8 @@ window.REELS = [
 "text": "Qué dice la ecuación de onda y cómo leerla",
 "sub": "Una onda armónica que viaja en el eje x se escribe y(x,t)=Asin(kx∓ω t+φ_{0}).",
 "d": 6,
-"cap": "Una onda armónica que viaja en el eje x se escribe y(x,t)=Asin(kx∓ω t+φ_{0})."
+"cap": "Una onda armónica que viaja en el eje x se escribe y(x,t)=Asin(kx∓ω t+φ_{0}).",
+"say": "Vamos con qué dice la ecuación de onda y cómo leerla. Una onda armónica que viaja en el eje x se escribe y(x,t)=Asin(kx∓ω t+φ_{0}). Sentido: si el signo entre kx y ω t es menos, la onda viaja hacia +x; si es más, hacia −x."
 },
 {
 "t": "steps",
@@ -2509,7 +2728,8 @@ window.REELS = [
 "Velocidad de fase v=ω/k=λ f."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, A: amplitud. Después, k=2π/λ: número de onda (rad/m). Luego, ω=2π f: frecuencia angular (rad/s). Y por último, velocidad de fase v=ω/k=λ f."
 },
 {
 "t": "end",
@@ -2518,7 +2738,8 @@ window.REELS = [
 "A: amplitud.",
 "k=2π/λ: número de onda (rad/m)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una onda armónica que viaja en el eje x se escribe y(x,t)=Asin(kx∓ω t+φ_{0}). A: amplitud. Con esto ya tienes lo importante de qué dice la ecuación de onda y cómo leerla."
 }
 ]
 },
@@ -2534,7 +2755,8 @@ window.REELS = [
 "text": "Cuerdas, sonido y superposición",
 "sub": "La velocidad depende del medio: en una cuerda, v=√(T/μ); en un gas, depende de la temperatura y la masa molar.",
 "d": 6,
-"cap": "La velocidad depende del medio: en una cuerda, v=√(T/μ); en un gas, depende de la temperatura y la masa molar."
+"cap": "La velocidad depende del medio: en una cuerda, v=√(T/μ); en un gas, depende de la temperatura y la masa molar.",
+"say": "Vamos con cuerdas, sonido y superposición. La velocidad depende del medio: en una cuerda, v=√(T/μ); en un gas, depende de la temperatura y la masa molar. Cuando dos ondas coinciden se suman (superposición)."
 },
 {
 "t": "steps",
@@ -2545,7 +2767,8 @@ window.REELS = [
 "Si tienen la misma frecuencia y viajan en sentidos contrarios, nace una onda estacionaria …"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la velocidad depende del medio: en una cuerda, v=√(T/μ); en un gas, depende de la temperatura y la masa molar. La segunda: cuando dos ondas coinciden se suman (superposición). Y la tercera: si tienen la misma frecuencia y viajan en sentidos contrarios, nace una onda estacionaria, con nodos y vientres fijos."
 },
 {
 "t": "end",
@@ -2554,7 +2777,8 @@ window.REELS = [
 "Cuando dos ondas coinciden se suman (superposición).",
 "Si tienen la misma frecuencia y viajan en sentidos contrarios, nace una onda…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La velocidad depende del medio: en una cuerda, v=√(T/μ); en un gas, depende de la temperatura y la masa molar. Cuando dos ondas coinciden se suman (superposición). Con esto ya tienes lo importante de cuerdas, sonido y superposición."
 }
 ]
 },
@@ -2570,7 +2794,8 @@ window.REELS = [
 "text": "Qué es una onda",
 "sub": "Una onda transporta energía y momento sin transportar materia : la perturbación viaja y el medio solo oscila alrededor…",
 "d": 6,
-"cap": "Una onda transporta energía y momento sin transportar materia : la perturbación viaja y el medio solo oscila alrededor…"
+"cap": "Una onda transporta energía y momento sin transportar materia : la perturbación viaja y el medio solo oscila alrededor…",
+"say": "Vamos con qué es una onda. Una onda transporta energía y momento sin transportar materia : la perturbación viaja y el medio solo oscila alrededor de su posición."
 },
 {
 "t": "steps",
@@ -2580,7 +2805,8 @@ window.REELS = [
 "Longitudinal: oscila en la misma dirección (sonido)."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, transversal: el medio oscila perpendicular a la propagación (cuerda, luz). Y por último, longitudinal: oscila en la misma dirección (sonido)."
 },
 {
 "t": "end",
@@ -2589,7 +2815,8 @@ window.REELS = [
 "Transversal: el medio oscila perpendicular a la propagación (cuerda, luz).",
 "Longitudinal: oscila en la misma dirección (sonido)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una onda transporta energía y momento sin transportar materia : la perturbación viaja y el medio solo oscila alrededor de su posición. Transversal: el medio oscila perpendicular a la propagación (cuerda, luz). Con esto ya tienes lo importante de qué es una onda."
 }
 ]
 },
@@ -2605,7 +2832,8 @@ window.REELS = [
 "text": "La onda armónica",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con la onda armónica."
 },
 {
 "t": "tex",
@@ -2616,7 +2844,8 @@ window.REELS = [
 "alt": "y(x,t)=Asin(kx-ω t+φ)",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que y(x,t)=Asin(kx-ω t+φ). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2627,14 +2856,16 @@ window.REELS = [
 "Si es kx-ω t, la onda viaja hacia +x; con kx+ω t, hacia -x."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, A: amplitud. ω=2π f: frecuencia angular. k=2π/λ: número de onda. Después, velocidad de fase: v=λ f=ω/k. Y por último, si es kx-ω t, la onda viaja hacia +x; con kx+ω t, hacia -x."
 },
 {
 "t": "text",
 "head": "Por qué la velocidad depende del medio",
 "body": "Cuerda tensa: v=√(T/μ) (tensión sobre densidad lineal).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Cuerda tensa: v=√(T/μ) (tensión sobre densidad lineal). Más tensa, más rápida; más pesada, más lenta. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2643,7 +2874,8 @@ window.REELS = [
 "A: amplitud. ω=2π f: frecuencia angular. k=2π/λ: número de onda.",
 "Velocidad de fase: v=λ f=ω/k."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. A: amplitud. ω=2π f: frecuencia angular. k=2π/λ: número de onda. Velocidad de fase: v=λ f=ω/k. Con esto ya tienes lo importante de la onda armónica."
 }
 ]
 },
@@ -2659,7 +2891,8 @@ window.REELS = [
 "text": "Energía e intensidad",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con energía e intensidad."
 },
 {
 "t": "steps",
@@ -2670,14 +2903,16 @@ window.REELS = [
 "Nivel de sonido: β=10log_{10}(I/I_{0}) dB, con I_{0}=10^{-12} W/m^{2}. Duplicar la intensidad…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, la energía de una onda es proporcional a A^{2} y a ω^{2}. Después, intensidad (potencia por unidad de área): I=P/S. Para una fuente puntual, I=P/(4π r^{2}): cae con el cuadrado de la distancia. Y por último, nivel de sonido: β=10log_{10}(I/I_{0}) dB, con I_{0}=10^{-12} W/m^{2}. Duplicar la intensidad añade 3 dB."
 },
 {
 "t": "text",
 "head": "Superposición, interferencia y ondas estacionarias",
 "body": "Interferencia constructiva: diferencia de camino =nλ.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Interferencia constructiva: diferencia de camino =nλ. Destructiva: (n+1/2)λ. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2686,7 +2921,8 @@ window.REELS = [
 "Intensidad (potencia por unidad de área): I=P/S. Para una fuente puntual, I=P/(4π…",
 "Nivel de sonido: β=10log_{10}(I/I_{0}) dB, con I_{0}=10^{-12} W/m^{2}. Duplicar la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La energía de una onda es proporcional a A^{2} y a ω^{2}. Intensidad (potencia por unidad de área): I=P/S. Para una fuente puntual, I=P/(4π r^{2}): cae con el cuadrado de la distancia. Con esto ya tienes lo importante de energía e intensidad."
 }
 ]
 },
@@ -2702,7 +2938,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2714,14 +2951,16 @@ window.REELS = [
 "OEM: de la amplitud de B a E con E = cB; intensidad con el promedio (factor ½)."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, identifica λ, f, k, ω de la ecuación de la onda (o constrúyela desde los datos). Después, decibelios: trabaja SIEMPRE con el logaritmo (sumar fuentes = sumar I; distancias con 1/r²). Luego, doppler: dibuja quién se mueve hacia quién y elige signos para que la frecuencia suba al acercarse. Y por último, OEM: de la amplitud de B a E con E = cB; intensidad con el promedio (factor ½)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Sumar decibelios directamente (90 dB + 90 dB ≠ 180 dB: son +3 dB). Equivocar los signos del Doppler: comprueba el sentido común (acercarse = frecuencia mayor). Olvidar el factor ½ en la intensidad media de la…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Sumar decibelios directamente (90 dB + 90 dB ≠ 180 dB: son +3 dB). Equivocar los signos del Doppler: comprueba el sentido común (acercarse = frecuencia mayor)."
 },
 {
 "t": "end",
@@ -2730,7 +2969,8 @@ window.REELS = [
 "Decibelios: trabaja SIEMPRE con el logaritmo (sumar fuentes = sumar I; distancias con…",
 "Doppler: dibuja quién se mueve hacia quién y elige signos para que la frecuencia suba…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Identifica λ, f, k, ω de la ecuación de la onda (o constrúyela desde los datos). Decibelios: trabaja SIEMPRE con el logaritmo (sumar fuentes = sumar I; distancias con 1/r²). Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2746,7 +2986,8 @@ window.REELS = [
 "text": "Óptica geométrica en 30 s",
 "sub": "Objetivo: manejar la reflexión y la refracción, la reflexión total, los espejos y las lentes delgadas con el convenio…",
 "d": 6,
-"cap": "Objetivo: manejar la reflexión y la refracción, la reflexión total, los espejos y las lentes delgadas con el convenio de signos, y resolver sistemas…"
+"cap": "Objetivo: manejar la reflexión y la refracción, la reflexión total, los espejos y las lentes delgadas con el convenio de signos, y resolver sistemas…",
+"say": "En un minuto, lo esencial de óptica geométrica. Objetivo: manejar la reflexión y la refracción, la reflexión total, los espejos y las lentes delgadas con el convenio de signos, y resolver sistemas de varias superficies. La óptica geométrica sustituye la onda por un rayo : una línea que marca por dónde viaja la energía."
 },
 {
 "t": "steps",
@@ -2757,7 +2998,8 @@ window.REELS = [
 "Vale mientras los objetos sean mucho mayores que la longitud de onda (si no, hay difracción y…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: manejar la reflexión y la refracción, la reflexión total, los espejos y las lentes delgadas con el convenio de signos, y resolver sistemas de varias superficies. La segunda: la óptica geométrica sustituye la onda por un rayo : una línea que marca por dónde viaja la energía. Y la tercera: vale mientras los objetos sean mucho mayores que la longitud de onda (si no, hay difracción y hace falta el tema 11)."
 },
 {
 "t": "end",
@@ -2766,7 +3008,8 @@ window.REELS = [
 "La óptica geométrica sustituye la onda por un rayo : una línea que marca por dónde…",
 "Vale mientras los objetos sean mucho mayores que la longitud de onda (si no, hay…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: manejar la reflexión y la refracción, la reflexión total, los espejos y las lentes delgadas con el convenio de signos, y resolver sistemas de varias superficies. La óptica geométrica sustituye la onda por un rayo : una línea que marca por dónde viaja la energía. Con esto ya tienes lo importante de óptica geométrica."
 }
 ]
 },
@@ -2782,7 +3025,8 @@ window.REELS = [
 "text": "El convenio de signos, que es donde se falla",
 "sub": "Casi todos los fallos en los problemas de espejos y lentes no son de fórmula, sino de signo .",
 "d": 6,
-"cap": "Casi todos los fallos en los problemas de espejos y lentes no son de fórmula, sino de signo ."
+"cap": "Casi todos los fallos en los problemas de espejos y lentes no son de fórmula, sino de signo .",
+"say": "Vamos con el convenio de signos, que es donde se falla. Casi todos los fallos en los problemas de espejos y lentes no son de fórmula, sino de signo."
 },
 {
 "t": "steps",
@@ -2794,14 +3038,16 @@ window.REELS = [
 "Radio R positivo si el centro de curvatura queda a la derecha del vértice."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, distancias a la izquierda del vértice: negativas. Un objeto real siempre está delante, así que s<0. Después, distancias a la derecha: positivas. Una imagen real en una lente sale detrás, s§>0. Luego, alturas hacia arriba positivas: si sale y§<0, la imagen está invertida. Y por último, radio R positivo si el centro de curvatura queda a la derecha del vértice."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Si te dan la distancia objeto como un número positivo («un objeto a 30 cm de la lente»), tienes que meterlo en la fórmula como s=-30 cm. Es el error más repetido en examen.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Si te dan la distancia objeto como un número positivo («un objeto a 30 cm de la lente»), tienes que meterlo en la fórmula como s=-30 cm. Es el error más repetido en examen."
 },
 {
 "t": "end",
@@ -2810,7 +3056,8 @@ window.REELS = [
 "Distancias a la izquierda del vértice: negativas. Un objeto real siempre está delante…",
 "Distancias a la derecha: positivas. Una imagen real en una lente sale detrás, s§>0."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Casi todos los fallos en los problemas de espejos y lentes no son de fórmula, sino de signo. Distancias a la izquierda del vértice: negativas. Un objeto real siempre está delante, así que s<0. Con esto ya tienes lo importante de el convenio de signos, que es donde se falla."
 }
 ]
 },
@@ -2826,7 +3073,8 @@ window.REELS = [
 "text": "Cómo interpretar el resultado",
 "sub": "Una vez despejada s§, la lectura es inmediata: si s§>0 en una lente la imagen es real (se recoge en una pantalla) y…",
 "d": 6,
-"cap": "Una vez despejada s§, la lectura es inmediata: si s§>0 en una lente la imagen es real (se recoge en una pantalla) y está detrás; si s§<0 es virtual y…"
+"cap": "Una vez despejada s§, la lectura es inmediata: si s§>0 en una lente la imagen es real (se recoge en una pantalla) y está detrás; si s§<0 es virtual y…",
+"say": "Vamos con cómo interpretar el resultado. Una vez despejada s§, la lectura es inmediata: si s§>0 en una lente la imagen es real (se recoge en una pantalla) y está detrás; si s§<0 es virtual y está del lado del objeto. En un espejo es al revés: la imagen real se forma delante, donde está la luz."
 },
 {
 "t": "steps",
@@ -2837,7 +3085,8 @@ window.REELS = [
 "El aumento m remata la descripción: su signo dice si está derecha o invertida y su valor…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una vez despejada s§, la lectura es inmediata: si s§>0 en una lente la imagen es real (se recoge en una pantalla) y está detrás; si s§<0 es virtual y está del lado del objeto. La segunda: en un espejo es al revés: la imagen real se forma delante, donde está la luz. Y la tercera: el aumento m remata la descripción: su signo dice si está derecha o invertida y su valor absoluto si es mayor o menor que el objeto."
 },
 {
 "t": "end",
@@ -2846,7 +3095,8 @@ window.REELS = [
 "En un espejo es al revés: la imagen real se forma delante, donde está la luz.",
 "El aumento m remata la descripción: su signo dice si está derecha o invertida y su…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una vez despejada s§, la lectura es inmediata: si s§>0 en una lente la imagen es real (se recoge en una pantalla) y está detrás; si s§<0 es virtual y está del lado del objeto. En un espejo es al revés: la imagen real se forma delante, donde está la luz. Con esto ya tienes lo importante de cómo interpretar el resultado."
 }
 ]
 },
@@ -2862,7 +3112,8 @@ window.REELS = [
 "text": "Del frente de onda al rayo",
 "sub": "Un rayo es la línea perpendicular al frente de onda.",
 "d": 6,
-"cap": "La óptica geométrica es el límite de la óptica ondulatoria cuando λ→0 frente al tamaño de los objetos."
+"cap": "La óptica geométrica es el límite de la óptica ondulatoria cuando λ→0 frente al tamaño de los objetos.",
+"say": "Vamos con del frente de onda al rayo. Un rayo es la línea perpendicular al frente de onda. La óptica geométrica es el límite de la óptica ondulatoria cuando λ→0 frente al tamaño de los objetos."
 },
 {
 "t": "tex",
@@ -2874,14 +3125,16 @@ window.REELS = [
 "alt": "t(x)=(√(a^{2}+x^{2}))/(v_{1})+(√(b^{2}+(d-x)^{2}))/(v_{2})",
 "note": "De ahí se deducen tanto la ley de la reflexión como la de Snell, sin postular ninguna de las dos.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Todo el tema sale de un único principio, el principio de Fermat : entre dos puntos, la luz sigue el camino que hace estacionario el tiempo de recorrido. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Snell a partir de Fermat",
 "body": "Sea un rayo que va de A (medio 1) a B (medio 2) cruzando la frontera en un punto a distancia x del pie de la perpendicular desde A.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Sea un rayo que va de A (medio 1) a B (medio 2) cruzando la frontera en un punto a distancia x del pie de la perpendicular desde A. El tiempo es Imponiendo dt/dx=0: y como v=c/n, queda n_{1}senθ_{1}=n_{2}senθ_{2}. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2890,7 +3143,8 @@ window.REELS = [
 "Un rayo es la línea perpendicular al frente de onda.",
 "Todo el tema sale de un único principio, el principio de Fermat : entre dos puntos, la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un rayo es la línea perpendicular al frente de onda. Todo el tema sale de un único principio, el principio de Fermat : entre dos puntos, la luz sigue el camino que hace estacionario el tiempo de recorrido. Con esto ya tienes lo importante de del frente de onda al rayo."
 }
 ]
 },
@@ -2906,7 +3160,8 @@ window.REELS = [
 "text": "Reflexión total y fibra óptica",
 "sub": "Al pasar de un medio denso a otro menos denso (n_{1}>n_{2}), el rayo se aleja de la normal.",
 "d": 6,
-"cap": "Al pasar de un medio denso a otro menos denso (n_{1}>n_{2}), el rayo se aleja de la normal."
+"cap": "Al pasar de un medio denso a otro menos denso (n_{1}>n_{2}), el rayo se aleja de la normal.",
+"say": "Vamos con reflexión total y fibra óptica. Al pasar de un medio denso a otro menos denso (n_{1}>n_{2}), el rayo se aleja de la normal. Existe un ángulo de incidencia para el que el refractado sale rasante (θ_{2}=90^{°}): es el ángulo límite."
 },
 {
 "t": "tex",
@@ -2918,7 +3173,8 @@ window.REELS = [
 "alt": "senθ_{L}=(n_{2})/(n_{1}) (n_{1}>n_{2})",
 "note": "Al pasar de un medio denso a otro menos denso (n_{1}>n_{2}), el rayo se aleja de la normal.",
 "d": 9,
-"cap": "Existe un ángulo de incidencia para el que el refractado sale rasante (θ_{2}=90^{°}): es el ángulo límite ."
+"cap": "Existe un ángulo de incidencia para el que el refractado sale rasante (θ_{2}=90^{°}): es el ángulo límite .",
+"say": "Ahora, la fórmula que tienes que dominar. Por encima de θ_{L} no hay rayo refractado: toda la energía se refleja. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2929,14 +3185,16 @@ window.REELS = [
 "En una fibra óptica el núcleo tiene n_{1} ligeramente mayor que la cubierta n_{2}, y la luz…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: existe un ángulo de incidencia para el que el refractado sale rasante (θ_{2}=90^{°}): es el ángulo límite. La segunda: por encima de θ_{L} no hay rayo refractado: toda la energía se refleja. Y la tercera: en una fibra óptica el núcleo tiene n_{1} ligeramente mayor que la cubierta n_{2}, y la luz que entra dentro del cono de aceptación queda atrapada rebotando sin pérdidas por refracción."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "La reflexión total solo ocurre yendo de mayor a menor índice. Si en un problema te sale senθ_{L}>1, es que has puesto los índices al revés.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. La reflexión total solo ocurre yendo de mayor a menor índice. Si en un problema te sale senθ_{L}>1, es que has puesto los índices al revés."
 },
 {
 "t": "end",
@@ -2945,7 +3203,8 @@ window.REELS = [
 "Al pasar de un medio denso a otro menos denso (n_{1}>n_{2}), el rayo se aleja de la…",
 "Existe un ángulo de incidencia para el que el refractado sale rasante (θ_{2}=90^{°})…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Al pasar de un medio denso a otro menos denso (n_{1}>n_{2}), el rayo se aleja de la normal. Existe un ángulo de incidencia para el que el refractado sale rasante (θ_{2}=90^{°}): es el ángulo límite. Con esto ya tienes lo importante de reflexión total y fibra óptica."
 }
 ]
 },
@@ -2961,7 +3220,8 @@ window.REELS = [
 "text": "Dioptrio esférico: la fórmula madre",
 "sub": "De aquí sale todo lo demás.",
 "d": 6,
-"cap": "De aquí sale todo lo demás."
+"cap": "De aquí sale todo lo demás.",
+"say": "Vamos con dioptrio esférico: la fórmula madre. De aquí sale todo lo demás. Si n_{1}=n_{2}=n y la superficie es reflectante se obtiene el espejo esférico; si se encadenan dos dioptrios separados un espesor despreciable, la lente delgada."
 },
 {
 "t": "tex",
@@ -2972,7 +3232,8 @@ window.REELS = [
 "alt": "(n_{2})/s′-(n_{1})/s=(n_{2}-n_{1})/R",
 "note": "De aquí sale todo lo demás.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que (n_{2})/s′-(n_{1})/s=(n_{2}-n_{1})/R. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2983,7 +3244,8 @@ window.REELS = [
 "Se cumple siempre f'/f=-n_{2}/n_{1}."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, focal objeto f=-n_{1}R/(n_{2}-n_{1}): el punto cuyos rayos salen paralelos. Después, focal imagen f'=n_{2}R/(n_{2}-n_{1}): donde convergen los rayos que entran paralelos. Y por último, se cumple siempre f'/f=-n_{2}/n_{1}."
 },
 {
 "t": "end",
@@ -2992,7 +3254,8 @@ window.REELS = [
 "De aquí sale todo lo demás.",
 "Focal objeto f=-n_{1}R/(n_{2}-n_{1}): el punto cuyos rayos salen paralelos."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. De aquí sale todo lo demás. Focal objeto f=-n_{1}R/(n_{2}-n_{1}): el punto cuyos rayos salen paralelos. Con esto ya tienes lo importante de dioptrio esférico: la fórmula madre."
 }
 ]
 },
@@ -3008,7 +3271,8 @@ window.REELS = [
 "text": "Espejos esféricos",
 "sub": "Los tres rayos de construcción para dibujarlo sin cuentas: el paralelo al eje sale por el foco; el que pasa por el foco…",
 "d": 6,
-"cap": "Los tres rayos de construcción para dibujarlo sin cuentas: el paralelo al eje sale por el foco; el que pasa por el foco sale paralelo; el que va al…"
+"cap": "Los tres rayos de construcción para dibujarlo sin cuentas: el paralelo al eje sale por el foco; el que pasa por el foco sale paralelo; el que va al…",
+"say": "Vamos con espejos esféricos. Los tres rayos de construcción para dibujarlo sin cuentas: el paralelo al eje sale por el foco; el que pasa por el foco sale paralelo; el que va al centro de curvatura vuelve sobre sí mismo."
 },
 {
 "t": "tex",
@@ -3019,7 +3283,8 @@ window.REELS = [
 "alt": "1/s′+1/s=1/f=2/R m=-s′/s",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que 1/s′+1/s=1/f=2/R m=-s′/s. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3029,7 +3294,8 @@ window.REELS = [
 "Convexo : diverge siempre. Imagen virtual, derecha y reducida, pase lo que pase. Es el espejo…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, cóncavo (f>0 con el convenio de centro a la izquierda): converge. Da imagen real e invertida si el objeto está más allá del foco; virtual, derecha y aumentada si está dentro. Y por último, convexo : diverge siempre. Imagen virtual, derecha y reducida, pase lo que pase. Es el espejo retrovisor y el de vigilancia."
 },
 {
 "t": "end",
@@ -3038,7 +3304,8 @@ window.REELS = [
 "Los tres rayos de construcción para dibujarlo sin cuentas: el paralelo al eje sale por…",
 "Cóncavo (f>0 con el convenio de centro a la izquierda): converge. Da imagen real e…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Los tres rayos de construcción para dibujarlo sin cuentas: el paralelo al eje sale por el foco; el que pasa por el foco sale paralelo; el que va al centro de curvatura vuelve sobre sí mismo. Cóncavo (f>0 con el convenio de centro a la izquierda): converge. Da imagen real e invertida si el objeto está más allá del foco; virtual, derecha y aumentada si está dentro. Con esto ya tienes lo importante de espejos esféricos."
 }
 ]
 },
@@ -3054,7 +3321,8 @@ window.REELS = [
 "text": "Lentes delgadas y potencia",
 "sub": "La segunda es la ecuación del constructor de lentes : relaciona la focal con la geometría y el material.",
 "d": 6,
-"cap": "La segunda es la ecuación del constructor de lentes : relaciona la focal con la geometría y el material."
+"cap": "La segunda es la ecuación del constructor de lentes : relaciona la focal con la geometría y el material.",
+"say": "Vamos con lentes delgadas y potencia. La segunda es la ecuación del constructor de lentes : relaciona la focal con la geometría y el material. La potencia P=1/f' se mide en dioptrías (m⁻¹) y es la magnitud que aparece en una receta de gafas: −2 dioptrías es una lente divergente de 50 cm de focal."
 },
 {
 "t": "tex",
@@ -3066,7 +3334,8 @@ window.REELS = [
 "alt": "P_{eq}=P_{1}+P_{2} Longleftrightarrow…",
 "note": "La segunda es la ecuación del constructor de lentes : relaciona la focal con la geometría y el material.",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3076,14 +3345,16 @@ window.REELS = [
 "Divergente (f'<0): siempre imagen virtual, derecha y reducida."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, convergente (f'>0, más gruesa en el centro): imagen real e invertida si el objeto está más lejos del foco; lupa (virtual, derecha, aumentada) si está dentro. Y por último, divergente (f'<0): siempre imagen virtual, derecha y reducida."
 },
 {
 "t": "text",
 "head": "Lentes en contacto",
 "body": "Dos lentes delgadas pegadas se comportan como una sola de potencia la suma: Si están separadas una distancia d, ya no vale: hay que aplicar la fórmula a la primera, tomar su imagen como objeto de la segunda y…",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Dos lentes delgadas pegadas se comportan como una sola de potencia la suma: Si están separadas una distancia d, ya no vale: hay que aplicar la fórmula a la primera, tomar su imagen como objeto de la segunda y repetir. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3092,7 +3363,8 @@ window.REELS = [
 "La segunda es la ecuación del constructor de lentes : relaciona la focal con la…",
 "Convergente (f'>0, más gruesa en el centro): imagen real e invertida si el objeto está…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La segunda es la ecuación del constructor de lentes : relaciona la focal con la geometría y el material. Convergente (f'>0, más gruesa en el centro): imagen real e invertida si el objeto está más lejos del foco; lupa (virtual, derecha, aumentada) si está dentro. Con esto ya tienes lo importante de lentes delgadas y potencia."
 }
 ]
 },
@@ -3108,7 +3380,8 @@ window.REELS = [
 "text": "Sistemas de varias superficies: el método",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con sistemas de varias superficies: el método."
 },
 {
 "t": "steps",
@@ -3120,14 +3393,16 @@ window.REELS = [
 "Repite hasta la última. El aumento total es el producto: m=m_{1}m_{2}⋯ m_{n}."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, resuelve la primera superficie o lente con el objeto real dado. Después, la imagen obtenida es el objeto de la siguiente. Traslada el origen al nuevo vértice: la nueva s es la anterior s' menos la separación. Luego, si la imagen intermedia cae detrás de la segunda superficie, es un objeto virtual y entra con el signo cambiado. No es un error: es un caso legítimo. Y por último, repite hasta la última. El aumento total es el producto: m=m_{1}m_{2}⋯ m_{n}."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "No se pueden sumar distancias de dos superficies distintas sin cambiar el origen. Casi todos los fallos de los problemas de dos lentes vienen de ahí.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. No se pueden sumar distancias de dos superficies distintas sin cambiar el origen. Casi todos los fallos de los problemas de dos lentes vienen de ahí."
 },
 {
 "t": "end",
@@ -3136,7 +3411,8 @@ window.REELS = [
 "La imagen obtenida es el objeto de la siguiente . Traslada el origen al nuevo vértice…",
 "Si la imagen intermedia cae detrás de la segunda superficie, es un objeto virtual y…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Resuelve la primera superficie o lente con el objeto real dado. La imagen obtenida es el objeto de la siguiente. Traslada el origen al nuevo vértice: la nueva s es la anterior s' menos la separación. Con esto ya tienes lo importante de sistemas de varias superficies: el método."
 }
 ]
 },
@@ -3152,7 +3428,8 @@ window.REELS = [
 "text": "El ojo y los instrumentos",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con el ojo y los instrumentos."
 },
 {
 "t": "steps",
@@ -3164,7 +3441,8 @@ window.REELS = [
 "Lupa: aumento angular M=25cm/f con la imagen en el infinito."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, ojo normal: enfoca desde el infinito (punto remoto) hasta unos 25 cm (punto próximo). El cristalino cambia su focal: acomodación. Después, miopía: el ojo es demasiado largo y el remoto está a distancia finita. Se corrige con lente divergente de focal igual a esa distancia. Luego, hipermetropía y presbicia: el próximo está demasiado lejos. Lente convergente. Y por último, lupa: aumento angular M=25cm/f con la imagen en el infinito."
 },
 {
 "t": "end",
@@ -3173,7 +3451,8 @@ window.REELS = [
 "Miopía: el ojo es demasiado largo y el remoto está a distancia finita. Se corrige con…",
 "Hipermetropía y presbicia: el próximo está demasiado lejos. Lente convergente ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Ojo normal: enfoca desde el infinito (punto remoto) hasta unos 25 cm (punto próximo). El cristalino cambia su focal: acomodación. Miopía: el ojo es demasiado largo y el remoto está a distancia finita. Se corrige con lente divergente de focal igual a esa distancia. Con esto ya tienes lo importante de el ojo y los instrumentos."
 }
 ]
 },
@@ -3189,7 +3468,8 @@ window.REELS = [
 "text": "Óptica física en 30 s",
 "sub": "Objetivo: entender la interferencia (Young, láminas delgadas), la difracción por rendija y por red, el poder de…",
 "d": 6,
-"cap": "Objetivo: entender la interferencia (Young, láminas delgadas), la difracción por rendija y por red, el poder de resolución y la polarización con la…"
+"cap": "Objetivo: entender la interferencia (Young, láminas delgadas), la difracción por rendija y por red, el poder de resolución y la polarización con la…",
+"say": "En un minuto, lo esencial de óptica física. Objetivo: entender la interferencia (Young, láminas delgadas), la difracción por rendija y por red, el poder de resolución y la polarización con la ley de Malus y el ángulo de Brewster. La óptica física aparece cuando el tamaño de los obstáculos es comparable a λ."
 },
 {
 "t": "steps",
@@ -3200,7 +3480,8 @@ window.REELS = [
 "Entonces los rayos ya no bastan y hay que sumar ondas , con su fase."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: objetivo: entender la interferencia (Young, láminas delgadas), la difracción por rendija y por red, el poder de resolución y la polarización con la ley de Malus y el ángulo de Brewster. La segunda: la óptica física aparece cuando el tamaño de los obstáculos es comparable a λ. Y la tercera: entonces los rayos ya no bastan y hay que sumar ondas, con su fase."
 },
 {
 "t": "end",
@@ -3209,7 +3490,8 @@ window.REELS = [
 "La óptica física aparece cuando el tamaño de los obstáculos es comparable a λ.",
 "Entonces los rayos ya no bastan y hay que sumar ondas , con su fase."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: entender la interferencia (Young, láminas delgadas), la difracción por rendija y por red, el poder de resolución y la polarización con la ley de Malus y el ángulo de Brewster. La óptica física aparece cuando el tamaño de los obstáculos es comparable a λ. Con esto ya tienes lo importante de óptica física."
 }
 ]
 },
@@ -3225,7 +3507,8 @@ window.REELS = [
 "text": "Por qué hace falta coherencia",
 "sub": "Dos bombillas no producen franjas.",
 "d": 6,
-"cap": "Dos bombillas no producen franjas."
+"cap": "Dos bombillas no producen franjas.",
+"say": "Vamos con por qué hace falta coherencia. Dos bombillas no producen franjas. La razón es que cada átomo emite trenes de onda de unos nanosegundos con fase al azar: el desfase entre los dos focos cambia millones de veces por segundo y la figura de interferencia se promedia a gris uniforme."
 },
 {
 "t": "steps",
@@ -3236,7 +3519,8 @@ window.REELS = [
 "Por eso Young usó una fuente y la dividió en dos con las rendijas: así ambas copias comparten…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: dos bombillas no producen franjas. La segunda: la razón es que cada átomo emite trenes de onda de unos nanosegundos con fase al azar: el desfase entre los dos focos cambia millones de veces por segundo y la figura de interferencia se promedia a gris uniforme. Y la tercera: por eso Young usó una fuente y la dividió en dos con las rendijas: así ambas copias comparten el origen y mantienen el desfase."
 },
 {
 "t": "end",
@@ -3245,7 +3529,8 @@ window.REELS = [
 "La razón es que cada átomo emite trenes de onda de unos nanosegundos con fase al azar…",
 "Por eso Young usó una fuente y la dividió en dos con las rendijas: así ambas copias…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dos bombillas no producen franjas. Por eso Young usó una fuente y la dividió en dos con las rendijas: así ambas copias comparten el origen y mantienen el desfase. Con esto ya tienes lo importante de por qué hace falta coherencia."
 }
 ]
 },
@@ -3261,7 +3546,8 @@ window.REELS = [
 "text": "Interferencia y difracción son lo mismo",
 "sub": "La separación entre «interferencia» (pocos focos) y «difracción» (infinitos puntos de una abertura) es histórica, no…",
 "d": 6,
-"cap": "La separación entre «interferencia» (pocos focos) y «difracción» (infinitos puntos de una abertura) es histórica, no física: en los dos casos se…"
+"cap": "La separación entre «interferencia» (pocos focos) y «difracción» (infinitos puntos de una abertura) es histórica, no física: en los dos casos se…",
+"say": "Vamos con interferencia y difracción son lo mismo. La separación entre «interferencia» (pocos focos) y «difracción» (infinitos puntos de una abertura) es histórica, no física: en los dos casos se suman ondas con fases distintas. En la doble rendija real se ven las dos a la vez: las franjas finas de interferencia (dsenθ=mλ) moduladas por la envolvente ancha de la difracción de cada rendija (asenθ=mλ para los ceros)."
 },
 {
 "t": "steps",
@@ -3272,7 +3558,8 @@ window.REELS = [
 "Cuando un mínimo de difracción cae sobre un máximo de interferencia, ese orden desaparece : es…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la separación entre «interferencia» (pocos focos) y «difracción» (infinitos puntos de una abertura) es histórica, no física: en los dos casos se suman ondas con fases distintas. La segunda: en la doble rendija real se ven las dos a la vez: las franjas finas de interferencia (dsenθ=mλ) moduladas por la envolvente ancha de la difracción de cada rendija (asenθ=mλ para los ceros). Y la tercera: cuando un mínimo de difracción cae sobre un máximo de interferencia, ese orden desaparece : es el llamado orden ausente, y sale cuando d/a es entero."
 },
 {
 "t": "end",
@@ -3281,7 +3568,8 @@ window.REELS = [
 "En la doble rendija real se ven las dos a la vez: las franjas finas de interferencia…",
 "Cuando un mínimo de difracción cae sobre un máximo de interferencia, ese orden…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La separación entre «interferencia» (pocos focos) y «difracción» (infinitos puntos de una abertura) es histórica, no física: en los dos casos se suman ondas con fases distintas. En la doble rendija real se ven las dos a la vez: las franjas finas de interferencia (dsenθ=mλ) moduladas por la envolvente ancha de la difracción de cada rendija (asenθ=mλ para los ceros). Con esto ya tienes lo importante de interferencia y difracción son lo mismo."
 }
 ]
 },
@@ -3297,7 +3585,8 @@ window.REELS = [
 "text": "Suma de ondas y condición de interferencia",
 "sub": "Dos ondas coherentes de igual amplitud desfasadas φ dan una resultante de amplitud A=2A_{0}cos(φ/2), luego la…",
 "d": 6,
-"cap": "Dos ondas coherentes de igual amplitud desfasadas φ dan una resultante de amplitud A=2A_{0}cos(φ/2), luego la…"
+"cap": "Dos ondas coherentes de igual amplitud desfasadas φ dan una resultante de amplitud A=2A_{0}cos(φ/2), luego la…",
+"say": "Vamos con suma de ondas y condición de interferencia. Dos ondas coherentes de igual amplitud desfasadas φ dan una resultante de amplitud A=2A_{0}cos(φ/2), luego la intensidad es I=4I_{0}cos^{2}(φ/2)."
 },
 {
 "t": "tex",
@@ -3308,7 +3597,8 @@ window.REELS = [
 "alt": "φ=2π/λδ",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que φ=2π/λδ. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3318,14 +3608,16 @@ window.REELS = [
 "Destructiva: δ=(m+1/2)λ, intensidad nula."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, constructiva: δ=mλ (m=0,±1,±2…), intensidad 4I_{0}. Y por último, destructiva: δ=(m+1/2)λ, intensidad nula."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "La intensidad máxima es cuatro veces la de un foco, no dos. No se suman intensidades, se suman amplitudes y luego se eleva al cuadrado. La energía total se conserva: lo que sobra en los máximos falta en los…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. La intensidad máxima es cuatro veces la de un foco, no dos. No se suman intensidades, se suman amplitudes y luego se eleva al cuadrado."
 },
 {
 "t": "end",
@@ -3334,7 +3626,8 @@ window.REELS = [
 "Dos ondas coherentes de igual amplitud desfasadas φ dan una resultante de amplitud…",
 "Constructiva: δ=mλ (m=0,±1,±2…), intensidad 4I_{0}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dos ondas coherentes de igual amplitud desfasadas φ dan una resultante de amplitud A=2A_{0}cos(φ/2), luego la intensidad es I=4I_{0}cos^{2}(φ/2). Constructiva: δ=mλ (m=0,±1,±2…), intensidad 4I_{0}. Con esto ya tienes lo importante de suma de ondas y condición de interferencia."
 }
 ]
 },
@@ -3350,7 +3643,8 @@ window.REELS = [
 "text": "Experimento de Young",
 "sub": "Dos rendijas separadas d iluminadas en fase, pantalla a distancia L≫ d.",
 "d": 6,
-"cap": "Dos rendijas separadas d iluminadas en fase, pantalla a distancia L≫ d."
+"cap": "Dos rendijas separadas d iluminadas en fase, pantalla a distancia L≫ d.",
+"say": "Vamos con experimento de Young. Dos rendijas separadas d iluminadas en fase, pantalla a distancia L≫ d. Esta última es la fórmula que se usa en laboratorio para medir λ : se cuentan franjas, se mide su separación y se despeja."
 },
 {
 "t": "tex",
@@ -3362,7 +3656,8 @@ window.REELS = [
 "alt": "dsenθ=mλ (máximos) dsenθ=(m+1/2)λ (mínimos)",
 "note": "Dos rendijas separadas d iluminadas en fase, pantalla a distancia L≫ d.",
 "d": 9,
-"cap": "Esta última es la fórmula que se usa en laboratorio para medir λ : se cuentan franjas, se mide su separación y se despeja."
+"cap": "Esta última es la fórmula que se usa en laboratorio para medir λ : se cuentan franjas, se mide su separación y se despeja.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "end",
@@ -3371,7 +3666,8 @@ window.REELS = [
 "Dos rendijas separadas d iluminadas en fase, pantalla a distancia L≫ d.",
 "Esta última es la fórmula que se usa en laboratorio para medir λ : se cuentan franjas…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dos rendijas separadas d iluminadas en fase, pantalla a distancia L≫ d. Esta última es la fórmula que se usa en laboratorio para medir λ : se cuentan franjas, se mide su separación y se despeja. Con esto ya tienes lo importante de experimento de Young."
 }
 ]
 },
@@ -3387,7 +3683,8 @@ window.REELS = [
 "text": "Láminas delgadas y el salto de fase",
 "sub": "Toda reflexión en un medio de mayor índice añade un salto de fase de π, equivalente a media longitud de onda .",
 "d": 6,
-"cap": "La reflexión en un medio de menor índice no añade nada."
+"cap": "La reflexión en un medio de menor índice no añade nada.",
+"say": "Vamos con láminas delgadas y el salto de fase. Toda reflexión en un medio de mayor índice añade un salto de fase de π, equivalente a media longitud de onda. La reflexión en un medio de menor índice no añade nada."
 },
 {
 "t": "tex",
@@ -3398,7 +3695,8 @@ window.REELS = [
 "alt": "2nt=(m+1/2)λ (máximo de reflexión) 2nt=mλ (mínimo)",
 "note": "Capa antirreflejos de una lente: se busca el mínimo en reflexión.",
 "d": 9,
-"cap": "En una lámina de índice n y espesor t, el rayo que entra y vuelve recorre 2nt de camino óptico de más que el que se refleja en la cara superior."
+"cap": "En una lámina de índice n y espesor t, el rayo que entra y vuelve recorre 2nt de camino óptico de más que el que se refleja en la cara superior.",
+"say": "Ahora, la fórmula que tienes que dominar. En una lámina de índice n y espesor t, el rayo que entra y vuelve recorre 2nt de camino óptico de más que el que se refleja en la cara superior. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3408,14 +3706,16 @@ window.REELS = [
 "Si el índice de la capa está entre el del aire y el del vidrio, saltan las dos reflexiones…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en una lámina de índice n y espesor t, el rayo que entra y vuelve recorre 2nt de camino óptico de más que el que se refleja en la cara superior. La segunda: si el índice de la capa está entre el del aire y el del vidrio, saltan las dos reflexiones, los saltos se cancelan y la condición de mínimo vuelve a ser 2nt=(m+1/2)λ; el espesor más fino es t=λ/4n, de ahí el nombre de «capa de cuarto de onda»."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Antes de escribir la condición, cuenta cuántas de las dos reflexiones ocurren contra un índice mayor. Si saltan las dos o ninguna, la condición es la directa; si salta solo una, se invierte. Este es el punto…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Antes de escribir la condición, cuenta cuántas de las dos reflexiones ocurren contra un índice mayor. Si saltan las dos o ninguna, la condición es la directa; si salta solo una, se invierte."
 },
 {
 "t": "end",
@@ -3424,7 +3724,8 @@ window.REELS = [
 "Toda reflexión en un medio de mayor índice añade un salto de fase de π, equivalente a…",
 "En una lámina de índice n y espesor t, el rayo que entra y vuelve recorre 2nt de camino…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Toda reflexión en un medio de mayor índice añade un salto de fase de π, equivalente a media longitud de onda. En una lámina de índice n y espesor t, el rayo que entra y vuelve recorre 2nt de camino óptico de más que el que se refleja en la cara superior. Con esto ya tienes lo importante de láminas delgadas y el salto de fase."
 }
 ]
 },
@@ -3440,7 +3741,8 @@ window.REELS = [
 "text": "Difracción por una rendija",
 "sub": "Una rendija de anchura a no da un punto, sino una mancha central ancha con máximos laterales débiles.",
 "d": 6,
-"cap": "Una rendija de anchura a no da un punto, sino una mancha central ancha con máximos laterales débiles."
+"cap": "Una rendija de anchura a no da un punto, sino una mancha central ancha con máximos laterales débiles.",
+"say": "Vamos con difracción por una rendija. Una rendija de anchura a no da un punto, sino una mancha central ancha con máximos laterales débiles. El máximo central tiene anchura angular 2λ/a y concentra el 84 % de la energía."
 },
 {
 "t": "tex",
@@ -3451,7 +3753,8 @@ window.REELS = [
 "alt": "asenθ=mλ m=±1,±2,…",
 "note": "Una rendija de anchura a no da un punto, sino una mancha central ancha con máximos laterales débiles.",
 "d": 9,
-"cap": "El máximo central tiene anchura angular 2λ/a y concentra el 84 % de la energía."
+"cap": "El máximo central tiene anchura angular 2λ/a y concentra el 84 % de la energía.",
+"say": "Ahora, la fórmula que tienes que dominar. Cuanto más estrecha es la rendija, más se abre la luz: es contraintuitivo pero es la clave de todo el tema. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3461,7 +3764,8 @@ window.REELS = [
 "Criterio de Rayleigh: dos fuentes se distinguen si su separación angular supera ese valor. Es…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, para una abertura circular de diámetro D, el primer anillo oscuro está en senθ=1,22λ/D. Y por último, criterio de Rayleigh: dos fuentes se distinguen si su separación angular supera ese valor. Es lo que limita la resolución de un telescopio o de un microscopio."
 },
 {
 "t": "end",
@@ -3470,7 +3774,8 @@ window.REELS = [
 "Una rendija de anchura a no da un punto, sino una mancha central ancha con máximos…",
 "Para una abertura circular de diámetro D, el primer anillo oscuro está en senθ=1,22λ/D."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una rendija de anchura a no da un punto, sino una mancha central ancha con máximos laterales débiles. Para una abertura circular de diámetro D, el primer anillo oscuro está en senθ=1,22λ/D. Con esto ya tienes lo importante de difracción por una rendija."
 }
 ]
 },
@@ -3486,7 +3791,8 @@ window.REELS = [
 "text": "Red de difracción y poder de resolución",
 "sub": "Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la…",
 "d": 6,
-"cap": "Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la anchura es proporcional a 1/N."
+"cap": "Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la anchura es proporcional a 1/N.",
+"say": "Vamos con red de difracción y poder de resolución. Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la anchura es proporcional a 1/N. Por eso una red separa colores que una doble rendija no distingue."
 },
 {
 "t": "tex",
@@ -3497,7 +3803,8 @@ window.REELS = [
 "alt": "R=λ/Δλ=mN",
 "note": "Por eso una red separa colores que una doble rendija no distingue.",
 "d": 9,
-"cap": "Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la anchura es proporcional a 1/N."
+"cap": "Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la anchura es proporcional a 1/N.",
+"say": "Ahora, la fórmula que tienes que dominar. Con una red de 600 líneas/mm y 2 cm iluminados hay N=12000 rendijas; en segundo orden R=24000, suficiente para resolver el doblete del sodio (589,0 y 589,6 nm, que exige R≈1000). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3507,14 +3814,16 @@ window.REELS = [
 "Con una red de 600 líneas/mm y 2 cm iluminados hay N=12000 rendijas; en segundo orden R=24000…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la anchura es proporcional a 1/N. La segunda: con una red de 600 líneas/mm y 2 cm iluminados hay N=12000 rendijas; en segundo orden R=24000, suficiente para resolver el doblete del sodio (589,0 y 589,6 nm, que exige R≈1000)."
 },
 {
 "t": "text",
 "head": "Número máximo de órdenes visibles",
 "body": "Como senθ≤1, de dsenθ=mλ sale m_{máx}=⌊ d/λ⌋.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Como senθ≤1, de dsenθ=mλ sale m_{máx}=⌊ d/λ⌋. Con d=1,67 µm y λ=600 nm, m_{máx}=2: solo se ven los órdenes 0, ±1 y ±2. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3523,7 +3832,8 @@ window.REELS = [
 "Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se…",
 "Con una red de 600 líneas/mm y 2 cm iluminados hay N=12000 rendijas; en segundo orden…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con N rendijas los máximos están en el mismo sitio que con dos (dsenθ=mλ), pero se vuelven mucho más estrechos : la anchura es proporcional a 1/N. Con una red de 600 líneas/mm y 2 cm iluminados hay N=12000 rendijas; en segundo orden R=24000, suficiente para resolver el doblete del sodio (589,0 y 589,6 nm, que exige R≈1000). Con esto ya tienes lo importante de red de difracción y poder de resolución."
 }
 ]
 },
@@ -3539,7 +3849,8 @@ window.REELS = [
 "text": "Polarización",
 "sub": "La luz es una onda transversal, así que el campo E puede oscilar en cualquier dirección perpendicular a la propagación.",
 "d": 6,
-"cap": "La luz es una onda transversal, así que el campo E puede oscilar en cualquier dirección perpendicular a la propagación."
+"cap": "La luz es una onda transversal, así que el campo E puede oscilar en cualquier dirección perpendicular a la propagación.",
+"say": "Vamos con polarización. La luz es una onda transversal, así que el campo E puede oscilar en cualquier dirección perpendicular a la propagación. La luz natural es una mezcla al azar de todas."
 },
 {
 "t": "tex",
@@ -3550,7 +3861,8 @@ window.REELS = [
 "alt": "tanθ_{B}=(n_{2})/(n_{1})",
 "note": "La luz es una onda transversal, así que el campo E puede oscilar en cualquier dirección perpendicular a la propagación.",
 "d": 9,
-"cap": "La luz natural es una mezcla al azar de todas."
+"cap": "La luz natural es una mezcla al azar de todas.",
+"say": "Ahora, la fórmula que tienes que dominar. En ese ángulo el rayo reflejado y el refractado forman exactamente 90°. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3561,14 +3873,16 @@ window.REELS = [
 "Por reflexión: en el ángulo de Brewster el rayo reflejado sale totalmente polarizado paralelo…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, por absorción (polaroid): deja pasar una dirección. Luz natural de intensidad I_{0} sale con I_{0}/2. Después, ley de Malus: luz ya polarizada que atraviesa un segundo polarizador girado θ: I=I_{0}cos^{2}θ. Y por último, por reflexión: en el ángulo de Brewster el rayo reflejado sale totalmente polarizado paralelo a la superficie."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Con tres polarizadores a 0°, 45° y 90° pasa luz, aunque el primero y el tercero estén cruzados: I=1/2I_{0}cos^{2}45^{°}cos^{2}45^{°}=I_{0}/8. Quitando el del medio no pasa nada. Es la pregunta de teoría…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Con tres polarizadores a 0°, 45° y 90° pasa luz, aunque el primero y el tercero estén cruzados: I=1/2I_{0}cos^{2}45^{°}cos^{2}45^{°}=I_{0}/8. Quitando el del medio no pasa nada."
 },
 {
 "t": "end",
@@ -3577,7 +3891,8 @@ window.REELS = [
 "La luz es una onda transversal, así que el campo E puede oscilar en cualquier dirección…",
 "Por absorción (polaroid): deja pasar una dirección. Luz natural de intensidad I_{0}…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La luz es una onda transversal, así que el campo E puede oscilar en cualquier dirección perpendicular a la propagación. Por absorción (polaroid): deja pasar una dirección. Luz natural de intensidad I_{0} sale con I_{0}/2. Con esto ya tienes lo importante de polarización."
 }
 ]
 }

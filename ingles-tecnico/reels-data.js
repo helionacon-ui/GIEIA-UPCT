@@ -12,7 +12,8 @@ window.REELS = [
 "text": "Energy en 30 s",
 "sub": "Objetivo: dominar el vocabulario de energía y electricidad que aparece en la prueba escrita y en los textos de lectura…",
 "d": 6,
-"cap": "Objetivo: dominar el vocabulario de energía y electricidad que aparece en la prueba escrita y en los textos de lectura: fuentes, conversión, consumo…"
+"cap": "Objetivo: dominar el vocabulario de energía y electricidad que aparece en la prueba escrita y en los textos de lectura: fuentes, conversión, consumo…",
+"say": "En un minuto, lo esencial de energy. Objetivo: dominar el vocabulario de energía y electricidad que aparece en la prueba escrita y en los textos de lectura: fuentes, conversión, consumo, eficiencia y las unidades, con las estructuras para hablar de cifras y porcentajes."
 },
 {
 "t": "steps",
@@ -24,7 +25,8 @@ window.REELS = [
 "Para hablar de cifras hace falta soltura con porcentajes y tendencias : rise, increase, grow…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, es el primer bloque del common core y el que más se repite en las pruebas de comprensión lectora y oral, porque los textos divulgativos sobre energía abundan. Después, distingue tres familias: las fuentes (fossil fuels, renewables, nuclear), la conversión (generation, transmission, storage) y el consumo (demand, efficiency, savings). Luego, las unidades tienen trampas: watt es potencia y kilowatt-hour energía; nunca «watts per hour». Y por último, para hablar de cifras hace falta soltura con porcentajes y tendencias : rise, increase, grow, double frente a fall, drop, decline, halve."
 },
 {
 "t": "end",
@@ -33,7 +35,8 @@ window.REELS = [
 "Es el primer bloque del common core y el que más se repite en las pruebas de…",
 "Distingue tres familias: las fuentes (fossil fuels, renewables, nuclear), la conversión…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Es el primer bloque del common core y el que más se repite en las pruebas de comprensión lectora y oral, porque los textos divulgativos sobre energía abundan. Distingue tres familias: las fuentes (fossil fuels, renewables, nuclear), la conversión (generation, transmission, storage) y el consumo (demand, efficiency, savings). Con esto ya tienes lo importante de energy."
 }
 ]
 },
@@ -49,7 +52,8 @@ window.REELS = [
 "text": "Hablar de cifras y tendencias sin equivocarse",
 "sub": "Verbos de subida: rise, increase, grow, climb, soar (muy deprisa).",
 "d": 6,
-"cap": "Verbos de subida: rise, increase, grow, climb, soar (muy deprisa)."
+"cap": "Verbos de subida: rise, increase, grow, climb, soar (muy deprisa).",
+"say": "Vamos con hablar de cifras y tendencias sin equivocarse. Verbos de subida: rise, increase, grow, climb, soar (muy deprisa). De bajada: fall, decrease, decline, drop, plummet (muy deprisa)."
 },
 {
 "t": "steps",
@@ -61,7 +65,8 @@ window.REELS = [
 "from … to … = punto de partida y de llegada: «Emissions fell from 12 to 9 million tonnes»."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, by = cuánto cambia: «Demand rose by 20 %» (subió un 20 %). Después, to = valor al que llega : «Demand rose to 20 %» (subió hasta el 20 %). Luego, at = valor estable : «The figure stands at 40 %» / «Output peaked at 500 MW». Y por último, from … to … = punto de partida y de llegada: «Emissions fell from 12 to 9 million tonnes»."
 },
 {
 "t": "end",
@@ -70,7 +75,8 @@ window.REELS = [
 "by = cuánto cambia: «Demand rose by 20 %» (subió un 20 %).",
 "to = valor al que llega : «Demand rose to 20 %» (subió hasta el 20 %)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Verbos de subida: rise, increase, grow, climb, soar (muy deprisa). by = cuánto cambia: «Demand rose by 20 %» (subió un 20 %). Con esto ya tienes lo importante de hablar de cifras y tendencias sin equivocarse."
 }
 ]
 },
@@ -86,7 +92,8 @@ window.REELS = [
 "text": "Las tres familias del vocabulario de energía",
 "sub": "En lugar de memorizar una lista alfabética, agrúpalas por la cadena de la energía: fuente (fossil fuels, renewables…",
 "d": 6,
-"cap": "En lugar de memorizar una lista alfabética, agrúpalas por la cadena de la energía: fuente (fossil fuels, renewables, nuclear) → conversión (turbine…"
+"cap": "En lugar de memorizar una lista alfabética, agrúpalas por la cadena de la energía: fuente (fossil fuels, renewables, nuclear) → conversión (turbine…",
+"say": "Vamos con las tres familias del vocabulario de energía. En lugar de memorizar una lista alfabética, agrúpalas por la cadena de la energía: fuente (fossil fuels, renewables, nuclear) → conversión (turbine, generator, boiler, power station) → red y consumo (grid, substation, demand, load, blackout). Para cada palabra aprende también su verbo: to generate electricity, to supply power to, to phase out coal, to harness wind."
 },
 {
 "t": "steps",
@@ -97,7 +104,8 @@ window.REELS = [
 "Y las colocaciones frecuentes: renewable energy sources, energy-efficient appliances, peak…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en lugar de memorizar una lista alfabética, agrúpalas por la cadena de la energía: fuente (fossil fuels, renewables, nuclear) → conversión (turbine, generator, boiler, power station) → red y consumo (grid, substation, demand, load, blackout). La segunda: para cada palabra aprende también su verbo: to generate electricity, to supply power to, to phase out coal, to harness wind. Y la tercera: Y las colocaciones frecuentes: renewable energy sources, energy-efficient appliances, peak demand, off-peak electricity, carbon footprint."
 },
 {
 "t": "end",
@@ -106,7 +114,8 @@ window.REELS = [
 "Para cada palabra aprende también su verbo: to generate electricity , to supply power…",
 "Y las colocaciones frecuentes: renewable energy sources, energy-efficient appliances…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para cada palabra aprende también su verbo: to generate electricity, to supply power to, to phase out coal, to harness wind. Y las colocaciones frecuentes: renewable energy sources, energy-efficient appliances, peak demand, off-peak electricity, carbon footprint. Con esto ya tienes lo importante de las tres familias del vocabulario de energía."
 }
 ]
 },
@@ -122,7 +131,8 @@ window.REELS = [
 "text": "Vocabulario clave de energía",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con vocabulario clave de energía."
 },
 {
 "t": "steps",
@@ -133,14 +143,16 @@ window.REELS = [
 "Emissions (emisiones) y carbon footprint (huella de carbono)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, energy (energía), power (potencia, también «poder»), renewable (renovable), fossil fuels (combustibles fósiles). Después, efficiency (eficiencia): cuánta energía útil sale por cada unidad que entra. Y por último, emissions (emisiones) y carbon footprint (huella de carbono)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Power es potencia (W) y energy es energía (J o kWh). En un texto técnico no son intercambiables.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Power es potencia (W) y energy es energía (J o kWh). En un texto técnico no son intercambiables."
 },
 {
 "t": "end",
@@ -149,7 +161,8 @@ window.REELS = [
 "Efficiency (eficiencia): cuánta energía útil sale por cada unidad que entra.",
 "Emissions (emisiones) y carbon footprint (huella de carbono)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Energy (energía), power (potencia, también «poder»), renewable (renovable), fossil fuels (combustibles fósiles). Efficiency (eficiencia): cuánta energía útil sale por cada unidad que entra. Con esto ya tienes lo importante de vocabulario clave de energía."
 }
 ]
 },
@@ -165,7 +178,8 @@ window.REELS = [
 "text": "Estructuras para describir un proceso",
 "sub": "Cuando explicas cómo funciona una central, usa la voz pasiva y el presente simple : Electricity is generated when steam…",
 "d": 6,
-"cap": "Cuando explicas cómo funciona una central, usa la voz pasiva y el presente simple : Electricity is generated when steam turns the turbine."
+"cap": "Cuando explicas cómo funciona una central, usa la voz pasiva y el presente simple : Electricity is generated when steam turns the turbine.",
+"say": "Vamos con estructuras para describir un proceso. Cuando explicas cómo funciona una central, usa la voz pasiva y el presente simple : Electricity is generated when steam turns the turbine. Para secuencias usa first, then, next, finally."
 },
 {
 "t": "steps",
@@ -176,14 +190,16 @@ window.REELS = [
 "Cierra con el resultado ( As a result, output increases )."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, describe el componente principal ( The turbine is connected to the generator ). Después, explica la función ( It converts thermal energy into mechanical energy ). Y por último, cierra con el resultado ( As a result, output increases )."
 },
 {
 "t": "text",
 "head": "Comparar: frases de comparación",
 "body": "X is more efficient than Y (comparativo); X is the most efficient (superlativo).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? X is more efficient than Y (comparativo); X is the most efficient (superlativo). X produces less emissions than Y (con contables, fewer ). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -192,7 +208,8 @@ window.REELS = [
 "Describe el componente principal ( The turbine is connected to the generator ).",
 "Explica la función ( It converts thermal energy into mechanical energy )."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cuando explicas cómo funciona una central, usa la voz pasiva y el presente simple : Electricity is generated when steam turns the turbine. Describe el componente principal ( The turbine is connected to the generator ). Con esto ya tienes lo importante de estructuras para describir un proceso."
 }
 ]
 },
@@ -208,7 +225,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -220,14 +238,16 @@ window.REELS = [
 "Usa conectores de causa y contraste (because of, due to, however, although) en lugar de…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, al leer un texto de energía, subraya primero las cifras y a qué se refieren: la mitad de las preguntas de comprensión van sobre ellas. Después, clasifica el vocabulario nuevo en las tres familias (fuente, conversión, consumo) en lugar de hacer una lista alfabética. Luego, para el resumen, sigue el patrón del modelo de clase: tema → datos → causas → problemas → conclusión, en unas 100-120 palabras. Y por último, usa conectores de causa y contraste (because of, due to, however, although) en lugar de encadenar frases cortas."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos «Watts per hour» en vez de kilowatt-hours. Traducir «central eléctrica» como «electric central»: es power plant o power station . Decir «the 40 % of the energy»: en inglés es 40 % of the energy…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos «Watts per hour» en vez de kilowatt-hours. Traducir «central eléctrica» como «electric central»: es power plant o power station."
 },
 {
 "t": "end",
@@ -236,7 +256,8 @@ window.REELS = [
 "Clasifica el vocabulario nuevo en las tres familias (fuente, conversión, consumo) en…",
 "Para el resumen, sigue el patrón del modelo de clase: tema → datos → causas → problemas…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Al leer un texto de energía, subraya primero las cifras y a qué se refieren: la mitad de las preguntas de comprensión van sobre ellas. Clasifica el vocabulario nuevo en las tres familias (fuente, conversión, consumo) en lugar de hacer una lista alfabética. Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -252,7 +273,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Escribe un resumen de 100-120 palabras de un vídeo divulgativo sobre la demanda eléctrica mundial, siguiendo…",
 "d": 6,
-"cap": "Enunciado Escribe un resumen de 100-120 palabras de un vídeo divulgativo sobre la demanda eléctrica mundial, siguiendo el modelo trabajado en clase."
+"cap": "Enunciado Escribe un resumen de 100-120 palabras de un vídeo divulgativo sobre la demanda eléctrica mundial, siguiendo el modelo trabajado en clase.",
+"say": "Vamos con tarea tipo. Enunciado Escribe un resumen de 100-120 palabras de un vídeo divulgativo sobre la demanda eléctrica mundial, siguiendo el modelo trabajado en clase. Qué hace bien este resumen y conviene imitar: Empieza con «This video deals with…», una fórmula que sitúa el texto sin copiar su primera frase."
 },
 {
 "t": "steps",
@@ -263,7 +285,8 @@ window.REELS = [
 "Qué hace bien este resumen y conviene imitar: Empieza con «This video deals with…» , una…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Escribe un resumen de 100-120 palabras de un vídeo divulgativo sobre la demanda eléctrica mundial, siguiendo el modelo trabajado en clase. La segunda: debe incluir: el tema, el dato principal, las dos causas del aumento, los problemas de las fuentes no fósiles y una conclusión. ✓ Ver solución paso a paso Modelo de resumen (el que se entregó como model summary en clase, con la estructura señalada): [Tema] This video deals with electricity needs on a global scale. [Datos] Finding out about them requires determining current consumption and future needs; an 80 % increase in demand is expected by 2050, but the actual demand may be greater. [Causas] This is because of two main factors: rapid industrialisation in developing countries, and the need to switch from fossil fuels to electricity in order to mitigate climate change. [Problemas] However, using non-fossil fuels poses some problems: solar and wind power are difficult to store and ship, and nuclear fusion raises safety concerns, although safety is improving and research is progressing. [Conclusión] In a nutshell, more electricity is going to be needed, which should be cleaner and produced using all available non-fossil sources of energy. Y la tercera: qué hace bien este resumen y conviene imitar: Empieza con «This video deals with…», una fórmula que sitúa el texto sin copiar su primera frase."
 },
 {
 "t": "end",
@@ -272,7 +295,8 @@ window.REELS = [
 "Debe incluir: el tema, el dato principal, las dos causas del aumento, los problemas de…",
 "Qué hace bien este resumen y conviene imitar: Empieza con «This video deals with…» …"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Escribe un resumen de 100-120 palabras de un vídeo divulgativo sobre la demanda eléctrica mundial, siguiendo el modelo trabajado en clase. Qué hace bien este resumen y conviene imitar: Empieza con «This video deals with…», una fórmula que sitúa el texto sin copiar su primera frase. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -288,7 +312,8 @@ window.REELS = [
 "text": "Materials en 30 s",
 "sub": "Objetivo: describir materiales y sus propiedades con precisión: adjetivos, comparativos, y las estructuras para decir…",
 "d": 6,
-"cap": "Objetivo: describir materiales y sus propiedades con precisión: adjetivos, comparativos, y las estructuras para decir de qué está hecho algo y para…"
+"cap": "Objetivo: describir materiales y sus propiedades con precisión: adjetivos, comparativos, y las estructuras para decir de qué está hecho algo y para…",
+"say": "En un minuto, lo esencial de materials. Objetivo: describir materiales y sus propiedades con precisión: adjetivos, comparativos, y las estructuras para decir de qué está hecho algo y para qué sirve."
 },
 {
 "t": "steps",
@@ -300,7 +325,8 @@ window.REELS = [
 "La estructura made of / made from / made out of y la pasiva de proceso son lo que se evalúa en…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, es el bloque con vocabulario más cerrado: unas treinta palabras cubren casi todo lo que se pregunta, y el ejercicio de clase sobre la zapatilla deportiva es el patrón exacto. Después, las propiedades van en parejas opuestas que conviene memorizar juntas: hard / soft, tough / brittle, rigid / flexible, heavy / lightweight, opaque / transparent. Luego, cuidado con el par strong y tough : strong es resistir carga sin romperse; tough es absorber un golpe sin fracturarse. Un vidrio es strong pero brittle. Y por último, la estructura made of / made from / made out of y la pasiva de proceso son lo que se evalúa en la parte de uso del inglés."
 },
 {
 "t": "end",
@@ -309,7 +335,8 @@ window.REELS = [
 "Es el bloque con vocabulario más cerrado: unas treinta palabras cubren casi todo lo que…",
 "Las propiedades van en parejas opuestas que conviene memorizar juntas: hard / soft …"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: describir materiales y sus propiedades con precisión: adjetivos, comparativos, y las estructuras para decir de qué está hecho algo y para qué sirve. Es el bloque con vocabulario más cerrado: unas treinta palabras cubren casi todo lo que se pregunta, y el ejercicio de clase sobre la zapatilla deportiva es el patrón exacto. Con esto ya tienes lo importante de materials."
 }
 ]
 },
@@ -325,7 +352,8 @@ window.REELS = [
 "text": "«Made of», «made from», «made out of»",
 "sub": "Para decir de qué está hecho algo: made of cuando el material sigue reconociéndose («The frame is made of steel»); made…",
 "d": 6,
-"cap": "Para decir de qué está hecho algo: made of cuando el material sigue reconociéndose («The frame is made of steel»); made from cuando hay…"
+"cap": "Para decir de qué está hecho algo: made of cuando el material sigue reconociéndose («The frame is made of steel»); made from cuando hay…",
+"say": "Vamos con «Made of», «made from», «made out of». Para decir de qué está hecho algo: made of cuando el material sigue reconociéndose («The frame is made of steel»); made from cuando hay transformación y ya no se reconoce («Paper is made from wood»); made out of es informal («made out of recycled plastic»). Para el proceso, se usa la pasiva: «Glass is made by melting sand»."
 },
 {
 "t": "steps",
@@ -335,7 +363,8 @@ window.REELS = [
 "Para el proceso, se usa la pasiva: «Glass is made by melting sand»."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: para decir de qué está hecho algo: made of cuando el material sigue reconociéndose («The frame is made of steel»); made from cuando hay transformación y ya no se reconoce («Paper is made from wood»); made out of es informal («made out of recycled plastic»). La segunda: para el proceso, se usa la pasiva: «Glass is made by melting sand»."
 },
 {
 "t": "end",
@@ -343,7 +372,8 @@ window.REELS = [
 "Para decir de qué está hecho algo: made of cuando el material sigue reconociéndose…",
 "Para el proceso, se usa la pasiva: «Glass is made by melting sand»."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para el proceso, se usa la pasiva: «Glass is made by melting sand». Con esto ya tienes lo importante de «Made of», «made from», «made out of»."
 }
 ]
 },
@@ -359,7 +389,8 @@ window.REELS = [
 "text": "Propiedades: adjetivo, sustantivo y «can be + participio»",
 "sub": "Cada propiedad tiene adjetivo y sustantivo: strong → strength; hard → hardness; tough → toughness; ductile → ductility…",
 "d": 6,
-"cap": "Cada propiedad tiene adjetivo y sustantivo: strong → strength; hard → hardness; tough → toughness; ductile → ductility; brittle → brittleness; stiff…"
+"cap": "Cada propiedad tiene adjetivo y sustantivo: strong → strength; hard → hardness; tough → toughness; ductile → ductility; brittle → brittleness; stiff…",
+"say": "Vamos con propiedades: adjetivo, sustantivo y «can be + participio». Cada propiedad tiene adjetivo y sustantivo: strong → strength; hard → hardness; tough → toughness; ductile → ductility; brittle → brittleness; stiff → stiffness. Para explicar lo que puede hacerse con un material, usa « can be + participio»: «Copper can be drawn into wires» (dúctil); «Steel can’t be stretched easily» (es rígido)."
 },
 {
 "t": "steps",
@@ -370,7 +401,8 @@ window.REELS = [
 "Para comparar: twice as strong as , far more resistant than , the lightest of the three …"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: cada propiedad tiene adjetivo y sustantivo: strong → strength; hard → hardness; tough → toughness; ductile → ductility; brittle → brittleness; stiff → stiffness. La segunda: para explicar lo que puede hacerse con un material, usa « can be + participio»: «Copper can be drawn into wires» (dúctil); «Steel can’t be stretched easily» (es rígido). Y la tercera: para comparar: twice as strong as, far more resistant than, the lightest of the three, slightly denser."
 },
 {
 "t": "end",
@@ -379,7 +411,8 @@ window.REELS = [
 "Para explicar lo que puede hacerse con un material, usa « can be + participio»: «Copper…",
 "Para comparar: twice as strong as , far more resistant than , the lightest of the three…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cada propiedad tiene adjetivo y sustantivo: strong → strength; hard → hardness; tough → toughness; ductile → ductility; brittle → brittleness; stiff → stiffness. Para explicar lo que puede hacerse con un material, usa « can be + participio»: «Copper can be drawn into wires» (dúctil); «Steel can’t be stretched easily» (es rígido). Con esto ya tienes lo importante de propiedades: adjetivo, sustantivo y «can be + participio»."
 }
 ]
 },
@@ -395,7 +428,8 @@ window.REELS = [
 "text": "Propiedades de los materiales en inglés",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con propiedades de los materiales en inglés."
 },
 {
 "t": "steps",
@@ -406,7 +440,8 @@ window.REELS = [
 "Adjetivos de comportamiento: brittle (frágil), elastic (elástico), conductive (conductor)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, strength (resistencia), hardness (dureza), ductility (ductilidad), toughness (tenacidad), density (densidad). Después, corrosion resistance (resistencia a la corrosión). Y por último, adjetivos de comportamiento: brittle (frágil), elastic (elástico), conductive (conductor)."
 },
 {
 "t": "end",
@@ -415,7 +450,8 @@ window.REELS = [
 "Corrosion resistance (resistencia a la corrosión).",
 "Adjetivos de comportamiento: brittle (frágil), elastic (elástico), conductive…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Strength (resistencia), hardness (dureza), ductility (ductilidad), toughness (tenacidad), density (densidad). Corrosion resistance (resistencia a la corrosión). Con esto ya tienes lo importante de propiedades de los materiales en inglés."
 }
 ]
 },
@@ -431,7 +467,8 @@ window.REELS = [
 "text": "Describir un ensayo",
 "sub": "Un ensayo se describe con purpose (objetivo), procedure (procedimiento) y result (resultado).",
 "d": 6,
-"cap": "Un ensayo se describe con purpose (objetivo), procedure (procedimiento) y result (resultado)."
+"cap": "Un ensayo se describe con purpose (objetivo), procedure (procedimiento) y result (resultado).",
+"say": "Vamos con describir un ensayo. Un ensayo se describe con purpose (objetivo), procedure (procedimiento) y result (resultado). Usa el pasado para lo ocurrido en el laboratorio: The sample was stretched until it fractured."
 },
 {
 "t": "steps",
@@ -441,14 +478,16 @@ window.REELS = [
 "The specimen failed (la muestra falló) frente a The specimen broke ; el primero es más técnico."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, tensile strength = resistencia a tracción. Yield point = límite elástico. Y por último, the specimen failed (la muestra falló) frente a The specimen broke; el primero es más técnico."
 },
 {
 "t": "text",
 "head": "Falsos amigos frecuentes",
 "body": "Actually significa «en realidad», no «actualmente» ( currently ).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Actually significa «en realidad», no «actualmente» ( currently ). Assist significa «ayudar», no «asistir a un evento». Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -457,7 +496,8 @@ window.REELS = [
 "Tensile strength = resistencia a tracción. Yield point = límite elástico.",
 "The specimen failed (la muestra falló) frente a The specimen broke ; el primero es más…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un ensayo se describe con purpose (objetivo), procedure (procedimiento) y result (resultado). Tensile strength = resistencia a tracción. Yield point = límite elástico. Con esto ya tienes lo importante de describir un ensayo."
 }
 ]
 },
@@ -473,7 +513,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -485,14 +526,16 @@ window.REELS = [
 "Usa la pasiva para los procesos («the sole is moulded from TPU») y la activa para las…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, para el ejercicio tipo tabla: lee cada descripción y subraya el verbo o adjetivo clave («doesn’t weigh very much» ⇒ lightweight). Después, traduce la idea, no la palabra: «no se rompe al golpearlo» ⇒ tough o impact resistant, no «unbreakable». Luego, al describir un objeto, sigue el orden: qué es → de qué está hecho → qué propiedades tiene → para qué sirve. Y por último, usa la pasiva para los procesos («the sole is moulded from TPU») y la activa para las propiedades («TPU returns to its original shape»)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Made of / made from : la confusión más penalizada. Of si el material sigue siendo reconocible, from si se ha transformado. Decir «resistent» o «resistence»: es resistant y resistance . Usar…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Made of / made from : la confusión más penalizada. Of si el material sigue siendo reconocible, from si se ha transformado."
 },
 {
 "t": "end",
@@ -501,7 +544,8 @@ window.REELS = [
 "Traduce la idea, no la palabra: «no se rompe al golpearlo» ⇒ tough o impact resistant …",
 "Al describir un objeto, sigue el orden: qué es → de qué está hecho → qué propiedades…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para el ejercicio tipo tabla: lee cada descripción y subraya el verbo o adjetivo clave («doesn’t weigh very much» ⇒ lightweight). Traduce la idea, no la palabra: «no se rompe al golpearlo» ⇒ tough o impact resistant, no «unbreakable». Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -517,7 +561,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado (Ejercicio de la clase 2.) Lee estas descripciones de los materiales de una zapatilla deportiva y completa la…",
 "d": 6,
-"cap": "Enunciado (Ejercicio de la clase 2.) Lee estas descripciones de los materiales de una zapatilla deportiva y completa la tabla con las dos propiedades…"
+"cap": "Enunciado (Ejercicio de la clase 2.) Lee estas descripciones de los materiales de una zapatilla deportiva y completa la tabla con las dos propiedades…",
+"say": "Vamos con tarea tipo. Enunciado (Ejercicio de la clase 2.) Lee estas descripciones de los materiales de una zapatilla deportiva y completa la tabla con las dos propiedades clave de cada uno. Carbon fibre, which is used for the upper top of the shoe, doesn’t weigh very much, and it can be bent easily."
 },
 {
 "t": "steps",
@@ -528,7 +573,8 @@ window.REELS = [
 "Aramid fibre is also used for the upper top; it can’t be stretched easily, and it can…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Ejercicio de la clase 2.) Lee estas descripciones de los materiales de una zapatilla deportiva y completa la tabla con las dos propiedades clave de cada uno. La segunda: carbon fibre, which is used for the upper top of the shoe, doesn’t weigh very much, and it can be bent easily. Y la tercera: aramid fibre is also used for the upper top; it can’t be stretched easily, and it can withstand a heavy blow without breaking."
 },
 {
 "t": "end",
@@ -537,7 +583,8 @@ window.REELS = [
 "Carbon fibre, which is used for the upper top of the shoe, doesn’t weigh very much, and…",
 "Aramid fibre is also used for the upper top; it can’t be stretched easily, and it can…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Ejercicio de la clase 2.) Lee estas descripciones de los materiales de una zapatilla deportiva y completa la tabla con las dos propiedades clave de cada uno. Carbon fibre, which is used for the upper top of the shoe, doesn’t weigh very much, and it can be bent easily. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -553,7 +600,8 @@ window.REELS = [
 "text": "Manufacturing en 30 s",
 "sub": "Objetivo: describir procesos de fabricación con la pasiva y la secuencia correcta, y dominar los verbos de conformado…",
 "d": 6,
-"cap": "Objetivo: describir procesos de fabricación con la pasiva y la secuencia correcta, y dominar los verbos de conformado, unión y acabado."
+"cap": "Objetivo: describir procesos de fabricación con la pasiva y la secuencia correcta, y dominar los verbos de conformado, unión y acabado.",
+"say": "En un minuto, lo esencial de manufacturing. Objetivo: describir procesos de fabricación con la pasiva y la secuencia correcta, y dominar los verbos de conformado, unión y acabado."
 },
 {
 "t": "steps",
@@ -565,7 +613,8 @@ window.REELS = [
 "Cuidado con weld / solder : weld funde los metales base (soldadura fuerte estructural); solder…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, describir un proceso es la tarea escrita más frecuente del portafolio, y tiene una receta: presente simple en pasiva + conectores de secuencia. Después, se usa pasiva porque importa el proceso, no quién lo hace : «the parts are welded», no «the worker welds the parts». Luego, los verbos se agrupan en familias: conformado (cast, forge, extrude, mould, press), mecanizado (drill, mill, turn, grind, cut), unión (weld, solder, braze, rivet, bolt, glue) y acabado (polish, paint, coat, anodise, plate). Y por último, cuidado con weld / solder : weld funde los metales base (soldadura fuerte estructural); solder usa estaño sin fundir las piezas (soldadura electrónica)."
 },
 {
 "t": "end",
@@ -574,7 +623,8 @@ window.REELS = [
 "Describir un proceso es la tarea escrita más frecuente del portafolio, y tiene una…",
 "Se usa pasiva porque importa el proceso, no quién lo hace : «the parts are welded», no…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: describir procesos de fabricación con la pasiva y la secuencia correcta, y dominar los verbos de conformado, unión y acabado. Describir un proceso es la tarea escrita más frecuente del portafolio, y tiene una receta: presente simple en pasiva + conectores de secuencia. Con esto ya tienes lo importante de manufacturing."
 }
 ]
 },
@@ -590,7 +640,8 @@ window.REELS = [
 "text": "La pasiva de proceso",
 "sub": "Para describir cómo se fabrica algo no importa quién lo hace, sino qué se hace : se usa la pasiva en presente (« is/are…",
 "d": 6,
-"cap": "Para describir cómo se fabrica algo no importa quién lo hace, sino qué se hace : se usa la pasiva en presente (« is/are + participio »)."
+"cap": "Para describir cómo se fabrica algo no importa quién lo hace, sino qué se hace : se usa la pasiva en presente (« is/are + participio »).",
+"say": "Vamos con la pasiva de proceso. Para describir cómo se fabrica algo no importa quién lo hace, sino qué se hace : se usa la pasiva en presente (« is/are + participio »). Active: «Workers cut the sheet to size»."
 },
 {
 "t": "steps",
@@ -601,7 +652,8 @@ window.REELS = [
 "Pasiva: «The sheet is cut to size»."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: para describir cómo se fabrica algo no importa quién lo hace, sino qué se hace : se usa la pasiva en presente (« is/are + participio »). La segunda: active: «Workers cut the sheet to size». Y la tercera: pasiva: «The sheet is cut to size»."
 },
 {
 "t": "end",
@@ -610,7 +662,8 @@ window.REELS = [
 "Active: «Workers cut the sheet to size».",
 "Pasiva: «The sheet is cut to size»."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para describir cómo se fabrica algo no importa quién lo hace, sino qué se hace : se usa la pasiva en presente (« is/are + participio »). Active: «Workers cut the sheet to size». Con esto ya tienes lo importante de la pasiva de proceso."
 }
 ]
 },
@@ -626,7 +679,8 @@ window.REELS = [
 "text": "Conectores de secuencia, causa y propósito",
 "sub": "Una descripción de proceso ordenada usa: First, …",
 "d": 6,
-"cap": "Una descripción de proceso ordenada usa: First, …"
+"cap": "Una descripción de proceso ordenada usa: First, …",
+"say": "Vamos con conectores de secuencia, causa y propósito. Una descripción de proceso ordenada usa: First, …. Once the metal has cooled, …."
 },
 {
 "t": "steps",
@@ -637,7 +691,8 @@ window.REELS = [
 "Para la causa: because of / due to + sustantivo y as a result, therefore, consequently (frase…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una descripción de proceso ordenada usa: First, …. La segunda: once the metal has cooled, …. Y la tercera: para la causa: because of / due to + sustantivo y as a result, therefore, consequently (frase nueva)."
 },
 {
 "t": "end",
@@ -646,7 +701,8 @@ window.REELS = [
 "Once the metal has cooled, …",
 "Para la causa: because of / due to + sustantivo y as a result, therefore, consequently…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una descripción de proceso ordenada usa: First, …. Once the metal has cooled, …. Con esto ya tienes lo importante de conectores de secuencia, causa y propósito."
 }
 ]
 },
@@ -662,7 +718,8 @@ window.REELS = [
 "text": "Procesos de fabricación",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con procesos de fabricación."
 },
 {
 "t": "steps",
@@ -673,7 +730,8 @@ window.REELS = [
 "Welding (soldadura), forging (forja), stamping (estampación), injection molding (moldeo por…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, casting (fundición): verter metal fundido en un molde. Después, machining (mecanizado): quitar material con herramientas. Drilling (taladrado), milling (fresado), turning (torneado). Y por último, welding (soldadura), forging (forja), stamping (estampación), injection molding (moldeo por inyección)."
 },
 {
 "t": "end",
@@ -682,7 +740,8 @@ window.REELS = [
 "Machining (mecanizado): quitar material con herramientas. Drilling (taladrado), milling…",
 "Welding (soldadura), forging (forja), stamping (estampación), injection molding (moldeo…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Casting (fundición): verter metal fundido en un molde. Machining (mecanizado): quitar material con herramientas. Drilling (taladrado), milling (fresado), turning (torneado). Con esto ya tienes lo importante de procesos de fabricación."
 }
 ]
 },
@@ -698,7 +757,8 @@ window.REELS = [
 "text": "Describir una secuencia de fabricación",
 "sub": "La voz pasiva es habitual: is machined, are welded, has been coated .",
 "d": 6,
-"cap": "La voz pasiva es habitual: is machined, are welded, has been coated ."
+"cap": "La voz pasiva es habitual: is machined, are welded, has been coated .",
+"say": "Vamos con describir una secuencia de fabricación. La voz pasiva es habitual: is machined, are welded, has been coated. En un proceso, la pasiva da el foco al producto, no al operario."
 },
 {
 "t": "steps",
@@ -709,14 +769,16 @@ window.REELS = [
 "Finally, the surface is polished. (finalmente, la superficie se pule)"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, the blank is cut to size. (la pieza en bruto se corta a medida). Después, the part is then machined on a CNC lathe. (la pieza se mecaniza en un torno CNC). Y por último, finally, the surface is polished. (finalmente, la superficie se pule)."
 },
 {
 "t": "text",
 "head": "Tolerancias y medidas",
 "body": "Tolerance = tolerancia.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Tolerance = tolerancia. Dimension = cota. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -725,7 +787,8 @@ window.REELS = [
 "The blank is cut to size. (la pieza en bruto se corta a medida)",
 "The part is then machined on a CNC lathe. (la pieza se mecaniza en un torno CNC)"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La voz pasiva es habitual: is machined, are welded, has been coated. The blank is cut to size. (la pieza en bruto se corta a medida). Con esto ya tienes lo importante de describir una secuencia de fabricación."
 }
 ]
 },
@@ -741,7 +804,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -753,14 +817,16 @@ window.REELS = [
 "Menciona los parámetros (temperatura, presión, tiempo) con las preposiciones correctas: at 300…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, haz un diagrama de bloques del proceso antes de escribir: una frase por bloque. Después, escribe cada frase en pasiva presente y añade el conector al principio. Luego, añade el propósito de los pasos que lo necesiten: «…in order to remove impurities», «…so that the surface is protected». Y por último, menciona los parámetros (temperatura, presión, tiempo) con las preposiciones correctas: at 300 °C, under pressure, for two hours."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Escribir el proceso en activa con «we» : en un texto técnico se prefiere la pasiva impersonal. Repetir then en todas las frases. Confundir to mould (moldear) con to mill (fresar) o to melt…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Escribir el proceso en activa con «we» : en un texto técnico se prefiere la pasiva impersonal. Repetir then en todas las frases."
 },
 {
 "t": "end",
@@ -769,7 +835,8 @@ window.REELS = [
 "Escribe cada frase en pasiva presente y añade el conector al principio.",
 "Añade el propósito de los pasos que lo necesiten: «…in order to remove impurities»…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Haz un diagrama de bloques del proceso antes de escribir: una frase por bloque. Escribe cada frase en pasiva presente y añade el conector al principio. Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -785,7 +852,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Escribe un párrafo de 8 a 10 frases describiendo el proceso de fabricación de una carcasa de aluminio, a…",
 "d": 6,
-"cap": "Enunciado Escribe un párrafo de 8 a 10 frases describiendo el proceso de fabricación de una carcasa de aluminio, a partir de estos pasos: fundir el…"
+"cap": "Enunciado Escribe un párrafo de 8 a 10 frases describiendo el proceso de fabricación de una carcasa de aluminio, a partir de estos pasos: fundir el…",
+"say": "Vamos con tarea tipo. Enunciado Escribe un párrafo de 8 a 10 frases describiendo el proceso de fabricación de una carcasa de aluminio, a partir de estos pasos: fundir el aluminio · colar en molde · enfriar · desmoldear · mecanizar (fresar y taladrar) · desbarbar · anodizar · inspeccionar · embalar. ✓ Ver solución paso a paso First, aluminium ingots are melted in a furnace at approximately 700 °C. The molten metal is then poured into a die, where it is left to solidify."
 },
 {
 "t": "steps",
@@ -796,7 +864,8 @@ window.REELS = [
 "Once the casting has cooled down, it is removed from the mould."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Escribe un párrafo de 8 a 10 frases describiendo el proceso de fabricación de una carcasa de aluminio, a partir de estos pasos: fundir el aluminio · colar en molde · enfriar · desmoldear · mecanizar (fresar y taladrar) · desbarbar · anodizar · inspeccionar · embalar. ✓ Ver solución paso a paso First, aluminium ingots are melted in a furnace at approximately 700 °C. La segunda: the molten metal is then poured into a die, where it is left to solidify. Y la tercera: once the casting has cooled down, it is removed from the mould."
 },
 {
 "t": "end",
@@ -805,7 +874,8 @@ window.REELS = [
 "The molten metal is then poured into a die, where it is left to solidify.",
 "Once the casting has cooled down, it is removed from the mould."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. The molten metal is then poured into a die, where it is left to solidify. Once the casting has cooled down, it is removed from the mould. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -821,7 +891,8 @@ window.REELS = [
 "text": "Voz pasiva en la descripción de procesos",
 "sub": "La pasiva coloca en primer lugar lo que le ocurre al material; se forma con be + participio.",
 "d": 6,
-"cap": "La pasiva coloca en primer lugar lo que le ocurre al material; se forma con be + participio."
+"cap": "La pasiva coloca en primer lugar lo que le ocurre al material; se forma con be + participio.",
+"say": "Vamos con voz pasiva en la descripción de procesos. La pasiva coloca en primer lugar lo que le ocurre al material; se forma con be + participio. Vídeos para aprender y practicar."
 },
 {
 "t": "steps",
@@ -832,7 +903,8 @@ window.REELS = [
 "Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la pasiva coloca en primer lugar lo que le ocurre al material; se forma con be + participio. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
 },
 {
 "t": "end",
@@ -841,7 +913,8 @@ window.REELS = [
 "Vídeos para aprender y practicar",
 "Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La pasiva coloca en primer lugar lo que le ocurre al material; se forma con be + participio. Vídeos para aprender y practicar. Con esto ya tienes lo importante de voz pasiva en la descripción de procesos."
 }
 ]
 },
@@ -857,7 +930,8 @@ window.REELS = [
 "text": "Technology: describing devices en 30 s",
 "sub": "Objetivo: describir qué es un dispositivo, cómo funciona y para qué sirve: definiciones, oraciones de relativo…",
 "d": 6,
-"cap": "Objetivo: describir qué es un dispositivo, cómo funciona y para qué sirve: definiciones, oraciones de relativo, estructuras de función y lenguaje de…"
+"cap": "Objetivo: describir qué es un dispositivo, cómo funciona y para qué sirve: definiciones, oraciones de relativo, estructuras de función y lenguaje de…",
+"say": "En un minuto, lo esencial de technology: describing devices. Objetivo: describir qué es un dispositivo, cómo funciona y para qué sirve: definiciones, oraciones de relativo, estructuras de función y lenguaje de instrucciones."
 },
 {
 "t": "steps",
@@ -869,7 +943,8 @@ window.REELS = [
 "Para la función hay dos estructuras equivalentes: used for + -ing y used to + infinitivo .…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, definir y describir es la competencia central de la asignatura: aparece en la prueba escrita, en el portafolio y en la presentación oral. Después, una definición técnica tiene tres partes: término + categoría + rasgo distintivo. «A transducer is a device which converts one form of energy into another». Luego, la categoría casi siempre es una de estas: device, component, instrument, machine, system, tool, piece of equipment. Y por último, para la función hay dos estructuras equivalentes: used for + -ing y used to + infinitivo. Mezclarlas es el error más corregido."
 },
 {
 "t": "end",
@@ -878,7 +953,8 @@ window.REELS = [
 "Definir y describir es la competencia central de la asignatura: aparece en la prueba…",
 "Una definición técnica tiene tres partes: término + categoría + rasgo distintivo . «A…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: describir qué es un dispositivo, cómo funciona y para qué sirve: definiciones, oraciones de relativo, estructuras de función y lenguaje de instrucciones. Definir y describir es la competencia central de la asignatura: aparece en la prueba escrita, en el portafolio y en la presentación oral. Con esto ya tienes lo importante de technology: describing devices."
 }
 ]
 },
@@ -894,7 +970,8 @@ window.REELS = [
 "text": "Definir un dispositivo: la fórmula de una frase",
 "sub": "Una buena definición tiene término + categoría + rasgo que lo distingue : «A thermostat is a device that keeps a…",
 "d": 6,
-"cap": "Una buena definición tiene término + categoría + rasgo que lo distingue : «A thermostat is a device that keeps a temperature constant»."
+"cap": "Una buena definición tiene término + categoría + rasgo que lo distingue : «A thermostat is a device that keeps a temperature constant».",
+"say": "Vamos con definir un dispositivo: la fórmula de una frase. Una buena definición tiene término + categoría + rasgo que lo distingue : «A thermostat is a device that keeps a temperature constant». Variantes: «___ refers to…», «___ is known as…», «___ can be defined as…»."
 },
 {
 "t": "steps",
@@ -905,7 +982,8 @@ window.REELS = [
 "Después se añade la función con used for + -ing («It is used for measuring pressure») o used…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una buena definición tiene término + categoría + rasgo que lo distingue : «A thermostat is a device that keeps a temperature constant». La segunda: variantes: «___ refers to…», «___ is known as…», «___ can be defined as…». Y la tercera: después se añade la función con used for + -ing («It is used for measuring pressure») o used to + infinitivo («It is used to measure pressure»): ambas son correctas, pero nunca «used for measure»."
 },
 {
 "t": "end",
@@ -914,7 +992,8 @@ window.REELS = [
 "Variantes: «___ refers to…», «___ is known as…», «___ can be defined as…».",
 "Después se añade la función con used for + -ing («It is used for measuring pressure») o…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una buena definición tiene término + categoría + rasgo que lo distingue : «A thermostat is a device that keeps a temperature constant». Variantes: «___ refers to…», «___ is known as…», «___ can be defined as…». Con esto ya tienes lo importante de definir un dispositivo: la fórmula de una frase."
 }
 ]
 },
@@ -930,7 +1009,8 @@ window.REELS = [
 "text": "Composición, posición y funcionamiento",
 "sub": "Composición: «It consists of three parts» (con of ), pero «It comprises three parts» (sin of ) y «It is made up of …».",
 "d": 6,
-"cap": "Composición: «It consists of three parts» (con of ), pero «It comprises three parts» (sin of ) y «It is made up of …»."
+"cap": "Composición: «It consists of three parts» (con of ), pero «It comprises three parts» (sin of ) y «It is made up of …».",
+"say": "Vamos con composición, posición y funcionamiento. Composición: «It consists of three parts» (con of ), pero «It comprises three parts» (sin of ) y «It is made up of …». Posición: at the top/bottom, on the left/right, mounted on, attached to, fitted with."
 },
 {
 "t": "steps",
@@ -941,7 +1021,8 @@ window.REELS = [
 "Funcionamiento con causa-efecto: « When the button is pressed, the valve opens."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: composición: «It consists of three parts» (con of ), pero «It comprises three parts» (sin of ) y «It is made up of …». La segunda: posición: at the top/bottom, on the left/right, mounted on, attached to, fitted with. Y la tercera: funcionamiento con causa-efecto: « When the button is pressed, the valve opens."
 },
 {
 "t": "end",
@@ -950,7 +1031,8 @@ window.REELS = [
 "Posición: at the top/bottom, on the left/right, mounted on, attached to, fitted with .",
 "Funcionamiento con causa-efecto: « When the button is pressed, the valve opens."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Composición: «It consists of three parts» (con of ), pero «It comprises three parts» (sin of ) y «It is made up of …». Posición: at the top/bottom, on the left/right, mounted on, attached to, fitted with. Con esto ya tienes lo importante de composición, posición y funcionamiento."
 }
 ]
 },
@@ -966,7 +1048,8 @@ window.REELS = [
 "text": "Describir un dispositivo",
 "sub": "Al describir un dispositivo, se dice qué es , para qué sirve y cómo funciona .",
 "d": 6,
-"cap": "Cada parte se describe con su función."
+"cap": "Cada parte se describe con su función.",
+"say": "Vamos con describir un dispositivo. Al describir un dispositivo, se dice qué es, para qué sirve y cómo funciona. Cada parte se describe con su función."
 },
 {
 "t": "steps",
@@ -977,14 +1060,16 @@ window.REELS = [
 "The sensor detects… , the motor drives… , the valve regulates… ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, it consists of… / It is made up of… (está formado por). Después, it is used to… / It serves to… (sirve para). Y por último, the sensor detects…, the motor drives…, the valve regulates…."
 },
 {
 "t": "text",
 "head": "Partes de un dispositivo: vocabulario",
 "body": "Housing (carcasa), shaft (eje), bearing (rodamiento), gear (engranaje), spring (muelle), switch (interruptor).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Housing (carcasa), shaft (eje), bearing (rodamiento), gear (engranaje), spring (muelle), switch (interruptor). Input (entrada), output (salida), feedback (realimentación). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -993,7 +1078,8 @@ window.REELS = [
 "It consists of… / It is made up of… (está formado por).",
 "It is used to… / It serves to… (sirve para)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Al describir un dispositivo, se dice qué es, para qué sirve y cómo funciona. It consists of… / It is made up of… (está formado por). Con esto ya tienes lo importante de describir un dispositivo."
 }
 ]
 },
@@ -1009,7 +1095,8 @@ window.REELS = [
 "text": "Relación de causa y efecto",
 "sub": "Para explicar por qué ocurre algo usa because , since , as a result , therefore .",
 "d": 6,
-"cap": "Para explicar por qué ocurre algo usa because , since , as a result , therefore ."
+"cap": "Para explicar por qué ocurre algo usa because , since , as a result , therefore .",
+"say": "Vamos con relación de causa y efecto. Para explicar por qué ocurre algo usa because, since, as a result, therefore. Por ejemplo: The current increases, so the motor speed rises."
 },
 {
 "t": "steps",
@@ -1019,7 +1106,8 @@ window.REELS = [
 "Por ejemplo: The current increases, so the motor speed rises."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: para explicar por qué ocurre algo usa because, since, as a result, therefore. La segunda: por ejemplo: The current increases, so the motor speed rises."
 },
 {
 "t": "end",
@@ -1027,7 +1115,8 @@ window.REELS = [
 "Para explicar por qué ocurre algo usa because , since , as a result , therefore .",
 "Por ejemplo: The current increases, so the motor speed rises."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para explicar por qué ocurre algo usa because, since, as a result, therefore. Por ejemplo: The current increases, so the motor speed rises. Con esto ya tienes lo importante de relación de causa y efecto."
 }
 ]
 },
@@ -1043,7 +1132,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -1055,14 +1145,16 @@ window.REELS = [
 "Termina con las prestaciones y las limitaciones."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, empieza por la definición en una frase : término, categoría y rasgo distintivo. Después, sigue con la composición («It consists of…») y la posición relativa de las partes. Luego, explica el funcionamiento con una cadena causa-efecto: when / as soon as → this causes → as a result. Y por último, termina con las prestaciones y las limitaciones."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Mezclar used for -ing con used to + infinitivo : «used for measure» y «used to measuring» son ambos incorrectos. Escribir consists in (significa «consiste en» sólo en sentido abstracto) en…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Mezclar used for -ing con used to + infinitivo : «used for measure» y «used to measuring» son ambos incorrectos. Escribir consists in (significa «consiste en» sólo en sentido abstracto) en lugar de consists of."
 },
 {
 "t": "end",
@@ -1071,7 +1163,8 @@ window.REELS = [
 "Sigue con la composición («It consists of…») y la posición relativa de las partes.",
 "Explica el funcionamiento con una cadena causa-efecto: when / as soon as → this causes…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Empieza por la definición en una frase : término, categoría y rasgo distintivo. Sigue con la composición («It consists of…») y la posición relativa de las partes. Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -1087,7 +1180,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Describe un dispositivo en un párrafo de 6 a 8 frases con esta estructura: definición, composición…",
 "d": 6,
-"cap": "Enunciado Describe un dispositivo en un párrafo de 6 a 8 frases con esta estructura: definición, composición, funcionamiento, prestaciones y una…"
+"cap": "Enunciado Describe un dispositivo en un párrafo de 6 a 8 frases con esta estructura: definición, composición, funcionamiento, prestaciones y una…",
+"say": "Vamos con tarea tipo. Enunciado Describe un dispositivo en un párrafo de 6 a 8 frases con esta estructura: definición, composición, funcionamiento, prestaciones y una advertencia de seguridad. Hazlo con un sensor de temperatura industrial (termopar con transmisor 4-20 mA). ✓ Ver solución paso a paso A thermocouple is a temperature sensor which consists of two wires of different metals joined at one end."
 },
 {
 "t": "steps",
@@ -1098,7 +1192,8 @@ window.REELS = [
 "When the junction is heated, a small voltage is generated, and this voltage varies with the…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Describe un dispositivo en un párrafo de 6 a 8 frases con esta estructura: definición, composición, funcionamiento, prestaciones y una advertencia de seguridad. La segunda: hazlo con un sensor de temperatura industrial (termopar con transmisor 4-20 mA). ✓ Ver solución paso a paso A thermocouple is a temperature sensor which consists of two wires of different metals joined at one end. Y la tercera: when the junction is heated, a small voltage is generated, and this voltage varies with the temperature difference between the measuring junction and the reference junction."
 },
 {
 "t": "end",
@@ -1107,7 +1202,8 @@ window.REELS = [
 "Hazlo con un sensor de temperatura industrial (termopar con transmisor 4-20 mA). ✓ Ver…",
 "When the junction is heated, a small voltage is generated, and this voltage varies with…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Describe un dispositivo en un párrafo de 6 a 8 frases con esta estructura: definición, composición, funcionamiento, prestaciones y una advertencia de seguridad. When the junction is heated, a small voltage is generated, and this voltage varies with the temperature difference between the measuring junction and the reference junction. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -1123,7 +1219,8 @@ window.REELS = [
 "text": "Electronics en 30 s",
 "sub": "Objetivo: manejar el vocabulario de circuitos, componentes y medidas, y leer textos técnicos de electrónica sin…",
 "d": 6,
-"cap": "Objetivo: manejar el vocabulario de circuitos, componentes y medidas, y leer textos técnicos de electrónica sin tropezar con los falsos amigos del…"
+"cap": "Objetivo: manejar el vocabulario de circuitos, componentes y medidas, y leer textos técnicos de electrónica sin tropezar con los falsos amigos del…",
+"say": "En un minuto, lo esencial de electronics. Objetivo: manejar el vocabulario de circuitos, componentes y medidas, y leer textos técnicos de electrónica sin tropezar con los falsos amigos del campo."
 },
 {
 "t": "steps",
@@ -1135,7 +1232,8 @@ window.REELS = [
 "En textos de electrónica abundan los compuestos de tres o cuatro palabras : printed circuit…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, es el primer bloque de discipline-specific para GIEyA: el vocabulario coincide casi literalmente con el de Análisis de Circuitos y Electrónica Industrial, pero en inglés. Después, patrón importante: para cada magnitud hay un componente y una propiedad con sufijos distintos: resistor/resistance, capacitor/capacitance, inductor/inductance. Luego, los verbos de medida llevan preposiciones fijas: measure across (tensión), measure through (corriente), connect in series / in parallel, plug into. Y por último, en textos de electrónica abundan los compuestos de tres o cuatro palabras : printed circuit board, surface-mount device, analogue-to-digital converter. Se leen de derecha a izquierda."
 },
 {
 "t": "end",
@@ -1144,7 +1242,8 @@ window.REELS = [
 "Es el primer bloque de discipline-specific para GIEyA: el vocabulario coincide casi…",
 "Patrón importante: para cada magnitud hay un componente y una propiedad con sufijos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: manejar el vocabulario de circuitos, componentes y medidas, y leer textos técnicos de electrónica sin tropezar con los falsos amigos del campo. Es el primer bloque de discipline-specific para GIEyA: el vocabulario coincide casi literalmente con el de Análisis de Circuitos y Electrónica Industrial, pero en inglés. Con esto ya tienes lo importante de electronics."
 }
 ]
 },
@@ -1160,7 +1259,8 @@ window.REELS = [
 "text": "Preposiciones en circuitos",
 "sub": "Las preposiciones no se pueden elegir al azar : «the voltage across the resistor» (entre sus extremos), «the current…",
 "d": 6,
-"cap": "Las preposiciones no se pueden elegir al azar : «the voltage across the resistor» (entre sus extremos), «the current through the branch», «connected…"
+"cap": "Las preposiciones no se pueden elegir al azar : «the voltage across the resistor» (entre sus extremos), «the current through the branch», «connected…",
+"say": "Vamos con preposiciones en circuitos. Las preposiciones no se pueden elegir al azar : «the voltage across the resistor» (entre sus extremos), «the current through the branch», «connected in series with / in parallel with », «a resistor between the node and ground», « referenced to ground». Memoriza el verbo con su preposición: to supply X with Y, to drive a load, to switch on/off, to short out, to blow a fuse."
 },
 {
 "t": "steps",
@@ -1170,7 +1270,8 @@ window.REELS = [
 "Memoriza el verbo con su preposición: to supply X with Y , to drive a load , to switch on/off…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: las preposiciones no se pueden elegir al azar : «the voltage across the resistor» (entre sus extremos), «the current through the branch», «connected in series with / in parallel with », «a resistor between the node and ground», « referenced to ground». La segunda: memoriza el verbo con su preposición: to supply X with Y, to drive a load, to switch on/off, to short out, to blow a fuse."
 },
 {
 "t": "end",
@@ -1178,7 +1279,8 @@ window.REELS = [
 "Las preposiciones no se pueden elegir al azar : «the voltage across the resistor»…",
 "Memoriza el verbo con su preposición: to supply X with Y , to drive a load , to switch…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Memoriza el verbo con su preposición: to supply X with Y, to drive a load, to switch on/off, to short out, to blow a fuse. Con esto ya tienes lo importante de preposiciones en circuitos."
 }
 ]
 },
@@ -1194,7 +1296,8 @@ window.REELS = [
 "text": "Compuestos nominales y siglas",
 "sub": "En inglés técnico se apilan sustantivos y el último es el núcleo: surface-mount technology (tecnología de montaje…",
 "d": 6,
-"cap": "En inglés técnico se apilan sustantivos y el último es el núcleo: surface-mount technology (tecnología de montaje superficial), printed circuit board…"
+"cap": "En inglés técnico se apilan sustantivos y el último es el núcleo: surface-mount technology (tecnología de montaje superficial), printed circuit board…",
+"say": "Vamos con compuestos nominales y siglas. En inglés técnico se apilan sustantivos y el último es el núcleo: surface-mount technology (tecnología de montaje superficial), printed circuit board (placa de circuito impreso), power supply unit. Lee de derecha a izquierda."
 },
 {
 "t": "steps",
@@ -1205,7 +1308,8 @@ window.REELS = [
 "Siglas frecuentes: PCB, LED, IC, ADC/DAC, PWM, PSU, EMC, RMS."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en inglés técnico se apilan sustantivos y el último es el núcleo: surface-mount technology (tecnología de montaje superficial), printed circuit board (placa de circuito impreso), power supply unit. La segunda: lee de derecha a izquierda. Y la tercera: siglas frecuentes: PCB, LED, IC, ADC/DAC, PWM, PSU, EMC, RMS."
 },
 {
 "t": "end",
@@ -1214,7 +1318,8 @@ window.REELS = [
 "Lee de derecha a izquierda .",
 "Siglas frecuentes: PCB, LED, IC, ADC/DAC, PWM, PSU, EMC, RMS."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En inglés técnico se apilan sustantivos y el último es el núcleo: surface-mount technology (tecnología de montaje superficial), printed circuit board (placa de circuito impreso), power supply unit. Lee de derecha a izquierda. Con esto ya tienes lo importante de compuestos nominales y siglas."
 }
 ]
 },
@@ -1230,7 +1335,8 @@ window.REELS = [
 "text": "Vocabulario de electrónica",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con vocabulario de electrónica."
 },
 {
 "t": "steps",
@@ -1240,14 +1346,16 @@ window.REELS = [
 "Diode (diodo), transistor , amplifier (amplificador), circuit board (placa de circuito…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, voltage (tensión), current (corriente), resistance (resistencia), capacitance (capacidad). Y por último, diode (diodo), transistor, amplifier (amplificador), circuit board (placa de circuito impreso)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Current es la corriente (A) y voltage la tensión (V). Las dos palabras se confunden mucho en exámenes orales.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Current es la corriente (A) y voltage la tensión (V). Las dos palabras se confunden mucho en exámenes orales."
 },
 {
 "t": "end",
@@ -1255,7 +1363,8 @@ window.REELS = [
 "Voltage (tensión), current (corriente), resistance (resistencia), capacitance…",
 "Diode (diodo), transistor , amplifier (amplificador), circuit board (placa de circuito…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Voltage (tensión), current (corriente), resistance (resistencia), capacitance (capacidad). Diode (diodo), transistor, amplifier (amplificador), circuit board (placa de circuito impreso). Con esto ya tienes lo importante de vocabulario de electrónica."
 }
 ]
 },
@@ -1271,7 +1380,8 @@ window.REELS = [
 "text": "Leer un esquema en inglés",
 "sub": "Los esquemas usan ground (masa) y supply o power rail (alimentación).",
 "d": 6,
-"cap": "Los esquemas usan ground (masa) y supply o power rail (alimentación)."
+"cap": "Los esquemas usan ground (masa) y supply o power rail (alimentación).",
+"say": "Vamos con leer un esquema en inglés. Los esquemas usan ground (masa) y supply o power rail (alimentación). Para describir una señal: The output signal is amplified by a factor of ten."
 },
 {
 "t": "steps",
@@ -1282,14 +1392,16 @@ window.REELS = [
 "Resume el funcionamiento global en una frase."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, identifica la entrada y la salida. Después, describe cada etapa con un verbo de acción: amplifies, filters, rectifies. Y por último, resume el funcionamiento global en una frase."
 },
 {
 "t": "text",
 "head": "Frases de explicación técnica",
 "body": "The circuit works by…",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? The circuit works by…. (el circuito funciona…) The output is proportional to the input. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1298,7 +1410,8 @@ window.REELS = [
 "Identifica la entrada y la salida.",
 "Describe cada etapa con un verbo de acción: amplifies, filters, rectifies ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Los esquemas usan ground (masa) y supply o power rail (alimentación). Identifica la entrada y la salida. Con esto ya tienes lo importante de leer un esquema en inglés."
 }
 ]
 },
@@ -1314,7 +1427,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -1326,14 +1440,16 @@ window.REELS = [
 "En comprensión lectora, localiza primero magnitudes y unidades : suelen contener la respuesta."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, ante un compuesto largo, lee de derecha a izquierda : surface-mount technology = tecnología (de) montaje (en) superficie. Después, comprueba siempre si la palabra es el componente o la propiedad antes de traducir. Luego, memoriza las preposiciones junto con el verbo, no por separado. Y por último, en comprensión lectora, localiza primero magnitudes y unidades : suelen contener la respuesta."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Decir alimentation o to aliment : es power supply y to power / to supply . Usar tension por «tensión eléctrica»: es voltage ( tension es tensión mecánica o tirantez). Escribir condensator : es…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Decir alimentation o to aliment : es power supply y to power / to supply. Usar tension por «tensión eléctrica»: es voltage ( tension es tensión mecánica o tirantez)."
 },
 {
 "t": "end",
@@ -1342,7 +1458,8 @@ window.REELS = [
 "Comprueba siempre si la palabra es el componente o la propiedad antes de traducir.",
 "Memoriza las preposiciones junto con el verbo, no por separado."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Ante un compuesto largo, lee de derecha a izquierda : surface-mount technology = tecnología (de) montaje (en) superficie. Comprueba siempre si la palabra es el componente o la propiedad antes de traducir. Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -1358,7 +1475,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Comprensión lectora.",
 "d": 6,
-"cap": "Enunciado Comprensión lectora."
+"cap": "Enunciado Comprensión lectora.",
+"say": "Vamos con tarea tipo. Enunciado Comprensión lectora. Lee el fragmento y responde a las preguntas con tus propias palabras."
 },
 {
 "t": "steps",
@@ -1369,7 +1487,8 @@ window.REELS = [
 "«Regenerative brakes limit the energy loss inherent in traditional braking systems."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Comprensión lectora. La segunda: lee el fragmento y responde a las preguntas con tus propias palabras. Y la tercera: «Regenerative brakes limit the energy loss inherent in traditional braking systems."
 },
 {
 "t": "end",
@@ -1378,7 +1497,8 @@ window.REELS = [
 "Lee el fragmento y responde a las preguntas con tus propias palabras.",
 "«Regenerative brakes limit the energy loss inherent in traditional braking systems."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Comprensión lectora. Lee el fragmento y responde a las preguntas con tus propias palabras. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -1394,7 +1514,8 @@ window.REELS = [
 "text": "Automation & control en 30 s",
 "sub": "Objetivo: manejar la terminología de control automático e instalaciones industriales, y las estructuras condicionales y…",
 "d": 6,
-"cap": "Objetivo: manejar la terminología de control automático e instalaciones industriales, y las estructuras condicionales y de causa-efecto que describen…"
+"cap": "Objetivo: manejar la terminología de control automático e instalaciones industriales, y las estructuras condicionales y de causa-efecto que describen…",
+"say": "En un minuto, lo esencial de automation & control. Objetivo: manejar la terminología de control automático e instalaciones industriales, y las estructuras condicionales y de causa-efecto que describen el comportamiento de un sistema."
 },
 {
 "t": "steps",
@@ -1406,7 +1527,8 @@ window.REELS = [
 "Cuidado con tres falsos amigos frecuentes en este campo: actual (real, no «actual»)…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el vocabulario de control es casi transparente ( controller, sensor, actuator, feedback ), pero las estructuras que lo rodean no: condicionales, causa-efecto y comparación de prestaciones. Después, las condicionales son la columna vertebral de cualquier descripción de automatismo: tipo cero para leyes generales («if the temperature rises, the valve opens») y primera para situaciones concretas («if the sensor fails, the system will shut down»). Luego, la cadena causa-efecto se encadena con this causes…, which results in…, leading to…, hence…. Y por último, cuidado con tres falsos amigos frecuentes en este campo: actual (real, no «actual»), eventually (finalmente) y to control (que sí significa controlar, pero control como sustantivo es «mando» o «regulación», no «control» de inspección, que es check o inspection )."
 },
 {
 "t": "end",
@@ -1415,7 +1537,8 @@ window.REELS = [
 "El vocabulario de control es casi transparente ( controller, sensor, actuator, feedback…",
 "Las condicionales son la columna vertebral de cualquier descripción de automatismo…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: manejar la terminología de control automático e instalaciones industriales, y las estructuras condicionales y de causa-efecto que describen el comportamiento de un sistema. El vocabulario de control es casi transparente ( controller, sensor, actuator, feedback ), pero las estructuras que lo rodean no: condicionales, causa-efecto y comparación de prestaciones. Con esto ya tienes lo importante de automation & control."
 }
 ]
 },
@@ -1431,7 +1554,8 @@ window.REELS = [
 "text": "Condicionales de tipo 0, 1 y 2",
 "sub": "Los tres que más se usan en automatismos: tipo 0 (ley general, siempre cierto): If + presente, presente → «If the…",
 "d": 6,
-"cap": "Los tres que más se usan en automatismos: tipo 0 (ley general, siempre cierto): If + presente, presente → «If the pressure exceeds 5 bar, the valve…"
+"cap": "Los tres que más se usan en automatismos: tipo 0 (ley general, siempre cierto): If + presente, presente → «If the pressure exceeds 5 bar, the valve…",
+"say": "Vamos con condicionales de tipo 0, 1 y 2. Los tres que más se usan en automatismos: tipo 0 (ley general, siempre cierto): If + presente, presente → «If the pressure exceeds 5 bar, the valve opens». Tipo 1 (caso real futuro): If + presente, will + infinitivo → «If the pump fails, the system will switch to the standby unit»."
 },
 {
 "t": "steps",
@@ -1442,7 +1566,8 @@ window.REELS = [
 "Tipo 2 (hipotético): If + pasado, would + infinitivo → «If the gain were higher, the response…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: los tres que más se usan en automatismos: tipo 0 (ley general, siempre cierto): If + presente, presente → «If the pressure exceeds 5 bar, the valve opens». La segunda: tipo 1 (caso real futuro): If + presente, will + infinitivo → «If the pump fails, the system will switch to the standby unit». Y la tercera: tipo 2 (hipotético): If + pasado, would + infinitivo → «If the gain were higher, the response would be faster» (en tipo 2 con to be se usa were )."
 },
 {
 "t": "end",
@@ -1451,7 +1576,8 @@ window.REELS = [
 "Tipo 1 (caso real futuro): If + presente, will + infinitivo → «If the pump fails, the…",
 "Tipo 2 (hipotético): If + pasado, would + infinitivo → «If the gain were higher, the…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Los tres que más se usan en automatismos: tipo 0 (ley general, siempre cierto): If + presente, presente → «If the pressure exceeds 5 bar, the valve opens». Tipo 1 (caso real futuro): If + presente, will + infinitivo → «If the pump fails, the system will switch to the standby unit». Con esto ya tienes lo importante de condicionales de tipo 0, 1 y 2."
 }
 ]
 },
@@ -1467,7 +1593,8 @@ window.REELS = [
 "text": "Describir un lazo de control",
 "sub": "Nombra los elementos con su función: el sensor mide la process variable ; el controller compara con el setpoint y…",
 "d": 6,
-"cap": "Nombra los elementos con su función: el sensor mide la process variable ; el controller compara con el setpoint y calcula la acción; el actuator…"
+"cap": "Nombra los elementos con su función: el sensor mide la process variable ; el controller compara con el setpoint y calcula la acción; el actuator…",
+"say": "Vamos con describir un lazo de control. Nombra los elementos con su función: el sensor mide la process variable; el controller compara con el setpoint y calcula la acción; el actuator actúa sobre la manipulated variable; la disturbance perturba el proceso. Para la respuesta: rise time, settling time, overshoot, steady-state error, damping."
 },
 {
 "t": "steps",
@@ -1478,7 +1605,8 @@ window.REELS = [
 "Estructura de secuencia: condición → acción → resultado , una frase por paso, y nombrando…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: nombra los elementos con su función: el sensor mide la process variable; el controller compara con el setpoint y calcula la acción; el actuator actúa sobre la manipulated variable; la disturbance perturba el proceso. La segunda: para la respuesta: rise time, settling time, overshoot, steady-state error, damping. Y la tercera: estructura de secuencia: condición → acción → resultado, una frase por paso, y nombrando siempre el elemento («the solenoid valve opens», no «it opens»)."
 },
 {
 "t": "end",
@@ -1487,7 +1615,8 @@ window.REELS = [
 "Para la respuesta: rise time, settling time, overshoot, steady-state error, damping .",
 "Estructura de secuencia: condición → acción → resultado , una frase por paso, y…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para la respuesta: rise time, settling time, overshoot, steady-state error, damping. Estructura de secuencia: condición → acción → resultado, una frase por paso, y nombrando siempre el elemento («the solenoid valve opens», no «it opens»). Con esto ya tienes lo importante de describir un lazo de control."
 }
 ]
 },
@@ -1503,7 +1632,8 @@ window.REELS = [
 "text": "Control automático: el lenguaje",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con control automático: el lenguaje."
 },
 {
 "t": "steps",
@@ -1513,7 +1643,8 @@ window.REELS = [
 "Setpoint (valor de consigna), feedback loop (lazo de realimentación), disturbance…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, control system (sistema de control), controller (controlador), actuator (actuador), sensor (sensor). Y por último, setpoint (valor de consigna), feedback loop (lazo de realimentación), disturbance (perturbación)."
 },
 {
 "t": "end",
@@ -1521,7 +1652,8 @@ window.REELS = [
 "Control system (sistema de control), controller (controlador), actuator (actuador)…",
 "Setpoint (valor de consigna), feedback loop (lazo de realimentación), disturbance…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Control system (sistema de control), controller (controlador), actuator (actuador), sensor (sensor). Setpoint (valor de consigna), feedback loop (lazo de realimentación), disturbance (perturbación). Con esto ya tienes lo importante de control automático: el lenguaje."
 }
 ]
 },
@@ -1537,7 +1669,8 @@ window.REELS = [
 "text": "Describir un lazo de control",
 "sub": "Un lazo se describe en orden: the sensor measures the actual value, compares it with the setpoint, and the controller…",
 "d": 6,
-"cap": "Un lazo se describe en orden: the sensor measures the actual value, compares it with the setpoint, and the controller adjusts the actuator."
+"cap": "Un lazo se describe en orden: the sensor measures the actual value, compares it with the setpoint, and the controller adjusts the actuator.",
+"say": "Vamos con describir un lazo de control. Un lazo se describe en orden: the sensor measures the actual value, compares it with the setpoint, and the controller adjusts the actuator. La diferencia entre consigna y medida es el error."
 },
 {
 "t": "steps",
@@ -1547,21 +1680,24 @@ window.REELS = [
 "La diferencia entre consigna y medida es el error ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un lazo se describe en orden: the sensor measures the actual value, compares it with the setpoint, and the controller adjusts the actuator. La segunda: la diferencia entre consigna y medida es el error."
 },
 {
 "t": "text",
 "head": "Tipos de control",
 "body": "Open-loop (lazo abierto) frente a closed-loop (lazo cerrado).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Open-loop (lazo abierto) frente a closed-loop (lazo cerrado). Proportional, integral y derivative (PID): la acción proporcional responde al error actual, la integral al error acumulado y la derivativa a su velocidad de cambio. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Stability es estabilidad, pero stable es «estable», no «fijo». Un sistema stable puede oscilar amortiguado.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Stability es estabilidad, pero stable es «estable», no «fijo». Un sistema stable puede oscilar amortiguado."
 },
 {
 "t": "end",
@@ -1569,7 +1705,8 @@ window.REELS = [
 "Un lazo se describe en orden: the sensor measures the actual value, compares it with…",
 "La diferencia entre consigna y medida es el error ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un lazo se describe en orden: the sensor measures the actual value, compares it with the setpoint, and the controller adjusts the actuator. La diferencia entre consigna y medida es el error. Con esto ya tienes lo importante de describir un lazo de control."
 }
 ]
 },
@@ -1585,7 +1722,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -1597,14 +1735,16 @@ window.REELS = [
 "Al comparar prestaciones, usa comparativos con than y cuantificadores: «significantly faster…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, para describir un automatismo, usa la secuencia condición → acción → resultado, una frase por paso. Después, elige el tipo de condicional según sea una ley general (tipo 0, presente-presente) o un caso futuro (tipo 1, presente-will). Luego, nombra siempre el elemento del lazo que actúa: no «it opens», sino «the solenoid valve opens». Y por último, al comparar prestaciones, usa comparativos con than y cuantificadores: «significantly faster than», «slightly more accurate»."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos «If» + will en la subordinada: «if the pump will fail » ⇒ «if the pump fails ». Usar actual por «actual»: es current ; actual value significa «valor real». Traducir «realimentación» como…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos «If» + will en la subordinada: «if the pump will fail » ⇒ «if the pump fails ». Usar actual por «actual»: es current; actual value significa «valor real»."
 },
 {
 "t": "end",
@@ -1613,7 +1753,8 @@ window.REELS = [
 "Elige el tipo de condicional según sea una ley general (tipo 0, presente-presente) o un…",
 "Nombra siempre el elemento del lazo que actúa: no «it opens», sino «the solenoid valve…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para describir un automatismo, usa la secuencia condición → acción → resultado, una frase por paso. Elige el tipo de condicional según sea una ley general (tipo 0, presente-presente) o un caso futuro (tipo 1, presente-will). Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -1629,7 +1770,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Explica el funcionamiento de un automatismo en 6-8 frases: un depósito con control de nivel por dos…",
 "d": 6,
-"cap": "Enunciado Explica el funcionamiento de un automatismo en 6-8 frases: un depósito con control de nivel por dos interruptores (alto y bajo), una bomba…"
+"cap": "Enunciado Explica el funcionamiento de un automatismo en 6-8 frases: un depósito con control de nivel por dos interruptores (alto y bajo), una bomba…",
+"say": "Vamos con tarea tipo. Enunciado Explica el funcionamiento de un automatismo en 6-8 frases: un depósito con control de nivel por dos interruptores (alto y bajo), una bomba, una alarma y una parada de emergencia. Usa condicionales y conectores de causa-efecto. ✓ Ver solución paso a paso The tank level is monitored by two float switches, one at the low level and one at the high level."
 },
 {
 "t": "steps",
@@ -1640,7 +1782,8 @@ window.REELS = [
 "If the level falls below the low switch, the PLC starts the filling pump."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Explica el funcionamiento de un automatismo en 6-8 frases: un depósito con control de nivel por dos interruptores (alto y bajo), una bomba, una alarma y una parada de emergencia. La segunda: usa condicionales y conectores de causa-efecto. ✓ Ver solución paso a paso The tank level is monitored by two float switches, one at the low level and one at the high level. Y la tercera: if the level falls below the low switch, the PLC starts the filling pump."
 },
 {
 "t": "end",
@@ -1649,7 +1792,8 @@ window.REELS = [
 "Usa condicionales y conectores de causa-efecto. ✓ Ver solución paso a paso The tank…",
 "If the level falls below the low switch, the PLC starts the filling pump."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Explica el funcionamiento de un automatismo en 6-8 frases: un depósito con control de nivel por dos interruptores (alto y bajo), una bomba, una alarma y una parada de emergencia. Usa condicionales y conectores de causa-efecto. ✓ Ver solución paso a paso The tank level is monitored by two float switches, one at the low level and one at the high level. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -1665,7 +1809,8 @@ window.REELS = [
 "text": "Robotics en 30 s",
 "sub": "Objetivo: describir robots industriales y su programación: configuraciones, movimientos, prestaciones y el lenguaje de…",
 "d": 6,
-"cap": "Objetivo: describir robots industriales y su programación: configuraciones, movimientos, prestaciones y el lenguaje de especificaciones técnicas."
+"cap": "Objetivo: describir robots industriales y su programación: configuraciones, movimientos, prestaciones y el lenguaje de especificaciones técnicas.",
+"say": "En un minuto, lo esencial de robotics. Objetivo: describir robots industriales y su programación: configuraciones, movimientos, prestaciones y el lenguaje de especificaciones técnicas."
 },
 {
 "t": "steps",
@@ -1677,7 +1822,8 @@ window.REELS = [
 "La precisión se expresa con dos conceptos distintos que el examen suele contrastar: accuracy…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el vocabulario de robótica está lleno de compuestos de dos palabras que funcionan como una unidad: end effector, degrees of freedom, payload capacity, teach pendant. Después, las especificaciones tienen un formato fijo que conviene saber leer y escribir: magnitud + valor + unidad, con up to, ranging from… to…, within ±0,02 mm. Luego, para describir movimientos hay verbos específicos: to rotate, to swivel, to pivot, to slide, to extend, to retract, to grip, to release. Y por último, la precisión se expresa con dos conceptos distintos que el examen suele contrastar: accuracy (cercanía al valor verdadero) y repeatability (capacidad de repetir la misma posición)."
 },
 {
 "t": "end",
@@ -1686,7 +1832,8 @@ window.REELS = [
 "El vocabulario de robótica está lleno de compuestos de dos palabras que funcionan como…",
 "Las especificaciones tienen un formato fijo que conviene saber leer y escribir…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: describir robots industriales y su programación: configuraciones, movimientos, prestaciones y el lenguaje de especificaciones técnicas. El vocabulario de robótica está lleno de compuestos de dos palabras que funcionan como una unidad: end effector, degrees of freedom, payload capacity, teach pendant. Con esto ya tienes lo importante de robotics."
 }
 ]
 },
@@ -1702,7 +1849,8 @@ window.REELS = [
 "text": "Cómo se especifica un robot",
 "sub": "La ficha técnica se resume con unas pocas estructuras: «with a payload of up to 50 kg», «a reach ranging from 1 200 to…",
 "d": 6,
-"cap": "La ficha técnica se resume con unas pocas estructuras: «with a payload of up to 50 kg», «a reach ranging from 1 200 to 1 800 mm», « repeatability…"
+"cap": "La ficha técnica se resume con unas pocas estructuras: «with a payload of up to 50 kg», «a reach ranging from 1 200 to 1 800 mm», « repeatability…",
+"say": "Vamos con cómo se especifica un robot. La ficha técnica se resume con unas pocas estructuras: «with a payload of up to 50 kg», «a reach ranging from 1 200 to 1 800 mm», « repeatability within ±0,02 mm», « capable of handling…», « six degrees of freedom ». Los límites llevan up to o within."
 },
 {
 "t": "steps",
@@ -1713,7 +1861,8 @@ window.REELS = [
 "Los números decimales en inglés llevan punto (0.02), y los miles, coma (1,800): ¡al revés que…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la ficha técnica se resume con unas pocas estructuras: «with a payload of up to 50 kg», «a reach ranging from 1 200 to 1 800 mm», « repeatability within ±0,02 mm», « capable of handling…», « six degrees of freedom ». La segunda: los límites llevan up to o within. Y la tercera: los números decimales en inglés llevan punto (0.02), y los miles, coma (1,800): ¡al revés que en español!"
 },
 {
 "t": "end",
@@ -1722,7 +1871,8 @@ window.REELS = [
 "Los límites llevan up to o within .",
 "Los números decimales en inglés llevan punto (0.02), y los miles, coma (1,800): ¡al…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Los límites llevan up to o within. Los números decimales en inglés llevan punto (0.02), y los miles, coma (1,800): ¡al revés que en español! Con esto ya tienes lo importante de cómo se especifica un robot."
 }
 ]
 },
@@ -1738,7 +1888,8 @@ window.REELS = [
 "text": "De lo general a lo particular",
 "sub": "Para describir un robot, sigue siempre: tipo → estructura → prestaciones → aplicación .",
 "d": 6,
-"cap": "Para describir un robot, sigue siempre: tipo → estructura → prestaciones → aplicación ."
+"cap": "Para describir un robot, sigue siempre: tipo → estructura → prestaciones → aplicación .",
+"say": "Vamos con de lo general a lo particular. Para describir un robot, sigue siempre: tipo → estructura → prestaciones → aplicación. Pasiva para la aplicación («The robot is used for palletising») y activa para las capacidades («The arm can reach 1 800 mm»)."
 },
 {
 "t": "steps",
@@ -1749,7 +1900,8 @@ window.REELS = [
 "Configuraciones: articulated, SCARA, delta, cartesian (gantry), collaborative (cobot) ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: para describir un robot, sigue siempre: tipo → estructura → prestaciones → aplicación. La segunda: pasiva para la aplicación («The robot is used for palletising») y activa para las capacidades («The arm can reach 1 800 mm»). Y la tercera: configuraciones: articulated, SCARA, delta, cartesian (gantry), collaborative (cobot)."
 },
 {
 "t": "end",
@@ -1758,7 +1910,8 @@ window.REELS = [
 "Pasiva para la aplicación («The robot is used for palletising») y activa para las…",
 "Configuraciones: articulated, SCARA, delta, cartesian (gantry), collaborative (cobot) ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para describir un robot, sigue siempre: tipo → estructura → prestaciones → aplicación. Pasiva para la aplicación («The robot is used for palletising») y activa para las capacidades («The arm can reach 1 800 mm»). Con esto ya tienes lo importante de de lo general a lo particular."
 }
 ]
 },
@@ -1774,7 +1927,8 @@ window.REELS = [
 "text": "Qué es un robot industrial",
 "sub": "Un robot industrial es una máquina reprogramable , con varios ejes articulados, que realiza tareas repetitivas con…",
 "d": 6,
-"cap": "Un robot industrial es una máquina reprogramable , con varios ejes articulados, que realiza tareas repetitivas con precisión."
+"cap": "Un robot industrial es una máquina reprogramable , con varios ejes articulados, que realiza tareas repetitivas con precisión.",
+"say": "Vamos con qué es un robot industrial. Un robot industrial es una máquina reprogramable, con varios ejes articulados, que realiza tareas repetitivas con precisión. Sus partes son el manipulator (brazo), el end effector o gripper (pinza) y el controller."
 },
 {
 "t": "steps",
@@ -1784,14 +1938,16 @@ window.REELS = [
 "Sus partes son el manipulator (brazo), el end effector o gripper (pinza) y el controller ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un robot industrial es una máquina reprogramable, con varios ejes articulados, que realiza tareas repetitivas con precisión. La segunda: sus partes son el manipulator (brazo), el end effector o gripper (pinza) y el controller."
 },
 {
 "t": "text",
 "head": "Grados de libertad y tipos de articulación",
 "body": "Degrees of freedom (DOF) : número de movimientos independientes.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Degrees of freedom (DOF) : número de movimientos independientes. Un brazo de seis ejes tiene seis grados de libertad. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1799,7 +1955,8 @@ window.REELS = [
 "Un robot industrial es una máquina reprogramable , con varios ejes articulados, que…",
 "Sus partes son el manipulator (brazo), el end effector o gripper (pinza) y el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un robot industrial es una máquina reprogramable, con varios ejes articulados, que realiza tareas repetitivas con precisión. Sus partes son el manipulator (brazo), el end effector o gripper (pinza) y el controller. Con esto ya tienes lo importante de qué es un robot industrial."
 }
 ]
 },
@@ -1815,7 +1972,8 @@ window.REELS = [
 "text": "Hablar de capacidad y precisión",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con hablar de capacidad y precisión."
 },
 {
 "t": "steps",
@@ -1825,14 +1983,16 @@ window.REELS = [
 "Distingue accuracy (exactitud: llegar a la posición real) de repeatability (volver a la misma…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, payload (carga útil), reach (alcance), repeatability (repetibilidad). Y por último, distingue accuracy (exactitud: llegar a la posición real) de repeatability (volver a la misma posición)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Un robot puede tener muy buena repetibilidad y poca exactitud. Son dos especificaciones distintas.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Un robot puede tener muy buena repetibilidad y poca exactitud. Son dos especificaciones distintas."
 },
 {
 "t": "end",
@@ -1840,7 +2000,8 @@ window.REELS = [
 "Payload (carga útil), reach (alcance), repeatability (repetibilidad).",
 "Distingue accuracy (exactitud: llegar a la posición real) de repeatability (volver a la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Payload (carga útil), reach (alcance), repeatability (repetibilidad). Distingue accuracy (exactitud: llegar a la posición real) de repeatability (volver a la misma posición). Con esto ya tienes lo importante de hablar de capacidad y precisión."
 }
 ]
 },
@@ -1856,7 +2017,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -1868,14 +2030,16 @@ window.REELS = [
 "Al comparar dos robots, estructura la comparación con whereas / while , no con dos frases…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, para describir un robot, ve de lo general a lo particular: tipo → estructura → prestaciones → aplicación. Después, usa la pasiva para la aplicación («the robot is used for palletising») y la activa para las capacidades («the arm can reach 1 800 mm»). Luego, da las cifras con su unidad y con up to o within cuando son límites. Y por último, al comparar dos robots, estructura la comparación con whereas / while, no con dos frases sueltas."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Decir freedom degrees : el orden fijo es degrees of freedom . Confundir accuracy con repeatability : un robot puede ser muy repetible y poco exacto. Traducir «carga» como charge : es load o…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Decir freedom degrees : el orden fijo es degrees of freedom. Confundir accuracy con repeatability : un robot puede ser muy repetible y poco exacto."
 },
 {
 "t": "end",
@@ -1884,7 +2048,8 @@ window.REELS = [
 "Usa la pasiva para la aplicación («the robot is used for palletising») y la activa para…",
 "Da las cifras con su unidad y con up to o within cuando son límites."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para describir un robot, ve de lo general a lo particular: tipo → estructura → prestaciones → aplicación. Usa la pasiva para la aplicación («the robot is used for palletising») y la activa para las capacidades («the arm can reach 1 800 mm»). Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -1900,7 +2065,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Especificaciones.",
 "d": 6,
-"cap": "Enunciado Especificaciones."
+"cap": "Enunciado Especificaciones.",
+"say": "Vamos con tarea tipo. Enunciado Especificaciones. With a reach of 1 800 mm and a payload of up to 50 kg, it is capable of handling standard industrial crates without the need for an auxiliary lifting system."
 },
 {
 "t": "steps",
@@ -1911,7 +2077,8 @@ window.REELS = [
 "With a reach of 1 800 mm and a payload of up to 50 kg, it is capable of handling standard…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Especificaciones. La segunda: escribe un párrafo de presentación comercial de un robot articulado de seis ejes con estos datos: alcance 1 800 mm, carga 50 kg, repetibilidad ±0,05 mm, seis grados de libertad, aplicación de paletizado, programable con consola portátil y compatible con parada de seguridad. ✓ Ver solución paso a paso The XR-50 is a six-axis articulated robot designed for heavy-duty palletising applications. Y la tercera: with a reach of 1 800 mm and a payload of up to 50 kg, it is capable of handling standard industrial crates without the need for an auxiliary lifting system."
 },
 {
 "t": "end",
@@ -1920,7 +2087,8 @@ window.REELS = [
 "Escribe un párrafo de presentación comercial de un robot articulado de seis ejes con…",
 "With a reach of 1 800 mm and a payload of up to 50 kg, it is capable of handling…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Especificaciones. With a reach of 1 800 mm and a payload of up to 50 kg, it is capable of handling standard industrial crates without the need for an auxiliary lifting system. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -1936,7 +2104,8 @@ window.REELS = [
 "text": "Academic and formal English en 30 s",
 "sub": "Objetivo: escribir y reconocer el registro adecuado: formal, neutro e informal, con la gramática que lo sostiene…",
 "d": 6,
-"cap": "Objetivo: escribir y reconocer el registro adecuado: formal, neutro e informal, con la gramática que lo sostiene (pasiva, nominalización, relativas…"
+"cap": "Objetivo: escribir y reconocer el registro adecuado: formal, neutro e informal, con la gramática que lo sostiene (pasiva, nominalización, relativas…",
+"say": "En un minuto, lo esencial de academic and formal English. Objetivo: escribir y reconocer el registro adecuado: formal, neutro e informal, con la gramática que lo sostiene (pasiva, nominalización, relativas, conectores) y la estructura de un texto académico."
 },
 {
 "t": "steps",
@@ -1948,7 +2117,8 @@ window.REELS = [
 "La estructura de un texto académico es la de la narrative structure trabajada en clase: topic…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el registro no es cuestión de palabras sueltas, sino de tres marcas : contracciones, phrasal verbs y origen de las palabras. Cuantas menos contracciones y más verbos de raíz latina, más formal. Después, pares típicos que conviene memorizar: check / verify, carry on / proceed, find out / determine, get / obtain, ask for / request, fix up / arrange, buy / purchase, need / require. Luego, en inglés académico domina la voz pasiva y la nominalización : «the measurement was carried out» mejor que «we measured». Y por último, la estructura de un texto académico es la de la narrative structure trabajada en clase: topic → introduction → basic facts → challenges → possible solutions → conclusion."
 },
 {
 "t": "end",
@@ -1957,7 +2127,8 @@ window.REELS = [
 "El registro no es cuestión de palabras sueltas, sino de tres marcas : contracciones…",
 "Pares típicos que conviene memorizar: check / verify , carry on / proceed , find out /…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: escribir y reconocer el registro adecuado: formal, neutro e informal, con la gramática que lo sostiene (pasiva, nominalización, relativas, conectores) y la estructura de un texto académico. El registro no es cuestión de palabras sueltas, sino de tres marcas : contracciones, phrasal verbs y origen de las palabras. Cuantas menos contracciones y más verbos de raíz latina, más formal. Con esto ya tienes lo importante de academic and formal English."
 }
 ]
 },
@@ -1973,7 +2144,8 @@ window.REELS = [
 "text": "Registro: informal, neutro, formal",
 "sub": "Mezclar registros es peor que elegir uno mal.",
 "d": 6,
-"cap": "Mezclar registros es peor que elegir uno mal."
+"cap": "Mezclar registros es peor que elegir uno mal.",
+"say": "Vamos con registro: informal, neutro, formal. Mezclar registros es peor que elegir uno mal. La pasiva y las estructuras impersonales dan tono académico: «It was found that…», «It is widely accepted that…», «Data were collected over six months»."
 },
 {
 "t": "steps",
@@ -1984,7 +2156,8 @@ window.REELS = [
 "La pasiva y las estructuras impersonales dan tono académico: «It was found that…», «It is…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: mezclar registros es peor que elegir uno mal. La segunda: en escritura formal: sin contracciones ( do not, no don’t ), verbos latinos en lugar de phrasal verbs ( get → obtain, start → commence, find out → determine, look into → investigate, put up with → tolerate ), y conectores formales ( moreover, furthermore, nevertheless, hence, whereas ). Y la tercera: la pasiva y las estructuras impersonales dan tono académico: «It was found that…», «It is widely accepted that…», «Data were collected over six months»."
 },
 {
 "t": "end",
@@ -1993,7 +2166,8 @@ window.REELS = [
 "En escritura formal: sin contracciones ( do not , no don’t ), verbos latinos en lugar…",
 "La pasiva y las estructuras impersonales dan tono académico: «It was found that…», «It…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Mezclar registros es peor que elegir uno mal. La pasiva y las estructuras impersonales dan tono académico: «It was found that…», «It is widely accepted that…», «Data were collected over six months». Con esto ya tienes lo importante de registro: informal, neutro, formal."
 }
 ]
 },
@@ -2009,7 +2183,8 @@ window.REELS = [
 "text": "Cautela (hedging) y estructura",
 "sub": "En un texto académico no se afirma todo de forma tajante: may, might, appear to, tend to, suggest that, it is likely…",
 "d": 6,
-"cap": "En un texto académico no se afirma todo de forma tajante: may, might, appear to, tend to, suggest that, it is likely that, to some extent ."
+"cap": "En un texto académico no se afirma todo de forma tajante: may, might, appear to, tend to, suggest that, it is likely that, to some extent .",
+"say": "Vamos con cautela (hedging) y estructura. En un texto académico no se afirma todo de forma tajante: may, might, appear to, tend to, suggest that, it is likely that, to some extent. Compara: «The new alloy is better» (informal, rotundo) vs «The new alloy appears to perform better under high temperatures» (cauteloso)."
 },
 {
 "t": "steps",
@@ -2020,7 +2195,8 @@ window.REELS = [
 "Estructura de un ensayo: Topic → Introduction → Basic facts → Challenges → Possible solutions…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en un texto académico no se afirma todo de forma tajante: may, might, appear to, tend to, suggest that, it is likely that, to some extent. La segunda: compara: «The new alloy is better» (informal, rotundo) vs «The new alloy appears to perform better under high temperatures» (cauteloso). Y la tercera: estructura de un ensayo: Topic → Introduction → Basic facts → Challenges → Possible solutions (pros/cons) → Conclusion, con un párrafo por apartado."
 },
 {
 "t": "end",
@@ -2029,7 +2205,8 @@ window.REELS = [
 "Compara: «The new alloy is better» (informal, rotundo) vs «The new alloy appears to…",
 "Estructura de un ensayo: Topic → Introduction → Basic facts → Challenges → Possible…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En un texto académico no se afirma todo de forma tajante: may, might, appear to, tend to, suggest that, it is likely that, to some extent. Compara: «The new alloy is better» (informal, rotundo) vs «The new alloy appears to perform better under high temperatures» (cauteloso). Con esto ya tienes lo importante de cautela (hedging) y estructura."
 }
 ]
 },
@@ -2045,7 +2222,8 @@ window.REELS = [
 "text": "Registro académico",
 "sub": "El inglés académico es impersonal y preciso.",
 "d": 6,
-"cap": "El inglés académico es impersonal y preciso."
+"cap": "El inglés académico es impersonal y preciso.",
+"say": "Vamos con registro académico. El inglés académico es impersonal y preciso. Se evitan las contracciones ( don’t, it’s ) y se prefieren verbos formales: demonstrate, indicate, suggest."
 },
 {
 "t": "steps",
@@ -2055,14 +2233,16 @@ window.REELS = [
 "Escribe en tercera persona o en voz pasiva: It was observed that…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, furthermore, moreover, however, therefore para conectar ideas. Y por último, escribe en tercera persona o en voz pasiva: It was observed that…."
 },
 {
 "t": "text",
 "head": "Estructura de un informe técnico",
 "body": "Abstract : resumen de objetivo, método y resultado.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Abstract : resumen de objetivo, método y resultado. Introduction : contexto y objetivo. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2071,7 +2251,8 @@ window.REELS = [
 "Furthermore, moreover, however, therefore para conectar ideas.",
 "Escribe en tercera persona o en voz pasiva: It was observed that…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El inglés académico es impersonal y preciso. Furthermore, moreover, however, therefore para conectar ideas. Con esto ya tienes lo importante de registro académico."
 }
 ]
 },
@@ -2087,7 +2268,8 @@ window.REELS = [
 "text": "Citar y referenciar",
 "sub": "Las fuentes se citan con el estilo que pida el profesor (APA, IEEE).",
 "d": 6,
-"cap": "Las fuentes se citan con el estilo que pida el profesor (APA, IEEE)."
+"cap": "Las fuentes se citan con el estilo que pida el profesor (APA, IEEE).",
+"say": "Vamos con citar y referenciar. Las fuentes se citan con el estilo que pida el profesor (APA, IEEE). Las cifras se escriben con punto decimal en inglés: 3.5 kW."
 },
 {
 "t": "steps",
@@ -2097,7 +2279,8 @@ window.REELS = [
 "Las cifras se escriben con punto decimal en inglés: 3.5 kW ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: las fuentes se citan con el estilo que pida el profesor (APA, IEEE). La segunda: las cifras se escriben con punto decimal en inglés: 3.5 kW."
 },
 {
 "t": "end",
@@ -2105,7 +2288,8 @@ window.REELS = [
 "Las fuentes se citan con el estilo que pida el profesor (APA, IEEE).",
 "Las cifras se escriben con punto decimal en inglés: 3.5 kW ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Las fuentes se citan con el estilo que pida el profesor (APA, IEEE). Las cifras se escriben con punto decimal en inglés: 3.5 kW. Con esto ya tienes lo importante de citar y referenciar."
 }
 ]
 },
@@ -2121,7 +2305,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -2133,14 +2318,16 @@ window.REELS = [
 "Usa un conector por párrafo , no uno por frase: abusar también penaliza."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, antes de escribir, decide el registro y sé coherente de principio a fin: mezclarlos es peor que elegir mal. Después, elimina todas las contracciones del texto formal y sustituye los phrasal verbs por su equivalente latino. Luego, organiza el texto con la estructura narrativa de seis pasos y un párrafo por paso. Y por último, usa un conector por párrafo, no uno por frase: abusar también penaliza."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Mezclar registros en el mismo texto: «Furthermore, we’d like to fix up a meeting». Abusar de very y de a lot of : en formal, considerably , significantly , a large number of . Empezar frases…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Mezclar registros en el mismo texto: «Furthermore, we’d like to fix up a meeting». Abusar de very y de a lot of : en formal, considerably, significantly, a large number of."
 },
 {
 "t": "end",
@@ -2149,7 +2336,8 @@ window.REELS = [
 "Elimina todas las contracciones del texto formal y sustituye los phrasal verbs por su…",
 "Organiza el texto con la estructura narrativa de seis pasos y un párrafo por paso."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Antes de escribir, decide el registro y sé coherente de principio a fin: mezclarlos es peor que elegir mal. Elimina todas las contracciones del texto formal y sustituye los phrasal verbs por su equivalente latino. Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -2165,7 +2353,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado (Ejercicio de la clase 1.) Clasifica cada grupo de frases como formal , neutral o informal y explica qué…",
 "d": 6,
-"cap": "Enunciado (Ejercicio de la clase 1.) Clasifica cada grupo de frases como formal , neutral o informal y explica qué marca el registro en cada una."
+"cap": "Enunciado (Ejercicio de la clase 1.) Clasifica cada grupo de frases como formal , neutral o informal y explica qué marca el registro en cada una.",
+"say": "Vamos con tarea tipo. Enunciado (Ejercicio de la clase 1.) Clasifica cada grupo de frases como formal, neutral o informal y explica qué marca el registro en cada una. Informal Falta el auxiliar («Have you got…?») y la abreviatura sec."
 },
 {
 "t": "steps",
@@ -2176,7 +2365,8 @@ window.REELS = [
 "Informal Falta el auxiliar («Have you got…?») y la abreviatura sec ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Ejercicio de la clase 1.) Clasifica cada grupo de frases como formal, neutral o informal y explica qué marca el registro en cada una. La segunda: «You got a sec?» · «Could I disturb you for a minute?» · «Can I ask you something?» «We need to check everything before we carry on.» · «We need to check the data before we continue.» · «We need to verify the data before we proceed.» «Just FYI, we’d like to fix up a meeting in October.» · «Just for your information, we’d like to arrange another meeting in October.» · «Just for your information, we would like to schedule another meeting in October.» ✓ Ver solución paso a paso Frase Registro Qué lo marca You got a sec? Y la tercera: informal Falta el auxiliar («Have you got…?») y la abreviatura sec."
 },
 {
 "t": "end",
@@ -2185,7 +2375,8 @@ window.REELS = [
 "«You got a sec?» · «Could I disturb you for a minute?» · «Can I ask you something?» «We…",
 "Informal Falta el auxiliar («Have you got…?») y la abreviatura sec ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Ejercicio de la clase 1.) Clasifica cada grupo de frases como formal, neutral o informal y explica qué marca el registro en cada una. Informal Falta el auxiliar («Have you got…?») y la abreviatura sec. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -2201,7 +2392,8 @@ window.REELS = [
 "text": "Presentations en 30 s",
 "sub": "Objetivo: preparar y dar la presentación en grupo que vale el 20 % de la nota: estructura, frases hechas de cada…",
 "d": 6,
-"cap": "Objetivo: preparar y dar la presentación en grupo que vale el 20 % de la nota: estructura, frases hechas de cada momento, apoyo visual, lenguaje…"
+"cap": "Objetivo: preparar y dar la presentación en grupo que vale el 20 % de la nota: estructura, frases hechas de cada momento, apoyo visual, lenguaje…",
+"say": "En un minuto, lo esencial de presentations. Objetivo: preparar y dar la presentación en grupo que vale el 20 % de la nota: estructura, frases hechas de cada momento, apoyo visual, lenguaje corporal y turno de preguntas."
 },
 {
 "t": "steps",
@@ -2213,7 +2405,8 @@ window.REELS = [
 "Hay que repartir el tiempo y los turnos entre los miembros, con transiciones explícitas: «Now…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, la presentación se hace en grupo y es la parte de la nota que más se puede preparar: el guion se memoriza y las fórmulas son siempre las mismas. Después, estructura clásica en tres partes: decir lo que vas a decir, decirlo y decir lo que has dicho. Y señalizar cada transición en voz alta. Luego, lo que más penaliza no es el acento, sino leer : las diapositivas son apoyo, no guion. Y por último, hay que repartir el tiempo y los turnos entre los miembros, con transiciones explícitas: «Now Ana is going to explain…»."
 },
 {
 "t": "end",
@@ -2222,7 +2415,8 @@ window.REELS = [
 "La presentación se hace en grupo y es la parte de la nota que más se puede preparar: el…",
 "Estructura clásica en tres partes: decir lo que vas a decir, decirlo y decir lo que has…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: preparar y dar la presentación en grupo que vale el 20 % de la nota: estructura, frases hechas de cada momento, apoyo visual, lenguaje corporal y turno de preguntas. La presentación se hace en grupo y es la parte de la nota que más se puede preparar: el guion se memoriza y las fórmulas son siempre las mismas. Con esto ya tienes lo importante de presentations."
 }
 ]
 },
@@ -2238,7 +2432,8 @@ window.REELS = [
 "text": "La estructura que el público espera",
 "sub": "Una presentación técnica sigue siempre tres pasos y se anuncian en voz alta: «Tell them what you will say, say it, tell…",
 "d": 6,
-"cap": "Una presentación técnica sigue siempre tres pasos y se anuncian en voz alta: «Tell them what you will say, say it, tell them what you said.» Opening…"
+"cap": "Una presentación técnica sigue siempre tres pasos y se anuncian en voz alta: «Tell them what you will say, say it, tell them what you said.» Opening…",
+"say": "Vamos con la estructura que el público espera. Una presentación técnica sigue siempre tres pasos y se anuncian en voz alta: «Tell them what you will say, say it, tell them what you said.» Opening : saludo, tema y estructura («Good morning, everyone. My name is… and I’m going to talk about…."
 },
 {
 "t": "steps",
@@ -2249,7 +2444,8 @@ window.REELS = [
 "I’ve divided my talk into three parts.»)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una presentación técnica sigue siempre tres pasos y se anuncian en voz alta: «Tell them what you will say, say it, tell them what you said.» Opening : saludo, tema y estructura («Good morning, everyone. La segunda: my name is… and I’m going to talk about…. Y la tercera: I’ve divided my talk into three parts.»)."
 },
 {
 "t": "end",
@@ -2258,7 +2454,8 @@ window.REELS = [
 "My name is… and I’m going to talk about…",
 "I’ve divided my talk into three parts.»)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. My name is… and I’m going to talk about…. I’ve divided my talk into three parts.»). Con esto ya tienes lo importante de la estructura que el público espera."
 }
 ]
 },
@@ -2274,7 +2471,8 @@ window.REELS = [
 "text": "Hablar de gráficos y manejar las preguntas",
 "sub": "Para los visuales: « As you can see from this graph…», «This slide shows …», «Let me draw your attention to …».",
 "d": 6,
-"cap": "Para los visuales: « As you can see from this graph…», «This slide shows …», «Let me draw your attention to …»."
+"cap": "Para los visuales: « As you can see from this graph…», «This slide shows …», «Let me draw your attention to …».",
+"say": "Vamos con hablar de gráficos y manejar las preguntas. Para los visuales: « As you can see from this graph…», «This slide shows …», «Let me draw your attention to …». Describe primero lo general y después lo importante («The key point here is…»)."
 },
 {
 "t": "steps",
@@ -2285,7 +2483,8 @@ window.REELS = [
 "Para las preguntas: gana tiempo («That’s a very good question»), confirma («If I understood…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: para los visuales: « As you can see from this graph…», «This slide shows …», «Let me draw your attention to …». La segunda: describe primero lo general y después lo importante («The key point here is…»). Y la tercera: para las preguntas: gana tiempo («That’s a very good question»), confirma («If I understood correctly, you’re asking about…») y, si no sabes, sé honesto: «I’m afraid I don’t have that figure to hand, but I can send it to you.» Escribe el guion antes que las diapositivas, y máximo seis líneas por diapositiva."
 },
 {
 "t": "end",
@@ -2294,7 +2493,8 @@ window.REELS = [
 "Describe primero lo general y después lo importante («The key point here is…»).",
 "Para las preguntas: gana tiempo («That’s a very good question»), confirma («If I…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para los visuales: « As you can see from this graph…», «This slide shows …», «Let me draw your attention to …». Describe primero lo general y después lo importante («The key point here is…»). Con esto ya tienes lo importante de hablar de gráficos y manejar las preguntas."
 }
 ]
 },
@@ -2310,7 +2510,8 @@ window.REELS = [
 "text": "Estructura de una presentación",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con estructura de una presentación."
 },
 {
 "t": "steps",
@@ -2322,7 +2523,8 @@ window.REELS = [
 "Questions : Do you have any questions?"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, introduction : presenta el tema ( Today I will talk about… ). Después, body : tres o cuatro puntos principales, cada uno con su ejemplo. Luego, conclusion : resume ( To sum up… ). Y por último, questions : Do you have any questions?"
 },
 {
 "t": "end",
@@ -2331,7 +2533,8 @@ window.REELS = [
 "Body : tres o cuatro puntos principales, cada uno con su ejemplo.",
 "Conclusion : resume ( To sum up… )."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Introduction : presenta el tema ( Today I will talk about… ). Body : tres o cuatro puntos principales, cada uno con su ejemplo. Con esto ya tienes lo importante de estructura de una presentación."
 }
 ]
 },
@@ -2347,7 +2550,8 @@ window.REELS = [
 "text": "Expresiones útiles",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con expresiones útiles."
 },
 {
 "t": "steps",
@@ -2358,14 +2562,16 @@ window.REELS = [
 "Para dar un dato: approximately , roughly , up to ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, para pasar de un punto a otro: Moving on to…, Let us now look at…. Después, para mostrar un gráfico: As you can see in this graph…, The chart shows…. Y por último, para dar un dato: approximately, roughly, up to."
 },
 {
 "t": "text",
 "head": "Descripción de gráficos",
 "body": "increase, rise, go up (subir) / decrease, fall, drop (bajar) / level off (estabilizarse). sharp increase (subida brusca) frente a gradual decline (descenso gradual).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? increase, rise, go up (subir) / decrease, fall, drop (bajar) / level off (estabilizarse). sharp increase (subida brusca) frente a gradual decline (descenso gradual). Cuidado. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2374,7 +2580,8 @@ window.REELS = [
 "Para mostrar un gráfico: As you can see in this graph… , The chart shows… .",
 "Para dar un dato: approximately , roughly , up to ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para pasar de un punto a otro: Moving on to…, Let us now look at…. Para mostrar un gráfico: As you can see in this graph…, The chart shows…. Con esto ya tienes lo importante de expresiones útiles."
 }
 ]
 },
@@ -2390,7 +2597,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -2402,14 +2610,16 @@ window.REELS = [
 "Ensaya en voz alta al menos tres veces y cronometra: pasarse de tiempo penaliza."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, guion antes que diapositivas : escribe lo que vas a decir, cronometra y luego haz las transparencias. Después, una idea por diapositiva y un máximo de seis líneas; nada de párrafos. Luego, marca en el guion las transiciones y los relevos entre compañeros. Y por último, ensaya en voz alta al menos tres veces y cronometra: pasarse de tiempo penaliza."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Leer la diapositiva palabra por palabra. Empezar con «Em… ok… so…»: ensaya la primera frase hasta decirla sin pensar. Traducir del español sobre la marcha en vez de usar fórmulas memorizadas.…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Leer la diapositiva palabra por palabra. Empezar con «Em… ok… so…»: ensaya la primera frase hasta decirla sin pensar."
 },
 {
 "t": "end",
@@ -2418,7 +2628,8 @@ window.REELS = [
 "Una idea por diapositiva y un máximo de seis líneas ; nada de párrafos.",
 "Marca en el guion las transiciones y los relevos entre compañeros."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Guion antes que diapositivas : escribe lo que vas a decir, cronometra y luego haz las transparencias. Una idea por diapositiva y un máximo de seis líneas; nada de párrafos. Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -2434,7 +2645,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Prepara el guion de una presentación de 10 minutos en grupo de tres sobre «Regenerative braking in Formula…",
 "d": 6,
-"cap": "Enunciado Prepara el guion de una presentación de 10 minutos en grupo de tres sobre «Regenerative braking in Formula 1», repartiendo los turnos y…"
+"cap": "Enunciado Prepara el guion de una presentación de 10 minutos en grupo de tres sobre «Regenerative braking in Formula 1», repartiendo los turnos y…",
+"say": "Vamos con tarea tipo. Enunciado Prepara el guion de una presentación de 10 minutos en grupo de tres sobre «Regenerative braking in Formula 1», repartiendo los turnos y marcando las transiciones. ✓ Ver solución paso a paso Guion con las fórmulas en su sitio (lo que se dice, no lo que se pone en la diapositiva): Momento Quién Qué se dice Apertura (30 s) A «Good morning everyone, and thank you for coming. As you can see from this diagram, friction generates heat, which is wasted."
 },
 {
 "t": "steps",
@@ -2445,7 +2657,8 @@ window.REELS = [
 "As you can see from this diagram, friction generates heat, which is wasted ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Prepara el guion de una presentación de 10 minutos en grupo de tres sobre «Regenerative braking in Formula 1», repartiendo los turnos y marcando las transiciones. ✓ Ver solución paso a paso Guion con las fórmulas en su sitio (lo que se dice, no lo que se pone en la diapositiva): Momento Quién Qué se dice Apertura (30 s) A «Good morning everyone, and thank you for coming. La segunda: we’re going to talk about regenerative braking and why Formula 1 has become a testbed for green technology.» Estructura (30 s) A «We’ve divided our talk into three parts: first, how conventional brakes waste energy; then, how regenerative systems recover it; and finally, what this means for road cars.» Parte 1 (3 min) A «Let’s start with conventional brakes. Y la tercera: as you can see from this diagram, friction generates heat, which is wasted."
 },
 {
 "t": "end",
@@ -2454,7 +2667,8 @@ window.REELS = [
 "We’re going to talk about regenerative braking and why Formula 1 has become a testbed…",
 "As you can see from this diagram, friction generates heat, which is wasted ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. As you can see from this diagram, friction generates heat, which is wasted. In performance cars, the discs are often made of ceramics because of the high temperatures.» Relevo A → B «That brings me to the alternative. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 },
@@ -2470,7 +2684,8 @@ window.REELS = [
 "text": "Professional and business English en 30 s",
 "sub": "Objetivo: escribir correos profesionales, cartas de solicitud y currículos en inglés, y manejar el lenguaje de…",
 "d": 6,
-"cap": "Objetivo: escribir correos profesionales, cartas de solicitud y currículos en inglés, y manejar el lenguaje de reuniones y entrevistas de trabajo."
+"cap": "Objetivo: escribir correos profesionales, cartas de solicitud y currículos en inglés, y manejar el lenguaje de reuniones y entrevistas de trabajo.",
+"say": "En un minuto, lo esencial de professional and business English. Objetivo: escribir correos profesionales, cartas de solicitud y currículos en inglés, y manejar el lenguaje de reuniones y entrevistas de trabajo."
 },
 {
 "t": "steps",
@@ -2482,7 +2697,8 @@ window.REELS = [
 "En un CV en inglés no se pone foto, ni edad, ni estado civil; se usan frases sin sujeto que…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, un correo profesional tiene una estructura fija de cinco bloques : saludo, motivo, cuerpo, acción solicitada y despedida. Rellenarla con las fórmulas adecuadas lleva dos minutos. Después, el saludo y la despedida van emparejados : Dear Sir or Madam ⇒ Yours faithfully; Dear Mr Smith ⇒ Yours sincerely; Dear John ⇒ Best regards. Luego, el asunto debe ser informativo y breve: «Request for quotation – model XR-50», no «Hello». Y por último, en un CV en inglés no se pone foto, ni edad, ni estado civil; se usan frases sin sujeto que empiezan por verbo en pasado o gerundio: «Designed and tested…»."
 },
 {
 "t": "end",
@@ -2491,7 +2707,8 @@ window.REELS = [
 "Un correo profesional tiene una estructura fija de cinco bloques : saludo, motivo…",
 "El saludo y la despedida van emparejados : Dear Sir or Madam ⇒ Yours faithfully ; Dear…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: escribir correos profesionales, cartas de solicitud y currículos en inglés, y manejar el lenguaje de reuniones y entrevistas de trabajo. Un correo profesional tiene una estructura fija de cinco bloques : saludo, motivo, cuerpo, acción solicitada y despedida. Rellenarla con las fórmulas adecuadas lleva dos minutos. Con esto ya tienes lo importante de professional and business English."
 }
 ]
 },
@@ -2507,7 +2724,8 @@ window.REELS = [
 "text": "Escribir un correo formal",
 "sub": "Estructura: saludo → motivo → petición/información → cierre → despedida .",
 "d": 6,
-"cap": "Estructura: saludo → motivo → petición/información → cierre → despedida ."
+"cap": "Estructura: saludo → motivo → petición/información → cierre → despedida .",
+"say": "Vamos con escribir un correo formal. Estructura: saludo → motivo → petición/información → cierre → despedida. Saludo y despedida van emparejados: Dear Sir or Madam → Yours faithfully; Dear Mr/Ms Smith → Yours sincerely; Dear Anna → Kind regards."
 },
 {
 "t": "steps",
@@ -2518,7 +2736,8 @@ window.REELS = [
 "Motivo: «I am writing to enquire about…»."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: estructura: saludo → motivo → petición/información → cierre → despedida. La segunda: saludo y despedida van emparejados: Dear Sir or Madam → Yours faithfully; Dear Mr/Ms Smith → Yours sincerely; Dear Anna → Kind regards. Y la tercera: motivo: «I am writing to enquire about…»."
 },
 {
 "t": "end",
@@ -2527,7 +2746,8 @@ window.REELS = [
 "Saludo y despedida van emparejados: Dear Sir or Madam → Yours faithfully ; Dear Mr/Ms…",
 "Motivo: «I am writing to enquire about…»."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Estructura: saludo → motivo → petición/información → cierre → despedida. Saludo y despedida van emparejados: Dear Sir or Madam → Yours faithfully; Dear Mr/Ms Smith → Yours sincerely; Dear Anna → Kind regards. Con esto ya tienes lo importante de escribir un correo formal."
 }
 ]
 },
@@ -2543,7 +2763,8 @@ window.REELS = [
 "text": "CV, entrevista y reuniones",
 "sub": "En el CV se usan verbos de logro en pasado y sin sujeto: designed, implemented, developed, led, reduced («Reduced…",
 "d": 6,
-"cap": "En el CV se usan verbos de logro en pasado y sin sujeto: designed, implemented, developed, led, reduced («Reduced downtime by 15 %»)."
+"cap": "En el CV se usan verbos de logro en pasado y sin sujeto: designed, implemented, developed, led, reduced («Reduced downtime by 15 %»).",
+"say": "Vamos con CV, entrevista y reuniones. En el CV se usan verbos de logro en pasado y sin sujeto: designed, implemented, developed, led, reduced («Reduced downtime by 15 %»). En la entrevista, usa la técnica STAR : Situation, Task, Action, Result."
 },
 {
 "t": "steps",
@@ -2554,7 +2775,8 @@ window.REELS = [
 "En reuniones : agenda, minutes, to chair a meeting, action points, deadline, to follow up, AOB…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en el CV se usan verbos de logro en pasado y sin sujeto: designed, implemented, developed, led, reduced («Reduced downtime by 15 %»). La segunda: en la entrevista, usa la técnica STAR : Situation, Task, Action, Result. Y la tercera: en reuniones : agenda, minutes, to chair a meeting, action points, deadline, to follow up, AOB (any other business)."
 },
 {
 "t": "end",
@@ -2563,7 +2785,8 @@ window.REELS = [
 "En la entrevista , usa la técnica STAR : Situation, Task, Action, Result.",
 "En reuniones : agenda, minutes, to chair a meeting, action points, deadline, to follow…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En el CV se usan verbos de logro en pasado y sin sujeto: designed, implemented, developed, led, reduced («Reduced downtime by 15 %»). En la entrevista, usa la técnica STAR : Situation, Task, Action, Result. Con esto ya tienes lo importante de CV, entrevista y reuniones."
 }
 ]
 },
@@ -2579,7 +2802,8 @@ window.REELS = [
 "text": "Correspondencia profesional",
 "sub": "Un correo técnico o profesional comienza con un saludo formal y un objetivo claro.",
 "d": 6,
-"cap": "Un correo técnico o profesional comienza con un saludo formal y un objetivo claro."
+"cap": "Un correo técnico o profesional comienza con un saludo formal y un objetivo claro.",
+"say": "Vamos con correspondencia profesional. Un correo técnico o profesional comienza con un saludo formal y un objetivo claro. Se indica la acción esperada: Could you please send me…, I would be grateful if…."
 },
 {
 "t": "steps",
@@ -2589,7 +2813,8 @@ window.REELS = [
 "Se indica la acción esperada: Could you please send me… , I would be grateful if… ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un correo técnico o profesional comienza con un saludo formal y un objetivo claro. La segunda: se indica la acción esperada: Could you please send me…, I would be grateful if…."
 },
 {
 "t": "end",
@@ -2597,7 +2822,8 @@ window.REELS = [
 "Un correo técnico o profesional comienza con un saludo formal y un objetivo claro.",
 "Se indica la acción esperada: Could you please send me… , I would be grateful if… ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un correo técnico o profesional comienza con un saludo formal y un objetivo claro. Se indica la acción esperada: Could you please send me…, I would be grateful if…. Con esto ya tienes lo importante de correspondencia profesional."
 }
 ]
 },
@@ -2613,7 +2839,8 @@ window.REELS = [
 "text": "Currículum y entrevista",
 "sub": "En la entrevista se responde con ejemplos: In my previous job, I…",
 "d": 6,
-"cap": "En la entrevista se responde con ejemplos: In my previous job, I…"
+"cap": "En la entrevista se responde con ejemplos: In my previous job, I…",
+"say": "Vamos con currículum y entrevista. En la entrevista se responde con ejemplos: In my previous job, I…."
 },
 {
 "t": "steps",
@@ -2623,14 +2850,16 @@ window.REELS = [
 "Responsibilities (funciones) y achievements (logros): en el CV se describen con verbos de…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, curriculum vitae (CV) y cover letter (carta de presentación). Y por último, responsibilities (funciones) y achievements (logros): en el CV se describen con verbos de acción en pasado: designed, managed, reduced."
 },
 {
 "t": "text",
 "head": "Vocabulario de empresa",
 "body": "Budget (presupuesto), deadline (fecha límite), stakeholder (parte interesada), supplier (proveedor).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Budget (presupuesto), deadline (fecha límite), stakeholder (parte interesada), supplier (proveedor). Lead time (plazo de entrega), invoice (factura), procurement (compras). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2639,7 +2868,8 @@ window.REELS = [
 "Curriculum vitae (CV) y cover letter (carta de presentación).",
 "Responsibilities (funciones) y achievements (logros): en el CV se describen con verbos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En la entrevista se responde con ejemplos: In my previous job, I…. Curriculum vitae (CV) y cover letter (carta de presentación). Con esto ya tienes lo importante de currículum y entrevista."
 }
 ]
 },
@@ -2655,7 +2885,8 @@ window.REELS = [
 "text": "Cómo abordarlo",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo abordarlo."
 },
 {
 "t": "steps",
@@ -2667,14 +2898,16 @@ window.REELS = [
 "Segundo: la información o la petición , con «I would be grateful if you could…»."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, empieza por el asunto : una línea que diga qué quieres. Después, elige el saludo según conozcas o no el nombre, y la despedida emparejada. Luego, primer párrafo: por qué escribes, en una frase. Y por último, segundo: la información o la petición, con «I would be grateful if you could…»."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Errores típicos Emparejar mal el saludo y la despedida: «Dear Sir or Madam … Yours sincerely» es incorrecto. Escribir Dear Mr. John : es Dear Mr Smith (apellido) o Dear John (nombre). Traducir «Atentamente»…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Errores típicos Emparejar mal el saludo y la despedida: «Dear Sir or Madam …. Yours sincerely» es incorrecto."
 },
 {
 "t": "end",
@@ -2683,7 +2916,8 @@ window.REELS = [
 "Elige el saludo según conozcas o no el nombre, y la despedida emparejada.",
 "Primer párrafo: por qué escribes , en una frase."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Empieza por el asunto : una línea que diga qué quieres. Elige el saludo según conozcas o no el nombre, y la despedida emparejada. Con esto ya tienes lo importante de cómo abordarlo."
 }
 ]
 },
@@ -2699,7 +2933,8 @@ window.REELS = [
 "text": "Tarea tipo",
 "sub": "Enunciado Escribe un correo profesional solicitando información técnica y presupuesto de un robot industrial a un…",
 "d": 6,
-"cap": "Enunciado Escribe un correo profesional solicitando información técnica y presupuesto de un robot industrial a un proveedor con el que no has tratado…"
+"cap": "Enunciado Escribe un correo profesional solicitando información técnica y presupuesto de un robot industrial a un proveedor con el que no has tratado…",
+"say": "Vamos con tarea tipo. Enunciado Escribe un correo profesional solicitando información técnica y presupuesto de un robot industrial a un proveedor con el que no has tratado antes. As the project has to be approved by the end of the month, we would appreciate it if you could send the information by 25 May."
 },
 {
 "t": "steps",
@@ -2710,7 +2945,8 @@ window.REELS = [
 "We are currently evaluating options for a new packaging line and would be grateful if you…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Escribe un correo profesional solicitando información técnica y presupuesto de un robot industrial a un proveedor con el que no has tratado antes. La segunda: incluye: asunto, motivo, dos peticiones concretas, un plazo y la despedida adecuada. ✓ Ver solución paso a paso Subject: Request for technical information and quotation – XR-50 robot Dear Sir or Madam, I am writing to enquire about the XR-50 articulated robot, which is listed on your website as suitable for palletising applications. Y la tercera: we are currently evaluating options for a new packaging line and would be grateful if you could provide the following: first, the full technical specifications, including payload, reach and repeatability; and second, a quotation for two units, with delivery to Cartagena, Spain."
 },
 {
 "t": "end",
@@ -2719,7 +2955,8 @@ window.REELS = [
 "Incluye: asunto, motivo, dos peticiones concretas, un plazo y la despedida adecuada. ✓…",
 "We are currently evaluating options for a new packaging line and would be grateful if…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Escribe un correo profesional solicitando información técnica y presupuesto de un robot industrial a un proveedor con el que no has tratado antes. As the project has to be approved by the end of the month, we would appreciate it if you could send the information by 25 May. Con esto ya tienes lo importante de tarea tipo."
 }
 ]
 }

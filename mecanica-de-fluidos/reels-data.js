@@ -12,7 +12,8 @@ window.REELS = [
 "text": "Naturaleza y propiedades de los fluidos en 30 s",
 "sub": "Objetivo: saber qué distingue a un fluido de un sólido, manejar con soltura densidad, peso específico, viscosidad…",
 "d": 6,
-"cap": "Objetivo: saber qué distingue a un fluido de un sólido, manejar con soltura densidad, peso específico, viscosidad, presión de vapor y tensión…"
+"cap": "Objetivo: saber qué distingue a un fluido de un sólido, manejar con soltura densidad, peso específico, viscosidad, presión de vapor y tensión…",
+"say": "En un minuto, lo esencial de naturaleza y propiedades de los fluidos. Objetivo: saber qué distingue a un fluido de un sólido, manejar con soltura densidad, peso específico, viscosidad, presión de vapor y tensión superficial, y entender la hipótesis de medio continuo sobre la que se construye toda la asignatura."
 },
 {
 "t": "steps",
@@ -24,7 +25,8 @@ window.REELS = [
 "La viscosidad de los líquidos baja al subir la temperatura (se debilitan las fuerzas de…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, un fluido es una sustancia que se deforma continuamente bajo un esfuerzo cortante, por pequeño que sea. Un sólido se deforma hasta alcanzar el equilibrio; un fluido no para mientras dure el esfuerzo. Después, hipótesis de medio continuo : aunque la materia sea discreta, trabajamos con propiedades promedio definidas en cada punto (partícula fluida), lo que permite usar el cálculo diferencial. Vale mientras el camino libre medio sea muy pequeño frente al tamaño del problema (número de Knudsen pequeño). Luego, la viscosidad es la constante de proporcionalidad entre el esfuerzo cortante y el gradiente de velocidad: τ=μdv/dy (ley de Newton). Los fluidos que la cumplen son newtonianos; los demás (dilatantes, pseudoplásticos, plásticos de Bingham) no. Y por último, la viscosidad de los líquidos baja al subir la temperatura (se debilitan las fuerzas de cohesión) y la de los gases sube (aumenta el intercambio de cantidad de movimiento entre capas)."
 },
 {
 "t": "end",
@@ -33,7 +35,8 @@ window.REELS = [
 "Un fluido es una sustancia que se deforma continuamente bajo un esfuerzo cortante, por…",
 "Hipótesis de medio continuo : aunque la materia sea discreta, trabajamos con…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un fluido es una sustancia que se deforma continuamente bajo un esfuerzo cortante, por pequeño que sea. Un sólido se deforma hasta alcanzar el equilibrio; un fluido no para mientras dure el esfuerzo. La viscosidad de los líquidos baja al subir la temperatura (se debilitan las fuerzas de cohesión) y la de los gases sube (aumenta el intercambio de cantidad de movimiento entre capas). Con esto ya tienes lo importante de naturaleza y propiedades de los fluidos."
 }
 ]
 },
@@ -49,7 +52,8 @@ window.REELS = [
 "text": "Un fluido es lo que no puede resistir un esfuerzo cortante…",
 "sub": "Un sólido mantiene su forma bajo una cortadura; un fluido se deforma continuamente mientras la haya.",
 "d": 6,
-"cap": "Un sólido mantiene su forma bajo una cortadura; un fluido se deforma continuamente mientras la haya."
+"cap": "Un sólido mantiene su forma bajo una cortadura; un fluido se deforma continuamente mientras la haya.",
+"say": "Vamos con un fluido es lo que no puede resistir un esfuerzo cortante sin deformarse. Un sólido mantiene su forma bajo una cortadura; un fluido se deforma continuamente mientras la haya. La resistencia de un fluido a esa deformación es la viscosidad μ (Pa·s): τ=μdv/dy (ley de Newton): la tensión cortante es proporcional a cómo cambia la velocidad entre capas."
 },
 {
 "t": "steps",
@@ -60,7 +64,8 @@ window.REELS = [
 "Si el espacio entre las dos superficies (el huelgo e) es pequeño, el perfil de velocidad es…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un sólido mantiene su forma bajo una cortadura; un fluido se deforma continuamente mientras la haya. La segunda: la resistencia de un fluido a esa deformación es la viscosidad μ (Pa·s): τ=μdv/dy (ley de Newton): la tensión cortante es proporcional a cómo cambia la velocidad entre capas. Y la tercera: si el espacio entre las dos superficies (el huelgo e) es pequeño, el perfil de velocidad es lineal y dv/dy≈()/Ve."
 },
 {
 "t": "end",
@@ -69,7 +74,8 @@ window.REELS = [
 "La resistencia de un fluido a esa deformación es la viscosidad μ (Pa·s): τ=μdv/dy (ley…",
 "Si el espacio entre las dos superficies (el huelgo e) es pequeño, el perfil de…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un sólido mantiene su forma bajo una cortadura; un fluido se deforma continuamente mientras la haya. La resistencia de un fluido a esa deformación es la viscosidad μ (Pa·s): τ=μdv/dy (ley de Newton): la tensión cortante es proporcional a cómo cambia la velocidad entre capas. Con esto ya tienes lo importante de un fluido es lo que no puede resistir un esfuerzo cortante sin deformarse."
 }
 ]
 },
@@ -85,7 +91,8 @@ window.REELS = [
 "text": "Propiedades básicas y qué es un «gas perfecto»",
 "sub": "Densidad ρ=m/V, peso específico γ=ρ g, densidad relativa d=ρ/ρ_{agua} (adimensional).",
 "d": 6,
-"cap": "Densidad ρ=m/V, peso específico γ=ρ g, densidad relativa d=ρ/ρ_{agua} (adimensional)."
+"cap": "Densidad ρ=m/V, peso específico γ=ρ g, densidad relativa d=ρ/ρ_{agua} (adimensional).",
+"say": "Vamos con propiedades básicas y qué es un «gas perfecto». Densidad ρ=m/V, peso específico γ=ρ g, densidad relativa d=ρ/ρ_{agua} (adimensional). Los líquidos son casi incompresibles (ρ constante); los gases se describen con p=ρ RT (R_{aire}=287 J/(kg·K)), y la velocidad del sonido es a=√(γ RT)."
 },
 {
 "t": "steps",
@@ -96,7 +103,8 @@ window.REELS = [
 "La tensión superficial σ explica gotas, burbujas y la subida en tubos finos: Δ p_{gota}=2σ/R…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: densidad ρ=m/V, peso específico γ=ρ g, densidad relativa d=ρ/ρ_{agua} (adimensional). La segunda: los líquidos son casi incompresibles (ρ constante); los gases se describen con p=ρ RT (R_{aire}=287 J/(kg·K)), y la velocidad del sonido es a=√(γ RT). Y la tercera: la tensión superficial σ explica gotas, burbujas y la subida en tubos finos: Δ p_{gota}=2σ/R, h=2σcosθ/(ρ gR)."
 },
 {
 "t": "end",
@@ -105,7 +113,8 @@ window.REELS = [
 "Los líquidos son casi incompresibles (ρ constante); los gases se describen con p=ρ RT…",
 "La tensión superficial σ explica gotas, burbujas y la subida en tubos finos: Δ…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Densidad ρ=m/V, peso específico γ=ρ g, densidad relativa d=ρ/ρ_{agua} (adimensional). Los líquidos son casi incompresibles (ρ constante); los gases se describen con p=ρ RT (R_{aire}=287 J/(kg·K)), y la velocidad del sonido es a=√(γ RT). Con esto ya tienes lo importante de propiedades básicas y qué es un «gas perfecto»."
 }
 ]
 },
@@ -121,7 +130,8 @@ window.REELS = [
 "text": "Qué es un fluido",
 "sub": "Un fluido es una sustancia que se deforma continuamente bajo un esfuerzo cortante, por pequeño que sea.",
 "d": 6,
-"cap": "Un sólido, en cambio, alcanza una deformación fija."
+"cap": "Un sólido, en cambio, alcanza una deformación fija.",
+"say": "Vamos con qué es un fluido. Un fluido es una sustancia que se deforma continuamente bajo un esfuerzo cortante, por pequeño que sea. Un sólido, en cambio, alcanza una deformación fija."
 },
 {
 "t": "steps",
@@ -132,7 +142,8 @@ window.REELS = [
 "Se estudian como un medio continuo : ignoramos las moléculas y usamos propiedades en cada…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, líquidos: volumen propio, casi incompresibles. Después, gases: ocupan todo el recipiente, muy compresibles. Y por último, se estudian como un medio continuo : ignoramos las moléculas y usamos propiedades en cada punto (válido si el número de Knudsen es pequeño)."
 },
 {
 "t": "end",
@@ -141,7 +152,8 @@ window.REELS = [
 "Líquidos: volumen propio, casi incompresibles.",
 "Gases: ocupan todo el recipiente, muy compresibles."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un fluido es una sustancia que se deforma continuamente bajo un esfuerzo cortante, por pequeño que sea. Líquidos: volumen propio, casi incompresibles. Con esto ya tienes lo importante de qué es un fluido."
 }
 ]
 },
@@ -157,7 +169,8 @@ window.REELS = [
 "text": "Propiedades que hay que dominar",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con propiedades que hay que dominar."
 },
 {
 "t": "tex",
@@ -168,7 +181,8 @@ window.REELS = [
 "alt": "τ=μdu/dy",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que τ=μdu/dy. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -180,21 +194,24 @@ window.REELS = [
 "Tensión superficial σ (N/m) y presión de vapor (origen de la cavitación)."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, densidad ρ=m/V, peso específico γ=ρ g y densidad relativa SG=ρ/ρ_{agua}. Después, viscosidad dinámica μ (Pa·s): resistencia a la deformación. Luego, viscosidad cinemática ν=μ/ρ (m²/s). Y por último, tensión superficial σ (N/m) y presión de vapor (origen de la cavitación)."
 },
 {
 "t": "text",
 "head": "Ley de Newton de la viscosidad y fluidos no newtonianos",
 "body": "Newtoniano: τ proporcional a du/dy (agua, aire, aceites).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Newtoniano: τ proporcional a du/dy (agua, aire, aceites). Pseudoplástico: la viscosidad baja al aumentar la velocidad de deformación (pintura, sangre). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "La viscosidad de un líquido baja al calentar; la de un gas sube . Son comportamientos opuestos.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. La viscosidad de un líquido baja al calentar; la de un gas sube. Son comportamientos opuestos."
 },
 {
 "t": "end",
@@ -203,7 +220,8 @@ window.REELS = [
 "Densidad ρ=m/V, peso específico γ=ρ g y densidad relativa SG=ρ/ρ_{agua}.",
 "Viscosidad dinámica μ (Pa·s): resistencia a la deformación."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Densidad ρ=m/V, peso específico γ=ρ g y densidad relativa SG=ρ/ρ_{agua}. Viscosidad dinámica μ (Pa·s): resistencia a la deformación. Con esto ya tienes lo importante de propiedades que hay que dominar."
 }
 ]
 },
@@ -219,7 +237,8 @@ window.REELS = [
 "text": "Compresibilidad",
 "sub": "E_{v} es el módulo de compresibilidad ; c es la velocidad del sonido.",
 "d": 6,
-"cap": "E_{v} es el módulo de compresibilidad ; c es la velocidad del sonido."
+"cap": "E_{v} es el módulo de compresibilidad ; c es la velocidad del sonido.",
+"say": "Vamos con compresibilidad. E_{v} es el módulo de compresibilidad; c es la velocidad del sonido. Para gases ideales y proceso isentrópico, c=√(γ RT)."
 },
 {
 "t": "tex",
@@ -230,7 +249,8 @@ window.REELS = [
 "alt": "E_{v}=-dp/(dV/V)=ρdp/dρ c=√((E_{v})/ρ)",
 "note": "E_{v} es el módulo de compresibilidad ; c es la velocidad del sonido.",
 "d": 9,
-"cap": "Para gases ideales y proceso isentrópico, c=√(γ RT)."
+"cap": "Para gases ideales y proceso isentrópico, c=√(γ RT).",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "end",
@@ -239,7 +259,8 @@ window.REELS = [
 "E_{v} es el módulo de compresibilidad ; c es la velocidad del sonido.",
 "Para gases ideales y proceso isentrópico, c=√(γ RT)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. E_{v} es el módulo de compresibilidad; c es la velocidad del sonido. Para gases ideales y proceso isentrópico, c=√(γ RT). Con esto ya tienes lo importante de compresibilidad."
 }
 ]
 },
@@ -255,7 +276,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -267,14 +289,16 @@ window.REELS = [
 "Vigila las unidades : μ en Pa·s (1 poise = 0,1 Pa·s), ν en m²/s (1 stoke = 10⁻⁴ m²/s)."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, identifica si el problema es de fuerza viscosa (placas, cojinetes, viscosímetros) o de propiedades (densidad, gas perfecto). Después, en los de viscosidad, dibuja el perfil de velocidad y escribe el gradiente. Si el huelgo es pequeño, el perfil es lineal : dv/dy≈ V/e. Luego, calcula τ=μ V/e y, de ahí, la fuerza F=τ A o el par T=F· R integrando si el radio varía. Y por último, vigila las unidades : μ en Pa·s (1 poise = 0,1 Pa·s), ν en m²/s (1 stoke = 10⁻⁴ m²/s)."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Confundir μ con ν . La dinámica va en Pa·s; la cinemática, en m²/s. En las fórmulas de esfuerzo entra siempre μ. Usar presiones manométricas en p=ρ RT: esa ecuación exige presión absoluta . Suponer perfil…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Confundir μ con ν. La dinámica va en Pa·s; la cinemática, en m²/s."
 },
 {
 "t": "end",
@@ -283,7 +307,8 @@ window.REELS = [
 "En los de viscosidad, dibuja el perfil de velocidad y escribe el gradiente. Si el…",
 "Calcula τ=μ V/e y, de ahí, la fuerza F=τ A o el par T=F· R integrando si el radio varía."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Identifica si el problema es de fuerza viscosa (placas, cojinetes, viscosímetros) o de propiedades (densidad, gas perfecto). En los de viscosidad, dibuja el perfil de velocidad y escribe el gradiente. Si el huelgo es pequeño, el perfil es lineal : dv/dy≈ V/e. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -299,7 +324,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado El eje de un cojinete de D = 80 mm de diámetro y L = 120 mm de longitud gira a 1500 rpm dentro de un…",
 "d": 6,
-"cap": "Enunciado El eje de un cojinete de D = 80 mm de diámetro y L = 120 mm de longitud gira a 1500 rpm dentro de un casquillo, con un huelgo radial de e =…"
+"cap": "Enunciado El eje de un cojinete de D = 80 mm de diámetro y L = 120 mm de longitud gira a 1500 rpm dentro de un casquillo, con un huelgo radial de e =…",
+"say": "Vamos con problema tipo. Enunciado El eje de un cojinete de D = 80 mm de diámetro y L = 120 mm de longitud gira a 1500 rpm dentro de un casquillo, con un huelgo radial de e = 0,1 mm ocupado por un aceite de viscosidad μ = 0,12 Pa·s. Calcula el esfuerzo cortante sobre el eje, el par resistente y la potencia disipada por rozamiento viscoso. ✓ Ver solución paso a paso Velocidad periférica. ω=1500·2π/60=157,08 rad/s y V=ω R=157,08·0,04=6,283 m/s."
 },
 {
 "t": "tex",
@@ -311,7 +337,8 @@ window.REELS = [
 "alt": "τ=μV/e=0,12·6,283/0,0001=7540 Pa",
 "note": "Esfuerzo cortante.",
 "d": 9,
-"cap": "El huelgo es diminuto frente al radio, así que el perfil es lineal: Par resistente."
+"cap": "El huelgo es diminuto frente al radio, así que el perfil es lineal: Par resistente.",
+"say": "Ahora, la fórmula que tienes que dominar. Es decir, 1,4 kW que se convierten en calor en una película de una décima de milímetro: de ahí que los cojinetes necesiten refrigeración y que la viscosidad del aceite sea un parámetro de diseño crítico. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -322,7 +349,8 @@ window.REELS = [
 "El huelgo es diminuto frente al radio, así que el perfil es lineal: Par resistente."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado El eje de un cojinete de D = 80 mm de diámetro y L = 120 mm de longitud gira a 1500 rpm dentro de un casquillo, con un huelgo radial de e = 0,1 mm ocupado por un aceite de viscosidad μ = 0,12 Pa·s. La segunda: calcula el esfuerzo cortante sobre el eje, el par resistente y la potencia disipada por rozamiento viscoso. ✓ Ver solución paso a paso Velocidad periférica. ω=1500·2π/60=157,08 rad/s y V=ω R=157,08·0,04=6,283 m/s. Y la tercera: el huelgo es diminuto frente al radio, así que el perfil es lineal: Par resistente."
 },
 {
 "t": "tex",
@@ -332,7 +360,8 @@ window.REELS = [
 ],
 "alt": "P=Tω=9,10·157,08=1429 W",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. La fuerza tangencial actúa sobre la superficie lateral A=π DL=π·0,08·0,12=0,03016 m²: Potencia disipada."
 },
 {
 "t": "end",
@@ -341,7 +370,8 @@ window.REELS = [
 "Enunciado El eje de un cojinete de D = 80 mm de diámetro y L = 120 mm de longitud gira…",
 "Calcula el esfuerzo cortante sobre el eje, el par resistente y la potencia disipada por…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El huelgo es diminuto frente al radio, así que el perfil es lineal: Par resistente. Esfuerzo cortante. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -357,7 +387,8 @@ window.REELS = [
 "text": "Fluidostática: presión y manometría en 30 s",
 "sub": "Objetivo: manejar la ecuación fundamental de la fluidostática, resolver manómetros de varios fluidos y tratar los casos…",
 "d": 6,
-"cap": "Objetivo: manejar la ecuación fundamental de la fluidostática, resolver manómetros de varios fluidos y tratar los casos de equilibrio relativo…"
+"cap": "Objetivo: manejar la ecuación fundamental de la fluidostática, resolver manómetros de varios fluidos y tratar los casos de equilibrio relativo…",
+"say": "En un minuto, lo esencial de fluidostática: presión y manometría. Objetivo: manejar la ecuación fundamental de la fluidostática, resolver manómetros de varios fluidos y tratar los casos de equilibrio relativo (depósitos acelerados y en rotación)."
 },
 {
 "t": "steps",
@@ -369,7 +400,8 @@ window.REELS = [
 "Presión absoluta = manométrica + atmosférica. Los manómetros miden la diferencia respecto a la…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, en un fluido en reposo no hay esfuerzos cortantes, así que la fuerza sobre cualquier superficie es normal : sólo hay presión, igual en todas las direcciones ( principio de Pascal ). Después, ecuación fundamental: ∇ p=ρf_{m}. Con la gravedad como única fuerza másica queda dp/dz=-ρ g, de donde p=p_{0}+ρ g h hacia abajo. Luego, en un mismo fluido conectado y en reposo, los puntos a la misma cota tienen la misma presión. Ésa es la regla que resuelve todos los manómetros. Y por último, presión absoluta = manométrica + atmosférica. Los manómetros miden la diferencia respecto a la atmósfera; las ecuaciones de gases exigen la absoluta."
 },
 {
 "t": "end",
@@ -378,7 +410,8 @@ window.REELS = [
 "En un fluido en reposo no hay esfuerzos cortantes, así que la fuerza sobre cualquier…",
 "Ecuación fundamental: ∇ p=ρf_{m}. Con la gravedad como única fuerza másica queda…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: manejar la ecuación fundamental de la fluidostática, resolver manómetros de varios fluidos y tratar los casos de equilibrio relativo (depósitos acelerados y en rotación). En un fluido en reposo no hay esfuerzos cortantes, así que la fuerza sobre cualquier superficie es normal : sólo hay presión, igual en todas las direcciones ( principio de Pascal ). Con esto ya tienes lo importante de fluidostática: presión y manometría."
 }
 ]
 },
@@ -394,7 +427,8 @@ window.REELS = [
 "text": "Presión en un fluido en reposo",
 "sub": "En un fluido en reposo, la presión solo depende de la profundidad : p_{2}-p_{1}=ρ g(z_{1}-z_{2}) (aumenta al bajar).",
 "d": 6,
-"cap": "En un fluido en reposo, la presión solo depende de la profundidad : p_{2}-p_{1}=ρ g(z_{1}-z_{2}) (aumenta al bajar)."
+"cap": "En un fluido en reposo, la presión solo depende de la profundidad : p_{2}-p_{1}=ρ g(z_{1}-z_{2}) (aumenta al bajar).",
+"say": "Vamos con presión en un fluido en reposo. En un fluido en reposo, la presión solo depende de la profundidad : p_{2}-p_{1}=ρ g(z_{1}-z_{2}) (aumenta al bajar). Consecuencias: todos los puntos a la misma cota dentro del mismo fluido continuo tienen la misma presión; la forma del recipiente no importa (paradoja hidrostática)."
 },
 {
 "t": "steps",
@@ -405,7 +439,8 @@ window.REELS = [
 "Se distingue presión absoluta y manométrica (p_{abs}=p_{man}+p_{atm}); decide desde el…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en un fluido en reposo, la presión solo depende de la profundidad : p_{2}-p_{1}=ρ g(z_{1}-z_{2}) (aumenta al bajar). La segunda: consecuencias: todos los puntos a la misma cota dentro del mismo fluido continuo tienen la misma presión; la forma del recipiente no importa (paradoja hidrostática). Y la tercera: se distingue presión absoluta y manométrica (p_{abs}=p_{man}+p_{atm}); decide desde el principio cuál usas y no las mezcles."
 },
 {
 "t": "end",
@@ -414,7 +449,8 @@ window.REELS = [
 "Consecuencias: todos los puntos a la misma cota dentro del mismo fluido continuo tienen…",
 "Se distingue presión absoluta y manométrica (p_{abs}=p_{man}+p_{atm}); decide desde el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En un fluido en reposo, la presión solo depende de la profundidad : p_{2}-p_{1}=ρ g(z_{1}-z_{2}) (aumenta al bajar). Consecuencias: todos los puntos a la misma cota dentro del mismo fluido continuo tienen la misma presión; la forma del recipiente no importa (paradoja hidrostática). Con esto ya tienes lo importante de presión en un fluido en reposo."
 }
 ]
 },
@@ -430,7 +466,8 @@ window.REELS = [
 "text": "Manómetros y equilibrio relativo",
 "sub": "Para un manómetro de columnas: parte del extremo conocido y recorre el circuito sumando ρ gh al bajar y restando al…",
 "d": 6,
-"cap": "Para un manómetro de columnas: parte del extremo conocido y recorre el circuito sumando ρ gh al bajar y restando al subir , cambiando de ρ en cada…"
+"cap": "Para un manómetro de columnas: parte del extremo conocido y recorre el circuito sumando ρ gh al bajar y restando al subir , cambiando de ρ en cada…",
+"say": "Vamos con manómetros y equilibrio relativo. Para un manómetro de columnas: parte del extremo conocido y recorre el circuito sumando ρ gh al bajar y restando al subir, cambiando de ρ en cada interfase."
 },
 {
 "t": "steps",
@@ -440,7 +477,8 @@ window.REELS = [
 "En equilibrio relativo (el recipiente se mueve como un sólido), la gravedad efectiva es g-a…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: para un manómetro de columnas: parte del extremo conocido y recorre el circuito sumando ρ gh al bajar y restando al subir, cambiando de ρ en cada interfase. La segunda: en equilibrio relativo (el recipiente se mueve como un sólido), la gravedad efectiva es g-a: con aceleración lineal a_{x} la superficie libre se inclina tanθ=a_{x}/g; en rotación es un paraboloide z=z_{0}+(ω^{2}r^{2})/2g, con el volumen conservado (sube en el borde lo que baja en el eje)."
 },
 {
 "t": "end",
@@ -448,7 +486,8 @@ window.REELS = [
 "Para un manómetro de columnas: parte del extremo conocido y recorre el circuito sumando…",
 "En equilibrio relativo (el recipiente se mueve como un sólido), la gravedad efectiva es…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para un manómetro de columnas: parte del extremo conocido y recorre el circuito sumando ρ gh al bajar y restando al subir, cambiando de ρ en cada interfase. Con esto ya tienes lo importante de manómetros y equilibrio relativo."
 }
 ]
 },
@@ -464,7 +503,8 @@ window.REELS = [
 "text": "Ecuación fundamental de la hidrostática",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con ecuación fundamental de la hidrostática."
 },
 {
 "t": "tex",
@@ -476,7 +516,8 @@ window.REELS = [
 "alt": "p_{abs}=p_{man}+p_{atm} p_{vac}=p_{atm}-p_{abs}",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que p_{abs}=p_{man}+p_{atm} p_{vac}=p_{atm}-p_{abs}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -487,21 +528,24 @@ window.REELS = [
 "La forma del recipiente no influye (paradoja hidrostática)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, si bajas una profundidad h, la presión aumenta en ρ g h. Después, dos puntos a la misma cota en el mismo fluido continuo tienen la misma presión. Y por último, la forma del recipiente no influye (paradoja hidrostática)."
 },
 {
 "t": "text",
 "head": "Presión absoluta, manométrica y de vacío",
 "body": "Cálculos de gases y de cavitación : usa presión absoluta .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Cálculos de gases y de cavitación : usa presión absoluta. Las ecuaciones de fuerzas con la atmósfera actuando por todos lados: suele bastar la manométrica. p_{atm}≈101,3 kPa; 1 atm ≈ 760 mmHg ≈ 10,33 m de agua. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "«Mismo fluido continuo» es la condición clave: no puedes igualar presiones saltando por encima de otro fluido o de una burbuja de aire sin tenerlo en cuenta.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. «Mismo fluido continuo» es la condición clave: no puedes igualar presiones saltando por encima de otro fluido o de una burbuja de aire sin tenerlo en cuenta."
 },
 {
 "t": "end",
@@ -510,7 +554,8 @@ window.REELS = [
 "Si bajas una profundidad h, la presión aumenta en ρ g h.",
 "Dos puntos a la misma cota en el mismo fluido continuo tienen la misma presión."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si bajas una profundidad h, la presión aumenta en ρ g h. Dos puntos a la misma cota en el mismo fluido continuo tienen la misma presión. Con esto ya tienes lo importante de ecuación fundamental de la hidrostática."
 }
 ]
 },
@@ -526,7 +571,8 @@ window.REELS = [
 "text": "Manómetros: el método del recorrido",
 "sub": "Con aire a baja presión, su peso se desprecia.",
 "d": 6,
-"cap": "Con aire a baja presión, su peso se desprecia."
+"cap": "Con aire a baja presión, su peso se desprecia.",
+"say": "Vamos con manómetros: el método del recorrido. Con aire a baja presión, su peso se desprecia. El tubo en U diferencial da p_{A}-p_{B}=(ρ_{m}-ρ)gh."
 },
 {
 "t": "tex",
@@ -538,7 +584,8 @@ window.REELS = [
 "alt": "p=p_{0}e^{-gz/(RT)}",
 "note": "Con aire a baja presión, su peso se desprecia.",
 "d": 9,
-"cap": "El tubo en U diferencial da p_{A}-p_{B}=(ρ_{m}-ρ)gh."
+"cap": "El tubo en U diferencial da p_{A}-p_{B}=(ρ_{m}-ρ)gh.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que p=p_{0}e^{-gz/(RT)}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -549,7 +596,8 @@ window.REELS = [
 "Termina en el otro extremo e iguala a su presión."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, empieza en un extremo con una presión conocida o incógnita. Después, recorre el tubo: suma ρ g h al bajar, resta al subir, usando la densidad del fluido por el que pasas. Y por último, termina en el otro extremo e iguala a su presión."
 },
 {
 "t": "tex",
@@ -559,14 +607,16 @@ window.REELS = [
 ],
 "alt": "p_{A}+ρ_{1} g h_{1}-ρ_{2} g h_{2}-ρ_{3} g h_{3}=p_{B}",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras."
 },
 {
 "t": "text",
 "head": "Variación de presión en la atmósfera",
 "body": "La densidad del aire cambia con la altura, así que hay que integrar.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? La densidad del aire cambia con la altura, así que hay que integrar. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -575,7 +625,8 @@ window.REELS = [
 "Con aire a baja presión, su peso se desprecia.",
 "Empieza en un extremo con una presión conocida o incógnita."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con aire a baja presión, su peso se desprecia. Empieza en un extremo con una presión conocida o incógnita. Con esto ya tienes lo importante de manómetros: el método del recorrido."
 }
 ]
 },
@@ -591,7 +642,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -603,14 +655,16 @@ window.REELS = [
 "Decide desde el principio si trabajas en presión absoluta o manométrica y no lo mezcles."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dibuja y numera los puntos donde cambia de fluido o donde conoces la presión. Después, marca los puntos que están a la misma cota en el mismo fluido continuo : ahí la presión es igual. Es la ecuación que cierra el problema. Luego, recorre cada rama desde un extremo conocido: p_{siguiente}=p_{anterior}±ρ gΔ z, con el signo + al bajar. Y por último, decide desde el principio si trabajas en presión absoluta o manométrica y no lo mezcles."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Igualar presiones a la misma cota a través de fluidos distintos o de una discontinuidad : la regla sólo vale dentro del mismo fluido continuo. Equivocar el signo al recorrer el manómetro. Truco: al bajar la…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Igualar presiones a la misma cota a través de fluidos distintos o de una discontinuidad : la regla sólo vale dentro del mismo fluido continuo. Equivocar el signo al recorrer el manómetro."
 },
 {
 "t": "end",
@@ -619,7 +673,8 @@ window.REELS = [
 "Marca los puntos que están a la misma cota en el mismo fluido continuo : ahí la presión…",
 "Recorre cada rama desde un extremo conocido: p_{siguiente}=p_{anterior}±ρ gΔ z, con el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dibuja y numera los puntos donde cambia de fluido o donde conoces la presión. Marca los puntos que están a la misma cota en el mismo fluido continuo : ahí la presión es igual. Es la ecuación que cierra el problema. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -635,7 +690,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 3.4 de la colección.) La presión del aire en una tubería es de 450 kPa (manométrica).",
 "d": 6,
-"cap": "Enunciado (Problema 3.4 de la colección.) La presión del aire en una tubería es de 450 kPa (manométrica)."
+"cap": "Enunciado (Problema 3.4 de la colección.) La presión del aire en una tubería es de 450 kPa (manométrica).",
+"say": "Vamos con problema tipo. Enunciado (Problema 3.4 de la colección.) La presión del aire en una tubería es de 450 kPa (manométrica). Se mide con un manómetro en U de mercurio abierto a la atmósfera."
 },
 {
 "t": "tex",
@@ -647,7 +703,8 @@ window.REELS = [
 "alt": "z_{i}=z_{d} ⇒ p_{i}=p_{d}",
 "note": "Enunciado (Problema 3.4 de la colección.) La presión del aire en una tubería es de 450 kPa (manométrica).",
 "d": 9,
-"cap": "Se mide con un manómetro en U de mercurio abierto a la atmósfera."
+"cap": "Se mide con un manómetro en U de mercurio abierto a la atmósfera.",
+"say": "Ahora, la fórmula que tienes que dominar. La rama en contacto con el aire está a una altura h = 1,5 cm bajo el punto de medición. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -658,7 +715,8 @@ window.REELS = [
 "¿Qué desnivel H marcará el mercurio?"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: se mide con un manómetro en U de mercurio abierto a la atmósfera. La segunda: la rama en contacto con el aire está a una altura h = 1,5 cm bajo el punto de medición. Y la tercera: ¿Qué desnivel H marcará el mercurio?"
 },
 {
 "t": "tex",
@@ -669,7 +727,8 @@ window.REELS = [
 ],
 "alt": "p_{d}=p_{a}+ρ_{Hg}gH",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. Datos: d_{Hg}=13,6, ρ_{H_{2}O}=1000 kg/m³, ρ_{aire}=1,2 kg/m³. ✓ Ver solución paso a paso Paso 1."
 },
 {
 "t": "end",
@@ -678,7 +737,8 @@ window.REELS = [
 "Enunciado (Problema 3.4 de la colección.) La presión del aire en una tubería es de 450…",
 "Se mide con un manómetro en U de mercurio abierto a la atmósfera."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema 3.4 de la colección.) La presión del aire en una tubería es de 450 kPa (manométrica). Se mide con un manómetro en U de mercurio abierto a la atmósfera. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -694,7 +754,8 @@ window.REELS = [
 "text": "Fuerzas hidrostáticas y flotación en 30 s",
 "sub": "Objetivo: calcular la fuerza que un fluido en reposo ejerce sobre una superficie plana o curva y dónde se aplica, y…",
 "d": 6,
-"cap": "Objetivo: calcular la fuerza que un fluido en reposo ejerce sobre una superficie plana o curva y dónde se aplica, y analizar la flotación y la…"
+"cap": "Objetivo: calcular la fuerza que un fluido en reposo ejerce sobre una superficie plana o curva y dónde se aplica, y analizar la flotación y la…",
+"say": "En un minuto, lo esencial de fuerzas hidrostáticas y flotación. Objetivo: calcular la fuerza que un fluido en reposo ejerce sobre una superficie plana o curva y dónde se aplica, y analizar la flotación y la estabilidad de un cuerpo flotante."
 },
 {
 "t": "steps",
@@ -706,7 +767,8 @@ window.REELS = [
 "Arquímedes : el empuje es el peso del fluido desplazado, E=ρ g V_{sumergido}, aplicado en el…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, sobre una superficie plana sumergida, la resultante vale F=p_{G} A (la presión en el centro de gravedad por el área), pero no se aplica en G : se aplica más abajo, en el centro de presiones. Después, el desplazamiento del centro de presiones es y_{cp}-y_{G}=(I_{G})/(y_{G}A): tanto menor cuanto más hundida esté la superficie (la distribución de presiones se vuelve más uniforme). Luego, en una superficie curva se descompone: la componente horizontal es la fuerza sobre la proyección vertical; la vertical es el peso del volumen de líquido que hay encima (real o imaginario). Y por último, arquímedes : el empuje es el peso del fluido desplazado, E=ρ g V_{sumergido}, aplicado en el centro de carena (centro de gravedad del volumen desplazado)."
 },
 {
 "t": "end",
@@ -715,7 +777,8 @@ window.REELS = [
 "Sobre una superficie plana sumergida , la resultante vale F=p_{G} A (la presión en el…",
 "El desplazamiento del centro de presiones es y_{cp}-y_{G}=(I_{G})/(y_{G}A): tanto menor…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: calcular la fuerza que un fluido en reposo ejerce sobre una superficie plana o curva y dónde se aplica, y analizar la flotación y la estabilidad de un cuerpo flotante. Sobre una superficie plana sumergida, la resultante vale F=p_{G} A (la presión en el centro de gravedad por el área), pero no se aplica en G : se aplica más abajo, en el centro de presiones. Con esto ya tienes lo importante de fuerzas hidrostáticas y flotación."
 }
 ]
 },
@@ -731,7 +794,8 @@ window.REELS = [
 "text": "Fuerza sobre una superficie plana sumergida",
 "sub": "La presión crece con la profundidad, así que sobre una compuerta la distribución es un triángulo (o trapecio).",
 "d": 6,
-"cap": "La presión crece con la profundidad, así que sobre una compuerta la distribución es un triángulo (o trapecio)."
+"cap": "La presión crece con la profundidad, así que sobre una compuerta la distribución es un triángulo (o trapecio).",
+"say": "Vamos con fuerza sobre una superficie plana sumergida. La presión crece con la profundidad, así que sobre una compuerta la distribución es un triángulo (o trapecio). La fuerza resultante es la presión en el centroide por el área: F=ρ gh_{G}A."
 },
 {
 "t": "steps",
@@ -742,7 +806,8 @@ window.REELS = [
 "Pero no se aplica en el centroide, sino algo más abajo , en el centro de presiones …"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la presión crece con la profundidad, así que sobre una compuerta la distribución es un triángulo (o trapecio). La segunda: la fuerza resultante es la presión en el centroide por el área: F=ρ gh_{G}A. Y la tercera: pero no se aplica en el centroide, sino algo más abajo, en el centro de presiones : y_{cp}=y_{G}+(I_{G})/(y_{G}A), medido a lo largo del plano de la compuerta."
 },
 {
 "t": "end",
@@ -751,7 +816,8 @@ window.REELS = [
 "La fuerza resultante es la presión en el centroide por el área: F=ρ gh_{G}A.",
 "Pero no se aplica en el centroide, sino algo más abajo , en el centro de presiones …"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La presión crece con la profundidad, así que sobre una compuerta la distribución es un triángulo (o trapecio). La fuerza resultante es la presión en el centroide por el área: F=ρ gh_{G}A. Con esto ya tienes lo importante de fuerza sobre una superficie plana sumergida."
 }
 ]
 },
@@ -767,7 +833,8 @@ window.REELS = [
 "text": "Flotación y estabilidad",
 "sub": "El empuje de Arquímedes E=ρ_{f} g V_{sum} pasa por el centro de empuje B (centroide del volumen sumergido).",
 "d": 6,
-"cap": "El empuje de Arquímedes E=ρ_{f} g V_{sum} pasa por el centro de empuje B (centroide del volumen sumergido)."
+"cap": "El empuje de Arquímedes E=ρ_{f} g V_{sum} pasa por el centro de empuje B (centroide del volumen sumergido).",
+"say": "Vamos con flotación y estabilidad. El empuje de Arquímedes E=ρ_{f} g V_{sum} pasa por el centro de empuje B (centroide del volumen sumergido). Un cuerpo flota en equilibrio si E=W, y entonces V_{sum}/V=ρ_{cuerpo}/ρ_{fluido}."
 },
 {
 "t": "steps",
@@ -778,7 +845,8 @@ window.REELS = [
 "La estabilidad depende del metacentro M: GM=BM-BG con BM=I_{0}/V_{sum} (I_{0} = inercia de la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el empuje de Arquímedes E=ρ_{f} g V_{sum} pasa por el centro de empuje B (centroide del volumen sumergido). La segunda: un cuerpo flota en equilibrio si E=W, y entonces V_{sum}/V=ρ_{cuerpo}/ρ_{fluido}. Y la tercera: la estabilidad depende del metacentro M: GM=BM-BG con BM=I_{0}/V_{sum} (I_{0} = inercia de la flotación)."
 },
 {
 "t": "end",
@@ -787,7 +855,8 @@ window.REELS = [
 "Un cuerpo flota en equilibrio si E=W, y entonces V_{sum}/V=ρ_{cuerpo}/ρ_{fluido}.",
 "La estabilidad depende del metacentro M: GM=BM-BG con BM=I_{0}/V_{sum} (I_{0} = inercia…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El empuje de Arquímedes E=ρ_{f} g V_{sum} pasa por el centro de empuje B (centroide del volumen sumergido). Un cuerpo flota en equilibrio si E=W, y entonces V_{sum}/V=ρ_{cuerpo}/ρ_{fluido}. Con esto ya tienes lo importante de flotación y estabilidad."
 }
 ]
 },
@@ -803,7 +872,8 @@ window.REELS = [
 "text": "Fuerza sobre superficie plana sumergida",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con fuerza sobre superficie plana sumergida."
 },
 {
 "t": "tex",
@@ -815,7 +885,8 @@ window.REELS = [
 "alt": "y_{cp}=y_{G}+(I_{G})/(y_{G}A)",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que y_{cp}=y_{G}+(I_{G})/(y_{G}A). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -825,14 +896,16 @@ window.REELS = [
 "La fuerza es perpendicular a la superficie."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, h_{G} es la profundidad del centro de gravedad de la superficie, no del punto más profundo. Y por último, la fuerza es perpendicular a la superficie."
 },
 {
 "t": "text",
 "head": "Punto de aplicación: el centro de presiones",
 "body": "y se mide a lo largo del plano inclinado , desde la superficie libre.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? y se mide a lo largo del plano inclinado, desde la superficie libre. I_{G} es el momento de inercia respecto al eje horizontal que pasa por el centro de gravedad. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -841,7 +914,8 @@ window.REELS = [
 "h_{G} es la profundidad del centro de gravedad de la superficie, no del punto más…",
 "La fuerza es perpendicular a la superficie."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. h_{G} es la profundidad del centro de gravedad de la superficie, no del punto más profundo. La fuerza es perpendicular a la superficie. Con esto ya tienes lo importante de fuerza sobre superficie plana sumergida."
 }
 ]
 },
@@ -857,7 +931,8 @@ window.REELS = [
 "text": "Superficies curvas",
 "sub": "Descompón la fuerza en componentes horizontal y vertical ; no integres sobre la curva.",
 "d": 6,
-"cap": "Descompón la fuerza en componentes horizontal y vertical ; no integres sobre la curva."
+"cap": "Descompón la fuerza en componentes horizontal y vertical ; no integres sobre la curva.",
+"say": "Vamos con superficies curvas. Descompón la fuerza en componentes horizontal y vertical; no integres sobre la curva."
 },
 {
 "t": "steps",
@@ -868,7 +943,8 @@ window.REELS = [
 "Resultante: F=√(F_{H}^{2}+F_{V}^{2}), con ángulo tanθ=F_{V}/F_{H}. Pasa por el centro de la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, f_{H}: la fuerza sobre la proyección vertical de la superficie, como si fuera plana. Después, f_{V}: el peso del líquido que hay (real o imaginario) entre la superficie y la superficie libre. Y por último, resultante: F=√(F_{H}^{2}+F_{V}^{2}), con ángulo tanθ=F_{V}/F_{H}. Pasa por el centro de la circunferencia si la superficie es circular."
 },
 {
 "t": "end",
@@ -877,7 +953,8 @@ window.REELS = [
 "F_{H}: la fuerza sobre la proyección vertical de la superficie, como si fuera plana.",
 "F_{V}: el peso del líquido que hay (real o imaginario) entre la superficie y la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Descompón la fuerza en componentes horizontal y vertical; no integres sobre la curva. F_{H}: la fuerza sobre la proyección vertical de la superficie, como si fuera plana. Con esto ya tienes lo importante de superficies curvas."
 }
 ]
 },
@@ -893,7 +970,8 @@ window.REELS = [
 "text": "Empuje y flotación",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con empuje y flotación."
 },
 {
 "t": "tex",
@@ -905,7 +983,8 @@ window.REELS = [
 "alt": "GM=I/(V_{sum})-GB",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que GM=I/(V_{sum})-GB. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -917,14 +996,16 @@ window.REELS = [
 "Plantea Σ F_{y}=0."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el principio de Arquímedes : el empuje es el peso del fluido desalojado. Actúa en el centro de empuje (centro de gravedad del volumen desalojado). Después, un cuerpo flota si ρ_{cuerpo}<ρ_{fluido}. La fracción sumergida es ρ_{cuerpo}/ρ_{fluido}. Luego, dibuja el diagrama de fuerzas: peso, empuje, tensiones. Y por último, plantea Σ F_{y}=0."
 },
 {
 "t": "text",
 "head": "Estabilidad de un cuerpo flotante",
 "body": "M es el metacentro .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? M es el metacentro. Si M está por encima de G (GM>0), el equilibrio es estable. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -933,7 +1014,8 @@ window.REELS = [
 "El principio de Arquímedes : el empuje es el peso del fluido desalojado. Actúa en el…",
 "Un cuerpo flota si ρ_{cuerpo}<ρ_{fluido}. La fracción sumergida es…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El principio de Arquímedes : el empuje es el peso del fluido desalojado. Actúa en el centro de empuje (centro de gravedad del volumen desalojado). Un cuerpo flota si ρ_{cuerpo}<ρ_{fluido}. La fracción sumergida es ρ_{cuerpo}/ρ_{fluido}. Con esto ya tienes lo importante de empuje y flotación."
 }
 ]
 },
@@ -949,7 +1031,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -961,14 +1044,16 @@ window.REELS = [
 "Si piden el momento respecto a un eje (compuerta con bisagra), multiplica F por la distancia…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dibuja la distribución de presiones sobre la superficie: triángulo si empieza en la superficie libre, trapecio si está hundida. Después, calcula h_{G} (profundidad del centroide) y obtén F=ρ g h_{G}A. Luego, localiza el centro de presiones con y_{cp}=y_{G}+I_{G}/(y_{G}A). Ojo: y se mide a lo largo de la compuerta, no en vertical, si está inclinada. Y por último, si piden el momento respecto a un eje (compuerta con bisagra), multiplica F por la distancia del centro de presiones al eje."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Aplicar la resultante en el centro de gravedad : se aplica en el centro de presiones, siempre más abajo. Usar presión absoluta: para fuerzas sobre compuertas se trabaja en manométrica , porque la atmósfera…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Aplicar la resultante en el centro de gravedad : se aplica en el centro de presiones, siempre más abajo. Usar presión absoluta: para fuerzas sobre compuertas se trabaja en manométrica, porque la atmósfera empuja también por el otro lado."
 },
 {
 "t": "end",
@@ -977,7 +1062,8 @@ window.REELS = [
 "Calcula h_{G} (profundidad del centroide) y obtén F=ρ g h_{G}A.",
 "Localiza el centro de presiones con y_{cp}=y_{G}+I_{G}/(y_{G}A). Ojo: y se mide a lo…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dibuja la distribución de presiones sobre la superficie: triángulo si empieza en la superficie libre, trapecio si está hundida. Calcula h_{G} (profundidad del centroide) y obtén F=ρ g h_{G}A. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -993,7 +1079,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Tipo del problema 4.6.) Una compuerta plana rectangular de 2 m de ancho cierra un canal.",
 "d": 6,
-"cap": "Enunciado (Tipo del problema 4.6.) Una compuerta plana rectangular de 2 m de ancho cierra un canal."
+"cap": "Enunciado (Tipo del problema 4.6.) Una compuerta plana rectangular de 2 m de ancho cierra un canal.",
+"say": "Vamos con problema tipo. Enunciado (Tipo del problema 4.6.) Una compuerta plana rectangular de 2 m de ancho cierra un canal. Está articulada en su eje superior, situado en la superficie libre del agua, y tiene 3 m de altura, quedando completamente sumergida en posición vertical."
 },
 {
 "t": "tex",
@@ -1005,7 +1092,8 @@ window.REELS = [
 "alt": "F=ρ g h_{G}A=1000·9,81·1,5·6=88,29 kN",
 "note": "Enunciado (Tipo del problema 4.6.) Una compuerta plana rectangular de 2 m de ancho cierra un canal.",
 "d": 9,
-"cap": "El centroide está a h_{G}=1,5 m de profundidad y A=3·2=6 m²: Centro de presiones."
+"cap": "El centroide está a h_{G}=1,5 m de profundidad y A=3·2=6 m²: Centro de presiones.",
+"say": "Ahora, la fórmula que tienes que dominar. Para un rectángulo, I_{G}=(ba^{3})/12=(2·3^{3})/12=4,5 m⁴: es decir, a dos tercios de la altura desde la superficie, como corresponde a una distribución triangular de presiones. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1016,7 +1104,8 @@ window.REELS = [
 "El centroide está a h_{G}=1,5 m de profundidad y A=3·2=6 m²: Centro de presiones."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: está articulada en su eje superior, situado en la superficie libre del agua, y tiene 3 m de altura, quedando completamente sumergida en posición vertical. La segunda: calcula la fuerza resultante del agua, la profundidad del centro de presiones y la fuerza horizontal que hay que aplicar en el borde inferior para mantenerla cerrada. ✓ Ver solución paso a paso Resultante. Y la tercera: el centroide está a h_{G}=1,5 m de profundidad y A=3·2=6 m²: Centro de presiones."
 },
 {
 "t": "tex",
@@ -1026,7 +1115,8 @@ window.REELS = [
 ],
 "alt": "F_{cierre}·3=F· y_{cp}=88290·2,0 ⇒ F_{cierre}=58,86 kN",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. Tomando momentos respecto a la bisagra superior: Comprobación rápida."
 },
 {
 "t": "end",
@@ -1035,7 +1125,8 @@ window.REELS = [
 "Enunciado (Tipo del problema 4.6.) Una compuerta plana rectangular de 2 m de ancho…",
 "Está articulada en su eje superior , situado en la superficie libre del agua, y tiene 3…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Tipo del problema 4.6.) Una compuerta plana rectangular de 2 m de ancho cierra un canal. Está articulada en su eje superior, situado en la superficie libre del agua, y tiene 3 m de altura, quedando completamente sumergida en posición vertical. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1051,7 +1142,8 @@ window.REELS = [
 "text": "Cinemática y derivadas temporales en 30 s",
 "sub": "Objetivo: describir el movimiento del fluido con las descripciones euleriana y lagrangiana, distinguir trayectoria…",
 "d": 6,
-"cap": "Objetivo: describir el movimiento del fluido con las descripciones euleriana y lagrangiana, distinguir trayectoria, senda, traza y línea de…"
+"cap": "Objetivo: describir el movimiento del fluido con las descripciones euleriana y lagrangiana, distinguir trayectoria, senda, traza y línea de…",
+"say": "En un minuto, lo esencial de cinemática y derivadas temporales. Objetivo: describir el movimiento del fluido con las descripciones euleriana y lagrangiana, distinguir trayectoria, senda, traza y línea de corriente, y manejar la derivada sustancial y el teorema del transporte de Reynolds."
 },
 {
 "t": "steps",
@@ -1063,7 +1155,8 @@ window.REELS = [
 "Cuatro curvas que conviene no confundir: trayectoria/senda (camino de una partícula), traza…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, lagrange sigue a cada partícula; Euler mira lo que pasa en cada punto del espacio. En fluidos se usa casi siempre Euler, porque no interesa qué hace cada partícula sino el campo v(x,y,z,t). Después, la derivada sustancial es el puente entre ambas: Dφ/Dt=(∂φ)/(∂ t)+(v·∇)φ. El primer término es el cambio local (en un punto fijo) y el segundo el convectivo (por moverse a otro sitio). Luego, un flujo puede ser estacionario y tener aceleración : en una tobera el campo no cambia con el tiempo, pero cada partícula se acelera al avanzar (aceleración puramente convectiva). Y por último, cuatro curvas que conviene no confundir: trayectoria/senda (camino de una partícula), traza (lugar de todas las que pasaron por un punto, como el humo de una chimenea) y línea de corriente (tangente al campo de velocidades en un instante). En régimen estacionario las tres coinciden."
 },
 {
 "t": "end",
@@ -1072,7 +1165,8 @@ window.REELS = [
 "Lagrange sigue a cada partícula; Euler mira lo que pasa en cada punto del espacio. En…",
 "La derivada sustancial es el puente entre ambas: Dφ/Dt=(∂φ)/(∂ t)+(v·∇)φ. El primer…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Lagrange sigue a cada partícula; Euler mira lo que pasa en cada punto del espacio. En fluidos se usa casi siempre Euler, porque no interesa qué hace cada partícula sino el campo v(x,y,z,t). La derivada sustancial es el puente entre ambas: Dφ/Dt=(∂φ)/(∂ t)+(v·∇)φ. El primer término es el cambio local (en un punto fijo) y el segundo el convectivo (por moverse a otro sitio). Con esto ya tienes lo importante de cinemática y derivadas temporales."
 }
 ]
 },
@@ -1088,7 +1182,8 @@ window.REELS = [
 "text": "Dos formas de describir un flujo",
 "sub": "Se puede seguir una partícula (Lagrange) o mirar un punto fijo del espacio (Euler).",
 "d": 6,
-"cap": "Se puede seguir una partícula (Lagrange) o mirar un punto fijo del espacio (Euler)."
+"cap": "Se puede seguir una partícula (Lagrange) o mirar un punto fijo del espacio (Euler).",
+"say": "Vamos con dos formas de describir un flujo. Se puede seguir una partícula (Lagrange) o mirar un punto fijo del espacio (Euler). En mecánica de fluidos se usa la descripción euleriana: el campo de velocidades v(x,y,z,t)."
 },
 {
 "t": "steps",
@@ -1099,7 +1194,8 @@ window.REELS = [
 "Tres curvas distintas: línea de corriente (tangente a v en un instante: dx/u=dy/v con t fijo)…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: se puede seguir una partícula (Lagrange) o mirar un punto fijo del espacio (Euler). La segunda: en mecánica de fluidos se usa la descripción euleriana: el campo de velocidades v(x,y,z,t). Y la tercera: tres curvas distintas: línea de corriente (tangente a v en un instante: dx/u=dy/v con t fijo), trayectoria (camino de una partícula: dx/dt=u) y línea de traza (las partículas que han pasado por un punto)."
 },
 {
 "t": "end",
@@ -1108,7 +1204,8 @@ window.REELS = [
 "En mecánica de fluidos se usa la descripción euleriana: el campo de velocidades…",
 "Tres curvas distintas: línea de corriente (tangente a v en un instante: dx/u=dy/v con t…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Se puede seguir una partícula (Lagrange) o mirar un punto fijo del espacio (Euler). En mecánica de fluidos se usa la descripción euleriana: el campo de velocidades v(x,y,z,t). Con esto ya tienes lo importante de dos formas de describir un flujo."
 }
 ]
 },
@@ -1124,7 +1221,8 @@ window.REELS = [
 "text": "Aceleración: local + convectiva",
 "sub": "Una partícula puede acelerar aunque el campo sea estacionario, simplemente porque se mueve hacia una zona de velocidad…",
 "d": 6,
-"cap": "Una partícula puede acelerar aunque el campo sea estacionario, simplemente porque se mueve hacia una zona de velocidad distinta."
+"cap": "Una partícula puede acelerar aunque el campo sea estacionario, simplemente porque se mueve hacia una zona de velocidad distinta.",
+"say": "Vamos con aceleración: local + convectiva. Una partícula puede acelerar aunque el campo sea estacionario, simplemente porque se mueve hacia una zona de velocidad distinta. Por eso la aceleración es la derivada sustancial : a=(∂v)/(∂ t)+(v·∇)v, con un término local (cambio con el tiempo en un punto) y otro convectivo (cambio al desplazarse)."
 },
 {
 "t": "steps",
@@ -1135,7 +1233,8 @@ window.REELS = [
 "Caudal Q=∫v·ndA, gasto másico G=ρ Q, velocidad media Q/A."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una partícula puede acelerar aunque el campo sea estacionario, simplemente porque se mueve hacia una zona de velocidad distinta. La segunda: por eso la aceleración es la derivada sustancial : a=(∂v)/(∂ t)+(v·∇)v, con un término local (cambio con el tiempo en un punto) y otro convectivo (cambio al desplazarse). Y la tercera: caudal Q=∫v·ndA, gasto másico G=ρ Q, velocidad media Q/A."
 },
 {
 "t": "end",
@@ -1144,7 +1243,8 @@ window.REELS = [
 "Por eso la aceleración es la derivada sustancial : a=(∂v)/(∂ t)+(v·∇)v, con un término…",
 "Caudal Q=∫v·ndA, gasto másico G=ρ Q, velocidad media Q/A."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una partícula puede acelerar aunque el campo sea estacionario, simplemente porque se mueve hacia una zona de velocidad distinta. Por eso la aceleración es la derivada sustancial : a=(∂v)/(∂ t)+(v·∇)v, con un término local (cambio con el tiempo en un punto) y otro convectivo (cambio al desplazarse). Con esto ya tienes lo importante de aceleración: local + convectiva."
 }
 ]
 },
@@ -1160,7 +1260,8 @@ window.REELS = [
 "text": "Dos formas de mirar el movimiento",
 "sub": "El campo de velocidades v(x,y,z,t) lo describe todo.",
 "d": 6,
-"cap": "El campo de velocidades v(x,y,z,t) lo describe todo."
+"cap": "El campo de velocidades v(x,y,z,t) lo describe todo.",
+"say": "Vamos con dos formas de mirar el movimiento. El campo de velocidades v(x,y,z,t) lo describe todo."
 },
 {
 "t": "steps",
@@ -1170,7 +1271,8 @@ window.REELS = [
 "Euleriana: te sitúas en un punto fijo y ves qué velocidad tiene el fluido que pasa. Es la que…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, lagrangiana: sigues una partícula y ves cómo cambia su posición. Es la mecánica clásica. Y por último, euleriana: te sitúas en un punto fijo y ves qué velocidad tiene el fluido que pasa. Es la que se usa en fluidos."
 },
 {
 "t": "end",
@@ -1179,7 +1281,8 @@ window.REELS = [
 "Lagrangiana: sigues una partícula y ves cómo cambia su posición. Es la mecánica clásica.",
 "Euleriana: te sitúas en un punto fijo y ves qué velocidad tiene el fluido que pasa. Es…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El campo de velocidades v(x,y,z,t) lo describe todo. Lagrangiana: sigues una partícula y ves cómo cambia su posición. Es la mecánica clásica. Con esto ya tienes lo importante de dos formas de mirar el movimiento."
 }
 ]
 },
@@ -1195,7 +1298,8 @@ window.REELS = [
 "text": "La derivada material",
 "sub": "La aceleración de una partícula tiene dos partes : la que viene de que el campo cambia con el tiempo y la que viene de…",
 "d": 6,
-"cap": "La aceleración de una partícula tiene dos partes : la que viene de que el campo cambia con el tiempo y la que viene de…"
+"cap": "La aceleración de una partícula tiene dos partes : la que viene de que el campo cambia con el tiempo y la que viene de…",
+"say": "Vamos con la derivada material. La aceleración de una partícula tiene dos partes : la que viene de que el campo cambia con el tiempo y la que viene de que la partícula se mueve a otro lugar."
 },
 {
 "t": "tex",
@@ -1207,7 +1311,8 @@ window.REELS = [
 "alt": "a_{x}=(∂ u)/(∂ t)+u(∂ u)/(∂ x)+v(∂ u)/(∂ y)+w(∂ u)/(∂ z)",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1217,21 +1322,24 @@ window.REELS = [
 "Convectiva: cambio por el movimiento a través de un campo no uniforme. Es cero en flujo…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, local: cambio en el tiempo en un punto fijo. Es cero en régimen estacionario. Y por último, convectiva: cambio por el movimiento a través de un campo no uniforme. Es cero en flujo uniforme."
 },
 {
 "t": "text",
 "head": "Calcular la aceleración en componentes",
 "body": "Las demás componentes son análogas.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Las demás componentes son análogas. Para un flujo 1D estacionario, a_{x}=udu/dx. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Un flujo puede ser estacionario y tener aceleración : una tobera que se estrecha acelera el fluido aunque nada cambie con el tiempo.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Un flujo puede ser estacionario y tener aceleración : una tobera que se estrecha acelera el fluido aunque nada cambie con el tiempo."
 },
 {
 "t": "end",
@@ -1240,7 +1348,8 @@ window.REELS = [
 "La aceleración de una partícula tiene dos partes : la que viene de que el campo cambia…",
 "Local: cambio en el tiempo en un punto fijo. Es cero en régimen estacionario ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La aceleración de una partícula tiene dos partes : la que viene de que el campo cambia con el tiempo y la que viene de que la partícula se mueve a otro lugar. Local: cambio en el tiempo en un punto fijo. Es cero en régimen estacionario. Con esto ya tienes lo importante de la derivada material."
 }
 ]
 },
@@ -1256,7 +1365,8 @@ window.REELS = [
 "text": "Líneas características del flujo",
 "sub": "En flujo estacionario las tres coinciden.",
 "d": 6,
-"cap": "En flujo estacionario las tres coinciden."
+"cap": "En flujo estacionario las tres coinciden.",
+"say": "Vamos con líneas características del flujo. En flujo estacionario las tres coinciden. En no estacionario, son diferentes."
 },
 {
 "t": "tex",
@@ -1267,7 +1377,8 @@ window.REELS = [
 "alt": "ω=∇×v (vorticidad)",
 "note": "En flujo estacionario las tres coinciden.",
 "d": 9,
-"cap": "En no estacionario, son diferentes."
+"cap": "En no estacionario, son diferentes.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ω=∇×v (vorticidad). No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1278,14 +1389,16 @@ window.REELS = [
 "Línea de traza: lugar de las partículas que han pasado por un punto (el humo de una chimenea)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, línea de corriente: en un instante, es tangente al vector velocidad en cada punto. Se obtiene de dx/u=dy/v=dz/w. Después, trayectoria: el camino de una partícula, dx/dt=u. Y por último, línea de traza: lugar de las partículas que han pasado por un punto (el humo de una chimenea)."
 },
 {
 "t": "text",
 "head": "Deformación del fluido: vorticidad y rotacional",
 "body": "Si ω=0 en todo el campo, el flujo es irrotacional .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Si ω=0 en todo el campo, el flujo es irrotacional. Una partícula puede moverse en círculos y no rotar sobre sí misma (vórtice libre), o girar como sólido (vórtice forzado). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1294,7 +1407,8 @@ window.REELS = [
 "En flujo estacionario las tres coinciden.",
 "Línea de corriente: en un instante, es tangente al vector velocidad en cada punto. Se…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En flujo estacionario las tres coinciden. Línea de corriente: en un instante, es tangente al vector velocidad en cada punto. Se obtiene de dx/u=dy/v=dz/w. Con esto ya tienes lo importante de líneas características del flujo."
 }
 ]
 },
@@ -1310,7 +1424,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1322,14 +1437,16 @@ window.REELS = [
 "Para la traza , integra las trayectorias de las partículas que pasaron por el punto en todos…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, lee el campo v y comprueba si depende de t : si no, el flujo es estacionario y las tres curvas coinciden. Después, para líneas de corriente, integra dx/u=dy/v con t como parámetro fijo. Luego, para trayectorias, integra dx/dt=u y dy/dt=v con las condiciones iniciales, y elimina t si piden la curva. Y por último, para la traza, integra las trayectorias de las partículas que pasaron por el punto en todos los instantes \\(\\tau Para la aceleración, escribe los cuatro términos y marca cuáles se anulan; no te saltes el convectivo aunque el flujo sea estacionario."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Decir que un flujo estacionario no tiene aceleración. La tiene si el campo varía en el espacio: ése es el término convectivo. Confundir línea de corriente con trayectoria en flujo no estacionario: sólo…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Decir que un flujo estacionario no tiene aceleración. La tiene si el campo varía en el espacio: ése es el término convectivo."
 },
 {
 "t": "end",
@@ -1338,7 +1455,8 @@ window.REELS = [
 "Para líneas de corriente , integra dx/u=dy/v con t como parámetro fijo.",
 "Para trayectorias , integra dx/dt=u y dy/dt=v con las condiciones iniciales, y elimina…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Lee el campo v y comprueba si depende de t : si no, el flujo es estacionario y las tres curvas coinciden. Para líneas de corriente, integra dx/u=dy/v con t como parámetro fijo. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1354,7 +1472,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado Un campo de velocidades bidimensional y estacionario viene dado por u=ax, v=-ay, con a=2 s⁻¹.",
 "d": 6,
-"cap": "Enunciado Un campo de velocidades bidimensional y estacionario viene dado por u=ax, v=-ay, con a=2 s⁻¹."
+"cap": "Enunciado Un campo de velocidades bidimensional y estacionario viene dado por u=ax, v=-ay, con a=2 s⁻¹.",
+"say": "Vamos con problema tipo. Enunciado Un campo de velocidades bidimensional y estacionario viene dado por u=ax, v=-ay, con a=2 s⁻¹. Calcula: a) las líneas de corriente; b) la trayectoria de la partícula que en t=0 está en (1, 1); c) la aceleración en el punto (2, 1); d) comprueba si el flujo es incompresible e irrotacional. ✓ Ver solución paso a paso a) Líneas de corriente."
 },
 {
 "t": "tex",
@@ -1366,7 +1485,8 @@ window.REELS = [
 "alt": "dx/u=dy/v ⇒ dx/ax=dy/(-ay) ⇒ ln x=-ln y+C ⇒ boxedxy=K",
 "note": "Enunciado Un campo de velocidades bidimensional y estacionario viene dado por u=ax, v=-ay, con a=2 s⁻¹.",
 "d": 9,
-"cap": "Son hipérbolas : el flujo típico de un punto de remanso, donde la corriente llega por el eje y y se desvía hacia el eje x. b) Trayectoria."
+"cap": "Son hipérbolas : el flujo típico de un punto de remanso, donde la corriente llega por el eje y y se desvía hacia el eje x. b) Trayectoria.",
+"say": "Ahora, la fórmula que tienes que dominar. Son hipérbolas : el flujo típico de un punto de remanso, donde la corriente llega por el eje y y se desvía hacia el eje x. b) Trayectoria. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1377,7 +1497,8 @@ window.REELS = [
 "Integramos el movimiento de la partícula: Eliminando t: xy=1."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: calcula: a) las líneas de corriente; b) la trayectoria de la partícula que en t=0 está en (1, 1); c) la aceleración en el punto (2, 1); d) comprueba si el flujo es incompresible e irrotacional. ✓ Ver solución paso a paso a) Líneas de corriente. La segunda: son hipérbolas : el flujo típico de un punto de remanso, donde la corriente llega por el eje y y se desvía hacia el eje x. b) Trayectoria. Y la tercera: integramos el movimiento de la partícula: Eliminando t: xy=1."
 },
 {
 "t": "tex",
@@ -1388,7 +1509,8 @@ window.REELS = [
 ],
 "alt": "a_{x}=u(∂ u)/(∂ x)+v(∂ u)/(∂ y)=ax· a=a^{2}x=4·2=8 m/s^{2}",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. Como el flujo es estacionario, la trayectoria coincide con la línea de corriente que pasa por (1, 1), como tenía que ser. c) Aceleración."
 },
 {
 "t": "end",
@@ -1397,7 +1519,8 @@ window.REELS = [
 "Enunciado Un campo de velocidades bidimensional y estacionario viene dado por u=ax…",
 "Calcula: a) las líneas de corriente; b) la trayectoria de la partícula que en t=0 está…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Un campo de velocidades bidimensional y estacionario viene dado por u=ax, v=-ay, con a=2 s⁻¹. Son hipérbolas : el flujo típico de un punto de remanso, donde la corriente llega por el eje y y se desvía hacia el eje x. b) Trayectoria. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1413,7 +1536,8 @@ window.REELS = [
 "text": "Conservación de masa en 30 s",
 "sub": "Objetivo: aplicar la ecuación de continuidad en forma integral a volúmenes de control fijos y móviles: tuberías con…",
 "d": 6,
-"cap": "Objetivo: aplicar la ecuación de continuidad en forma integral a volúmenes de control fijos y móviles: tuberías con ramificaciones, depósitos que se…"
+"cap": "Objetivo: aplicar la ecuación de continuidad en forma integral a volúmenes de control fijos y móviles: tuberías con ramificaciones, depósitos que se…",
+"say": "En un minuto, lo esencial de conservación de masa. Objetivo: aplicar la ecuación de continuidad en forma integral a volúmenes de control fijos y móviles: tuberías con ramificaciones, depósitos que se llenan o vacían y dispositivos giratorios."
 },
 {
 "t": "steps",
@@ -1425,7 +1549,8 @@ window.REELS = [
 "Para un depósito que se llena o vacía, el término de acumulación es el que manda…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, la masa no se crea ni se destruye: aplicando el teorema del transporte con φ=ρ, d/dt∫_{V_{c}}ρdV+∫_{Σ_{c}}ρ(v_{r}·n)dσ=0. Después, en régimen permanente el primer término desaparece y queda simplemente lo que entra = lo que sale : Σρ_{i}A_{i}v_{i} con signo. Luego, si además el flujo es incompresible, se conserva el caudal : Q=Av constante. De ahí que al estrechar una tubería la velocidad suba. Y por último, para un depósito que se llena o vacía, el término de acumulación es el que manda: A_{depósito}dh/dt=Q_{e}-Q_{s}, una ecuación diferencial que casi siempre pide separación de variables."
 },
 {
 "t": "end",
@@ -1434,7 +1559,8 @@ window.REELS = [
 "La masa no se crea ni se destruye: aplicando el teorema del transporte con φ=ρ…",
 "En régimen permanente el primer término desaparece y queda simplemente lo que entra =…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: aplicar la ecuación de continuidad en forma integral a volúmenes de control fijos y móviles: tuberías con ramificaciones, depósitos que se llenan o vacían y dispositivos giratorios. La masa no se crea ni se destruye: aplicando el teorema del transporte con φ=ρ, d/dt∫_{V_{c}}ρdV+∫_{Σ_{c}}ρ(v_{r}·n)dσ=0. Con esto ya tienes lo importante de conservación de masa."
 }
 ]
 },
@@ -1450,7 +1576,8 @@ window.REELS = [
 "text": "La masa no se crea ni se destruye",
 "sub": "Si dibujas un volumen de control (una región fija del espacio), la masa que entra menos la que sale es la que se…",
 "d": 6,
-"cap": "Si dibujas un volumen de control (una región fija del espacio), la masa que entra menos la que sale es la que se acumula dentro…"
+"cap": "Si dibujas un volumen de control (una región fija del espacio), la masa que entra menos la que sale es la que se acumula dentro…",
+"say": "Vamos con la masa no se crea ni se destruye. Si dibujas un volumen de control (una región fija del espacio), la masa que entra menos la que sale es la que se acumula dentro: d/dt∫ρdV+∫ρv_{r}·ndA=0. En régimen permanente (sin acumulación) con una entrada y una salida: ρ_{1}A_{1}v_{1}=ρ_{2}A_{2}v_{2}."
 },
 {
 "t": "steps",
@@ -1461,7 +1588,8 @@ window.REELS = [
 "Si el fluido es incompresible, se conserva el caudal Q=Av."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: si dibujas un volumen de control (una región fija del espacio), la masa que entra menos la que sale es la que se acumula dentro: d/dt∫ρdV+∫ρv_{r}·ndA=0. La segunda: en régimen permanente (sin acumulación) con una entrada y una salida: ρ_{1}A_{1}v_{1}=ρ_{2}A_{2}v_{2}. Y la tercera: si el fluido es incompresible, se conserva el caudal Q=Av."
 },
 {
 "t": "end",
@@ -1470,7 +1598,8 @@ window.REELS = [
 "En régimen permanente (sin acumulación) con una entrada y una salida…",
 "Si el fluido es incompresible, se conserva el caudal Q=Av."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si dibujas un volumen de control (una región fija del espacio), la masa que entra menos la que sale es la que se acumula dentro: d/dt∫ρdV+∫ρv_{r}·ndA=0. En régimen permanente (sin acumulación) con una entrada y una salida: ρ_{1}A_{1}v_{1}=ρ_{2}A_{2}v_{2}. Con esto ya tienes lo importante de la masa no se crea ni se destruye."
 }
 ]
 },
@@ -1486,7 +1615,8 @@ window.REELS = [
 "text": "Depósitos y volúmenes móviles",
 "sub": "Si el nivel de un depósito cambia, hay acumulación: A_{d}dh/dt=Q_{e}-Q_{s}.",
 "d": 6,
-"cap": "Si el nivel de un depósito cambia, hay acumulación: A_{d}dh/dt=Q_{e}-Q_{s}."
+"cap": "Si el nivel de un depósito cambia, hay acumulación: A_{d}dh/dt=Q_{e}-Q_{s}.",
+"say": "Vamos con depósitos y volúmenes móviles. Si el nivel de un depósito cambia, hay acumulación: A_{d}dh/dt=Q_{e}-Q_{s}. Con desagüe por gravedad, Q_{s}=C_{d}A_{o}√(2gh), y al separar variables resulta t=(2A_{d})/(C_{d}A_{o}√2g)(√(h_{0})-√h): el vaciado se frena a medida que baja el nivel."
 },
 {
 "t": "steps",
@@ -1497,7 +1627,8 @@ window.REELS = [
 "En un volumen de control móvil se usa la velocidad relativa v_{r}=v-v_{c}."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: si el nivel de un depósito cambia, hay acumulación: A_{d}dh/dt=Q_{e}-Q_{s}. La segunda: con desagüe por gravedad, Q_{s}=C_{d}A_{o}√(2gh), y al separar variables resulta t=(2A_{d})/(C_{d}A_{o}√2g)(√(h_{0})-√h): el vaciado se frena a medida que baja el nivel. Y la tercera: en un volumen de control móvil se usa la velocidad relativa v_{r}=v-v_{c}."
 },
 {
 "t": "end",
@@ -1506,7 +1637,8 @@ window.REELS = [
 "Con desagüe por gravedad, Q_{s}=C_{d}A_{o}√(2gh), y al separar variables resulta…",
 "En un volumen de control móvil se usa la velocidad relativa v_{r}=v-v_{c}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si el nivel de un depósito cambia, hay acumulación: A_{d}dh/dt=Q_{e}-Q_{s}. Con desagüe por gravedad, Q_{s}=C_{d}A_{o}√(2gh), y al separar variables resulta t=(2A_{d})/(C_{d}A_{o}√2g)(√(h_{0})-√h): el vaciado se frena a medida que baja el nivel. Con esto ya tienes lo importante de depósitos y volúmenes móviles."
 }
 ]
 },
@@ -1522,7 +1654,8 @@ window.REELS = [
 "text": "Forma integral",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con forma integral."
 },
 {
 "t": "tex",
@@ -1534,7 +1667,8 @@ window.REELS = [
 "alt": "d/dtiiint_{VC}ρdV+∮_{SC}ρ(v·n)dA=0",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1544,14 +1678,16 @@ window.REELS = [
 "El segundo es el flujo neto de masa por la superficie. n apunta hacia fuera : salidas…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el primer término es la acumulación dentro del volumen de control. Es cero en régimen estacionario. Y por último, el segundo es el flujo neto de masa por la superficie. n apunta hacia fuera : salidas positivas, entradas negativas."
 },
 {
 "t": "text",
 "head": "Método: cómo plantear un problema de continuidad",
 "body": "Dibuja el volumen de control y marca las entradas y salidas.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Dibuja el volumen de control y marca las entradas y salidas. Decide si es estacionario o no. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1560,7 +1696,8 @@ window.REELS = [
 "El primer término es la acumulación dentro del volumen de control. Es cero en régimen…",
 "El segundo es el flujo neto de masa por la superficie. n apunta hacia fuera : salidas…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El primer término es la acumulación dentro del volumen de control. Es cero en régimen estacionario. El segundo es el flujo neto de masa por la superficie. n apunta hacia fuera : salidas positivas, entradas negativas. Con esto ya tienes lo importante de forma integral."
 }
 ]
 },
@@ -1576,7 +1713,8 @@ window.REELS = [
 "text": "Forma diferencial",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con forma diferencial."
 },
 {
 "t": "tex",
@@ -1587,7 +1725,8 @@ window.REELS = [
 "alt": "(∂ρ)/(∂ t)+∇·(ρv)=0",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que (∂ρ)/(∂ t)+∇·(ρv)=0. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1597,14 +1736,16 @@ window.REELS = [
 "Sirve para comprobar si un campo de velocidades es posible, o para hallar una componente que…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, para incompresible : ∇·v=0, es decir, (∂ u)/(∂ x)+(∂ v)/(∂ y)+(∂ w)/(∂ z)=0. Y por último, sirve para comprobar si un campo de velocidades es posible, o para hallar una componente que falta integrando."
 },
 {
 "t": "text",
 "head": "Ejemplo: hallar una componente de velocidad",
 "body": "Dado u=2x y w=0 en flujo 2D incompresible. ∂ u/∂ x+∂ v/∂ y=0 ⇒ ∂ v/∂ y=-2.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Dado u=2x y w=0 en flujo 2D incompresible. ∂ u/∂ x+∂ v/∂ y=0 ⇒ ∂ v/∂ y=-2. Integra: v=-2y+f(x). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1613,7 +1754,8 @@ window.REELS = [
 "Para incompresible : ∇·v=0, es decir, (∂ u)/(∂ x)+(∂ v)/(∂ y)+(∂ w)/(∂ z)=0.",
 "Sirve para comprobar si un campo de velocidades es posible, o para hallar una…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para incompresible : ∇·v=0, es decir, (∂ u)/(∂ x)+(∂ v)/(∂ y)+(∂ w)/(∂ z)=0. Sirve para comprobar si un campo de velocidades es posible, o para hallar una componente que falta integrando. Con esto ya tienes lo importante de forma diferencial."
 }
 ]
 },
@@ -1629,7 +1771,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1641,14 +1784,16 @@ window.REELS = [
 "Si el fluido es incompresible, trabaja con caudales ; si es un gas, con gastos másicos y no…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dibuja el volumen de control y márcalo: por dónde entra y sale masa, y si se mueve o deforma. Después, decide si hay acumulación : ¿cambia la masa dentro? Si el enunciado habla de un nivel que sube o baja, sí. Luego, escribe el balance con signos: el flujo es positivo hacia fuera (v·n>0 en las salidas). Y por último, si el fluido es incompresible, trabaja con caudales; si es un gas, con gastos másicos y no olvides ρ=p/RT."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Igualar velocidades en vez de caudales. Lo que se conserva es Av, no v. Con gases, igualar caudales volumétricos: se conserva el gasto másico ρ Av, y la densidad cambia. Usar velocidad absoluta en volúmenes de…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Igualar velocidades en vez de caudales. Lo que se conserva es Av, no v."
 },
 {
 "t": "end",
@@ -1657,7 +1802,8 @@ window.REELS = [
 "Decide si hay acumulación : ¿cambia la masa dentro? Si el enunciado habla de un nivel…",
 "Escribe el balance con signos: el flujo es positivo hacia fuera (v·n>0 en las salidas)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dibuja el volumen de control y márcalo: por dónde entra y sale masa, y si se mueve o deforma. Decide si hay acumulación : ¿cambia la masa dentro? Si el enunciado habla de un nivel que sube o baja, sí. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -1673,7 +1819,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problemas 7.1 y 7.2 de la colección.) a) Un tubo circular se bifurca: el agua entra por A, pasa por B y sale…",
 "d": 6,
-"cap": "Enunciado (Problemas 7.1 y 7.2 de la colección.) a) Un tubo circular se bifurca: el agua entra por A, pasa por B y sale por C y D."
+"cap": "Enunciado (Problemas 7.1 y 7.2 de la colección.) a) Un tubo circular se bifurca: el agua entra por A, pasa por B y sale por C y D.",
+"say": "Vamos con problema tipo. Enunciado (Problemas 7.1 y 7.2 de la colección.) a) Un tubo circular se bifurca: el agua entra por A, pasa por B y sale por C y D. La velocidad media en B es de 0,6 m/s y en C de 2,7 m/s."
 },
 {
 "t": "tex",
@@ -1685,7 +1832,8 @@ window.REELS = [
 "alt": "Q=v_{B}A_{B}=0,6·(π·0,30^{2})/4=0,6·0,07069=0,04241 m^{3}/s",
 "note": "Enunciado (Problemas 7.1 y 7.2 de la colección.) a) Un tubo circular se bifurca: el agua entra por A, pasa por B y sale por C y D.",
 "d": 9,
-"cap": "La velocidad media en B es de 0,6 m/s y en C de 2,7 m/s ."
+"cap": "La velocidad media en B es de 0,6 m/s y en C de 2,7 m/s .",
+"say": "Ahora, la fórmula que tienes que dominar. Datos: D_{A}=0,15 m, D_{B}=0,30 m, D_{C}=0,10 m, D_{D}=0,05 m. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -1696,7 +1844,8 @@ window.REELS = [
 "Calcula las velocidades medias en A y D y los caudales. b) Una tubería de 200 mm transporta 1…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la velocidad media en B es de 0,6 m/s y en C de 2,7 m/s. La segunda: datos: D_{A}=0,15 m, D_{B}=0,30 m, D_{C}=0,10 m, D_{D}=0,05 m. Y la tercera: calcula las velocidades medias en A y D y los caudales. b) Una tubería de 200 mm transporta 1 m³/s de agua y termina en un difusor formado por dos discos paralelos de 500 mm separados 100 mm."
 },
 {
 "t": "tex",
@@ -1707,7 +1856,8 @@ window.REELS = [
 ],
 "alt": "Q_{C}=v_{C}A_{C}=2,7·0,007854=0,02121 m^{3}/s ⇒…",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. Calcula la velocidad media en la tubería y a la salida del difusor. ✓ Ver solución paso a paso a) Bifurcación."
 },
 {
 "t": "end",
@@ -1716,7 +1866,8 @@ window.REELS = [
 "Enunciado (Problemas 7.1 y 7.2 de la colección.) a) Un tubo circular se bifurca: el…",
 "La velocidad media en B es de 0,6 m/s y en C de 2,7 m/s ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problemas 7.1 y 7.2 de la colección.) a) Un tubo circular se bifurca: el agua entra por A, pasa por B y sale por C y D. La velocidad media en B es de 0,6 m/s y en C de 2,7 m/s. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -1732,7 +1883,8 @@ window.REELS = [
 "text": "Conservación de impulso en 30 s",
 "sub": "Objetivo: calcular fuerzas sobre codos, toberas, álabes y estructuras con la ecuación integral de cantidad de…",
 "d": 6,
-"cap": "Objetivo: calcular fuerzas sobre codos, toberas, álabes y estructuras con la ecuación integral de cantidad de movimiento, y aplicar el momento…"
+"cap": "Objetivo: calcular fuerzas sobre codos, toberas, álabes y estructuras con la ecuación integral de cantidad de movimiento, y aplicar el momento…",
+"say": "En un minuto, lo esencial de conservación de impulso. Objetivo: calcular fuerzas sobre codos, toberas, álabes y estructuras con la ecuación integral de cantidad de movimiento, y aplicar el momento cinético a máquinas rotativas."
 },
 {
 "t": "steps",
@@ -1744,7 +1896,8 @@ window.REELS = [
 "Trabajar con presiones manométricas simplifica: la atmósfera que rodea al conducto se cancela…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, es la segunda ley de Newton aplicada a un volumen de control: la suma de fuerzas exteriores iguala a la variación de cantidad de movimiento dentro más el flujo neto saliente de cantidad de movimiento. Después, es una ecuación vectorial : se proyecta en cada eje y se resuelve componente a componente. Más de la mitad de los errores del tema son de signo. Luego, las fuerzas que entran son: el peso del fluido, las fuerzas de presión en las secciones de entrada y salida, y la reacción del contorno (lo que normalmente se pide). Y por último, trabajar con presiones manométricas simplifica: la atmósfera que rodea al conducto se cancela y sólo hay que poner (p-p_{a})A en las secciones."
 },
 {
 "t": "end",
@@ -1753,7 +1906,8 @@ window.REELS = [
 "Es la segunda ley de Newton aplicada a un volumen de control: la suma de fuerzas…",
 "Es una ecuación vectorial : se proyecta en cada eje y se resuelve componente a…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: calcular fuerzas sobre codos, toberas, álabes y estructuras con la ecuación integral de cantidad de movimiento, y aplicar el momento cinético a máquinas rotativas. Es una ecuación vectorial : se proyecta en cada eje y se resuelve componente a componente. Más de la mitad de los errores del tema son de signo. Con esto ya tienes lo importante de conservación de impulso."
 }
 ]
 },
@@ -1769,7 +1923,8 @@ window.REELS = [
 "text": "El balance de cantidad de movimiento",
 "sub": "La segunda ley de Newton para un volumen de control: la suma de fuerzas sobre el fluido es igual a la variación del…",
 "d": 6,
-"cap": "La segunda ley de Newton para un volumen de control: la suma de fuerzas sobre el fluido es igual a la variación del momento que sale menos el que…"
+"cap": "La segunda ley de Newton para un volumen de control: la suma de fuerzas sobre el fluido es igual a la variación del momento que sale menos el que…",
+"say": "Vamos con el balance de cantidad de movimiento. La segunda ley de Newton para un volumen de control: la suma de fuerzas sobre el fluido es igual a la variación del momento que sale menos el que entra. En régimen permanente con una entrada y una salida: ΣF=G(v_{2}-v_{1}), con G=ρ Av."
 },
 {
 "t": "steps",
@@ -1780,7 +1935,8 @@ window.REELS = [
 "Las fuerzas sobre el fluido son: presiones en las secciones de corte (con presiones…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la segunda ley de Newton para un volumen de control: la suma de fuerzas sobre el fluido es igual a la variación del momento que sale menos el que entra. La segunda: en régimen permanente con una entrada y una salida: ΣF=G(v_{2}-v_{1}), con G=ρ Av. Y la tercera: las fuerzas sobre el fluido son: presiones en las secciones de corte (con presiones manométricas, así se anula la presión atmosférica), el peso y la reacción de las paredes (la incógnita)."
 },
 {
 "t": "end",
@@ -1789,7 +1945,8 @@ window.REELS = [
 "En régimen permanente con una entrada y una salida: ΣF=G(v_{2}-v_{1}), con G=ρ Av.",
 "Las fuerzas sobre el fluido son: presiones en las secciones de corte (con presiones…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La segunda ley de Newton para un volumen de control: la suma de fuerzas sobre el fluido es igual a la variación del momento que sale menos el que entra. En régimen permanente con una entrada y una salida: ΣF=G(v_{2}-v_{1}), con G=ρ Av. Con esto ya tienes lo importante de el balance de cantidad de movimiento."
 }
 ]
 },
@@ -1805,7 +1962,8 @@ window.REELS = [
 "text": "Chorros y álabes",
 "sub": "Un chorro que choca contra una placa fija perpendicular da una fuerza F=ρ Qv=ρ Av^{2}.",
 "d": 6,
-"cap": "Un chorro que choca contra una placa fija perpendicular da una fuerza F=ρ Qv=ρ Av^{2}."
+"cap": "Un chorro que choca contra una placa fija perpendicular da una fuerza F=ρ Qv=ρ Av^{2}.",
+"say": "Vamos con chorros y álabes. Un chorro que choca contra una placa fija perpendicular da una fuerza F=ρ Qv=ρ Av^{2}. Si la placa se aleja a u, solo cuenta la velocidad relativa: F=ρ A(v-u)^{2}."
 },
 {
 "t": "steps",
@@ -1816,7 +1974,8 @@ window.REELS = [
 "En un álabe que desvía el chorro un ángulo θ: F=ρ Q(v-u)(1-cosθ); con θ=180^{°} (cuchara de…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un chorro que choca contra una placa fija perpendicular da una fuerza F=ρ Qv=ρ Av^{2}. La segunda: si la placa se aleja a u, solo cuenta la velocidad relativa: F=ρ A(v-u)^{2}. Y la tercera: en un álabe que desvía el chorro un ángulo θ: F=ρ Q(v-u)(1-cosθ); con θ=180^{°} (cuchara de una turbina Pelton) la fuerza es máxima."
 },
 {
 "t": "end",
@@ -1825,7 +1984,8 @@ window.REELS = [
 "Si la placa se aleja a u, solo cuenta la velocidad relativa: F=ρ A(v-u)^{2}.",
 "En un álabe que desvía el chorro un ángulo θ: F=ρ Q(v-u)(1-cosθ); con θ=180^{°}…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un chorro que choca contra una placa fija perpendicular da una fuerza F=ρ Qv=ρ Av^{2}. Si la placa se aleja a u, solo cuenta la velocidad relativa: F=ρ A(v-u)^{2}. Con esto ya tienes lo importante de chorros y álabes."
 }
 ]
 },
@@ -1841,7 +2001,8 @@ window.REELS = [
 "text": "Segunda ley de Newton para un volumen de control",
 "sub": "La suma de las fuerzas sobre el fluido del volumen de control es igual a la variación de la cantidad de movimiento : lo…",
 "d": 6,
-"cap": "La suma de las fuerzas sobre el fluido del volumen de control es igual a la variación de la cantidad de movimiento : lo…"
+"cap": "La suma de las fuerzas sobre el fluido del volumen de control es igual a la variación de la cantidad de movimiento : lo…",
+"say": "Vamos con segunda ley de Newton para un volumen de control. La suma de las fuerzas sobre el fluido del volumen de control es igual a la variación de la cantidad de movimiento : lo que acumula, más lo que sale, menos lo que entra."
 },
 {
 "t": "tex",
@@ -1853,14 +2014,16 @@ window.REELS = [
 "alt": "ΣF=Σ′m_{sal}v_{sal}-Σ′m_{ent}v_{ent}",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ΣF=Σ′m_{sal}v_{sal}-Σ′m_{ent}v_{ent}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Forma práctica (régimen estacionario, entradas y salidas uniformes)",
 "body": "Es una ecuación vectorial : se plantea por separado en cada eje.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Es una ecuación vectorial : se plantea por separado en cada eje. Dibuja el volumen de control, cortando el fluido en las entradas y salidas. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1868,7 +2031,8 @@ window.REELS = [
 "ΣF=Σ′m_{sal}v_{sal}-Σ′m_{ent}v_{ent}",
 "La suma de las fuerzas sobre el fluido del volumen de control es igual a la variación…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La suma de las fuerzas sobre el fluido del volumen de control es igual a la variación de la cantidad de movimiento : lo que acumula, más lo que sale, menos lo que entra. Con esto ya tienes lo importante de segunda ley de Newton para un volumen de control."
 }
 ]
 },
@@ -1884,7 +2048,8 @@ window.REELS = [
 "text": "Casos clásicos",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con casos clásicos."
 },
 {
 "t": "steps",
@@ -1895,21 +2060,24 @@ window.REELS = [
 "Álabe: si el chorro se desvía un ángulo θ, F_{x}=′mv(1-cosθ)."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, codo o reducción: la fuerza sobre el codo tiene componentes en x e y, por el cambio de dirección y por la presión. Después, chorro contra una placa: si el chorro choca perpendicular y se desvía en todas direcciones, F=′mv=ρ Av^{2}. Si la placa se mueve a V, la velocidad relativa es v-V. Y por último, álabe: si el chorro se desvía un ángulo θ, F_{x}=′mv(1-cosθ)."
 },
 {
 "t": "text",
 "head": "Presiones: manométricas bastan",
 "body": "Si todo el volumen de control está rodeado de atmósfera, esta se cancela y puedes usar presiones manométricas : en un chorro libre que sale a la atmósfera, p_{man}=0.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Si todo el volumen de control está rodeado de atmósfera, esta se cancela y puedes usar presiones manométricas : en un chorro libre que sale a la atmósfera, p_{man}=0. Cuando el fluido sale a la atmósfera, las secciones de salida tienen p_{man}=0. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Si el volumen de control se mueve con velocidad constante, usa la velocidad relativa a la superficie de control en el término del flujo.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Si el volumen de control se mueve con velocidad constante, usa la velocidad relativa a la superficie de control en el término del flujo."
 },
 {
 "t": "end",
@@ -1918,7 +2086,8 @@ window.REELS = [
 "Chorro contra una placa: si el chorro choca perpendicular y se desvía en todas…",
 "Álabe: si el chorro se desvía un ángulo θ, F_{x}=′mv(1-cosθ)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Codo o reducción: la fuerza sobre el codo tiene componentes en x e y, por el cambio de dirección y por la presión. Chorro contra una placa: si el chorro choca perpendicular y se desvía en todas direcciones, F=′mv=ρ Av^{2}. Si la placa se mueve a V, la velocidad relativa es v-V. Con esto ya tienes lo importante de casos clásicos."
 }
 ]
 },
@@ -1934,7 +2103,8 @@ window.REELS = [
 "text": "Momento cinético",
 "sub": "Se usa para turbinas y bombas: el par es T=′m(r_{2}v_{t2}-r_{1}v_{t1}), con v_{t} la velocidad tangencial.",
 "d": 6,
-"cap": "Se usa para turbinas y bombas: el par es T=′m(r_{2}v_{t2}-r_{1}v_{t1}), con v_{t} la velocidad tangencial."
+"cap": "Se usa para turbinas y bombas: el par es T=′m(r_{2}v_{t2}-r_{1}v_{t1}), con v_{t} la velocidad tangencial.",
+"say": "Vamos con momento cinético. Se usa para turbinas y bombas: el par es T=′m(r_{2}v_{t2}-r_{1}v_{t1}), con v_{t} la velocidad tangencial."
 },
 {
 "t": "tex",
@@ -1945,7 +2115,8 @@ window.REELS = [
 "alt": "ΣM_{O}=∮_{SC}(r×v)ρ(v·n)dA",
 "note": "Se usa para turbinas y bombas: el par es T=′m(r_{2}v_{t2}-r_{1}v_{t1}), con v_{t} la velocidad tangencial.",
 "d": 9,
-"cap": "La potencia es Tω."
+"cap": "La potencia es Tω.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que ΣM_{O}=∮_{SC}(r×v)ρ(v·n)dA. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "end",
@@ -1954,7 +2125,8 @@ window.REELS = [
 "Se usa para turbinas y bombas: el par es T=′m(r_{2}v_{t2}-r_{1}v_{t1}), con v_{t} la…",
 "La potencia es Tω."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Se usa para turbinas y bombas: el par es T=′m(r_{2}v_{t2}-r_{1}v_{t1}), con v_{t} la velocidad tangencial. La potencia es Tω. Con esto ya tienes lo importante de momento cinético."
 }
 ]
 },
@@ -1970,7 +2142,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -1982,14 +2155,16 @@ window.REELS = [
 "Escribe el balance por componentes : Σ F_{x}=G(v_{2x}-v_{1x}), ídem en y."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, dibuja el volumen de control cortando por donde conozcas presión y velocidad, y marca los ejes. Después, lista las fuerzas: presiones (manométricas) en cada corte, peso si importa, y la reacción incógnita. Luego, calcula el gasto G=ρ Av y las velocidades con continuidad. Y por último, escribe el balance por componentes : Σ F_{x}=G(v_{2x}-v_{1x}), ídem en y."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Dar la fuerza sobre el fluido cuando piden la del contorno (o al revés). Son iguales y opuestas: aclara siempre cuál es. Usar presiones absolutas en unas secciones y manométricas en otras. Olvidar la fuerza de…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Dar la fuerza sobre el fluido cuando piden la del contorno (o al revés). Son iguales y opuestas: aclara siempre cuál es."
 },
 {
 "t": "end",
@@ -1998,7 +2173,8 @@ window.REELS = [
 "Lista las fuerzas: presiones (manométricas) en cada corte, peso si importa, y la…",
 "Calcula el gasto G=ρ Av y las velocidades con continuidad."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Dibuja el volumen de control cortando por donde conozcas presión y velocidad, y marca los ejes. Lista las fuerzas: presiones (manométricas) en cada corte, peso si importa, y la reacción incógnita. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2014,7 +2190,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 8.1 de la colección.) Un gas perfecto (aire) circula por un codo de 90° con reducción de área .",
 "d": 6,
-"cap": "Enunciado (Problema 8.1 de la colección.) Un gas perfecto (aire) circula por un codo de 90° con reducción de área ."
+"cap": "Enunciado (Problema 8.1 de la colección.) Un gas perfecto (aire) circula por un codo de 90° con reducción de área .",
+"say": "Vamos con problema tipo. Enunciado (Problema 8.1 de la colección.) Un gas perfecto (aire) circula por un codo de 90° con reducción de área. Las propiedades son uniformes en las secciones y las velocidades perpendiculares a ellas."
 },
 {
 "t": "tex",
@@ -2026,7 +2203,8 @@ window.REELS = [
 "alt": "ρ_{1}=(p_{1})/(RT_{1})=101325/(287·288,15)=1,225 kg/m^{3}…",
 "note": "Enunciado (Problema 8.1 de la colección.) Un gas perfecto (aire) circula por un codo de 90° con reducción de área .",
 "d": 9,
-"cap": "Las propiedades son uniformes en las secciones y las velocidades perpendiculares a ellas."
+"cap": "Las propiedades son uniformes en las secciones y las velocidades perpendiculares a ellas.",
+"say": "Ahora, la fórmula que tienes que dominar. El conducto está en reposo, se desprecian las fuerzas másicas y el régimen es permanente. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2037,7 +2215,8 @@ window.REELS = [
 "Datos: p_{a}=p_{1}=1 atm, T_{1}=15 °C, A_{1}=1 dm², U_{1}=30 m/s, p_{2}=3/4 atm, T_{2}=303 °C…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: las propiedades son uniformes en las secciones y las velocidades perpendiculares a ellas. La segunda: el conducto está en reposo, se desprecian las fuerzas másicas y el régimen es permanente. Y la tercera: datos: p_{a}=p_{1}=1 atm, T_{1}=15 °C, A_{1}=1 dm², U_{1}=30 m/s, p_{2}=3/4 atm, T_{2}=303 °C, A_{2}=1/2 dm²."
 },
 {
 "t": "tex",
@@ -2048,7 +2227,8 @@ window.REELS = [
 ],
 "alt": "U_{2}=G/(ρ_{2}A_{2})=0,3676/(0,4596·0,005)=159,96 m/s",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. Calcula la velocidad de salida y la fuerza resultante sobre el conducto. ✓ Ver solución paso a paso Paso 1."
 },
 {
 "t": "end",
@@ -2057,7 +2237,8 @@ window.REELS = [
 "Enunciado (Problema 8.1 de la colección.) Un gas perfecto (aire) circula por un codo de…",
 "Las propiedades son uniformes en las secciones y las velocidades perpendiculares a…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema 8.1 de la colección.) Un gas perfecto (aire) circula por un codo de 90° con reducción de área. Las propiedades son uniformes en las secciones y las velocidades perpendiculares a ellas. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -2073,7 +2254,8 @@ window.REELS = [
 "text": "Conservación de energía en 30 s",
 "sub": "Objetivo: aplicar el primer principio a un volumen de control: balance de energía con trabajo de eje y calor, ecuación…",
 "d": 6,
-"cap": "Objetivo: aplicar el primer principio a un volumen de control: balance de energía con trabajo de eje y calor, ecuación de Bernoulli generalizada con…"
+"cap": "Objetivo: aplicar el primer principio a un volumen de control: balance de energía con trabajo de eje y calor, ecuación de Bernoulli generalizada con…",
+"say": "En un minuto, lo esencial de conservación de energía. Objetivo: aplicar el primer principio a un volumen de control: balance de energía con trabajo de eje y calor, ecuación de Bernoulli generalizada con pérdidas y bombas, y líneas de energía y piezométrica."
 },
 {
 "t": "steps",
@@ -2085,7 +2267,8 @@ window.REELS = [
 "La línea de energía (LE) es la altura total a lo largo del conducto: siempre desciende por las…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el primer principio para un volumen de control en régimen permanente con una entrada y una salida es ′Q-′W_{eje}=G[(h_{2}-h_{1})+(v_{2}^{2}-v_{1}^{2})/2+g(z_{2}-z_{1})], con h=u+p/ρ la entalpía. Después, para líquidos (incompresibles) y sin intercambio de calor, eso se reduce a la ecuación de Bernoulli generalizada, escrita en metros de columna: presión + velocidad + cota, más la bomba, menos las pérdidas. Luego, cada término es una altura : p/γ (altura de presión), v^{2}/2g (altura cinética) y z (geométrica). Su suma es la altura total o carga. Y por último, la línea de energía (LE) es la altura total a lo largo del conducto: siempre desciende por las pérdidas, salvo en una bomba, donde salta hacia arriba. La línea piezométrica (LP) va una altura cinética por debajo."
 },
 {
 "t": "end",
@@ -2094,7 +2277,8 @@ window.REELS = [
 "El primer principio para un volumen de control en régimen permanente con una entrada y…",
 "Para líquidos (incompresibles) y sin intercambio de calor, eso se reduce a la ecuación…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El primer principio para un volumen de control en régimen permanente con una entrada y una salida es ′Q-′W_{eje}=G[(h_{2}-h_{1})+(v_{2}^{2}-v_{1}^{2})/2+g(z_{2}-z_{1})], con h=u+p/ρ la entalpía. Cada término es una altura : p/γ (altura de presión), v^{2}/2g (altura cinética) y z (geométrica). Su suma es la altura total o carga. Con esto ya tienes lo importante de conservación de energía."
 }
 ]
 },
@@ -2110,7 +2294,8 @@ window.REELS = [
 "text": "La energía de un fluido: tres «alturas»",
 "sub": "La ecuación de Bernoulli generalizada expresa la energía por unidad de peso en metros: altura de presión p/γ, altura…",
 "d": 6,
-"cap": "La ecuación de Bernoulli generalizada expresa la energía por unidad de peso en metros: altura de presión p/γ, altura cinética v^{2}/2g y altura…"
+"cap": "La ecuación de Bernoulli generalizada expresa la energía por unidad de peso en metros: altura de presión p/γ, altura cinética v^{2}/2g y altura…",
+"say": "Vamos con la energía de un fluido: tres «alturas». La ecuación de Bernoulli generalizada expresa la energía por unidad de peso en metros: altura de presión p/γ, altura cinética v^{2}/2g y altura geométrica z. Entre dos puntos 1 y 2: (p_{1})/γ+(v_{1}^{2})/2g+z_{1}+H_{B}=(p_{2})/γ+(v_{2}^{2})/2g+z_{2}+H_{T}+h_{f}."
 },
 {
 "t": "steps",
@@ -2121,7 +2306,8 @@ window.REELS = [
 "La bomba añade altura H_{B}, la turbina la quita H_{T} y el rozamiento la pierde h_{f} (Darcy…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la ecuación de Bernoulli generalizada expresa la energía por unidad de peso en metros: altura de presión p/γ, altura cinética v^{2}/2g y altura geométrica z. La segunda: entre dos puntos 1 y 2: (p_{1})/γ+(v_{1}^{2})/2g+z_{1}+H_{B}=(p_{2})/γ+(v_{2}^{2})/2g+z_{2}+H_{T}+h_{f}. Y la tercera: la bomba añade altura H_{B}, la turbina la quita H_{T} y el rozamiento la pierde h_{f} (Darcy: h_{f}=f()/LD(v^{2})/2g; localizadas: K(v^{2})/2g)."
 },
 {
 "t": "end",
@@ -2130,7 +2316,8 @@ window.REELS = [
 "Entre dos puntos 1 y 2…",
 "La bomba añade altura H_{B}, la turbina la quita H_{T} y el rozamiento la pierde h_{f}…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La ecuación de Bernoulli generalizada expresa la energía por unidad de peso en metros: altura de presión p/γ, altura cinética v^{2}/2g y altura geométrica z. Entre dos puntos 1 y 2: (p_{1})/γ+(v_{1}^{2})/2g+z_{1}+H_{B}=(p_{2})/γ+(v_{2}^{2})/2g+z_{2}+H_{T}+h_{f}. Con esto ya tienes lo importante de la energía de un fluido: tres «alturas»."
 }
 ]
 },
@@ -2146,7 +2333,8 @@ window.REELS = [
 "text": "Elegir bien los puntos y tachar términos",
 "sub": "Elige los dos puntos con más información: las superficies libres (p=0 manométrica, v≈0) y las salidas a la atmósfera…",
 "d": 6,
-"cap": "Elige los dos puntos con más información: las superficies libres (p=0 manométrica, v≈0) y las salidas a la atmósfera (p=0)."
+"cap": "Elige los dos puntos con más información: las superficies libres (p=0 manométrica, v≈0) y las salidas a la atmósfera (p=0).",
+"say": "Vamos con elegir bien los puntos y tachar términos. Elige los dos puntos con más información: las superficies libres (p=0 manométrica, v≈0) y las salidas a la atmósfera (p=0). Fija un plano de referencia y tacha los términos nulos justificándolo."
 },
 {
 "t": "steps",
@@ -2157,7 +2345,8 @@ window.REELS = [
 "Para gases, con calor y trabajo, se usa el balance de entalpías: ′Q-′W=G[Δ h+Δ v^{2}/2+gΔ z]…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: elige los dos puntos con más información: las superficies libres (p=0 manométrica, v≈0) y las salidas a la atmósfera (p=0). La segunda: fija un plano de referencia y tacha los términos nulos justificándolo. Y la tercera: para gases, con calor y trabajo, se usa el balance de entalpías: ′Q-′W=G[Δ h+Δ v^{2}/2+gΔ z], con Δ h=c_{p}Δ T, y la temperatura de remanso T_{0}=T(1+(γ-1)/2M^{2})."
 },
 {
 "t": "end",
@@ -2166,7 +2355,8 @@ window.REELS = [
 "Fija un plano de referencia y tacha los términos nulos justificándolo .",
 "Para gases, con calor y trabajo, se usa el balance de entalpías: ′Q-′W=G[Δ h+Δ…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Elige los dos puntos con más información: las superficies libres (p=0 manométrica, v≈0) y las salidas a la atmósfera (p=0). Fija un plano de referencia y tacha los términos nulos justificándolo. Con esto ya tienes lo importante de elegir bien los puntos y tachar términos."
 }
 ]
 },
@@ -2182,7 +2372,8 @@ window.REELS = [
 "text": "Ecuación de la energía",
 "sub": "Es la primera ley de la termodinámica aplicada a un volumen de control: el calor y el trabajo que entran se convierten…",
 "d": 6,
-"cap": "Es la primera ley de la termodinámica aplicada a un volumen de control: el calor y el trabajo que entran se convierten…"
+"cap": "Es la primera ley de la termodinámica aplicada a un volumen de control: el calor y el trabajo que entran se convierten…",
+"say": "Vamos con ecuación de la energía. Es la primera ley de la termodinámica aplicada a un volumen de control: el calor y el trabajo que entran se convierten en variación de la energía del fluido."
 },
 {
 "t": "tex",
@@ -2194,14 +2385,16 @@ window.REELS = [
 "alt": "(p_{1})/(ρ g)+(v_{1}^{2})/2g+z_{1}+h_{B}=(p_{2})/(ρ…",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "text",
 "head": "Ecuación de Bernoulli generalizada (en altura)",
 "body": "Cada término es una altura (metros de columna de fluido): de presión, de velocidad ( cinética ) y de posición. h_{B}: altura que aporta una bomba . h_{T}: altura que absorbe una turbina . h_{L}: pérdidas .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Cada término es una altura (metros de columna de fluido): de presión, de velocidad ( cinética ) y de posición. h_{B}: altura que aporta una bomba. h_{T}: altura que absorbe una turbina. h_{L}: pérdidas. Potencia de la bomba: P=ρ g Q h_{B}/η. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2209,7 +2402,8 @@ window.REELS = [
 "(p_{1})/(ρ g)+(v_{1}^{2})/2g+z_{1}+h_{B}=(p_{2})/(ρ g)+(v_{2}^{2})/2g+z_{2}+h_{T}+h_{L}",
 "Es la primera ley de la termodinámica aplicada a un volumen de control: el calor y el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Es la primera ley de la termodinámica aplicada a un volumen de control: el calor y el trabajo que entran se convierten en variación de la energía del fluido. Con esto ya tienes lo importante de ecuación de la energía."
 }
 ]
 },
@@ -2225,7 +2419,8 @@ window.REELS = [
 "text": "Cuándo se puede usar",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cuándo se puede usar."
 },
 {
 "t": "tex",
@@ -2236,7 +2431,8 @@ window.REELS = [
 "alt": "1/A∫(v^{3})/2gdA=α(v^{2})/2g",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que 1/A∫(v^{3})/2gdA=α(v^{2})/2g. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2247,21 +2443,24 @@ window.REELS = [
 "No se puede aplicar a través de una bomba o una turbina sin añadir el término correspondiente."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, flujo estacionario, incompresible y a lo largo de una línea de corriente (o con perfil de velocidad uniforme en las secciones). Después, sin pérdidas (ideal), o con pérdidas incluidas en h_{L}. Y por último, no se puede aplicar a través de una bomba o una turbina sin añadir el término correspondiente."
 },
 {
 "t": "text",
 "head": "Coeficiente de energía cinética α",
 "body": "Si el perfil de velocidad no es uniforme, la energía cinética real no es v^{2}/2g. α=2 en flujo laminar en tubería; α≈1,05 en turbulento.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Si el perfil de velocidad no es uniforme, la energía cinética real no es v^{2}/2g. α=2 en flujo laminar en tubería; α≈1,05 en turbulento. Si no lo dicen, usa α=1. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Si hay un salto brusco de presión o fricción importante, Bernoulli sin pérdidas da un resultado demasiado optimista.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Si hay un salto brusco de presión o fricción importante, Bernoulli sin pérdidas da un resultado demasiado optimista."
 },
 {
 "t": "end",
@@ -2270,7 +2469,8 @@ window.REELS = [
 "Flujo estacionario , incompresible y a lo largo de una línea de corriente (o con perfil…",
 "Sin pérdidas (ideal), o con pérdidas incluidas en h_{L}."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Flujo estacionario, incompresible y a lo largo de una línea de corriente (o con perfil de velocidad uniforme en las secciones). Sin pérdidas (ideal), o con pérdidas incluidas en h_{L}. Con esto ya tienes lo importante de cuándo se puede usar."
 }
 ]
 },
@@ -2286,7 +2486,8 @@ window.REELS = [
 "text": "Líneas de energía",
 "sub": "Si la LP cae por debajo de la tubería, la presión es negativa y puede aparecer cavitación.",
 "d": 6,
-"cap": "Si la LP cae por debajo de la tubería, la presión es negativa y puede aparecer cavitación."
+"cap": "Si la LP cae por debajo de la tubería, la presión es negativa y puede aparecer cavitación.",
+"say": "Vamos con líneas de energía. Si la LP cae por debajo de la tubería, la presión es negativa y puede aparecer cavitación."
 },
 {
 "t": "steps",
@@ -2296,7 +2497,8 @@ window.REELS = [
 "Línea piezométrica (LP): p/ρ g+z. Está por debajo de la LET por v^{2}/2g."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, línea de energía total (LET): p/ρ g+v^{2}/2g+z. Baja con las pérdidas y sube en las bombas. Y por último, línea piezométrica (LP): p/ρ g+z. Está por debajo de la LET por v^{2}/2g."
 },
 {
 "t": "end",
@@ -2305,7 +2507,8 @@ window.REELS = [
 "Línea de energía total (LET): p/ρ g+v^{2}/2g+z. Baja con las pérdidas y sube en las…",
 "Línea piezométrica (LP): p/ρ g+z. Está por debajo de la LET por v^{2}/2g."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si la LP cae por debajo de la tubería, la presión es negativa y puede aparecer cavitación. Línea de energía total (LET): p/ρ g+v^{2}/2g+z. Baja con las pérdidas y sube en las bombas. Con esto ya tienes lo importante de líneas de energía."
 }
 ]
 },
@@ -2321,7 +2524,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2333,14 +2537,16 @@ window.REELS = [
 "Si hay máquina, colócala con el signo correcto: la bomba suma en el lado de entrada, la…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, elige los dos puntos con más información: superficies libres (donde p=0 manométrica y v≈0) y salidas a la atmósfera. Después, fija el plano de referencia de cotas y decide si trabajas en presiones manométricas (líquidos) o absolutas (gases). Luego, escribe Bernoulli generalizado completo y tacha los términos nulos, justificándolo. Y por último, si hay máquina, colócala con el signo correcto: la bomba suma en el lado de entrada, la turbina resta."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Aplicar Bernoulli con pérdidas importantes (tuberías largas, válvulas): hay que usar la versión generalizada con h_{f}. Equivocar el signo del trabajo: un compresor consume (′W<0 con el criterio de trabajo…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Aplicar Bernoulli con pérdidas importantes (tuberías largas, válvulas): hay que usar la versión generalizada con h_{f}. Equivocar el signo del trabajo: un compresor consume (′W<0 con el criterio de trabajo producido) y una turbina produce."
 },
 {
 "t": "end",
@@ -2349,7 +2555,8 @@ window.REELS = [
 "Fija el plano de referencia de cotas y decide si trabajas en presiones manométricas…",
 "Escribe Bernoulli generalizado completo y tacha los términos nulos, justificándolo."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Elige los dos puntos con más información: superficies libres (donde p=0 manométrica y v≈0) y salidas a la atmósfera. Fija el plano de referencia de cotas y decide si trabajas en presiones manométricas (líquidos) o absolutas (gases). Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2365,21 +2572,24 @@ window.REELS = [
 "text": "Vaciado de un depósito, paso a paso",
 "sub": "Bernoulli entre la superficie libre y un orificio permite calcular la velocidad de salida sin resolver ninguna ecuación…",
 "d": 6,
-"cap": "Bernoulli entre la superficie libre y un orificio permite calcular la velocidad de salida sin resolver ninguna ecuación diferencial, siempre que el…"
+"cap": "Bernoulli entre la superficie libre y un orificio permite calcular la velocidad de salida sin resolver ninguna ecuación diferencial, siempre que el…",
+"say": "Vamos con vaciado de un depósito, paso a paso. Bernoulli entre la superficie libre y un orificio permite calcular la velocidad de salida sin resolver ninguna ecuación diferencial, siempre que el nivel se mantenga aproximadamente constante."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Olvidar que p₁ = p₂ = atm: la presión no aparece en la fórmula final. Usar el diámetro del depósito en lugar del del orificio al calcular Q. Tomar h como la altura total del depósito cuando el orificio está…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Olvidar que p₁ = p₂ = atm: la presión no aparece en la fórmula final. Usar el diámetro del depósito en lugar del del orificio al calcular Q."
 },
 {
 "t": "end",
 "items": [
 "Bernoulli entre la superficie libre y un orificio permite calcular la velocidad de…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Bernoulli entre la superficie libre y un orificio permite calcular la velocidad de salida sin resolver ninguna ecuación diferencial, siempre que el nivel se mantenga aproximadamente constante. Con esto ya tienes lo importante de vaciado de un depósito, paso a paso."
 }
 ]
 },
@@ -2395,7 +2605,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problemas 9.1 y 9.2 de la colección.) a) Una turbina de vapor consume 4500 kg/h y entrega 770 kW en el eje.",
 "d": 6,
-"cap": "Enunciado (Problemas 9.1 y 9.2 de la colección.) a) Una turbina de vapor consume 4500 kg/h y entrega 770 kW en el eje."
+"cap": "Enunciado (Problemas 9.1 y 9.2 de la colección.) a) Una turbina de vapor consume 4500 kg/h y entrega 770 kW en el eje.",
+"say": "Vamos con problema tipo. Enunciado (Problemas 9.1 y 9.2 de la colección.) a) Una turbina de vapor consume 4500 kg/h y entrega 770 kW en el eje. Las velocidades de entrada y salida son 65 y 290 m/s, y las entalpías 2800 y 2000 kJ/kg."
 },
 {
 "t": "tex",
@@ -2407,7 +2618,8 @@ window.REELS = [
 "alt": "′Q-′W=G[(h_{2}-h_{1})+(v_{2}^{2}-v_{1}^{2})/2]",
 "note": "Enunciado (Problemas 9.1 y 9.2 de la colección.) a) Una turbina de vapor consume 4500 kg/h y entrega 770 kW en el eje.",
 "d": 9,
-"cap": "Las velocidades de entrada y salida son 65 y 290 m/s, y las entalpías 2800 y 2000 kJ/kg."
+"cap": "Las velocidades de entrada y salida son 65 y 290 m/s, y las entalpías 2800 y 2000 kJ/kg.",
+"say": "Ahora, la fórmula que tienes que dominar. Balance de energía (sin variación de cota): El signo negativo indica que la turbina cede 180 kW al ambiente. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2418,7 +2630,8 @@ window.REELS = [
 "El gasto es de 5 kg/s y consume 1500 kW."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: las velocidades de entrada y salida son 65 y 290 m/s, y las entalpías 2800 y 2000 kJ/kg. La segunda: calcula la potencia térmica perdida por la carcasa. b) Un compresor aspira aire a velocidad despreciable a 85 kPa y 20 °C y lo descarga a 200 m/s y 600 kPa. Y la tercera: el gasto es de 5 kg/s y consume 1500 kW."
 },
 {
 "t": "tex",
@@ -2429,7 +2642,8 @@ window.REELS = [
 ],
 "alt": "′Q=770000-950078=-180,1 kW",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. Calcula la temperatura de salida si es adiabático y si pierde 60 kW. ✓ Ver solución paso a paso a) Turbina."
 },
 {
 "t": "end",
@@ -2438,7 +2652,8 @@ window.REELS = [
 "Enunciado (Problemas 9.1 y 9.2 de la colección.) a) Una turbina de vapor consume 4500…",
 "Las velocidades de entrada y salida son 65 y 290 m/s, y las entalpías 2800 y 2000 kJ/kg."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problemas 9.1 y 9.2 de la colección.) a) Una turbina de vapor consume 4500 kg/h y entrega 770 kW en el eje. Las velocidades de entrada y salida son 65 y 290 m/s, y las entalpías 2800 y 2000 kJ/kg. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -2454,7 +2669,8 @@ window.REELS = [
 "text": "Navier-Stokes y flujo laminar en 30 s",
 "sub": "Objetivo: conocer el origen y el significado de las ecuaciones de Navier-Stokes, resolver los flujos laminares con…",
 "d": 6,
-"cap": "Objetivo: conocer el origen y el significado de las ecuaciones de Navier-Stokes, resolver los flujos laminares con solución exacta (Couette y…"
+"cap": "Objetivo: conocer el origen y el significado de las ecuaciones de Navier-Stokes, resolver los flujos laminares con solución exacta (Couette y…",
+"say": "En un minuto, lo esencial de navier-Stokes y flujo laminar. Objetivo: conocer el origen y el significado de las ecuaciones de Navier-Stokes, resolver los flujos laminares con solución exacta (Couette y Poiseuille) y manejar el número de Reynolds y la pérdida de carga."
 },
 {
 "t": "steps",
@@ -2466,7 +2682,8 @@ window.REELS = [
 "El número de Reynolds Re=(ρ vD)/μ compara las fuerzas de inercia con las viscosas y decide el…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, navier-Stokes es la segunda ley de Newton escrita para una partícula fluida: ρDv/Dt=-∇ p+ρg+μ∇^{2}v. Los tres términos de la derecha son presión, gravedad y viscosidad. Después, es no lineal (por el término convectivo) y no tiene solución general: de ahí que la mecánica de fluidos avance con casos particulares, análisis dimensional y métodos numéricos. Luego, hay pocas soluciones exactas, y todas con las mismas hipótesis: flujo laminar, estacionario, unidireccional y completamente desarrollado. Las dos del curso son Couette (arrastre entre placas) y Poiseuille (gradiente de presión). Y por último, el número de Reynolds Re=(ρ vD)/μ compara las fuerzas de inercia con las viscosas y decide el régimen: en tubos, laminar por debajo de 2300 y turbulento por encima de 4000."
 },
 {
 "t": "end",
@@ -2475,7 +2692,8 @@ window.REELS = [
 "Navier-Stokes es la segunda ley de Newton escrita para una partícula fluida: ρDv/Dt=-∇…",
 "Es no lineal (por el término convectivo) y no tiene solución general: de ahí que la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Navier-Stokes es la segunda ley de Newton escrita para una partícula fluida: ρDv/Dt=-∇ p+ρg+μ∇^{2}v. Los tres términos de la derecha son presión, gravedad y viscosidad. Es no lineal (por el término convectivo) y no tiene solución general: de ahí que la mecánica de fluidos avance con casos particulares, análisis dimensional y métodos numéricos. Con esto ya tienes lo importante de navier-Stokes y flujo laminar."
 }
 ]
 },
@@ -2491,7 +2709,8 @@ window.REELS = [
 "text": "Laminar o turbulento: el número de Reynolds decide",
 "sub": "El número de Reynolds Re=(ρ vD)/μ compara la inercia con la viscosidad.",
 "d": 6,
-"cap": "El número de Reynolds Re=(ρ vD)/μ compara la inercia con la viscosidad."
+"cap": "El número de Reynolds Re=(ρ vD)/μ compara la inercia con la viscosidad.",
+"say": "Vamos con laminar o turbulento: el número de Reynolds decide. El número de Reynolds Re=(ρ vD)/μ compara la inercia con la viscosidad. En tubos: Re<2300 laminar (capas ordenadas), Re>4000 turbulento (mezcla caótica), y entre medias, zona de transición."
 },
 {
 "t": "steps",
@@ -2502,7 +2721,8 @@ window.REELS = [
 "Es lo primero que se calcula: decide qué fórmulas usar."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el número de Reynolds Re=(ρ vD)/μ compara la inercia con la viscosidad. La segunda: en tubos: Re<2300 laminar (capas ordenadas), Re>4000 turbulento (mezcla caótica), y entre medias, zona de transición. Y la tercera: es lo primero que se calcula: decide qué fórmulas usar."
 },
 {
 "t": "end",
@@ -2511,7 +2731,8 @@ window.REELS = [
 "En tubos: Re<2300 laminar (capas ordenadas), Re>4000 turbulento (mezcla caótica), y…",
 "Es lo primero que se calcula: decide qué fórmulas usar."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El número de Reynolds Re=(ρ vD)/μ compara la inercia con la viscosidad. En tubos: Re<2300 laminar (capas ordenadas), Re>4000 turbulento (mezcla caótica), y entre medias, zona de transición. Con esto ya tienes lo importante de laminar o turbulento: el número de Reynolds decide."
 }
 ]
 },
@@ -2527,7 +2748,8 @@ window.REELS = [
 "text": "Navier–Stokes: resolverlo tachando términos",
 "sub": "Las ecuaciones de Navier–Stokes (ρDv/Dt=-∇ p+ρg+μ∇^{2}v) parecen imposibles, pero en flujos sencillos se resuelven…",
 "d": 6,
-"cap": "Las ecuaciones de Navier–Stokes (ρDv/Dt=-∇ p+ρg+μ∇^{2}v) parecen imposibles, pero en flujos sencillos se resuelven tachando términos : estacionario…"
+"cap": "Las ecuaciones de Navier–Stokes (ρDv/Dt=-∇ p+ρg+μ∇^{2}v) parecen imposibles, pero en flujos sencillos se resuelven tachando términos : estacionario…",
+"say": "Vamos con navier–Stokes: resolverlo tachando términos. Las ecuaciones de Navier–Stokes (ρDv/Dt=-∇ p+ρg+μ∇^{2}v) parecen imposibles, pero en flujos sencillos se resuelven tachando términos : estacionario, unidireccional, completamente desarrollado, etc. Queda una EDO fácil: se integra dos veces con las condiciones de contorno (no deslizamiento en la pared)."
 },
 {
 "t": "steps",
@@ -2538,7 +2760,8 @@ window.REELS = [
 "Resultados clásicos: Couette (placa móvil): perfil lineal u=Vy/h."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: las ecuaciones de Navier–Stokes (ρDv/Dt=-∇ p+ρg+μ∇^{2}v) parecen imposibles, pero en flujos sencillos se resuelven tachando términos : estacionario, unidireccional, completamente desarrollado, etc. La segunda: queda una EDO fácil: se integra dos veces con las condiciones de contorno (no deslizamiento en la pared). Y la tercera: resultados clásicos: Couette (placa móvil): perfil lineal u=Vy/h."
 },
 {
 "t": "end",
@@ -2547,7 +2770,8 @@ window.REELS = [
 "Queda una EDO fácil: se integra dos veces con las condiciones de contorno (no…",
 "Resultados clásicos: Couette (placa móvil): perfil lineal u=Vy/h."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Las ecuaciones de Navier–Stokes (ρDv/Dt=-∇ p+ρg+μ∇^{2}v) parecen imposibles, pero en flujos sencillos se resuelven tachando términos : estacionario, unidireccional, completamente desarrollado, etc. Queda una EDO fácil: se integra dos veces con las condiciones de contorno (no deslizamiento en la pared). Con esto ya tienes lo importante de navier–Stokes: resolverlo tachando términos."
 }
 ]
 },
@@ -2563,7 +2787,8 @@ window.REELS = [
 "text": "Navier-Stokes: la segunda ley de Newton para un fluido",
 "sub": "Es el balance de fuerzas sobre una partícula de fluido: masa por aceleración es igual a la suma de la presión, la…",
 "d": 6,
-"cap": "Es el balance de fuerzas sobre una partícula de fluido: masa por aceleración es igual a la suma de la presión, la…"
+"cap": "Es el balance de fuerzas sobre una partícula de fluido: masa por aceleración es igual a la suma de la presión, la…",
+"say": "Vamos con navier-Stokes: la segunda ley de Newton para un fluido. Es el balance de fuerzas sobre una partícula de fluido: masa por aceleración es igual a la suma de la presión, la viscosidad y la gravedad."
 },
 {
 "t": "tex",
@@ -2574,7 +2799,8 @@ window.REELS = [
 "alt": "ρ((∂v)/(∂ t)+(v·∇)v)=-∇ p+μ∇^{2}v+ρg",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2585,7 +2811,8 @@ window.REELS = [
 "No tiene solución general; solo se resuelve en casos simples."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, es válida para fluido newtoniano incompresible con viscosidad constante. Después, junto con la continuidad ∇·v=0 forman el sistema de las cuatro incógnitas (u,v,w,p). Y por último, no tiene solución general; solo se resuelve en casos simples."
 },
 {
 "t": "end",
@@ -2594,7 +2821,8 @@ window.REELS = [
 "Es el balance de fuerzas sobre una partícula de fluido: masa por aceleración es igual a…",
 "Es válida para fluido newtoniano incompresible con viscosidad constante."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Es el balance de fuerzas sobre una partícula de fluido: masa por aceleración es igual a la suma de la presión, la viscosidad y la gravedad. Es válida para fluido newtoniano incompresible con viscosidad constante. Con esto ya tienes lo importante de navier-Stokes: la segunda ley de Newton para un fluido."
 }
 ]
 },
@@ -2610,7 +2838,8 @@ window.REELS = [
 "text": "Casos con solución exacta: flujo unidireccional",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con casos con solución exacta: flujo unidireccional."
 },
 {
 "t": "tex",
@@ -2622,7 +2851,8 @@ window.REELS = [
 "alt": "u(r)=u_{max}(1-(r^{2})/(R^{2})) Q=(π R^{4}Δ p)/(8μ L)…",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2634,14 +2864,16 @@ window.REELS = [
 "Obtén u(y), el caudal Q=∫ udA y el esfuerzo τ=μdu/dy."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, simplifica Navier-Stokes con las hipótesis (estacionario, desarrollado, 1D). Después, integra dos veces. Aparecen dos constantes. Luego, impón las condiciones de contorno : no deslizamiento (u=0 en la pared, o u=V en la placa móvil). Y por último, obtén u(y), el caudal Q=∫ udA y el esfuerzo τ=μdu/dy."
 },
 {
 "t": "text",
 "head": "Tres soluciones que debes conocer",
 "body": "Couette (placa móvil, sin gradiente de presión): perfil lineal , u=Vy/h.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Couette (placa móvil, sin gradiente de presión): perfil lineal, u=Vy/h. Poiseuille entre placas (gradiente de presión, placas fijas): perfil parabólico, u=1/2μ(-dp/dx)y(h-y). Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2650,7 +2882,8 @@ window.REELS = [
 "Simplifica Navier-Stokes con las hipótesis (estacionario, desarrollado, 1D).",
 "Integra dos veces. Aparecen dos constantes."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Simplifica Navier-Stokes con las hipótesis (estacionario, desarrollado, 1D). Integra dos veces. Aparecen dos constantes. Con esto ya tienes lo importante de casos con solución exacta: flujo unidireccional."
 }
 ]
 },
@@ -2666,7 +2899,8 @@ window.REELS = [
 "text": "Cuándo es laminar",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cuándo es laminar."
 },
 {
 "t": "tex",
@@ -2677,7 +2911,8 @@ window.REELS = [
 "alt": "Re=(ρ vD)/μ=vD/ν",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. Dice que Re=(ρ vD)/μ=vD/ν. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2687,7 +2922,8 @@ window.REELS = [
 "El flujo laminar es ordenado y las pérdidas son proporcionales a la velocidad (f=64/Re)."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, re < 2300 en tubería: laminar. Entre 2300 y 4000 es transición; por encima, turbulento. Y por último, el flujo laminar es ordenado y las pérdidas son proporcionales a la velocidad (f=64/Re)."
 },
 {
 "t": "end",
@@ -2696,7 +2932,8 @@ window.REELS = [
 "Re < 2300 en tubería: laminar . Entre 2300 y 4000 es transición; por encima, turbulento.",
 "El flujo laminar es ordenado y las pérdidas son proporcionales a la velocidad (f=64/Re)."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Re < 2300 en tubería: laminar. Entre 2300 y 4000 es transición; por encima, turbulento. El flujo laminar es ordenado y las pérdidas son proporcionales a la velocidad (f=64/Re). Con esto ya tienes lo importante de cuándo es laminar."
 }
 ]
 },
@@ -2712,7 +2949,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -2724,14 +2962,16 @@ window.REELS = [
 "De u(y) saca lo que pidan: caudal (integrando), velocidad media, esfuerzo en la pared…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, calcula primero el número de Reynolds : decide todo lo demás. Después, si el problema pide un perfil, parte de Navier-Stokes y tacha términos justificando: estacionario, unidireccional, desarrollado (∂ u/∂ x=0), etc. Queda una ecuación diferencial ordinaria sencilla. Luego, integra dos veces e impón las condiciones de contorno : velocidad nula en las paredes (condición de adherencia) o esfuerzo nulo en superficies libres. Y por último, de u(y) saca lo que pidan: caudal (integrando), velocidad media, esfuerzo en la pared (τ_{w}=μdu/dy|_{pared}) o fuerza de arrastre."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Usar f=64/Re en régimen turbulento : sólo vale en laminar. Confundir u_{max} con v: en tubo laminar u_{max}=2v, entre placas 1,5v. Calcular Re con el radio en vez del diámetro (factor 2) o con μ en poises. En…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Usar f=64/Re en régimen turbulento : sólo vale en laminar. Confundir u_{max} con v: en tubo laminar u_{max}=2v, entre placas 1,5v."
 },
 {
 "t": "end",
@@ -2740,7 +2980,8 @@ window.REELS = [
 "Si el problema pide un perfil, parte de Navier-Stokes y tacha términos justificando…",
 "Integra dos veces e impón las condiciones de contorno : velocidad nula en las paredes…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Calcula primero el número de Reynolds : decide todo lo demás. Si el problema pide un perfil, parte de Navier-Stokes y tacha términos justificando: estacionario, unidireccional, desarrollado (∂ u/∂ x=0), etc. Queda una ecuación diferencial ordinaria sencilla. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -2756,7 +2997,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un…",
 "d": 6,
-"cap": "Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un caudal de 0,8 L/s ."
+"cap": "Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un caudal de 0,8 L/s .",
+"say": "Vamos con problema tipo. Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un caudal de 0,8 L/s. Calcula: a) la velocidad media y el número de Reynolds; b) el perfil de velocidad y la velocidad máxima; c) la pérdida de carga y la caída de presión; d) la potencia de bombeo necesaria. ✓ Ver solución paso a paso a) Velocidad media y Reynolds."
 },
 {
 "t": "tex",
@@ -2768,7 +3010,8 @@ window.REELS = [
 "alt": "A=(π·0,025^{2})/4=4,909·10^{-4} m^{2}…",
 "note": "Muy por debajo de 2300: régimen laminar , así que valen las soluciones exactas. b) Perfil y velocidad máxima.",
 "d": 9,
-"cap": "Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un caudal de 0,8 L/s ."
+"cap": "Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un caudal de 0,8 L/s .",
+"say": "Ahora, la fórmula que tienes que dominar. Muy por debajo de 2300: régimen laminar, así que valen las soluciones exactas. b) Perfil y velocidad máxima. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2779,7 +3022,8 @@ window.REELS = [
 "Es flujo de Poiseuille: parábola con el máximo en el eje, c) Pérdida de carga."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un caudal de 0,8 L/s. La segunda: calcula: a) la velocidad media y el número de Reynolds; b) el perfil de velocidad y la velocidad máxima; c) la pérdida de carga y la caída de presión; d) la potencia de bombeo necesaria. ✓ Ver solución paso a paso a) Velocidad media y Reynolds. Y la tercera: es flujo de Poiseuille: parábola con el máximo en el eje, c) Pérdida de carga."
 },
 {
 "t": "tex",
@@ -2790,7 +3034,8 @@ window.REELS = [
 ],
 "alt": "u(r)=u_{max}(1-(r^{2})/(R^{2})), u_{max}=2v=3,26 m/s",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. En laminar f=64/Re=64/458=0,1397: Comprobación con Hagen-Poiseuille, que debe dar lo mismo: d) Potencia."
 },
 {
 "t": "end",
@@ -2799,7 +3044,8 @@ window.REELS = [
 "Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de…",
 "Calcula: a) la velocidad media y el número de Reynolds; b) el perfil de velocidad y la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Un aceite de μ=0,08 Pa·s y ρ=900 kg/m³ circula por una tubería horizontal de D = 25 mm y L = 50 m con un caudal de 0,8 L/s. Es flujo de Poiseuille: parábola con el máximo en el eje, c) Pérdida de carga. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -2815,7 +3061,8 @@ window.REELS = [
 "text": "Análisis dimensional y semejanza en 30 s",
 "sub": "Objetivo: aplicar el teorema Pi de Buckingham para reducir un problema a números adimensionales, y usar la semejanza…",
 "d": 6,
-"cap": "Objetivo: aplicar el teorema Pi de Buckingham para reducir un problema a números adimensionales, y usar la semejanza física para relacionar un modelo…"
+"cap": "Objetivo: aplicar el teorema Pi de Buckingham para reducir un problema a números adimensionales, y usar la semejanza física para relacionar un modelo…",
+"say": "En un minuto, lo esencial de análisis dimensional y semejanza. Objetivo: aplicar el teorema Pi de Buckingham para reducir un problema a números adimensionales, y usar la semejanza física para relacionar un modelo a escala con el prototipo."
 },
 {
 "t": "steps",
@@ -2827,7 +3074,8 @@ window.REELS = [
 "Semejanza completa exige igualdad geométrica, cinemática y dinámica : mismos adimensionales en…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el análisis dimensional no resuelve el problema, pero reduce drásticamente el número de ensayos: si una fuerza depende de 5 variables con 3 dimensiones básicas, basta con estudiar 2 grupos adimensionales en vez de 5 variables. Después, teorema Pi : con n variables y k dimensiones independientes salen n-k grupos adimensionales Π. Luego, los adimensionales clásicos: Reynolds (inercia/viscosidad), Froude (inercia/gravedad), Mach (inercia/compresibilidad), Weber (inercia/tensión superficial), Euler (presión/inercia) y Strouhal (frecuencia de desprendimiento). Y por último, semejanza completa exige igualdad geométrica, cinemática y dinámica : mismos adimensionales en modelo y prototipo. En la práctica rara vez se consigue todo a la vez."
 },
 {
 "t": "end",
@@ -2836,7 +3084,8 @@ window.REELS = [
 "El análisis dimensional no resuelve el problema, pero reduce drásticamente el número de…",
 "Teorema Pi : con n variables y k dimensiones independientes salen n-k grupos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Objetivo: aplicar el teorema Pi de Buckingham para reducir un problema a números adimensionales, y usar la semejanza física para relacionar un modelo a escala con el prototipo. Teorema Pi : con n variables y k dimensiones independientes salen n-k grupos adimensionales Π. Con esto ya tienes lo importante de análisis dimensional y semejanza."
 }
 ]
 },
@@ -2852,7 +3101,8 @@ window.REELS = [
 "text": "Adimensionalizar: menos variables, más información",
 "sub": "El teorema Pi dice que un problema con n variables y k dimensiones básicas (M, L, T) se reduce a n-k grupos…",
 "d": 6,
-"cap": "El teorema Pi dice que un problema con n variables y k dimensiones básicas (M, L, T) se reduce a n-k grupos adimensionales."
+"cap": "El teorema Pi dice que un problema con n variables y k dimensiones básicas (M, L, T) se reduce a n-k grupos adimensionales.",
+"say": "Vamos con adimensionalizar: menos variables, más información. El teorema Pi dice que un problema con n variables y k dimensiones básicas (M, L, T) se reduce a n-k grupos adimensionales. Ejemplo: resistencia de una esfera F=f(ρ,v,D,μ): 5 variables, 3 dimensiones ⇒ 2 grupos: C_{D}=F/(ρ v^{2}D^{2}) y Re."
 },
 {
 "t": "steps",
@@ -2863,7 +3113,8 @@ window.REELS = [
 "Ejemplo: resistencia de una esfera F=f(ρ,v,D,μ): 5 variables, 3 dimensiones ⇒ 2 grupos…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el teorema Pi dice que un problema con n variables y k dimensiones básicas (M, L, T) se reduce a n-k grupos adimensionales. La segunda: receta: (1) lista las variables relevantes con sus dimensiones; (2) elige k variables repetitivas (típicamente una longitud, una velocidad, una densidad); (3) forma cada Π con una variable restante multiplicada por las repetitivas con los exponentes que lo hacen adimensional. Y la tercera: ejemplo: resistencia de una esfera F=f(ρ,v,D,μ): 5 variables, 3 dimensiones ⇒ 2 grupos: C_{D}=F/(ρ v^{2}D^{2}) y Re."
 },
 {
 "t": "end",
@@ -2872,7 +3123,8 @@ window.REELS = [
 "Receta: (1) lista las variables relevantes con sus dimensiones; (2) elige k variables…",
 "Ejemplo: resistencia de una esfera F=f(ρ,v,D,μ): 5 variables, 3 dimensiones ⇒ 2 grupos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. El teorema Pi dice que un problema con n variables y k dimensiones básicas (M, L, T) se reduce a n-k grupos adimensionales. Ejemplo: resistencia de una esfera F=f(ρ,v,D,μ): 5 variables, 3 dimensiones ⇒ 2 grupos: C_{D}=F/(ρ v^{2}D^{2}) y Re. Con esto ya tienes lo importante de adimensionalizar: menos variables, más información."
 }
 ]
 },
@@ -2888,7 +3140,8 @@ window.REELS = [
 "text": "Semejanza: ensayar un modelo pequeño",
 "sub": "Un modelo es semejante al prototipo si coinciden los adimensionales relevantes: geometría semejante y mismo Re (si…",
 "d": 6,
-"cap": "Un modelo es semejante al prototipo si coinciden los adimensionales relevantes: geometría semejante y mismo Re (si dominan las fuerzas viscosas), Fr…"
+"cap": "Un modelo es semejante al prototipo si coinciden los adimensionales relevantes: geometría semejante y mismo Re (si dominan las fuerzas viscosas), Fr…",
+"say": "Vamos con semejanza: ensayar un modelo pequeño. Un modelo es semejante al prototipo si coinciden los adimensionales relevantes: geometría semejante y mismo Re (si dominan las fuerzas viscosas), Fr (si domina la gravedad: barcos, vertederos) o M (si hay compresibilidad). No siempre se pueden igualar todos a la vez: se elige el dominante."
 },
 {
 "t": "steps",
@@ -2899,7 +3152,8 @@ window.REELS = [
 "Con Froude: v_{m}=v_{p}√(L_{m}/L_{p}), fuerzas ∝(L_{m}/L_{p})^{3}, tiempos ∝√(L_{m}/L_{p})."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un modelo es semejante al prototipo si coinciden los adimensionales relevantes: geometría semejante y mismo Re (si dominan las fuerzas viscosas), Fr (si domina la gravedad: barcos, vertederos) o M (si hay compresibilidad). La segunda: no siempre se pueden igualar todos a la vez: se elige el dominante. Y la tercera: con Froude: v_{m}=v_{p}√(L_{m}/L_{p}), fuerzas ∝(L_{m}/L_{p})^{3}, tiempos ∝√(L_{m}/L_{p})."
 },
 {
 "t": "end",
@@ -2908,7 +3162,8 @@ window.REELS = [
 "No siempre se pueden igualar todos a la vez: se elige el dominante.",
 "Con Froude: v_{m}=v_{p}√(L_{m}/L_{p}), fuerzas ∝(L_{m}/L_{p})^{3}, tiempos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. No siempre se pueden igualar todos a la vez: se elige el dominante. Con Froude: v_{m}=v_{p}√(L_{m}/L_{p}), fuerzas ∝(L_{m}/L_{p})^{3}, tiempos ∝√(L_{m}/L_{p}). Con esto ya tienes lo importante de semejanza: ensayar un modelo pequeño."
 }
 ]
 },
@@ -2924,7 +3179,8 @@ window.REELS = [
 "text": "Teorema de Buckingham (Pi)",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con teorema de Buckingham (Pi)."
 },
 {
 "t": "tex",
@@ -2936,7 +3192,8 @@ window.REELS = [
 "alt": "F/(ρ V^{2}D^{2})=f(Re) ⇔ C_{D}=F/(1/2ρ V^{2}A)=f(Re)",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -2948,14 +3205,16 @@ window.REELS = [
 "Elige j variables repetidas que contengan todas las dimensiones y sean independientes (por…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, n es el número de variables, j el de dimensiones fundamentales (M, L, T) y k el de grupos adimensionales Π. Después, haz la lista de variables de las que depende el fenómeno, incluida la que buscas. Luego, escribe las dimensiones de cada una en M, L y T. Y por último, elige j variables repetidas que contengan todas las dimensiones y sean independientes (por ejemplo, ρ, V, D). No uses la variable dependiente."
 },
 {
 "t": "text",
 "head": "Ejemplo: fuerza de arrastre sobre una esfera",
 "body": "Variables: F, ρ, V, D, μ (n=5, j=3, así que k=2).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Variables: F, ρ, V, D, μ (n=5, j=3, así que k=2). Repetidas: ρ,V,D. Π_{1}=F/(ρ V^{2}D^{2}) y Π_{2}=μ/(ρ VD)=1/Re. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2964,7 +3223,8 @@ window.REELS = [
 "n es el número de variables, j el de dimensiones fundamentales (M, L, T) y k el de…",
 "Haz la lista de variables de las que depende el fenómeno, incluida la que buscas."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. n es el número de variables, j el de dimensiones fundamentales (M, L, T) y k el de grupos adimensionales Π. Haz la lista de variables de las que depende el fenómeno, incluida la que buscas. Con esto ya tienes lo importante de teorema de Buckingham (Pi)."
 }
 ]
 },
@@ -2980,7 +3240,8 @@ window.REELS = [
 "text": "Números adimensionales importantes",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con números adimensionales importantes."
 },
 {
 "t": "steps",
@@ -2992,14 +3253,16 @@ window.REELS = [
 "Euler Eu=Δ p/ρ V^{2}: presión / inercia."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, reynolds Re=ρ VL/μ: inercia / viscosidad. Después, froude Fr=V/√gL: inercia / gravedad (superficie libre). Luego, mach Ma=V/c: compresibilidad. Y por último, euler Eu=Δ p/ρ V^{2}: presión / inercia."
 },
 {
 "t": "text",
 "head": "Semejanza entre modelo y prototipo",
 "body": "Geométrica: mismas formas, con razón de escala L_{m}/L_{p}.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Geométrica: mismas formas, con razón de escala L_{m}/L_{p}. Cinemática: mismas direcciones y razón de velocidades. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3008,7 +3271,8 @@ window.REELS = [
 "Froude Fr=V/√gL: inercia / gravedad (superficie libre).",
 "Mach Ma=V/c: compresibilidad."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Reynolds Re=ρ VL/μ: inercia / viscosidad. Froude Fr=V/√gL: inercia / gravedad (superficie libre). Con esto ya tienes lo importante de números adimensionales importantes."
 }
 ]
 },
@@ -3024,7 +3288,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -3036,14 +3301,16 @@ window.REELS = [
 "Forma cada Π multiplicando las repetitivas elevadas a exponentes por una variable restante, e…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, lista todas las variables relevantes y escribe sus dimensiones en M, L, T (y Θ si hay temperatura). Después, cuenta n y determina k (normalmente 3): habrá n-k grupos. Luego, elige variables repetitivas (tantas como k) que entre ellas contengan todas las dimensiones y que no formen un adimensional : típicamente una geométrica (L), una cinemática (v) y una de masa (ρ). Y por último, forma cada Π multiplicando las repetitivas elevadas a exponentes por una variable restante, e impón que el resultado sea adimensional."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Elegir mal las repetitivas : no pueden formar entre ellas un grupo adimensional (por ejemplo, L, v y t juntos, no). Olvidar una variable relevante: si falta μ, nunca aparecerá Reynolds. Igualar Re y Fr a la…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Elegir mal las repetitivas : no pueden formar entre ellas un grupo adimensional (por ejemplo, L, v y t juntos, no). Olvidar una variable relevante: si falta μ, nunca aparecerá Reynolds."
 },
 {
 "t": "end",
@@ -3052,7 +3319,8 @@ window.REELS = [
 "Cuenta n y determina k (normalmente 3): habrá n-k grupos.",
 "Elige variables repetitivas (tantas como k) que entre ellas contengan todas las…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Lista todas las variables relevantes y escribe sus dimensiones en M, L, T (y Θ si hay temperatura). Cuenta n y determina k (normalmente 3): habrá n-k grupos. Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -3068,7 +3336,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado Se ensaya el modelo de un barco a escala 1:25 .",
 "d": 6,
-"cap": "Enunciado Se ensaya el modelo de un barco a escala 1:25 ."
+"cap": "Enunciado Se ensaya el modelo de un barco a escala 1:25 .",
+"say": "Vamos con problema tipo. Enunciado Se ensaya el modelo de un barco a escala 1:25. El prototipo navegará a 36 km/h."
 },
 {
 "t": "tex",
@@ -3080,7 +3349,8 @@ window.REELS = [
 "alt": "Fr_{m}=Fr_{p} ⇒ (v_{m})/(√(gL_{m}))=(v_{p})/(√(gL_{p})) ⇒…",
 "note": "Enunciado Se ensaya el modelo de un barco a escala 1:25 .",
 "d": 9,
-"cap": "El prototipo navegará a 36 km/h ."
+"cap": "El prototipo navegará a 36 km/h .",
+"say": "Ahora, la fórmula que tienes que dominar. En el canal de ensayos se mide una resistencia de 12 N sobre el modelo. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3091,7 +3361,8 @@ window.REELS = [
 "Calcula: a) a qué velocidad hay que remolcar el modelo; b) la resistencia equivalente del…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: el prototipo navegará a 36 km/h. La segunda: en el canal de ensayos se mide una resistencia de 12 N sobre el modelo. Y la tercera: calcula: a) a qué velocidad hay que remolcar el modelo; b) la resistencia equivalente del prototipo; c) por qué no se puede usar la semejanza de Reynolds; d) si el prototipo navega 1 h, ¿cuánto dura el ensayo equivalente? ✓ Ver solución paso a paso a) Velocidad del modelo."
 },
 {
 "t": "tex",
@@ -3102,7 +3373,8 @@ window.REELS = [
 ],
 "alt": "F_{p}=12·15625=187,5 kN",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. En un barco domina la generación de olas, que es un fenómeno gravitatorio: hay que igualar el número de Froude."
 },
 {
 "t": "end",
@@ -3111,7 +3383,8 @@ window.REELS = [
 "Enunciado Se ensaya el modelo de un barco a escala 1:25 .",
 "El prototipo navegará a 36 km/h ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado Se ensaya el modelo de un barco a escala 1:25. El prototipo navegará a 36 km/h. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 },
@@ -3127,7 +3400,8 @@ window.REELS = [
 "text": "Flujo ideal, Euler-Bernoulli y toberas en 30 s",
 "sub": "Objetivo: aplicar las ecuaciones de Euler al flujo ideal, resolver flujo incompresible isoentrópico y manejar el flujo…",
 "d": 6,
-"cap": "Objetivo: aplicar las ecuaciones de Euler al flujo ideal, resolver flujo incompresible isoentrópico y manejar el flujo compresible en toberas…"
+"cap": "Objetivo: aplicar las ecuaciones de Euler al flujo ideal, resolver flujo incompresible isoentrópico y manejar el flujo compresible en toberas…",
+"say": "En un minuto, lo esencial de flujo ideal, Euler-Bernoulli y toberas. Objetivo: aplicar las ecuaciones de Euler al flujo ideal, resolver flujo incompresible isoentrópico y manejar el flujo compresible en toberas convergentes y convergente-divergentes con bloqueo sónico."
 },
 {
 "t": "steps",
@@ -3139,7 +3413,8 @@ window.REELS = [
 "El comportamiento cambia radicalmente al pasar M = 1: en un conducto subsónico el fluido se…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, en flujo ideal se desprecia la viscosidad: Navier-Stokes se reduce a las ecuaciones de Euler, ρDv/Dt=-∇ p+ρg. Integrándolas a lo largo de una línea de corriente sale Bernoulli. Después, la hipótesis es buena fuera de la capa límite y de las estelas: en toberas, difusores, contracciones y flujo alrededor de cuerpos esbeltos. Luego, con flujo compresible hay que añadir la energía y la isentropía. Todo se describe con el número de Mach y las relaciones de remanso. Y por último, el comportamiento cambia radicalmente al pasar M = 1: en un conducto subsónico el fluido se acelera al estrecharse, pero en supersónico se acelera al ensancharse. De ahí la forma convergente-divergente de las toberas de cohete."
 },
 {
 "t": "end",
@@ -3148,7 +3423,8 @@ window.REELS = [
 "En flujo ideal se desprecia la viscosidad: Navier-Stokes se reduce a las ecuaciones de…",
 "La hipótesis es buena fuera de la capa límite y de las estelas: en toberas, difusores…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En flujo ideal se desprecia la viscosidad: Navier-Stokes se reduce a las ecuaciones de Euler, ρDv/Dt=-∇ p+ρg. Integrándolas a lo largo de una línea de corriente sale Bernoulli. La hipótesis es buena fuera de la capa límite y de las estelas: en toberas, difusores, contracciones y flujo alrededor de cuerpos esbeltos. Con esto ya tienes lo importante de flujo ideal, Euler-Bernoulli y toberas."
 }
 ]
 },
@@ -3164,7 +3440,8 @@ window.REELS = [
 "text": "Flujo ideal: Bernoulli y potencial",
 "sub": "Si el fluido no tiene viscosidad (flujo ideal) las ecuaciones de Euler dan, a lo largo de una línea de corriente…",
 "d": 6,
-"cap": "Si el fluido no tiene viscosidad (flujo ideal) las ecuaciones de Euler dan, a lo largo de una línea de corriente, ()/pρ+(v^{2})/2+gz=cte."
+"cap": "Si el fluido no tiene viscosidad (flujo ideal) las ecuaciones de Euler dan, a lo largo de una línea de corriente, ()/pρ+(v^{2})/2+gz=cte.",
+"say": "Vamos con flujo ideal: Bernoulli y potencial. Si el fluido no tiene viscosidad (flujo ideal) las ecuaciones de Euler dan, a lo largo de una línea de corriente, ()/pρ+(v^{2})/2+gz=cte. Si además el flujo es irrotacional (∇×v=0), existe un potencial φ con v=∇φ y Bernoulli vale entre dos puntos cualesquiera, no solo a lo largo de una línea."
 },
 {
 "t": "steps",
@@ -3175,7 +3452,8 @@ window.REELS = [
 "Es el modelo adecuado fuera de la capa límite y de las estelas, y la base de las toberas y los…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: si el fluido no tiene viscosidad (flujo ideal) las ecuaciones de Euler dan, a lo largo de una línea de corriente, ()/pρ+(v^{2})/2+gz=cte. La segunda: si además el flujo es irrotacional (∇×v=0), existe un potencial φ con v=∇φ y Bernoulli vale entre dos puntos cualesquiera, no solo a lo largo de una línea. Y la tercera: es el modelo adecuado fuera de la capa límite y de las estelas, y la base de las toberas y los perfiles aerodinámicos."
 },
 {
 "t": "end",
@@ -3184,7 +3462,8 @@ window.REELS = [
 "Si además el flujo es irrotacional (∇×v=0), existe un potencial φ con v=∇φ y Bernoulli…",
 "Es el modelo adecuado fuera de la capa límite y de las estelas, y la base de las…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si el fluido no tiene viscosidad (flujo ideal) las ecuaciones de Euler dan, a lo largo de una línea de corriente, ()/pρ+(v^{2})/2+gz=cte. Si además el flujo es irrotacional (∇×v=0), existe un potencial φ con v=∇φ y Bernoulli vale entre dos puntos cualesquiera, no solo a lo largo de una línea. Con esto ya tienes lo importante de flujo ideal: Bernoulli y potencial."
 }
 ]
 },
@@ -3200,7 +3479,8 @@ window.REELS = [
 "text": "Compresibilidad y toberas",
 "sub": "Cuando la velocidad se acerca a la del sonido (M=v/a, a=√(γ RT)), la densidad ya no es constante.",
 "d": 6,
-"cap": "Cuando la velocidad se acerca a la del sonido (M=v/a, a=√(γ RT)), la densidad ya no es constante."
+"cap": "Cuando la velocidad se acerca a la del sonido (M=v/a, a=√(γ RT)), la densidad ya no es constante.",
+"say": "Vamos con compresibilidad y toberas. Cuando la velocidad se acerca a la del sonido (M=v/a, a=√(γ RT)), la densidad ya no es constante. Para gas perfecto isentrópico, las condiciones de remanso (v=0) cumplen (T_{0})/T=1+(γ-1)/2M^{2}, (p_{0})/p=((T_{0})/T)^{γ/(γ-1)}."
 },
 {
 "t": "steps",
@@ -3211,7 +3491,8 @@ window.REELS = [
 "En una tobera convergente, el gasto se bloquea (M=1 en la garganta) cuando p_{0}/p_{b}>1,893…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: cuando la velocidad se acerca a la del sonido (M=v/a, a=√(γ RT)), la densidad ya no es constante. La segunda: para gas perfecto isentrópico, las condiciones de remanso (v=0) cumplen (T_{0})/T=1+(γ-1)/2M^{2}, (p_{0})/p=((T_{0})/T)^{γ/(γ-1)}. Y la tercera: en una tobera convergente, el gasto se bloquea (M=1 en la garganta) cuando p_{0}/p_{b}>1,893 (aire), y no aumenta más aunque se baje p_{b}: G=0,0404A^{*}p_{0}/√(T_{0})."
 },
 {
 "t": "end",
@@ -3220,7 +3501,8 @@ window.REELS = [
 "Para gas perfecto isentrópico, las condiciones de remanso (v=0) cumplen…",
 "En una tobera convergente, el gasto se bloquea (M=1 en la garganta) cuando…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cuando la velocidad se acerca a la del sonido (M=v/a, a=√(γ RT)), la densidad ya no es constante. Para gas perfecto isentrópico, las condiciones de remanso (v=0) cumplen (T_{0})/T=1+(γ-1)/2M^{2}, (p_{0})/p=((T_{0})/T)^{γ/(γ-1)}. Con esto ya tienes lo importante de compresibilidad y toberas."
 }
 ]
 },
@@ -3236,7 +3518,8 @@ window.REELS = [
 "text": "Flujo ideal: sin viscosidad",
 "sub": "Si despreciamos la viscosidad, las ecuaciones se simplifican mucho.",
 "d": 6,
-"cap": "Esto vale lejos de las paredes, donde la capa límite es fina."
+"cap": "Esto vale lejos de las paredes, donde la capa límite es fina.",
+"say": "Vamos con flujo ideal: sin viscosidad. Si despreciamos la viscosidad, las ecuaciones se simplifican mucho. Esto vale lejos de las paredes, donde la capa límite es fina."
 },
 {
 "t": "steps",
@@ -3246,7 +3529,8 @@ window.REELS = [
 "A lo largo de una línea de corriente, con flujo estacionario: Bernoulli , p+1/2ρ v^{2}+ρ…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, ecuación de Euler: Navier-Stokes sin el término viscoso, ρDv/Dt=-∇ p+ρg. Y por último, A lo largo de una línea de corriente, con flujo estacionario: Bernoulli, p+1/2ρ v^{2}+ρ gz=cte."
 },
 {
 "t": "end",
@@ -3255,7 +3539,8 @@ window.REELS = [
 "Ecuación de Euler: Navier-Stokes sin el término viscoso, ρDv/Dt=-∇ p+ρg.",
 "A lo largo de una línea de corriente, con flujo estacionario: Bernoulli , p+1/2ρ…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si despreciamos la viscosidad, las ecuaciones se simplifican mucho. Ecuación de Euler: Navier-Stokes sin el término viscoso, ρDv/Dt=-∇ p+ρg. Con esto ya tienes lo importante de flujo ideal: sin viscosidad."
 }
 ]
 },
@@ -3271,7 +3556,8 @@ window.REELS = [
 "text": "Flujo potencial",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con flujo potencial."
 },
 {
 "t": "tex",
@@ -3282,7 +3568,8 @@ window.REELS = [
 "alt": "u=(∂φ)/(∂ x)=(∂ψ)/(∂ y) v=(∂φ)/(∂ y)=-(∂ψ)/(∂ x)",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3293,14 +3580,16 @@ window.REELS = [
 "En 2D existe también la función de corriente ψ: las líneas ψ=cte son líneas de corriente."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, si el flujo es irrotacional (∇×v=0), existe un potencial de velocidad φ con v=∇φ. Después, con incompresibilidad, ∇^{2}φ=0 ( ecuación de Laplace ): una ecuación lineal, así que las soluciones se pueden sumar. Y por último, en 2D existe también la función de corriente ψ: las líneas ψ=cte son líneas de corriente."
 },
 {
 "t": "text",
 "head": "Flujos elementales y superposición",
 "body": "Uniforme (U): φ=Ux.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Uniforme (U): φ=Ux. Fuente (caudal q): φ=q/2πln r. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3309,7 +3598,8 @@ window.REELS = [
 "Si el flujo es irrotacional (∇×v=0), existe un potencial de velocidad φ con v=∇φ.",
 "Con incompresibilidad, ∇^{2}φ=0 ( ecuación de Laplace ): una ecuación lineal, así que…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si el flujo es irrotacional (∇×v=0), existe un potencial de velocidad φ con v=∇φ. Con incompresibilidad, ∇^{2}φ=0 ( ecuación de Laplace ): una ecuación lineal, así que las soluciones se pueden sumar. Con esto ya tienes lo importante de flujo potencial."
 }
 ]
 },
@@ -3325,7 +3615,8 @@ window.REELS = [
 "text": "Toberas y flujo compresible unidimensional",
 "sub": "En una tobera la sección cambia y el flujo se acelera.",
 "d": 6,
-"cap": "Si el gas es compresible , el comportamiento depende del número de Mach."
+"cap": "Si el gas es compresible , el comportamiento depende del número de Mach.",
+"say": "Vamos con toberas y flujo compresible unidimensional. En una tobera la sección cambia y el flujo se acelera. Si el gas es compresible, el comportamiento depende del número de Mach."
 },
 {
 "t": "tex",
@@ -3337,7 +3628,8 @@ window.REELS = [
 "alt": "(T_{0})/T=1+(γ-1)/2Ma^{2} (p_{0})/p=((T_{0})/T)^{γ/(γ-1)}",
 "note": "",
 "d": 9,
-"cap": "Apúntatela: es la que más se usa en los ejercicios."
+"cap": "Apúntatela: es la que más se usa en los ejercicios.",
+"say": "Ahora, la fórmula que tienes que dominar. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3348,14 +3640,16 @@ window.REELS = [
 "Para pasar de subsónico a supersónico se necesita una tobera convergente-divergente , con Ma =…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, subsónico (Ma < 1): para acelerar, la sección debe disminuir (tobera convergente), como en un líquido. Después, supersónico (Ma > 1): para acelerar, la sección debe aumentar (divergente). Y por último, para pasar de subsónico a supersónico se necesita una tobera convergente-divergente, con Ma = 1 en la garganta."
 },
 {
 "t": "text",
 "head": "Relaciones isentrópicas y bloqueo",
 "body": "El subíndice 0 indica condiciones de remanso (el fluido llevado al reposo sin pérdidas).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? El subíndice 0 indica condiciones de remanso (el fluido llevado al reposo sin pérdidas). Presión crítica (Ma = 1): p^{*}/p_{0}=(2/(γ+1))^{γ/(γ-1)}≈0,528 para aire. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -3364,7 +3658,8 @@ window.REELS = [
 "En una tobera la sección cambia y el flujo se acelera.",
 "Subsónico (Ma < 1): para acelerar, la sección debe disminuir (tobera convergente), como…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En una tobera la sección cambia y el flujo se acelera. Subsónico (Ma < 1): para acelerar, la sección debe disminuir (tobera convergente), como en un líquido. Con esto ya tienes lo importante de toberas y flujo compresible unidimensional."
 }
 ]
 },
@@ -3380,7 +3675,8 @@ window.REELS = [
 "text": "Cómo se resuelve",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con cómo se resuelve."
 },
 {
 "t": "steps",
@@ -3392,14 +3688,16 @@ window.REELS = [
 "Con el gasto bloqueado, usa directamente la fórmula de G_{max} con el área de garganta ."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, comprueba si el flujo es compresible : si M<0,3, trátalo como incompresible y usa Bernoulli. Después, identifica las condiciones de remanso (depósito grande: v≈0, así que p_{0} y T_{0} son las del depósito). Luego, calcula la relación de presiones p_{0}/p_{b} y compárala con la crítica 1,893: si es mayor, la tobera está bloqueada y en la garganta M = 1. Y por último, con el gasto bloqueado, usa directamente la fórmula de G_{max} con el área de garganta."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Creer que bajando más la contrapresión sube el gasto en una tobera bloqueada: no sube, es el resultado clave. Usar Bernoulli incompresible con Mach alto: a partir de M = 0,3 el error de densidad supera el 5 %.…",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Creer que bajando más la contrapresión sube el gasto en una tobera bloqueada: no sube, es el resultado clave. Usar Bernoulli incompresible con Mach alto: a partir de M = 0,3 el error de densidad supera el 5 %."
 },
 {
 "t": "end",
@@ -3408,7 +3706,8 @@ window.REELS = [
 "Identifica las condiciones de remanso (depósito grande: v≈0, así que p_{0} y T_{0} son…",
 "Calcula la relación de presiones p_{0}/p_{b} y compárala con la crítica 1,893: si es…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Comprueba si el flujo es compresible : si M<0,3, trátalo como incompresible y usa Bernoulli. Identifica las condiciones de remanso (depósito grande: v≈0, así que p_{0} y T_{0} son las del depósito). Con esto ya tienes lo importante de cómo se resuelve."
 }
 ]
 },
@@ -3424,7 +3723,8 @@ window.REELS = [
 "text": "Problema tipo",
 "sub": "Enunciado (Problema 14.16 de la colección.) Un depósito grande contiene aire a T_{a}=318,15 K y descarga a la atmósfera…",
 "d": 6,
-"cap": "Enunciado (Problema 14.16 de la colección.) Un depósito grande contiene aire a T_{a}=318,15 K y descarga a la atmósfera (p_{b}=100 kPa) por una…"
+"cap": "Enunciado (Problema 14.16 de la colección.) Un depósito grande contiene aire a T_{a}=318,15 K y descarga a la atmósfera (p_{b}=100 kPa) por una…",
+"say": "Vamos con problema tipo. Enunciado (Problema 14.16 de la colección.) Un depósito grande contiene aire a T_{a}=318,15 K y descarga a la atmósfera (p_{b}=100 kPa) por una tobera convergente de 40 mm de diámetro mínimo. Calcula: i) la presión del depósito que produce flujo sónico a la salida; ii) el gasto; iii) el gasto si p_{b} baja un 10 %; iv) el gasto si p_{0} sube un 10 %."
 },
 {
 "t": "tex",
@@ -3436,7 +3736,8 @@ window.REELS = [
 "alt": "(p_{0})/(p_{b})=((γ+1)/2)^{γ/(γ-1)}=1,2^{3,5}=1,893 ⇒…",
 "note": "Para que la salida sea sónica, la relación de presiones debe ser la crítica: ii) Gasto.",
 "d": 9,
-"cap": "La relación de áreas es Resolviendo A/A^{*}=1,2656 salen dos Mach de salida: M_{e}=0,543 (subsónico) y M_{e}=1,619 (supersónico)."
+"cap": "La relación de áreas es Resolviendo A/A^{*}=1,2656 salen dos Mach de salida: M_{e}=0,543 (subsónico) y M_{e}=1,619 (supersónico).",
+"say": "Ahora, la fórmula que tienes que dominar. El gasto, en todo ese intervalo, sólo depende de p_{0} y T_{0}: la garganta manda. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
 "t": "steps",
@@ -3447,7 +3748,8 @@ window.REELS = [
 "Con una convergente-divergente de 40 mm de garganta y 45 mm de salida: v) presiones de…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: enunciado (Problema 14.16 de la colección.) Un depósito grande contiene aire a T_{a}=318,15 K y descarga a la atmósfera (p_{b}=100 kPa) por una tobera convergente de 40 mm de diámetro mínimo. La segunda: calcula: i) la presión del depósito que produce flujo sónico a la salida; ii) el gasto; iii) el gasto si p_{b} baja un 10 %; iv) el gasto si p_{0} sube un 10 %. Y la tercera: con una convergente-divergente de 40 mm de garganta y 45 mm de salida: v) presiones de depósito para bloqueo sónico y para tobera adaptada; vi) el gasto en ambos casos. ✓ Ver solución paso a paso i) Presión de bloqueo."
 },
 {
 "t": "tex",
@@ -3458,7 +3760,8 @@ window.REELS = [
 ],
 "alt": "G=1,1·0,539=0,593 kg/s",
 "d": 7,
-"cap": "Estas suelen aparecer en el mismo tipo de ejercicio."
+"cap": "Estas suelen aparecer en el mismo tipo de ejercicio.",
+"say": "Junto a ella suelen aparecer estas otras. Para que la salida sea sónica, la relación de presiones debe ser la crítica: ii) Gasto."
 },
 {
 "t": "end",
@@ -3467,7 +3770,8 @@ window.REELS = [
 "Enunciado (Problema 14.16 de la colección.) Un depósito grande contiene aire a…",
 "Calcula: i) la presión del depósito que produce flujo sónico a la salida; ii) el gasto…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Enunciado (Problema 14.16 de la colección.) Un depósito grande contiene aire a T_{a}=318,15 K y descarga a la atmósfera (p_{b}=100 kPa) por una tobera convergente de 40 mm de diámetro mínimo. Calcula: i) la presión del depósito que produce flujo sónico a la salida; ii) el gasto; iii) el gasto si p_{b} baja un 10 %; iv) el gasto si p_{0} sube un 10 %. Con esto ya tienes lo importante de problema tipo."
 }
 ]
 }
