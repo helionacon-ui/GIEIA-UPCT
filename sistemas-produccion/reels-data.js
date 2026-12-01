@@ -16,6 +16,14 @@ window.REELS = [
 "say": "Vamos con el modelo de los tres flujos. información de entrada + información de cambio de forma = información de salida. Es lo que justifica el control numérico: si la información de cambio de forma se puede escribir en un programa, la pieza se puede fabricar automáticamente."
 },
 {
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La pieza no sale de una sola máquina: recorre una cadena. Cada salto añade coste y precisión, así que un buen diseño es el que necesita menos saltos.",
+"say": "Mira esta figura del tema. La pieza no sale de una sola máquina: recorre una cadena. Cada salto añade coste y precisión, así que un buen diseño es el que necesita menos saltos."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -55,15 +63,20 @@ window.REELS = [
 "say": "Vamos con clasificación por el flujo de material. En el divergente, la geometría final queda circunscrita en la geometría inicial: no se puede fabricar por arranque de viruta nada que no quepa dentro del bruto de partida. Es una regla que decide si un proceso es viable antes de calcular nada."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Clasificación por el flujo de…",
 "items": [
-"En el divergente, la geometría final queda circunscrita en la geometría inicial: no se puede…",
+"En el divergente, la geometría final queda circunscrita en la geometría…",
 "Es una regla que decide si un proceso es viable antes de calcular nada."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en el divergente, la geometría final queda circunscrita en la geometría inicial: no se puede fabricar por arranque de viruta nada que no quepa dentro del bruto de partida. La segunda: es una regla que decide si un proceso es viable antes de calcular nada."
+"say": "La primera idea es esta: en el divergente, la geometría final queda circunscrita en la geometría inicial: no se puede fabricar por arranque de viruta nada que no quepa dentro del bruto de partida. La segunda: es una regla que decide si un proceso es viable antes de calcular nada.",
+"_head": "En pocas ideas",
+"_items": [
+"En el divergente, la geometría final queda circunscrita en la geometría inicial: no se puede…",
+"Es una regla que decide si un proceso es viable antes de calcular nada."
+]
 },
 {
 "t": "end",
@@ -90,6 +103,14 @@ window.REELS = [
 "d": 6,
 "cap": "El material puede entrar en estado sólido, líquido, granular o gaseoso , y un mismo proceso puede combinar varios.",
 "say": "Vamos con estados del material y familias de procesos. El material puede entrar en estado sólido, líquido, granular o gaseoso, y un mismo proceso puede combinar varios."
+},
+{
+"t": "img",
+"src": "reels-img/t1-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -172,16 +193,30 @@ window.REELS = [
 "say": "Vamos con los tres flujos de un proceso. Cualquier proceso de fabricación se puede describir con tres flujos: el de materia (qué material entra y qué sale), el de energía (qué fuerza o calor hay que aportar) y el de información (planos, programa, parámetros). Es la forma de empezar un problema sin perderse: anotar qué entra, qué sale y qué hay que dar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Todo proceso cabe en una de estas cuatro casillas. Saber en cuál está te dice ya si hay pérdida de material, si hace falta calor y qué tolerancia…",
+"say": "Mira esta figura del tema. Todo proceso cabe en una de estas cuatro casillas. Saber en cuál está te dice ya si hay pérdida de material, si hace falta calor y qué tolerancia puedes esperar."
+},
+{
+"t": "mapa",
+"head": "Los tres flujos de un proceso",
 "items": [
-"Cualquier proceso de fabricación se puede describir con tres flujos: el de materia (qué…",
-"Es la forma de empezar un problema sin perderse: anotar qué entra, qué sale y qué hay que dar.",
-"Para clasificar el proceso basta mirar la masa : si se conserva, es un flujo directo…"
+"Cualquier proceso de fabricación se puede describir con tres flujos: el de…",
+"Es la forma de empezar un problema sin perderse: anotar qué entra, qué sale y…",
+"Para clasificar el proceso basta mirar la masa : si se conserva, es un flujo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cualquier proceso de fabricación se puede describir con tres flujos: el de materia (qué material entra y qué sale), el de energía (qué fuerza o calor hay que aportar) y el de información (planos, programa, parámetros). La segunda: es la forma de empezar un problema sin perderse: anotar qué entra, qué sale y qué hay que dar. Y la tercera: para clasificar el proceso basta mirar la masa : si se conserva, es un flujo directo (M_{s}=M_{e}: conformado por deformación, fundición); si la pieza final pesa menos que la de partida, es divergente (M_{e}=M_{s1}+M_{s2}: arranque de viruta, corte); si se unen piezas, es convergente (M_{s}=M_{e1}+M_{e2}: soldadura, ensamblado)."
+"say": "La primera idea es esta: cualquier proceso de fabricación se puede describir con tres flujos: el de materia (qué material entra y qué sale), el de energía (qué fuerza o calor hay que aportar) y el de información (planos, programa, parámetros). La segunda: es la forma de empezar un problema sin perderse: anotar qué entra, qué sale y qué hay que dar. Y la tercera: para clasificar el proceso basta mirar la masa : si se conserva, es un flujo directo (M_{s}=M_{e}: conformado por deformación, fundición); si la pieza final pesa menos que la de partida, es divergente (M_{e}=M_{s1}+M_{s2}: arranque de viruta, corte); si se unen piezas, es convergente (M_{s}=M_{e1}+M_{e2}: soldadura, ensamblado).",
+"_head": "En pocas ideas",
+"_items": [
+"Cualquier proceso de fabricación se puede describir con tres flujos: el de materia (qué…",
+"Es la forma de empezar un problema sin perderse: anotar qué entra, qué sale y qué hay que dar.",
+"Para clasificar el proceso basta mirar la masa : si se conserva, es un flujo directo…"
+]
 },
 {
 "t": "end",
@@ -211,8 +246,8 @@ window.REELS = [
 "say": "Vamos con cómo elegir entre procesos. Se pregunta en este orden: (1) ¿cabe la geometría final dentro de la de partida? Si no, un proceso divergente queda descartado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo elegir entre procesos",
 "items": [
 "Se pregunta en este orden: (1) ¿cabe la geometría final dentro de la de partida?",
 "Si no, un proceso divergente queda descartado.",
@@ -220,7 +255,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se pregunta en este orden: (1) ¿cabe la geometría final dentro de la de partida? La segunda: si no, un proceso divergente queda descartado. Y la tercera: (2) ¿En qué estado está el material (sólido, líquido, polvo)?"
+"say": "La primera idea es esta: se pregunta en este orden: (1) ¿cabe la geometría final dentro de la de partida? La segunda: si no, un proceso divergente queda descartado. Y la tercera: (2) ¿En qué estado está el material (sólido, líquido, polvo)?",
+"_head": "En pocas ideas",
+"_items": [
+"Se pregunta en este orden: (1) ¿cabe la geometría final dentro de la de partida?",
+"Si no, un proceso divergente queda descartado.",
+"(2) ¿En qué estado está el material (sólido, líquido, polvo)?"
+]
 },
 {
 "t": "end",
@@ -290,15 +331,20 @@ window.REELS = [
 "say": "Vamos con flujos de material. Un proceso puede ser por lotes (cantidades fijas) o en flujo continuo (producción constante, con alta inversión). La elección depende de la cantidad y la variedad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Flujos de material",
 "items": [
-"Un proceso puede ser por lotes (cantidades fijas) o en flujo continuo (producción constante…",
+"Un proceso puede ser por lotes (cantidades fijas) o en flujo continuo…",
 "La elección depende de la cantidad y la variedad."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un proceso puede ser por lotes (cantidades fijas) o en flujo continuo (producción constante, con alta inversión). La segunda: la elección depende de la cantidad y la variedad."
+"say": "La primera idea es esta: un proceso puede ser por lotes (cantidades fijas) o en flujo continuo (producción constante, con alta inversión). La segunda: la elección depende de la cantidad y la variedad.",
+"_head": "En pocas ideas",
+"_items": [
+"Un proceso puede ser por lotes (cantidades fijas) o en flujo continuo (producción constante…",
+"La elección depende de la cantidad y la variedad."
+]
 },
 {
 "t": "end",
@@ -375,6 +421,14 @@ window.REELS = [
 "say": "Vamos con lo que cambia al subir la temperatura. A cambio se pierden acabado, tolerancias y se paga en oxidación y en coste de máquina."
 },
 {
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -414,16 +468,22 @@ window.REELS = [
 "say": "Vamos con las tensiones residuales y el recocido. En frío, el endurecimiento por deformación deja tensiones residuales de tracción en la superficie, y eso trae consecuencias concretas: defectos superficiales, menor resistencia a la fatiga y favorecimiento de la corrosión. La solución es un tratamiento térmico de recocido entre pasadas, que restaura la ductilidad y permite continuar deformando."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las tensiones residuales y el…",
 "items": [
-"En frío, el endurecimiento por deformación deja tensiones residuales de tracción en la…",
-"La solución es un tratamiento térmico de recocido entre pasadas, que restaura la ductilidad y…",
-"Por eso las grandes deformaciones en frío se hacen en varias etapas , con recocidos…"
+"En frío, el endurecimiento por deformación deja tensiones residuales de…",
+"La solución es un tratamiento térmico de recocido entre pasadas, que restaura…",
+"Por eso las grandes deformaciones en frío se hacen en varias etapas , con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en frío, el endurecimiento por deformación deja tensiones residuales de tracción en la superficie, y eso trae consecuencias concretas: defectos superficiales, menor resistencia a la fatiga y favorecimiento de la corrosión. La segunda: la solución es un tratamiento térmico de recocido entre pasadas, que restaura la ductilidad y permite continuar deformando. Y la tercera: por eso las grandes deformaciones en frío se hacen en varias etapas, con recocidos intermedios."
+"say": "La primera idea es esta: en frío, el endurecimiento por deformación deja tensiones residuales de tracción en la superficie, y eso trae consecuencias concretas: defectos superficiales, menor resistencia a la fatiga y favorecimiento de la corrosión. La segunda: la solución es un tratamiento térmico de recocido entre pasadas, que restaura la ductilidad y permite continuar deformando. Y la tercera: por eso las grandes deformaciones en frío se hacen en varias etapas, con recocidos intermedios.",
+"_head": "En pocas ideas",
+"_items": [
+"En frío, el endurecimiento por deformación deja tensiones residuales de tracción en la…",
+"La solución es un tratamiento térmico de recocido entre pasadas, que restaura la ductilidad y…",
+"Por eso las grandes deformaciones en frío se hacen en varias etapas , con recocidos…"
+]
 },
 {
 "t": "end",
@@ -453,16 +513,30 @@ window.REELS = [
 "say": "Vamos con trabajo en frío y en caliente. Cuando se deforma un metal, sus cristales se deforman y se «endurecen» (cada vez cuesta más deformarlos): es el endurecimiento por deformación, σ=Cε^{n}. Calentando, los átomos se mueven y el metal se «cura» formando cristales nuevos: la recristalización."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La frontera no está en grados, sino en la fracción de la temperatura de fusión. El plomo se conforma en caliente a temperatura ambiente; el acero, no.",
+"say": "Mira esta figura del tema. La frontera no está en grados, sino en la fracción de la temperatura de fusión. El plomo se conforma en caliente a temperatura ambiente; el acero, no."
+},
+{
+"t": "mapa",
+"head": "Trabajo en frío y en caliente",
 "items": [
-"Cuando se deforma un metal, sus cristales se deforman y se «endurecen» (cada vez cuesta más…",
-"Calentando, los átomos se mueven y el metal se «cura» formando cristales nuevos: la…",
-"La frontera entre trabajar en frío y en caliente no es una temperatura fija, sino la…"
+"Cuando se deforma un metal, sus cristales se deforman y se «endurecen» (cada…",
+"Calentando, los átomos se mueven y el metal se «cura» formando cristales…",
+"La frontera entre trabajar en frío y en caliente no es una temperatura fija…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando se deforma un metal, sus cristales se deforman y se «endurecen» (cada vez cuesta más deformarlos): es el endurecimiento por deformación, σ=Cε^{n}. La segunda: calentando, los átomos se mueven y el metal se «cura» formando cristales nuevos: la recristalización. Y la tercera: la frontera entre trabajar en frío y en caliente no es una temperatura fija, sino la temperatura de recristalización del material, que ronda el 30–50 % de su temperatura de fusión medida en kelvin."
+"say": "La primera idea es esta: cuando se deforma un metal, sus cristales se deforman y se «endurecen» (cada vez cuesta más deformarlos): es el endurecimiento por deformación, σ=Cε^{n}. La segunda: calentando, los átomos se mueven y el metal se «cura» formando cristales nuevos: la recristalización. Y la tercera: la frontera entre trabajar en frío y en caliente no es una temperatura fija, sino la temperatura de recristalización del material, que ronda el 30–50 % de su temperatura de fusión medida en kelvin.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando se deforma un metal, sus cristales se deforman y se «endurecen» (cada vez cuesta más…",
+"Calentando, los átomos se mueven y el metal se «cura» formando cristales nuevos: la…",
+"La frontera entre trabajar en frío y en caliente no es una temperatura fija, sino la…"
+]
 },
 {
 "t": "end",
@@ -492,15 +566,20 @@ window.REELS = [
 "say": "Vamos con cómo clasificar una temperatura de trabajo. Receta de tres pasos: (1) pasa T_{f} a kelvin (T[K]=T[°C]+273); (2) calcula 0,3T_{f} y 0,5T_{f}; (3) compara la temperatura de trabajo (también en kelvin) con esa franja: por debajo ⇒ trabajo en frío; dentro ⇒ templado (restauración, sin recristalizar del todo); por encima ⇒ caliente. Con ello se sabe qué esperar: en caliente el material no se endurece y se deforma casi sin esfuerzo, pero sale oxidado y con peor precisión; en frío sale preciso y duro, pero a costa de más fuerza y de posibles grietas por falta de ductilidad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo clasificar una temperatura…",
 "items": [
-"Receta de tres pasos: (1) pasa T_{f} a kelvin (T[K]=T[°C]+273); (2) calcula 0,3T_{f} y…",
-"Con ello se sabe qué esperar: en caliente el material no se endurece y se deforma casi sin…"
+"Receta de tres pasos: (1) pasa T_{f} a kelvin (T[K]=T[°C]+273); (2) calcula…",
+"Con ello se sabe qué esperar: en caliente el material no se endurece y se…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta de tres pasos: (1) pasa T_{f} a kelvin (T[K]=T[°C]+273); (2) calcula 0,3T_{f} y 0,5T_{f}; (3) compara la temperatura de trabajo (también en kelvin) con esa franja: por debajo ⇒ trabajo en frío; dentro ⇒ templado (restauración, sin recristalizar del todo); por encima ⇒ caliente. La segunda: con ello se sabe qué esperar: en caliente el material no se endurece y se deforma casi sin esfuerzo, pero sale oxidado y con peor precisión; en frío sale preciso y duro, pero a costa de más fuerza y de posibles grietas por falta de ductilidad."
+"say": "La primera idea es esta: receta de tres pasos: (1) pasa T_{f} a kelvin (T[K]=T[°C]+273); (2) calcula 0,3T_{f} y 0,5T_{f}; (3) compara la temperatura de trabajo (también en kelvin) con esa franja: por debajo ⇒ trabajo en frío; dentro ⇒ templado (restauración, sin recristalizar del todo); por encima ⇒ caliente. La segunda: con ello se sabe qué esperar: en caliente el material no se endurece y se deforma casi sin esfuerzo, pero sale oxidado y con peor precisión; en frío sale preciso y duro, pero a costa de más fuerza y de posibles grietas por falta de ductilidad.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta de tres pasos: (1) pasa T_{f} a kelvin (T[K]=T[°C]+273); (2) calcula 0,3T_{f} y…",
+"Con ello se sabe qué esperar: en caliente el material no se endurece y se deforma casi sin…"
+]
 },
 {
 "t": "end",
@@ -527,6 +606,14 @@ window.REELS = [
 "d": 6,
 "cap": "Por debajo, la deformación es reversible.",
 "say": "Vamos con deformación plástica. Un material se deforma de forma permanente cuando la tensión supera el límite elástico. Por debajo, la deformación es reversible."
+},
+{
+"t": "img",
+"src": "reels-img/t2-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Conformar es trabajar a la derecha del límite elástico y a la izquierda de la estricción. Antes de σe la pieza recupera su forma y no sirve de nada…",
+"say": "Mira esta figura del tema. Conformar es trabajar a la derecha del límite elástico y a la izquierda de la estricción. Antes de σe la pieza recupera su forma y no sirve de nada; pasada la estricción, rompe."
 },
 {
 "t": "steps",
@@ -631,16 +718,30 @@ window.REELS = [
 "say": "Vamos con por qué no valen las nominales. La tensión nominal divide la fuerza por la sección inicial, que durante el proceso ya no existe. La curva nominal tiene un máximo y luego baja, lo que haría pensar que el material se debilita, cuando lo que ocurre es que la sección se está reduciendo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "σ real = σ ing ·(1 + ε ing )  y  ε real = ln(1 + ε ing ). La curva ingenieril divide siempre por el área inicial, y por eso parece que el material se…",
+"say": "Mira esta figura del tema. σ real = σ ing ·(1 + ε ing )  y  ε real = ln(1 + ε ing ). La curva ingenieril divide siempre por el área inicial, y por eso parece que el material se ablanda al final. Con el área verdadera se ve que no: sigue endureciendo hasta que rompe."
+},
+{
+"t": "mapa",
+"head": "Por qué no valen las nominales",
 "items": [
-"La tensión nominal divide la fuerza por la sección inicial , que durante el proceso ya no…",
-"La curva nominal tiene un máximo y luego baja, lo que haría pensar que el material se…",
-"Las magnitudes reales usan la sección instantánea y la curva crece siempre: es la que describe…"
+"La tensión nominal divide la fuerza por la sección inicial , que durante el…",
+"La curva nominal tiene un máximo y luego baja, lo que haría pensar que el…",
+"Las magnitudes reales usan la sección instantánea y la curva crece siempre: es…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la tensión nominal divide la fuerza por la sección inicial, que durante el proceso ya no existe. La segunda: la curva nominal tiene un máximo y luego baja, lo que haría pensar que el material se debilita, cuando lo que ocurre es que la sección se está reduciendo. Y la tercera: las magnitudes reales usan la sección instantánea y la curva crece siempre: es la que describe lo que realmente le pasa al material."
+"say": "La primera idea es esta: la tensión nominal divide la fuerza por la sección inicial, que durante el proceso ya no existe. La segunda: la curva nominal tiene un máximo y luego baja, lo que haría pensar que el material se debilita, cuando lo que ocurre es que la sección se está reduciendo. Y la tercera: las magnitudes reales usan la sección instantánea y la curva crece siempre: es la que describe lo que realmente le pasa al material.",
+"_head": "En pocas ideas",
+"_items": [
+"La tensión nominal divide la fuerza por la sección inicial , que durante el proceso ya no…",
+"La curva nominal tiene un máximo y luego baja, lo que haría pensar que el material se…",
+"Las magnitudes reales usan la sección instantánea y la curva crece siempre: es la que describe…"
+]
 },
 {
 "t": "end",
@@ -670,16 +771,22 @@ window.REELS = [
 "say": "Vamos con las definiciones. Tensión real: la fuerza entre la sección real instantánea. Deformación real: se define de forma incremental, dε=dl/l, e integrando queda el logaritmo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las definiciones",
 "items": [
 "Tensión real: la fuerza entre la sección real instantánea.",
-"Deformación real: se define de forma incremental, dε=dl/l, e integrando queda el logaritmo.",
-"Su virtud es que las deformaciones sucesivas se suman , cosa que no ocurre con las nominales."
+"Deformación real: se define de forma incremental, dε=dl/l, e integrando queda…",
+"Su virtud es que las deformaciones sucesivas se suman , cosa que no ocurre con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: tensión real: la fuerza entre la sección real instantánea. La segunda: deformación real: se define de forma incremental, dε=dl/l, e integrando queda el logaritmo. Y la tercera: su virtud es que las deformaciones sucesivas se suman, cosa que no ocurre con las nominales."
+"say": "La primera idea es esta: tensión real: la fuerza entre la sección real instantánea. La segunda: deformación real: se define de forma incremental, dε=dl/l, e integrando queda el logaritmo. Y la tercera: su virtud es que las deformaciones sucesivas se suman, cosa que no ocurre con las nominales.",
+"_head": "En pocas ideas",
+"_items": [
+"Tensión real: la fuerza entre la sección real instantánea.",
+"Deformación real: se define de forma incremental, dε=dl/l, e integrando queda el logaritmo.",
+"Su virtud es que las deformaciones sucesivas se suman , cosa que no ocurre con las nominales."
+]
 },
 {
 "t": "end",
@@ -747,15 +854,20 @@ window.REELS = [
 "say": "Vamos con las curvas analíticas. Para calcular hay que poner una expresión a la curva real. Donde C es el coeficiente de resistencia y n el exponente de endurecimiento, ambos constantes del material."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las curvas analíticas",
 "items": [
 "Para calcular hay que poner una expresión a la curva real.",
-"Donde C es el coeficiente de resistencia y n el exponente de endurecimiento, ambos constantes…"
+"Donde C es el coeficiente de resistencia y n el exponente de endurecimiento…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para calcular hay que poner una expresión a la curva real. La segunda: donde C es el coeficiente de resistencia y n el exponente de endurecimiento, ambos constantes del material."
+"say": "La primera idea es esta: para calcular hay que poner una expresión a la curva real. La segunda: donde C es el coeficiente de resistencia y n el exponente de endurecimiento, ambos constantes del material.",
+"_head": "En pocas ideas",
+"_items": [
+"Para calcular hay que poner una expresión a la curva real.",
+"Donde C es el coeficiente de resistencia y n el exponente de endurecimiento, ambos constantes…"
+]
 },
 {
 "t": "end",
@@ -822,16 +934,30 @@ window.REELS = [
 "say": "Vamos con tensión y deformación reales frente a nominales. En un ensayo de tracción la probeta se estira y se estrecha. La tensión nominal usa la sección inicial (F/A_{0}); la real, la sección del momento (σ=F/A), que es menor, así que la tensión real siempre es mayor."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se calcula la sección real y las dos magnitudes reales.",
+"say": "Mira esta figura del tema. Sube el paso: se calcula la sección real y las dos magnitudes reales."
+},
+{
+"t": "mapa",
+"head": "Tensión y deformación reales…",
 "items": [
 "En un ensayo de tracción la probeta se estira y se estrecha.",
-"La tensión nominal usa la sección inicial (F/A_{0}); la real , la sección del momento (σ=F/A)…",
+"La tensión nominal usa la sección inicial (F/A_{0}); la real , la sección del…",
 "La deformación real suma pequeños alargamientos: ε=ln(l_{f}/l_{0})."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un ensayo de tracción la probeta se estira y se estrecha. La segunda: la tensión nominal usa la sección inicial (F/A_{0}); la real, la sección del momento (σ=F/A), que es menor, así que la tensión real siempre es mayor. Y la tercera: la deformación real suma pequeños alargamientos: ε=ln(l_{f}/l_{0})."
+"say": "La primera idea es esta: en un ensayo de tracción la probeta se estira y se estrecha. La segunda: la tensión nominal usa la sección inicial (F/A_{0}); la real, la sección del momento (σ=F/A), que es menor, así que la tensión real siempre es mayor. Y la tercera: la deformación real suma pequeños alargamientos: ε=ln(l_{f}/l_{0}).",
+"_head": "En pocas ideas",
+"_items": [
+"En un ensayo de tracción la probeta se estira y se estrecha.",
+"La tensión nominal usa la sección inicial (F/A_{0}); la real , la sección del momento (σ=F/A)…",
+"La deformación real suma pequeños alargamientos: ε=ln(l_{f}/l_{0})."
+]
 },
 {
 "t": "end",
@@ -861,16 +987,22 @@ window.REELS = [
 "say": "Vamos con endurecimiento y trabajo de deformación. Muchos metales siguen la ley σ=Cε^{n} en la zona plástica: C es el coeficiente de resistencia y n el de endurecimiento (más alto = endurece más; 0 = plástico perfecto). En el punto de inestabilidad (cuando empieza la estricción) la curva real tiene pendiente igual a la tensión, y eso ocurre justo en ε=n: un dato muy útil."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Endurecimiento y trabajo de…",
 "items": [
-"Muchos metales siguen la ley σ=Cε^{n} en la zona plástica: C es el coeficiente de resistencia…",
-"En el punto de inestabilidad (cuando empieza la estricción) la curva real tiene pendiente…",
-"El trabajo para deformar un volumen V hasta ε_{eq} es la energía por unidad de volumen (área…"
+"Muchos metales siguen la ley σ=Cε^{n} en la zona plástica: C es el coeficiente…",
+"En el punto de inestabilidad (cuando empieza la estricción) la curva real tiene…",
+"El trabajo para deformar un volumen V hasta ε_{eq} es la energía por unidad de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: muchos metales siguen la ley σ=Cε^{n} en la zona plástica: C es el coeficiente de resistencia y n el de endurecimiento (más alto = endurece más; 0 = plástico perfecto). La segunda: en el punto de inestabilidad (cuando empieza la estricción) la curva real tiene pendiente igual a la tensión, y eso ocurre justo en ε=n: un dato muy útil. Y la tercera: el trabajo para deformar un volumen V hasta ε_{eq} es la energía por unidad de volumen (área bajo la curva) por V: W=V∫_{0}^{ε_{eq}}σdε=V(Cε^{n+1})/(n+1)."
+"say": "La primera idea es esta: muchos metales siguen la ley σ=Cε^{n} en la zona plástica: C es el coeficiente de resistencia y n el de endurecimiento (más alto = endurece más; 0 = plástico perfecto). La segunda: en el punto de inestabilidad (cuando empieza la estricción) la curva real tiene pendiente igual a la tensión, y eso ocurre justo en ε=n: un dato muy útil. Y la tercera: el trabajo para deformar un volumen V hasta ε_{eq} es la energía por unidad de volumen (área bajo la curva) por V: W=V∫_{0}^{ε_{eq}}σdε=V(Cε^{n+1})/(n+1).",
+"_head": "En pocas ideas",
+"_items": [
+"Muchos metales siguen la ley σ=Cε^{n} en la zona plástica: C es el coeficiente de resistencia…",
+"En el punto de inestabilidad (cuando empieza la estricción) la curva real tiene pendiente…",
+"El trabajo para deformar un volumen V hasta ε_{eq} es la energía por unidad de volumen (área…"
+]
 },
 {
 "t": "end",
@@ -898,6 +1030,14 @@ window.REELS = [
 "d": 6,
 "cap": "Por eso la tensión real se calcula con la sección instantánea, no con la inicial.",
 "say": "Vamos con tensión y deformación reales. Durante la deformación, la sección cambia. Por eso la tensión real se calcula con la sección instantánea, no con la inicial."
+},
+{
+"t": "img",
+"src": "reels-img/t3-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1007,16 +1147,22 @@ window.REELS = [
 "say": "Vamos con tensión y deformación reales a partir de una medida. En conformado se usan las magnitudes reales; este ejemplo pasa de los valores de ingeniería a los reales. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tensión y deformación reales a…",
 "items": [
-"En conformado se usan las magnitudes reales; este ejemplo pasa de los valores de ingeniería a…",
+"En conformado se usan las magnitudes reales; este ejemplo pasa de los valores…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en conformado se usan las magnitudes reales; este ejemplo pasa de los valores de ingeniería a los reales. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: en conformado se usan las magnitudes reales; este ejemplo pasa de los valores de ingeniería a los reales. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"En conformado se usan las magnitudes reales; este ejemplo pasa de los valores de ingeniería a…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1046,16 +1192,22 @@ window.REELS = [
 "say": "Vamos con el tensor de tensiones. En un elemento de volumen diferencial en el entorno de un punto P, orientado según XYZ, la tensión en cada cara se descompone en una tensión normal σ_{n} y una tensión cortante τ. Las nueve componentes forman el tensor de tensiones, que es simétrico (τ_{xy}=τ_{yx}), de modo que sólo hay seis componentes independientes."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El tensor de tensiones",
 "items": [
-"En un elemento de volumen diferencial en el entorno de un punto P, orientado según XYZ, la…",
-"Las nueve componentes forman el tensor de tensiones , que es simétrico (τ_{xy}=τ_{yx}), de…",
+"En un elemento de volumen diferencial en el entorno de un punto P, orientado…",
+"Las nueve componentes forman el tensor de tensiones , que es simétrico…",
 "El tensor depende del sistema de referencia."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un elemento de volumen diferencial en el entorno de un punto P, orientado según XYZ, la tensión en cada cara se descompone en una tensión normal σ_{n} y una tensión cortante τ. La segunda: las nueve componentes forman el tensor de tensiones, que es simétrico (τ_{xy}=τ_{yx}), de modo que sólo hay seis componentes independientes. Y la tercera: el tensor depende del sistema de referencia."
+"say": "La primera idea es esta: en un elemento de volumen diferencial en el entorno de un punto P, orientado según XYZ, la tensión en cada cara se descompone en una tensión normal σ_{n} y una tensión cortante τ. La segunda: las nueve componentes forman el tensor de tensiones, que es simétrico (τ_{xy}=τ_{yx}), de modo que sólo hay seis componentes independientes. Y la tercera: el tensor depende del sistema de referencia.",
+"_head": "En pocas ideas",
+"_items": [
+"En un elemento de volumen diferencial en el entorno de un punto P, orientado según XYZ, la…",
+"Las nueve componentes forman el tensor de tensiones , que es simétrico (τ_{xy}=τ_{yx}), de…",
+"El tensor depende del sistema de referencia."
+]
 },
 {
 "t": "end",
@@ -1085,16 +1237,22 @@ window.REELS = [
 "say": "Vamos con planos, direcciones y tensiones principales. Los planos principales son aquellos en los que el vector tensión es perpendicular al plano, es decir, donde τ=0 y σ_{n}=σ. Las direcciones principales (1, 2, 3) son las normales a esos planos, y los valores de la tensión en ellos son las tensiones principales σ_{1},σ_{2},σ_{3}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Planos, direcciones y tensiones…",
 "items": [
-"Los planos principales son aquellos en los que el vector tensión es perpendicular al plano, es…",
-"Las direcciones principales (1, 2, 3) son las normales a esos planos, y los valores de la…",
-"En los problemas de conformado, los ejes del proceso ya son los principales, porque las caras…"
+"Los planos principales son aquellos en los que el vector tensión es…",
+"Las direcciones principales (1, 2, 3) son las normales a esos planos, y los…",
+"En los problemas de conformado, los ejes del proceso ya son los principales…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los planos principales son aquellos en los que el vector tensión es perpendicular al plano, es decir, donde τ=0 y σ_{n}=σ. La segunda: las direcciones principales (1, 2, 3) son las normales a esos planos, y los valores de la tensión en ellos son las tensiones principales σ_{1},σ_{2},σ_{3}. Y la tercera: en los problemas de conformado, los ejes del proceso ya son los principales, porque las caras están libres de cortante: ahí está el atajo."
+"say": "La primera idea es esta: los planos principales son aquellos en los que el vector tensión es perpendicular al plano, es decir, donde τ=0 y σ_{n}=σ. La segunda: las direcciones principales (1, 2, 3) son las normales a esos planos, y los valores de la tensión en ellos son las tensiones principales σ_{1},σ_{2},σ_{3}. Y la tercera: en los problemas de conformado, los ejes del proceso ya son los principales, porque las caras están libres de cortante: ahí está el atajo.",
+"_head": "En pocas ideas",
+"_items": [
+"Los planos principales son aquellos en los que el vector tensión es perpendicular al plano, es…",
+"Las direcciones principales (1, 2, 3) son las normales a esos planos, y los valores de la…",
+"En los problemas de conformado, los ejes del proceso ya son los principales, porque las caras…"
+]
 },
 {
 "t": "end",
@@ -1124,16 +1282,22 @@ window.REELS = [
 "say": "Vamos con tensión y deformación equivalentes. El problema práctico: en tracción se conoce cuándo fluye el material (al llegar a σ_{y}), pero en un proceso de conformado hay tres tensiones a la vez. La tensión equivalente de Von Mises reduce ese estado a un único valor comparable con el ensayo de tracción."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tensión y deformación…",
 "items": [
-"El problema práctico: en tracción se conoce cuándo fluye el material (al llegar a σ_{y}), pero…",
-"La tensión equivalente de Von Mises reduce ese estado a un único valor comparable con el…",
+"El problema práctico: en tracción se conoce cuándo fluye el material (al llegar…",
+"La tensión equivalente de Von Mises reduce ese estado a un único valor…",
 "El material fluye cuando σ_{e}≥σ_{y}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el problema práctico: en tracción se conoce cuándo fluye el material (al llegar a σ_{y}), pero en un proceso de conformado hay tres tensiones a la vez. La segunda: la tensión equivalente de Von Mises reduce ese estado a un único valor comparable con el ensayo de tracción. Y la tercera: el material fluye cuando σ_{e}≥σ_{y}."
+"say": "La primera idea es esta: el problema práctico: en tracción se conoce cuándo fluye el material (al llegar a σ_{y}), pero en un proceso de conformado hay tres tensiones a la vez. La segunda: la tensión equivalente de Von Mises reduce ese estado a un único valor comparable con el ensayo de tracción. Y la tercera: el material fluye cuando σ_{e}≥σ_{y}.",
+"_head": "En pocas ideas",
+"_items": [
+"El problema práctico: en tracción se conoce cuándo fluye el material (al llegar a σ_{y}), pero…",
+"La tensión equivalente de Von Mises reduce ese estado a un único valor comparable con el…",
+"El material fluye cuando σ_{e}≥σ_{y}."
+]
 },
 {
 "t": "end",
@@ -1161,6 +1325,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con el caso de los procesos de conformado."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -1200,16 +1372,22 @@ window.REELS = [
 "say": "Vamos con el tensor de tensiones y las tensiones principales. En un punto de una pieza hay tensiones en muchas direcciones a la vez, que se ordenan en una matriz de 3×3: el tensor de tensiones (tres normales σ y seis tangenciales τ, simétricas). Si giras los ejes hay una orientación en la que no quedan tangenciales: allí las normales se llaman tensiones principales σ_{1}≥σ_{2}≥σ_{3}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El tensor de tensiones y las…",
 "items": [
-"En un punto de una pieza hay tensiones en muchas direcciones a la vez, que se ordenan en una…",
-"Si giras los ejes hay una orientación en la que no quedan tangenciales: allí las normales se…",
+"En un punto de una pieza hay tensiones en muchas direcciones a la vez, que se…",
+"Si giras los ejes hay una orientación en la que no quedan tangenciales: allí…",
 "Con ellas todo es más sencillo."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un punto de una pieza hay tensiones en muchas direcciones a la vez, que se ordenan en una matriz de 3×3: el tensor de tensiones (tres normales σ y seis tangenciales τ, simétricas). La segunda: si giras los ejes hay una orientación en la que no quedan tangenciales: allí las normales se llaman tensiones principales σ_{1}≥σ_{2}≥σ_{3}. Y la tercera: con ellas todo es más sencillo."
+"say": "La primera idea es esta: en un punto de una pieza hay tensiones en muchas direcciones a la vez, que se ordenan en una matriz de 3×3: el tensor de tensiones (tres normales σ y seis tangenciales τ, simétricas). La segunda: si giras los ejes hay una orientación en la que no quedan tangenciales: allí las normales se llaman tensiones principales σ_{1}≥σ_{2}≥σ_{3}. Y la tercera: con ellas todo es más sencillo.",
+"_head": "En pocas ideas",
+"_items": [
+"En un punto de una pieza hay tensiones en muchas direcciones a la vez, que se ordenan en una…",
+"Si giras los ejes hay una orientación en la que no quedan tangenciales: allí las normales se…",
+"Con ellas todo es más sencillo."
+]
 },
 {
 "t": "end",
@@ -1239,16 +1417,30 @@ window.REELS = [
 "say": "Vamos con tensión y deformación equivalentes (Von Mises). Un estado de tensiones complicado se compara con la tracción simple mediante una tensión equivalente : σ_{e}=√(1/2[(σ_{1}-σ_{2})^{2}+(σ_{2}-σ_{3})^{2}+(σ_{3}-σ_{1})^{2}]). Si la σ_{e} supera el límite elástico, el material fluye."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Dentro, el material aguanta elástico; fuera, ya está deformando plásticamente. El hexágono de Tresca queda inscrito en la elipse, así que avisa…",
+"say": "Mira esta figura del tema. Dentro, el material aguanta elástico; fuera, ya está deformando plásticamente. El hexágono de Tresca queda inscrito en la elipse, así que avisa antes: es el criterio conservador."
+},
+{
+"t": "mapa",
+"head": "Tensión y deformación…",
 "items": [
-"Un estado de tensiones complicado se compara con la tracción simple mediante una tensión…",
+"Un estado de tensiones complicado se compara con la tracción simple mediante…",
 "Si la σ_{e} supera el límite elástico, el material fluye.",
-"La misma idea se aplica a las deformaciones: ε_{e}=√(2/3(ε_{1}^{2}+ε_{2}^{2}+ε_{3}^{2}))."
+"La misma idea se aplica a las deformaciones…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un estado de tensiones complicado se compara con la tracción simple mediante una tensión equivalente : σ_{e}=√(1/2[(σ_{1}-σ_{2})^{2}+(σ_{2}-σ_{3})^{2}+(σ_{3}-σ_{1})^{2}]). La segunda: si la σ_{e} supera el límite elástico, el material fluye. Y la tercera: la misma idea se aplica a las deformaciones: ε_{e}=√(2/3(ε_{1}^{2}+ε_{2}^{2}+ε_{3}^{2}))."
+"say": "La primera idea es esta: un estado de tensiones complicado se compara con la tracción simple mediante una tensión equivalente : σ_{e}=√(1/2[(σ_{1}-σ_{2})^{2}+(σ_{2}-σ_{3})^{2}+(σ_{3}-σ_{1})^{2}]). La segunda: si la σ_{e} supera el límite elástico, el material fluye. Y la tercera: la misma idea se aplica a las deformaciones: ε_{e}=√(2/3(ε_{1}^{2}+ε_{2}^{2}+ε_{3}^{2})).",
+"_head": "En pocas ideas",
+"_items": [
+"Un estado de tensiones complicado se compara con la tracción simple mediante una tensión…",
+"Si la σ_{e} supera el límite elástico, el material fluye.",
+"La misma idea se aplica a las deformaciones: ε_{e}=√(2/3(ε_{1}^{2}+ε_{2}^{2}+ε_{3}^{2}))."
+]
 },
 {
 "t": "end",
@@ -1324,8 +1516,8 @@ window.REELS = [
 "say": "Vamos con fricción en el conformado. La fricción entre herramienta y pieza aumenta la fuerza necesaria. Se lubrica para reducirla."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fricción en el conformado",
 "items": [
 "La fricción entre herramienta y pieza aumenta la fuerza necesaria.",
 "Se lubrica para reducirla.",
@@ -1333,7 +1525,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la fricción entre herramienta y pieza aumenta la fuerza necesaria. La segunda: se lubrica para reducirla. Y la tercera: con mucha fricción aparece el efecto «barril» en el recalcado."
+"say": "La primera idea es esta: la fricción entre herramienta y pieza aumenta la fuerza necesaria. La segunda: se lubrica para reducirla. Y la tercera: con mucha fricción aparece el efecto «barril» en el recalcado.",
+"_head": "En pocas ideas",
+"_items": [
+"La fricción entre herramienta y pieza aumenta la fuerza necesaria.",
+"Se lubrica para reducirla.",
+"Con mucha fricción aparece el efecto «barril» en el recalcado."
+]
 },
 {
 "t": "end",
@@ -1411,15 +1609,20 @@ window.REELS = [
 "say": "Vamos con von Mises en estado plano, paso a paso. Para un estado plano de tensiones, el criterio de Von Mises da una tensión equivalente a partir de tres números. El círculo de Mohr sirve para comprobar las tensiones principales y el resultado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Von Mises en estado plano, paso…",
 "items": [
-"Para un estado plano de tensiones, el criterio de Von Mises da una tensión equivalente a…",
-"El círculo de Mohr sirve para comprobar las tensiones principales y el resultado."
+"Para un estado plano de tensiones, el criterio de Von Mises da una tensión…",
+"El círculo de Mohr sirve para comprobar las tensiones principales y el…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para un estado plano de tensiones, el criterio de Von Mises da una tensión equivalente a partir de tres números. La segunda: el círculo de Mohr sirve para comprobar las tensiones principales y el resultado."
+"say": "La primera idea es esta: para un estado plano de tensiones, el criterio de Von Mises da una tensión equivalente a partir de tres números. La segunda: el círculo de Mohr sirve para comprobar las tensiones principales y el resultado.",
+"_head": "En pocas ideas",
+"_items": [
+"Para un estado plano de tensiones, el criterio de Von Mises da una tensión equivalente a…",
+"El círculo de Mohr sirve para comprobar las tensiones principales y el resultado."
+]
 },
 {
 "t": "text",
@@ -1456,16 +1659,30 @@ window.REELS = [
 "say": "Vamos con qué es la forja. Conformado por deformación plástica en el que el material se comprime entre dos matrices. Es un proceso de flujo directo : la masa se conserva."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La rebaba no es un defecto: es el freno que obliga al material a llenar la cavidad. El canal es estrecho a propósito, porque así cuesta más salir por…",
+"say": "Mira esta figura del tema. La rebaba no es un defecto: es el freno que obliga al material a llenar la cavidad. El canal es estrecho a propósito, porque así cuesta más salir por ahí que copiar los rincones. Luego se recorta, y ese recorte cuenta como pérdida."
+},
+{
+"t": "mapa",
+"head": "Qué es la forja",
 "items": [
-"Conformado por deformación plástica en el que el material se comprime entre dos matrices.",
+"Conformado por deformación plástica en el que el material se comprime entre dos…",
 "Es un proceso de flujo directo : la masa se conserva.",
-"Se hace en caliente para los grandes volúmenes y en frío para piezas pequeñas de precisión."
+"Se hace en caliente para los grandes volúmenes y en frío para piezas pequeñas…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: conformado por deformación plástica en el que el material se comprime entre dos matrices. La segunda: es un proceso de flujo directo : la masa se conserva. Y la tercera: se hace en caliente para los grandes volúmenes y en frío para piezas pequeñas de precisión."
+"say": "La primera idea es esta: conformado por deformación plástica en el que el material se comprime entre dos matrices. La segunda: es un proceso de flujo directo : la masa se conserva. Y la tercera: se hace en caliente para los grandes volúmenes y en frío para piezas pequeñas de precisión.",
+"_head": "En pocas ideas",
+"_items": [
+"Conformado por deformación plástica en el que el material se comprime entre dos matrices.",
+"Es un proceso de flujo directo : la masa se conserva.",
+"Se hace en caliente para los grandes volúmenes y en frío para piezas pequeñas de precisión."
+]
 },
 {
 "t": "end",
@@ -1495,16 +1712,30 @@ window.REELS = [
 "say": "Vamos con recalcado. Consiste en deformar una zona limitada del extremo del material de partida —normalmente una barra o un perfil— mediante un esfuerzo de compresión axial. Materiales: aceros de bajo contenido en carbono, cobre, aluminio y sus aleaciones."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Recalcado",
 "items": [
-"Consiste en deformar una zona limitada del extremo del material de partida —normalmente una…",
-"Materiales: aceros de bajo contenido en carbono, cobre, aluminio y sus aleaciones.",
-"Tiene gran velocidad de producción y se usa para piezas pequeñas: tornillos, acoplamientos…"
+"Consiste en deformar una zona limitada del extremo del material de partida…",
+"Materiales: aceros de bajo contenido en carbono, cobre, aluminio y sus…",
+"Tiene gran velocidad de producción y se usa para piezas pequeñas: tornillos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: consiste en deformar una zona limitada del extremo del material de partida —normalmente una barra o un perfil— mediante un esfuerzo de compresión axial. La segunda: materiales: aceros de bajo contenido en carbono, cobre, aluminio y sus aleaciones. Y la tercera: tiene gran velocidad de producción y se usa para piezas pequeñas: tornillos, acoplamientos, válvulas, cabezas de pernos."
+"say": "La primera idea es esta: consiste en deformar una zona limitada del extremo del material de partida —normalmente una barra o un perfil— mediante un esfuerzo de compresión axial. La segunda: materiales: aceros de bajo contenido en carbono, cobre, aluminio y sus aleaciones. Y la tercera: tiene gran velocidad de producción y se usa para piezas pequeñas: tornillos, acoplamientos, válvulas, cabezas de pernos.",
+"_head": "En pocas ideas",
+"_items": [
+"Consiste en deformar una zona limitada del extremo del material de partida —normalmente una…",
+"Materiales: aceros de bajo contenido en carbono, cobre, aluminio y sus aleaciones.",
+"Tiene gran velocidad de producción y se usa para piezas pequeñas: tornillos, acoplamientos…"
+]
 },
 {
 "t": "end",
@@ -1534,16 +1765,22 @@ window.REELS = [
 "say": "Vamos con forja rotativa. Proceso incremental y alternativa a la forja convencional. Los movimientos son una rotación y una traslación axial, de modo que la deformación se aplica poco a poco sobre una zona pequeña."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Forja rotativa",
 "items": [
 "Proceso incremental y alternativa a la forja convencional.",
-"Los movimientos son una rotación y una traslación axial , de modo que la deformación se aplica…",
-"Su ventaja: reduce mucho las fuerzas de conformado, porque en cada instante se deforma sólo…"
+"Los movimientos son una rotación y una traslación axial , de modo que la…",
+"Su ventaja: reduce mucho las fuerzas de conformado, porque en cada instante se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: proceso incremental y alternativa a la forja convencional. La segunda: los movimientos son una rotación y una traslación axial, de modo que la deformación se aplica poco a poco sobre una zona pequeña. Y la tercera: su ventaja: reduce mucho las fuerzas de conformado, porque en cada instante se deforma sólo una fracción de la pieza."
+"say": "La primera idea es esta: proceso incremental y alternativa a la forja convencional. La segunda: los movimientos son una rotación y una traslación axial, de modo que la deformación se aplica poco a poco sobre una zona pequeña. Y la tercera: su ventaja: reduce mucho las fuerzas de conformado, porque en cada instante se deforma sólo una fracción de la pieza.",
+"_head": "En pocas ideas",
+"_items": [
+"Proceso incremental y alternativa a la forja convencional.",
+"Los movimientos son una rotación y una traslación axial , de modo que la deformación se aplica…",
+"Su ventaja: reduce mucho las fuerzas de conformado, porque en cada instante se deforma sólo…"
+]
 },
 {
 "t": "end",
@@ -1573,16 +1810,22 @@ window.REELS = [
 "say": "Vamos con recalcado: aplastar y que se ensanche. Forjar es aplastar una pieza entre dos útiles. Lo que se pierde en altura se gana en anchura, porque el volumen se conserva: A_{0}h_{0}=A_{f}h_{f}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Recalcado: aplastar y que se…",
 "items": [
 "Forjar es aplastar una pieza entre dos útiles.",
 "Lo que se pierde en altura se gana en anchura, porque el volumen se conserva…",
-"La deformación en la dirección de la fuerza es ε_{3}=ln(h_{f}/h_{0}) (negativa: la pieza se…"
+"La deformación en la dirección de la fuerza es ε_{3}=ln(h_{f}/h_{0}) (negativa…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: forjar es aplastar una pieza entre dos útiles. La segunda: lo que se pierde en altura se gana en anchura, porque el volumen se conserva: A_{0}h_{0}=A_{f}h_{f}. Y la tercera: la deformación en la dirección de la fuerza es ε_{3}=ln(h_{f}/h_{0}) (negativa: la pieza se acorta) y, en una pieza redonda o de base cuadrada, las otras dos son iguales y mitad: ε_{1}=ε_{2}=-ε_{3}/2."
+"say": "La primera idea es esta: forjar es aplastar una pieza entre dos útiles. La segunda: lo que se pierde en altura se gana en anchura, porque el volumen se conserva: A_{0}h_{0}=A_{f}h_{f}. Y la tercera: la deformación en la dirección de la fuerza es ε_{3}=ln(h_{f}/h_{0}) (negativa: la pieza se acorta) y, en una pieza redonda o de base cuadrada, las otras dos son iguales y mitad: ε_{1}=ε_{2}=-ε_{3}/2.",
+"_head": "En pocas ideas",
+"_items": [
+"Forjar es aplastar una pieza entre dos útiles.",
+"Lo que se pierde en altura se gana en anchura, porque el volumen se conserva…",
+"La deformación en la dirección de la fuerza es ε_{3}=ln(h_{f}/h_{0}) (negativa: la pieza se…"
+]
 },
 {
 "t": "end",
@@ -1612,16 +1855,22 @@ window.REELS = [
 "say": "Vamos con fuerza y trabajo de forja. Con ε_{eq} se obtiene la tensión de fluencia del material σ=Cε_{eq}^{n} (en frío) o un valor casi constante (en caliente). La fuerza de forja es esa tensión por el área final (la mayor): F=σA_{f}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fuerza y trabajo de forja",
 "items": [
-"Con ε_{eq} se obtiene la tensión de fluencia del material σ=Cε_{eq}^{n} (en frío) o un valor…",
+"Con ε_{eq} se obtiene la tensión de fluencia del material σ=Cε_{eq}^{n} (en…",
 "La fuerza de forja es esa tensión por el área final (la mayor): F=σA_{f}.",
-"Es correcto usar el área final porque es la que soporta la fuerza al terminar el recalcado…"
+"Es correcto usar el área final porque es la que soporta la fuerza al terminar…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con ε_{eq} se obtiene la tensión de fluencia del material σ=Cε_{eq}^{n} (en frío) o un valor casi constante (en caliente). La segunda: la fuerza de forja es esa tensión por el área final (la mayor): F=σA_{f}. Y la tercera: es correcto usar el área final porque es la que soporta la fuerza al terminar el recalcado, que es el momento de mayor esfuerzo."
+"say": "La primera idea es esta: con ε_{eq} se obtiene la tensión de fluencia del material σ=Cε_{eq}^{n} (en frío) o un valor casi constante (en caliente). La segunda: la fuerza de forja es esa tensión por el área final (la mayor): F=σA_{f}. Y la tercera: es correcto usar el área final porque es la que soporta la fuerza al terminar el recalcado, que es el momento de mayor esfuerzo.",
+"_head": "En pocas ideas",
+"_items": [
+"Con ε_{eq} se obtiene la tensión de fluencia del material σ=Cε_{eq}^{n} (en frío) o un valor…",
+"La fuerza de forja es esa tensión por el área final (la mayor): F=σA_{f}.",
+"Es correcto usar el área final porque es la que soporta la fuerza al terminar el recalcado…"
+]
 },
 {
 "t": "end",
@@ -1649,6 +1898,14 @@ window.REELS = [
 "d": 6,
 "cap": "El material fluye y su grano se orienta según la forma de la pieza, lo que mejora la resistencia.",
 "say": "Vamos con forja. La forja da forma a una pieza golpeándola o presionándola entre dos matrices. El material fluye y su grano se orienta según la forma de la pieza, lo que mejora la resistencia."
+},
+{
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El barril es la huella del rozamiento. Sin él, el cilindro se aplastaría recto: el material que toca las estampas se queda pegado y solo fluye el del…",
+"say": "Mira esta figura del tema. El barril es la huella del rozamiento. Sin él, el cilindro se aplastaría recto: el material que toca las estampas se queda pegado y solo fluye el del centro. Por eso luego hay que mecanizar."
 },
 {
 "t": "tex",
@@ -1709,8 +1966,8 @@ window.REELS = [
 "say": "Vamos con estampación. La estampación da forma a chapa con una prensa y matrices. Incluye corte, doblado y embutición."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estampación",
 "items": [
 "La estampación da forma a chapa con una prensa y matrices.",
 "Incluye corte, doblado y embutición.",
@@ -1718,7 +1975,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la estampación da forma a chapa con una prensa y matrices. La segunda: incluye corte, doblado y embutición. Y la tercera: la embutición estira la chapa para formar un recipiente."
+"say": "La primera idea es esta: la estampación da forma a chapa con una prensa y matrices. La segunda: incluye corte, doblado y embutición. Y la tercera: la embutición estira la chapa para formar un recipiente.",
+"_head": "En pocas ideas",
+"_items": [
+"La estampación da forma a chapa con una prensa y matrices.",
+"Incluye corte, doblado y embutición.",
+"La embutición estira la chapa para formar un recipiente."
+]
 },
 {
 "t": "end",
@@ -1796,16 +2059,22 @@ window.REELS = [
 "say": "Vamos con laminación. El material pasa entre dos cilindros que lo comprimen y reducen su espesor. Es el proceso de mayor tonelaje de la industria."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Laminación",
 "items": [
 "El material pasa entre dos cilindros que lo comprimen y reducen su espesor.",
 "Es el proceso de mayor tonelaje de la industria.",
-"Se distingue por el espesor obtenido: por encima de 6 mm es placa ; por debajo, chapa ."
+"Se distingue por el espesor obtenido: por encima de 6 mm es placa ; por debajo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el material pasa entre dos cilindros que lo comprimen y reducen su espesor. La segunda: es el proceso de mayor tonelaje de la industria. Y la tercera: se distingue por el espesor obtenido: por encima de 6 mm es placa; por debajo, chapa."
+"say": "La primera idea es esta: el material pasa entre dos cilindros que lo comprimen y reducen su espesor. La segunda: es el proceso de mayor tonelaje de la industria. Y la tercera: se distingue por el espesor obtenido: por encima de 6 mm es placa; por debajo, chapa.",
+"_head": "En pocas ideas",
+"_items": [
+"El material pasa entre dos cilindros que lo comprimen y reducen su espesor.",
+"Es el proceso de mayor tonelaje de la industria.",
+"Se distingue por el espesor obtenido: por encima de 6 mm es placa ; por debajo, chapa ."
+]
 },
 {
 "t": "end",
@@ -1833,6 +2102,14 @@ window.REELS = [
 "d": 6,
 "cap": "Un émbolo presiona el material obligándolo a fluir por compresión a través del orificio de una matriz, que le da su forma.",
 "say": "Vamos con extrusión. Un émbolo presiona el material obligándolo a fluir por compresión a través del orificio de una matriz, que le da su forma. Está limitado a secciones transversales reducidas y necesita lubricación con grafito o vidrio fundido."
+},
+{
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El plano neutro es el punto donde chapa y rodillo van a la misma velocidad. Antes de él la chapa va más despacio que el rodillo y después más…",
+"say": "Mira esta figura del tema. El plano neutro es el punto donde chapa y rodillo van a la misma velocidad. Antes de él la chapa va más despacio que el rodillo y después más deprisa, así que ahí el rozamiento cambia de sentido. El ángulo α va exagerado: en la práctica es de pocos grados."
 },
 {
 "t": "steps",
@@ -1874,16 +2151,30 @@ window.REELS = [
 "say": "Vamos con trefilado y estirado. El material se hace pasar por una hilera tirando de él, no empujando. Ésa es la diferencia esencial con la extrusión, y tiene una consecuencia que decide todos los problemas: la fuerza de tracción se transmite por el material ya conformado, que puede romperse si se le pide demasiado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la directa el tocho viaja dentro del contenedor; en la inversa se queda quieto y es la matriz la que avanza. La fuerza necesaria baja mucho, pero…",
+"say": "Mira esta figura del tema. En la directa el tocho viaja dentro del contenedor; en la inversa se queda quieto y es la matriz la que avanza. La fuerza necesaria baja mucho, pero el equipo es más complicado y la longitud de perfil queda limitada."
+},
+{
+"t": "mapa",
+"head": "Trefilado y estirado",
 "items": [
 "El material se hace pasar por una hilera tirando de él , no empujando.",
-"Ésa es la diferencia esencial con la extrusión, y tiene una consecuencia que decide todos los…",
-"De ahí sale el límite fundamental : la tensión necesaria para estirar no puede superar la…"
+"Ésa es la diferencia esencial con la extrusión, y tiene una consecuencia que…",
+"De ahí sale el límite fundamental : la tensión necesaria para estirar no puede…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el material se hace pasar por una hilera tirando de él, no empujando. La segunda: ésa es la diferencia esencial con la extrusión, y tiene una consecuencia que decide todos los problemas: la fuerza de tracción se transmite por el material ya conformado, que puede romperse si se le pide demasiado. Y la tercera: de ahí sale el límite fundamental : la tensión necesaria para estirar no puede superar la tensión de fluencia del material a la salida."
+"say": "La primera idea es esta: el material se hace pasar por una hilera tirando de él, no empujando. La segunda: ésa es la diferencia esencial con la extrusión, y tiene una consecuencia que decide todos los problemas: la fuerza de tracción se transmite por el material ya conformado, que puede romperse si se le pide demasiado. Y la tercera: de ahí sale el límite fundamental : la tensión necesaria para estirar no puede superar la tensión de fluencia del material a la salida.",
+"_head": "En pocas ideas",
+"_items": [
+"El material se hace pasar por una hilera tirando de él , no empujando.",
+"Ésa es la diferencia esencial con la extrusión, y tiene una consecuencia que decide todos los…",
+"De ahí sale el límite fundamental : la tensión necesaria para estirar no puede superar la…"
+]
 },
 {
 "t": "end",
@@ -1913,16 +2204,22 @@ window.REELS = [
 "say": "Vamos con el rendimiento y las pasadas. El rendimiento η recoge el rozamiento con la hilera y la deformación redundante. Valores típicos: 0,5 a 0,8."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El rendimiento y las pasadas",
 "items": [
 "El rendimiento η recoge el rozamiento con la hilera y la deformación redundante.",
 "Valores típicos: 0,5 a 0,8.",
-"Como la reducción por pasada está limitada, un alambre fino se obtiene con muchas pasadas…"
+"Como la reducción por pasada está limitada, un alambre fino se obtiene con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el rendimiento η recoge el rozamiento con la hilera y la deformación redundante. La segunda: valores típicos: 0,5 a 0,8. Y la tercera: como la reducción por pasada está limitada, un alambre fino se obtiene con muchas pasadas sucesivas a través de hileras cada vez menores, con recocidos intermedios si el material endurece demasiado."
+"say": "La primera idea es esta: el rendimiento η recoge el rozamiento con la hilera y la deformación redundante. La segunda: valores típicos: 0,5 a 0,8. Y la tercera: como la reducción por pasada está limitada, un alambre fino se obtiene con muchas pasadas sucesivas a través de hileras cada vez menores, con recocidos intermedios si el material endurece demasiado.",
+"_head": "En pocas ideas",
+"_items": [
+"El rendimiento η recoge el rozamiento con la hilera y la deformación redundante.",
+"Valores típicos: 0,5 a 0,8.",
+"Como la reducción por pasada está limitada, un alambre fino se obtiene con muchas pasadas…"
+]
 },
 {
 "t": "end",
@@ -1952,16 +2249,22 @@ window.REELS = [
 "say": "Vamos con trefilado: tirar de un alambre por una hilera. El trefilado reduce el diámetro del alambre tirando de él a través de una hilera (un agujero cónico). La reducción se puede medir como relación de diámetros o como reducción de sección r=(D_{0}^{2}-D_{f}^{2})/(D_{0}^{2}); la deformación real es ε=2ln(D_{0})/(D_{f})=ln1/(1-r)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Trefilado: tirar de un alambre…",
 "items": [
-"El trefilado reduce el diámetro del alambre tirando de él a través de una hilera (un agujero…",
-"La reducción se puede medir como relación de diámetros o como reducción de sección…",
-"La tensión de estirado (la que tira del alambre) es σ_{R}=1/ηC/(n+1)ε^{n+1}: dividir por η…"
+"El trefilado reduce el diámetro del alambre tirando de él a través de una…",
+"La reducción se puede medir como relación de diámetros o como reducción de…",
+"La tensión de estirado (la que tira del alambre) es σ_{R}=1/ηC/(n+1)ε^{n+1}…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el trefilado reduce el diámetro del alambre tirando de él a través de una hilera (un agujero cónico). La segunda: la reducción se puede medir como relación de diámetros o como reducción de sección r=(D_{0}^{2}-D_{f}^{2})/(D_{0}^{2}); la deformación real es ε=2ln(D_{0})/(D_{f})=ln1/(1-r). Y la tercera: la tensión de estirado (la que tira del alambre) es σ_{R}=1/ηC/(n+1)ε^{n+1}: dividir por η incluye el rozamiento y la deformación redundante."
+"say": "La primera idea es esta: el trefilado reduce el diámetro del alambre tirando de él a través de una hilera (un agujero cónico). La segunda: la reducción se puede medir como relación de diámetros o como reducción de sección r=(D_{0}^{2}-D_{f}^{2})/(D_{0}^{2}); la deformación real es ε=2ln(D_{0})/(D_{f})=ln1/(1-r). Y la tercera: la tensión de estirado (la que tira del alambre) es σ_{R}=1/ηC/(n+1)ε^{n+1}: dividir por η incluye el rozamiento y la deformación redundante.",
+"_head": "En pocas ideas",
+"_items": [
+"El trefilado reduce el diámetro del alambre tirando de él a través de una hilera (un agujero…",
+"La reducción se puede medir como relación de diámetros o como reducción de sección…",
+"La tensión de estirado (la que tira del alambre) es σ_{R}=1/ηC/(n+1)ε^{n+1}: dividir por η…"
+]
 },
 {
 "t": "end",
@@ -1991,16 +2294,22 @@ window.REELS = [
 "say": "Vamos con laminación: la fuerza sobre los rodillos. En laminación, la chapa pasa entre dos rodillos y se reduce de espesor e_{1} a e_{2}; es deformación plana y ε=ln(e_{1}/e_{2}). La fuerza de separación entre rodillos aumenta con el ancho b, con la tensión de fluencia en deformación plana (2/(√3)σ_{eq}) y con la longitud de contacto √(RΔ e): F=2/(√3)σ_{eq}b√(RΔ e)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Laminación: la fuerza sobre los…",
 "items": [
-"En laminación, la chapa pasa entre dos rodillos y se reduce de espesor e_{1} a e_{2}; es…",
-"La fuerza de separación entre rodillos aumenta con el ancho b, con la tensión de fluencia en…",
-"Rodillos de menor radio necesitan menos fuerza (menor contacto); por eso se apoyan con…"
+"En laminación, la chapa pasa entre dos rodillos y se reduce de espesor e_{1} a…",
+"La fuerza de separación entre rodillos aumenta con el ancho b, con la tensión…",
+"Rodillos de menor radio necesitan menos fuerza (menor contacto); por eso se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en laminación, la chapa pasa entre dos rodillos y se reduce de espesor e_{1} a e_{2}; es deformación plana y ε=ln(e_{1}/e_{2}). La segunda: la fuerza de separación entre rodillos aumenta con el ancho b, con la tensión de fluencia en deformación plana (2/(√3)σ_{eq}) y con la longitud de contacto √(RΔ e): F=2/(√3)σ_{eq}b√(RΔ e). Y la tercera: rodillos de menor radio necesitan menos fuerza (menor contacto); por eso se apoyan con rodillos de refuerzo en los trenes en frío."
+"say": "La primera idea es esta: en laminación, la chapa pasa entre dos rodillos y se reduce de espesor e_{1} a e_{2}; es deformación plana y ε=ln(e_{1}/e_{2}). La segunda: la fuerza de separación entre rodillos aumenta con el ancho b, con la tensión de fluencia en deformación plana (2/(√3)σ_{eq}) y con la longitud de contacto √(RΔ e): F=2/(√3)σ_{eq}b√(RΔ e). Y la tercera: rodillos de menor radio necesitan menos fuerza (menor contacto); por eso se apoyan con rodillos de refuerzo en los trenes en frío.",
+"_head": "En pocas ideas",
+"_items": [
+"En laminación, la chapa pasa entre dos rodillos y se reduce de espesor e_{1} a e_{2}; es…",
+"La fuerza de separación entre rodillos aumenta con el ancho b, con la tensión de fluencia en…",
+"Rodillos de menor radio necesitan menos fuerza (menor contacto); por eso se apoyan con…"
+]
 },
 {
 "t": "end",
@@ -2088,6 +2397,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Laminación, extrusión y trefilado."
 },
 {
+"t": "img",
+"src": "reels-img/t6-11.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2136,16 +2453,30 @@ window.REELS = [
 "say": "Vamos con embutición y doblado. La embutición convierte una chapa plana en una pieza hueca empujándola con un punzón dentro de una matriz. El problema característico es la recuperación elástica ( springback ): al retirar la herramienta, la pieza recupera parte de la deformación y la geometría final no es la de la matriz."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En un doblado la cara de fuera se estira y la de dentro se comprime; en medio hay una fibra que ni una cosa ni otra. Esa fibra es la que conserva su…",
+"say": "Mira esta figura del tema. En un doblado la cara de fuera se estira y la de dentro se comprime; en medio hay una fibra que ni una cosa ni otra. Esa fibra es la que conserva su longitud, y es con la que se calcula el desarrollo de la chapa plana."
+},
+{
+"t": "mapa",
+"head": "Embutición y doblado",
 "items": [
-"La embutición convierte una chapa plana en una pieza hueca empujándola con un punzón dentro de…",
-"El problema característico es la recuperación elástica ( springback ): al retirar la…",
+"La embutición convierte una chapa plana en una pieza hueca empujándola con un…",
+"El problema característico es la recuperación elástica ( springback ): al…",
 "Se compensa sobredoblando."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la embutición convierte una chapa plana en una pieza hueca empujándola con un punzón dentro de una matriz. La segunda: el problema característico es la recuperación elástica ( springback ): al retirar la herramienta, la pieza recupera parte de la deformación y la geometría final no es la de la matriz. Y la tercera: se compensa sobredoblando."
+"say": "La primera idea es esta: la embutición convierte una chapa plana en una pieza hueca empujándola con un punzón dentro de una matriz. La segunda: el problema característico es la recuperación elástica ( springback ): al retirar la herramienta, la pieza recupera parte de la deformación y la geometría final no es la de la matriz. Y la tercera: se compensa sobredoblando.",
+"_head": "En pocas ideas",
+"_items": [
+"La embutición convierte una chapa plana en una pieza hueca empujándola con un punzón dentro de…",
+"El problema característico es la recuperación elástica ( springback ): al retirar la…",
+"Se compensa sobredoblando."
+]
 },
 {
 "t": "end",
@@ -2175,16 +2506,30 @@ window.REELS = [
 "say": "Vamos con estirado de chapa. Consiste en someter la pieza a esfuerzos de tracción mediante dos mordazas que estiran y doblan la chapa sobre una matriz. Se utiliza en la industria aeronáutica y para componentes de gran tamaño y pequeños lotes : hacer una matriz completa para veinte piezas de fuselaje no sale a cuenta, pero una matriz simple sobre la que estirar, sí."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Al meter un disco plano en un hueco redondo, el perímetro sobra. El pisador lo mantiene tenso mientras entra; sin él, ese material sobrante se pliega…",
+"say": "Mira esta figura del tema. Al meter un disco plano en un hueco redondo, el perímetro sobra. El pisador lo mantiene tenso mientras entra; sin él, ese material sobrante se pliega en arrugas. Apretar de más, en cambio, frena la chapa y la rompe por el fondo."
+},
+{
+"t": "mapa",
+"head": "Estirado de chapa",
 "items": [
-"Consiste en someter la pieza a esfuerzos de tracción mediante dos mordazas que estiran y…",
-"Se utiliza en la industria aeronáutica y para componentes de gran tamaño y pequeños lotes …",
-"Las tolerancias dependen de la recuperación elástica del material y de la geometría."
+"Consiste en someter la pieza a esfuerzos de tracción mediante dos mordazas que…",
+"Se utiliza en la industria aeronáutica y para componentes de gran tamaño y…",
+"Las tolerancias dependen de la recuperación elástica del material y de la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: consiste en someter la pieza a esfuerzos de tracción mediante dos mordazas que estiran y doblan la chapa sobre una matriz. La segunda: se utiliza en la industria aeronáutica y para componentes de gran tamaño y pequeños lotes : hacer una matriz completa para veinte piezas de fuselaje no sale a cuenta, pero una matriz simple sobre la que estirar, sí. Y la tercera: las tolerancias dependen de la recuperación elástica del material y de la geometría."
+"say": "La primera idea es esta: consiste en someter la pieza a esfuerzos de tracción mediante dos mordazas que estiran y doblan la chapa sobre una matriz. La segunda: se utiliza en la industria aeronáutica y para componentes de gran tamaño y pequeños lotes : hacer una matriz completa para veinte piezas de fuselaje no sale a cuenta, pero una matriz simple sobre la que estirar, sí. Y la tercera: las tolerancias dependen de la recuperación elástica del material y de la geometría.",
+"_head": "En pocas ideas",
+"_items": [
+"Consiste en someter la pieza a esfuerzos de tracción mediante dos mordazas que estiran y…",
+"Se utiliza en la industria aeronáutica y para componentes de gran tamaño y pequeños lotes …",
+"Las tolerancias dependen de la recuperación elástica del material y de la geometría."
+]
 },
 {
 "t": "end",
@@ -2214,16 +2559,30 @@ window.REELS = [
 "say": "Vamos con conformado de alta potencia. Consiste en la aplicación de grandes cantidades de energía en tiempos muy cortos. Lo que tienen en común: no hace falta una prensa capaz de dar esa fuerza, porque la energía se libera de golpe."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Conformado de alta potencia",
 "items": [
-"Consiste en la aplicación de grandes cantidades de energía en tiempos muy cortos .",
-"Lo que tienen en común: no hace falta una prensa capaz de dar esa fuerza, porque la energía se…",
+"Consiste en la aplicación de grandes cantidades de energía en tiempos muy…",
+"Lo que tienen en común: no hace falta una prensa capaz de dar esa fuerza…",
 "Eso permite conformar piezas muy grandes con instalaciones modestas."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: consiste en la aplicación de grandes cantidades de energía en tiempos muy cortos. La segunda: lo que tienen en común: no hace falta una prensa capaz de dar esa fuerza, porque la energía se libera de golpe. Y la tercera: eso permite conformar piezas muy grandes con instalaciones modestas."
+"say": "La primera idea es esta: consiste en la aplicación de grandes cantidades de energía en tiempos muy cortos. La segunda: lo que tienen en común: no hace falta una prensa capaz de dar esa fuerza, porque la energía se libera de golpe. Y la tercera: eso permite conformar piezas muy grandes con instalaciones modestas.",
+"_head": "En pocas ideas",
+"_items": [
+"Consiste en la aplicación de grandes cantidades de energía en tiempos muy cortos .",
+"Lo que tienen en común: no hace falta una prensa capaz de dar esa fuerza, porque la energía se…",
+"Eso permite conformar piezas muy grandes con instalaciones modestas."
+]
 },
 {
 "t": "end",
@@ -2253,15 +2612,20 @@ window.REELS = [
 "say": "Vamos con cuándo se elige cada uno. La regla práctica: serie grande y pieza pequeña → embutición con matriz; serie corta y pieza grande → estirado; pieza muy grande o material difícil → alta energía. El factor decisivo vuelve a ser el coste del utillaje frente al número de piezas, igual que en el tema 1."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cuándo se elige cada uno",
 "items": [
-"La regla práctica: serie grande y pieza pequeña → embutición con matriz; serie corta y pieza…",
-"El factor decisivo vuelve a ser el coste del utillaje frente al número de piezas, igual que en…"
+"La regla práctica: serie grande y pieza pequeña → embutición con matriz; serie…",
+"El factor decisivo vuelve a ser el coste del utillaje frente al número de…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la regla práctica: serie grande y pieza pequeña → embutición con matriz; serie corta y pieza grande → estirado; pieza muy grande o material difícil → alta energía. La segunda: el factor decisivo vuelve a ser el coste del utillaje frente al número de piezas, igual que en el tema 1."
+"say": "La primera idea es esta: la regla práctica: serie grande y pieza pequeña → embutición con matriz; serie corta y pieza grande → estirado; pieza muy grande o material difícil → alta energía. La segunda: el factor decisivo vuelve a ser el coste del utillaje frente al número de piezas, igual que en el tema 1.",
+"_head": "En pocas ideas",
+"_items": [
+"La regla práctica: serie grande y pieza pequeña → embutición con matriz; serie corta y pieza…",
+"El factor decisivo vuelve a ser el coste del utillaje frente al número de piezas, igual que en…"
+]
 },
 {
 "t": "end",
@@ -2290,16 +2654,22 @@ window.REELS = [
 "say": "Vamos con procesos de chapa: doblar, embutir, estirar. La chapa se trabaja de tres formas básicas: doblado (una línea de pliegue), embutición (de una chapa plana se hace una pieza hueca, como una taza) y estirado (se tira de la chapa sobre un molde). También existen procesos de alta velocidad como el conformado electromagnético o con explosivo, de energía E=1/2CV^{2} en el primer caso."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Procesos de chapa: doblar…",
 "items": [
-"La chapa se trabaja de tres formas básicas: doblado (una línea de pliegue), embutición (de una…",
-"Problemas típicos: la recuperación elástica ( springback ): al soltar, la chapa recupera un…",
-"También existen procesos de alta velocidad como el conformado electromagnético o con…"
+"La chapa se trabaja de tres formas básicas: doblado (una línea de pliegue)…",
+"Problemas típicos: la recuperación elástica ( springback ): al soltar, la chapa…",
+"También existen procesos de alta velocidad como el conformado electromagnético…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la chapa se trabaja de tres formas básicas: doblado (una línea de pliegue), embutición (de una chapa plana se hace una pieza hueca, como una taza) y estirado (se tira de la chapa sobre un molde). La segunda: problemas típicos: la recuperación elástica ( springback ): al soltar, la chapa recupera un poco el ángulo, y es mayor cuanto mayor es el límite elástico y menor el espesor (hay que doblar de más), y el radio mínimo de doblado, que crece con el espesor y decrece con la ductilidad (por debajo, se agrieta la cara exterior). Y la tercera: también existen procesos de alta velocidad como el conformado electromagnético o con explosivo, de energía E=1/2CV^{2} en el primer caso."
+"say": "La primera idea es esta: la chapa se trabaja de tres formas básicas: doblado (una línea de pliegue), embutición (de una chapa plana se hace una pieza hueca, como una taza) y estirado (se tira de la chapa sobre un molde). La segunda: problemas típicos: la recuperación elástica ( springback ): al soltar, la chapa recupera un poco el ángulo, y es mayor cuanto mayor es el límite elástico y menor el espesor (hay que doblar de más), y el radio mínimo de doblado, que crece con el espesor y decrece con la ductilidad (por debajo, se agrieta la cara exterior). Y la tercera: también existen procesos de alta velocidad como el conformado electromagnético o con explosivo, de energía E=1/2CV^{2} en el primer caso.",
+"_head": "En pocas ideas",
+"_items": [
+"La chapa se trabaja de tres formas básicas: doblado (una línea de pliegue), embutición (de una…",
+"Problemas típicos: la recuperación elástica ( springback ): al soltar, la chapa recupera un…",
+"También existen procesos de alta velocidad como el conformado electromagnético o con…"
+]
 },
 {
 "t": "end",
@@ -2329,16 +2699,22 @@ window.REELS = [
 "say": "Vamos con elegir el proceso por serie y coste. La decisión final suele ser económica: un proceso con utillaje caro (matriz) y poco coste por pieza compensa en series largas; uno con utillaje barato y pieza cara, en series cortas. El punto de equilibrio se calcula igualando costes totales: C_{A}=U_{A}+c_{A}N y C_{B}=U_{B}+c_{B}N ⇒ N=(U_{A}-U_{B})/(c_{B}-c_{A})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Elegir el proceso por serie y…",
 "items": [
-"La decisión final suele ser económica: un proceso con utillaje caro (matriz) y poco coste por…",
-"El punto de equilibrio se calcula igualando costes totales: C_{A}=U_{A}+c_{A}N y…",
+"La decisión final suele ser económica: un proceso con utillaje caro (matriz) y…",
+"El punto de equilibrio se calcula igualando costes totales: C_{A}=U_{A}+c_{A}N…",
 "Por encima de ese número de piezas conviene el proceso de utillaje caro."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la decisión final suele ser económica: un proceso con utillaje caro (matriz) y poco coste por pieza compensa en series largas; uno con utillaje barato y pieza cara, en series cortas. La segunda: el punto de equilibrio se calcula igualando costes totales: C_{A}=U_{A}+c_{A}N y C_{B}=U_{B}+c_{B}N ⇒ N=(U_{A}-U_{B})/(c_{B}-c_{A}). Y la tercera: por encima de ese número de piezas conviene el proceso de utillaje caro."
+"say": "La primera idea es esta: la decisión final suele ser económica: un proceso con utillaje caro (matriz) y poco coste por pieza compensa en series largas; uno con utillaje barato y pieza cara, en series cortas. La segunda: el punto de equilibrio se calcula igualando costes totales: C_{A}=U_{A}+c_{A}N y C_{B}=U_{B}+c_{B}N ⇒ N=(U_{A}-U_{B})/(c_{B}-c_{A}). Y la tercera: por encima de ese número de piezas conviene el proceso de utillaje caro.",
+"_head": "En pocas ideas",
+"_items": [
+"La decisión final suele ser económica: un proceso con utillaje caro (matriz) y poco coste por…",
+"El punto de equilibrio se calcula igualando costes totales: C_{A}=U_{A}+c_{A}N y…",
+"Por encima de ese número de piezas conviene el proceso de utillaje caro."
+]
 },
 {
 "t": "end",
@@ -2366,6 +2742,14 @@ window.REELS = [
 "d": 6,
 "cap": "Las operaciones clave son el doblado, la embutición y el estirado.",
 "say": "Vamos con conformado de chapa. La chapa se deforma sin reducir su espesor de forma importante. Las operaciones clave son el doblado, la embutición y el estirado."
+},
+{
+"t": "img",
+"src": "reels-img/t7-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Una chapa doblada a 90° se queda en 93° al soltarla. La parte elástica de la deformación se recupera, así que el radio crece y el ángulo se abre. Se…",
+"say": "Mira esta figura del tema. Una chapa doblada a 90° se queda en 93° al soltarla. La parte elástica de la deformación se recupera, así que el radio crece y el ángulo se abre. Se compensa sobredoblando, y cuanto más resistente es el material, más hay que pasarse."
 },
 {
 "t": "steps",
@@ -2415,15 +2799,20 @@ window.REELS = [
 "say": "Vamos con procesos de alta energía. En los procesos de alta energía (explosivo, electrohidráulico, electromagnético) la carga se aplica en un tiempo muy corto. Permiten conformar materiales difíciles con herramientas simples."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Procesos de alta energía",
 "items": [
-"En los procesos de alta energía (explosivo, electrohidráulico, electromagnético) la carga se…",
+"En los procesos de alta energía (explosivo, electrohidráulico…",
 "Permiten conformar materiales difíciles con herramientas simples."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en los procesos de alta energía (explosivo, electrohidráulico, electromagnético) la carga se aplica en un tiempo muy corto. La segunda: permiten conformar materiales difíciles con herramientas simples."
+"say": "La primera idea es esta: en los procesos de alta energía (explosivo, electrohidráulico, electromagnético) la carga se aplica en un tiempo muy corto. La segunda: permiten conformar materiales difíciles con herramientas simples.",
+"_head": "En pocas ideas",
+"_items": [
+"En los procesos de alta energía (explosivo, electrohidráulico, electromagnético) la carga se…",
+"Permiten conformar materiales difíciles con herramientas simples."
+]
 },
 {
 "t": "end",
@@ -2500,16 +2889,30 @@ window.REELS = [
 "say": "Vamos con qué es y qué aspectos lo gobiernan. Proceso de fabricación en el que el metal fundido se introduce en la cavidad de un molde, donde se solidifica y adquiere la geometría deseada. Los aspectos comunes a todos los procesos de fundición son tres: el flujo del metal fundido, la solidificación y la transferencia de calor."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Qué es y qué aspectos lo…",
 "items": [
-"Proceso de fabricación en el que el metal fundido se introduce en la cavidad de un molde …",
-"Los aspectos comunes a todos los procesos de fundición son tres: el flujo del metal fundido…",
-"Los tres están influidos por el material y el diseño del molde, el material de la pieza y las…"
+"Proceso de fabricación en el que el metal fundido se introduce en la cavidad de…",
+"Los aspectos comunes a todos los procesos de fundición son tres: el flujo del…",
+"Los tres están influidos por el material y el diseño del molde, el material de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: proceso de fabricación en el que el metal fundido se introduce en la cavidad de un molde, donde se solidifica y adquiere la geometría deseada. La segunda: los aspectos comunes a todos los procesos de fundición son tres: el flujo del metal fundido, la solidificación y la transferencia de calor. Y la tercera: los tres están influidos por el material y el diseño del molde, el material de la pieza y las características del equipo."
+"say": "La primera idea es esta: proceso de fabricación en el que el metal fundido se introduce en la cavidad de un molde, donde se solidifica y adquiere la geometría deseada. La segunda: los aspectos comunes a todos los procesos de fundición son tres: el flujo del metal fundido, la solidificación y la transferencia de calor. Y la tercera: los tres están influidos por el material y el diseño del molde, el material de la pieza y las características del equipo.",
+"_head": "En pocas ideas",
+"_items": [
+"Proceso de fabricación en el que el metal fundido se introduce en la cavidad de un molde …",
+"Los aspectos comunes a todos los procesos de fundición son tres: el flujo del metal fundido…",
+"Los tres están influidos por el material y el diseño del molde, el material de la pieza y las…"
+]
 },
 {
 "t": "end",
@@ -2539,15 +2942,20 @@ window.REELS = [
 "say": "Vamos con las dos grandes familias. Ventajas: de la fundición de formas: geometrías complejas, componentes de gran tamaño (más de 100 toneladas), piezas de dimensiones muy pequeñas (2 gramos), cualquier material metálico y producción en masa. Inconvenientes: propiedades mecánicas inferiores, limitaciones en acabado superficial y precisión dimensional, seguridad de los trabajadores e impacto medioambiental."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las dos grandes familias",
 "items": [
-"Ventajas: de la fundición de formas: geometrías complejas, componentes de gran tamaño (más de…",
-"Inconvenientes: propiedades mecánicas inferiores, limitaciones en acabado superficial y…"
+"Ventajas: de la fundición de formas: geometrías complejas, componentes de gran…",
+"Inconvenientes: propiedades mecánicas inferiores, limitaciones en acabado…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: ventajas: de la fundición de formas: geometrías complejas, componentes de gran tamaño (más de 100 toneladas), piezas de dimensiones muy pequeñas (2 gramos), cualquier material metálico y producción en masa. La segunda: inconvenientes: propiedades mecánicas inferiores, limitaciones en acabado superficial y precisión dimensional, seguridad de los trabajadores e impacto medioambiental."
+"say": "La primera idea es esta: ventajas: de la fundición de formas: geometrías complejas, componentes de gran tamaño (más de 100 toneladas), piezas de dimensiones muy pequeñas (2 gramos), cualquier material metálico y producción en masa. La segunda: inconvenientes: propiedades mecánicas inferiores, limitaciones en acabado superficial y precisión dimensional, seguridad de los trabajadores e impacto medioambiental.",
+"_head": "En pocas ideas",
+"_items": [
+"Ventajas: de la fundición de formas: geometrías complejas, componentes de gran tamaño (más de…",
+"Inconvenientes: propiedades mecánicas inferiores, limitaciones en acabado superficial y…"
+]
 },
 {
 "t": "end",
@@ -2574,6 +2982,14 @@ window.REELS = [
 "d": 6,
 "cap": "Y una regla de diseño que resume todo: espesores uniformes .",
 "say": "Vamos con lo que hay que prever al diseñar. Y una regla de diseño que resume todo: espesores uniformes. Una pieza con secciones muy distintas solidifica a ritmos distintos y aparecen tensiones y rechupes."
+},
+{
+"t": "img",
+"src": "reels-img/t8-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Lo que manda no es el volumen, sino la relación entre volumen y superficie. Al doblar el lado del cubo el tiempo se multiplica por cuatro, porque va…",
+"say": "Mira esta figura del tema. Lo que manda no es el volumen, sino la relación entre volumen y superficie. Al doblar el lado del cubo el tiempo se multiplica por cuatro, porque va con el cuadrado; y una placa del mismo volumen que el cubo pequeño solidifica en algo más de un tercio de tiempo."
 },
 {
 "t": "steps",
@@ -2615,16 +3031,22 @@ window.REELS = [
 "say": "Vamos con fundir: llenar un molde y esperar a que solidifique. Fundir es verter metal líquido en un molde con la forma de la pieza. La pieza se enfría desde fuera hacia dentro y lo que importa es cuánto tarda en solidificar : la regla de Chvorinov dice que t_{s}=B(V/A)^{2}, con V el volumen, A la superficie que enfría y B una constante del molde y del metal."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fundir: llenar un molde y…",
 "items": [
 "Fundir es verter metal líquido en un molde con la forma de la pieza.",
-"La pieza se enfría desde fuera hacia dentro y lo que importa es cuánto tarda en solidificar …",
-"Las piezas con mucho volumen y poca superficie tardan más (esfera, cubo); las delgadas y con…"
+"La pieza se enfría desde fuera hacia dentro y lo que importa es cuánto tarda en…",
+"Las piezas con mucho volumen y poca superficie tardan más (esfera, cubo); las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: fundir es verter metal líquido en un molde con la forma de la pieza. La segunda: la pieza se enfría desde fuera hacia dentro y lo que importa es cuánto tarda en solidificar : la regla de Chvorinov dice que t_{s}=B(V/A)^{2}, con V el volumen, A la superficie que enfría y B una constante del molde y del metal. Y la tercera: las piezas con mucho volumen y poca superficie tardan más (esfera, cubo); las delgadas y con muchas caras, menos."
+"say": "La primera idea es esta: fundir es verter metal líquido en un molde con la forma de la pieza. La segunda: la pieza se enfría desde fuera hacia dentro y lo que importa es cuánto tarda en solidificar : la regla de Chvorinov dice que t_{s}=B(V/A)^{2}, con V el volumen, A la superficie que enfría y B una constante del molde y del metal. Y la tercera: las piezas con mucho volumen y poca superficie tardan más (esfera, cubo); las delgadas y con muchas caras, menos.",
+"_head": "En pocas ideas",
+"_items": [
+"Fundir es verter metal líquido en un molde con la forma de la pieza.",
+"La pieza se enfría desde fuera hacia dentro y lo que importa es cuánto tarda en solidificar …",
+"Las piezas con mucho volumen y poca superficie tardan más (esfera, cubo); las delgadas y con…"
+]
 },
 {
 "t": "end",
@@ -2654,16 +3076,30 @@ window.REELS = [
 "say": "Vamos con dimensionar la mazarota. La mazarota debe seguir líquida mientras la pieza se solidifica; si solidificase antes, no podría alimentarla y quedaría un hueco (rechupe) dentro de la pieza. Por Chvorinov, eso exige (V/A)_{maz}>(V/A)_{pieza}; en la práctica se toma un 20–25 % más de margen."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La mazarota tiene que ser lo último en solidificar. Por eso va más gruesa y encima de la pieza: el metal se encoge al solidificar y alguien tiene que…",
+"say": "Mira esta figura del tema. La mazarota tiene que ser lo último en solidificar. Por eso va más gruesa y encima de la pieza: el metal se encoge al solidificar y alguien tiene que ir rellenando ese hueco. Si solidifica antes que la pieza, no sirve de nada y el rechupe sale dentro."
+},
+{
+"t": "mapa",
+"head": "Dimensionar la mazarota",
 "items": [
-"La mazarota debe seguir líquida mientras la pieza se solidifica; si solidificase antes, no…",
-"Por Chvorinov, eso exige (V/A)_{maz}>(V/A)_{pieza}; en la práctica se toma un 20–25 % más de…",
+"La mazarota debe seguir líquida mientras la pieza se solidifica; si…",
+"Por Chvorinov, eso exige (V/A)_{maz}>(V/A)_{pieza}; en la práctica se toma un…",
 "Para un cilindro de diámetro igual a su altura, V/A=D/6."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la mazarota debe seguir líquida mientras la pieza se solidifica; si solidificase antes, no podría alimentarla y quedaría un hueco (rechupe) dentro de la pieza. La segunda: por Chvorinov, eso exige (V/A)_{maz}>(V/A)_{pieza}; en la práctica se toma un 20–25 % más de margen. Y la tercera: para un cilindro de diámetro igual a su altura, V/A=D/6."
+"say": "La primera idea es esta: la mazarota debe seguir líquida mientras la pieza se solidifica; si solidificase antes, no podría alimentarla y quedaría un hueco (rechupe) dentro de la pieza. La segunda: por Chvorinov, eso exige (V/A)_{maz}>(V/A)_{pieza}; en la práctica se toma un 20–25 % más de margen. Y la tercera: para un cilindro de diámetro igual a su altura, V/A=D/6.",
+"_head": "En pocas ideas",
+"_items": [
+"La mazarota debe seguir líquida mientras la pieza se solidifica; si solidificase antes, no…",
+"Por Chvorinov, eso exige (V/A)_{maz}>(V/A)_{pieza}; en la práctica se toma un 20–25 % más de…",
+"Para un cilindro de diámetro igual a su altura, V/A=D/6."
+]
 },
 {
 "t": "end",
@@ -2877,16 +3313,22 @@ window.REELS = [
 "say": "Vamos con la soldadura por arco: de dónde viene el calor. En la soldadura por arco, el arco eléctrico entre el electrodo y la pieza funde el metal. La potencia térmica útil es P=η VI (η rendimiento del arco, V tensión del arco, I intensidad)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La soldadura por arco: de dónde…",
 "items": [
-"En la soldadura por arco, el arco eléctrico entre el electrodo y la pieza funde el metal.",
-"La potencia térmica útil es P=η VI (η rendimiento del arco, V tensión del arco, I intensidad).",
+"En la soldadura por arco, el arco eléctrico entre el electrodo y la pieza funde…",
+"La potencia térmica útil es P=η VI (η rendimiento del arco, V tensión del arco…",
 "La energía aportada en un tiempo t es Q=η VIt."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en la soldadura por arco, el arco eléctrico entre el electrodo y la pieza funde el metal. La segunda: la potencia térmica útil es P=η VI (η rendimiento del arco, V tensión del arco, I intensidad). Y la tercera: la energía aportada en un tiempo t es Q=η VIt."
+"say": "La primera idea es esta: en la soldadura por arco, el arco eléctrico entre el electrodo y la pieza funde el metal. La segunda: la potencia térmica útil es P=η VI (η rendimiento del arco, V tensión del arco, I intensidad). Y la tercera: la energía aportada en un tiempo t es Q=η VIt.",
+"_head": "En pocas ideas",
+"_items": [
+"En la soldadura por arco, el arco eléctrico entre el electrodo y la pieza funde el metal.",
+"La potencia térmica útil es P=η VI (η rendimiento del arco, V tensión del arco, I intensidad).",
+"La energía aportada en un tiempo t es Q=η VIt."
+]
 },
 {
 "t": "end",
@@ -2916,16 +3358,22 @@ window.REELS = [
 "say": "Vamos con elegir el proceso. Se elige según tres cosas: el material (aluminio y inoxidables finos piden TIG; acero al carbono en producción, MIG/MAG; materiales disímiles, fricción o explosión), el espesor (finos con TIG o láser, gruesos con arco sumergido o varias pasadas) y la posición y accesibilidad (en obra y en cualquier posición: electrodo revestido). Para la producción en serie se prefieren los procesos continuos (MIG/MAG con hilo, arco sumergido, láser), que además se automatizan fácilmente con robot."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Elegir el proceso",
 "items": [
-"Se elige según tres cosas: el material (aluminio y inoxidables finos piden TIG; acero al…",
-"Para la producción en serie se prefieren los procesos continuos (MIG/MAG con hilo, arco…",
-"El electrodo revestido, aunque lento, es el más versátil y el que menos equipo necesita."
+"Se elige según tres cosas: el material (aluminio y inoxidables finos piden TIG…",
+"Para la producción en serie se prefieren los procesos continuos (MIG/MAG con…",
+"El electrodo revestido, aunque lento, es el más versátil y el que menos equipo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se elige según tres cosas: el material (aluminio y inoxidables finos piden TIG; acero al carbono en producción, MIG/MAG; materiales disímiles, fricción o explosión), el espesor (finos con TIG o láser, gruesos con arco sumergido o varias pasadas) y la posición y accesibilidad (en obra y en cualquier posición: electrodo revestido). La segunda: para la producción en serie se prefieren los procesos continuos (MIG/MAG con hilo, arco sumergido, láser), que además se automatizan fácilmente con robot. Y la tercera: el electrodo revestido, aunque lento, es el más versátil y el que menos equipo necesita."
+"say": "La primera idea es esta: se elige según tres cosas: el material (aluminio y inoxidables finos piden TIG; acero al carbono en producción, MIG/MAG; materiales disímiles, fricción o explosión), el espesor (finos con TIG o láser, gruesos con arco sumergido o varias pasadas) y la posición y accesibilidad (en obra y en cualquier posición: electrodo revestido). La segunda: para la producción en serie se prefieren los procesos continuos (MIG/MAG con hilo, arco sumergido, láser), que además se automatizan fácilmente con robot. Y la tercera: el electrodo revestido, aunque lento, es el más versátil y el que menos equipo necesita.",
+"_head": "En pocas ideas",
+"_items": [
+"Se elige según tres cosas: el material (aluminio y inoxidables finos piden TIG; acero al…",
+"Para la producción en serie se prefieren los procesos continuos (MIG/MAG con hilo, arco…",
+"El electrodo revestido, aunque lento, es el más versátil y el que menos equipo necesita."
+]
 },
 {
 "t": "end",
@@ -2953,6 +3401,14 @@ window.REELS = [
 "d": 6,
 "cap": "Al solidificar, la unión es continua y tiene la misma composición.",
 "say": "Vamos con soldadura. La soldadura une dos piezas por fusión local, con o sin material de aporte. Al solidificar, la unión es continua y tiene la misma composición."
+},
+{
+"t": "img",
+"src": "reels-img/t9-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La ZAT es la parte delicada de la unión. No llega a fundir, así que no se ve a simple vista, pero el ciclo térmico —calienta muy rápido y enfría casi…",
+"say": "Mira esta figura del tema. La ZAT es la parte delicada de la unión. No llega a fundir, así que no se ve a simple vista, pero el ciclo térmico —calienta muy rápido y enfría casi igual de rápido— le cambia el grano y suele dejarla más frágil que el metal base."
 },
 {
 "t": "steps",
@@ -3002,16 +3458,22 @@ window.REELS = [
 "say": "Vamos con otros procesos de unión. El remachado y el atornillado son uniones mecánicas. Se desmontan con facilidad, pero añaden peso y puntos de concentración de tensión."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Otros procesos de unión",
 "items": [
 "El remachado y el atornillado son uniones mecánicas.",
-"Se desmontan con facilidad, pero añaden peso y puntos de concentración de tensión.",
+"Se desmontan con facilidad, pero añaden peso y puntos de concentración de…",
 "Las uniones adhesivas reparten la carga, pero no toleran bien el calor."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el remachado y el atornillado son uniones mecánicas. La segunda: se desmontan con facilidad, pero añaden peso y puntos de concentración de tensión. Y la tercera: las uniones adhesivas reparten la carga, pero no toleran bien el calor."
+"say": "La primera idea es esta: el remachado y el atornillado son uniones mecánicas. La segunda: se desmontan con facilidad, pero añaden peso y puntos de concentración de tensión. Y la tercera: las uniones adhesivas reparten la carga, pero no toleran bien el calor.",
+"_head": "En pocas ideas",
+"_items": [
+"El remachado y el atornillado son uniones mecánicas.",
+"Se desmontan con facilidad, pero añaden peso y puntos de concentración de tensión.",
+"Las uniones adhesivas reparten la carga, pero no toleran bien el calor."
+]
 },
 {
 "t": "end",
@@ -3039,6 +3501,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Procesos de unión: soldadura."
+},
+{
+"t": "img",
+"src": "reels-img/t9-12.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -3089,16 +3559,30 @@ window.REELS = [
 "say": "Vamos con qué es el control numérico. Es la materialización del flujo de información del tema 1: la información de cambio de forma —geometría de la herramienta y su movimiento relativo respecto a la pieza— se escribe en un programa, y la máquina la ejecuta. El programa se escribe por bloques, numerados N10, N20, N30… con incrementos de diez para poder insertar líneas después."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El programa se escribe respecto al cero pieza; la máquina lo traduce al suyo con el decalaje. El cero máquina no se toca nunca: lo fija el…",
+"say": "Mira esta figura del tema. El programa se escribe respecto al cero pieza; la máquina lo traduce al suyo con el decalaje. El cero máquina no se toca nunca: lo fija el fabricante. El cero pieza lo pones donde te convenga para poder escribir las cotas del plano tal cual. Equivocarse de decalaje es lo que rompe herramientas."
+},
+{
+"t": "mapa",
+"head": "Qué es el control numérico",
 "items": [
-"Es la materialización del flujo de información del tema 1: la información de cambio de forma…",
-"El programa se escribe por bloques , numerados N10, N20, N30… con incrementos de diez para…",
-"Cada bloque lleva funciones preparatorias G (cómo moverse) y funciones auxiliares M (qué…"
+"Es la materialización del flujo de información del tema 1: la información de…",
+"El programa se escribe por bloques , numerados N10, N20, N30… con incrementos…",
+"Cada bloque lleva funciones preparatorias G (cómo moverse) y funciones…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: es la materialización del flujo de información del tema 1: la información de cambio de forma —geometría de la herramienta y su movimiento relativo respecto a la pieza— se escribe en un programa, y la máquina la ejecuta. La segunda: el programa se escribe por bloques, numerados N10, N20, N30… con incrementos de diez para poder insertar líneas después. Y la tercera: cada bloque lleva funciones preparatorias G (cómo moverse) y funciones auxiliares M (qué hacer)."
+"say": "La primera idea es esta: es la materialización del flujo de información del tema 1: la información de cambio de forma —geometría de la herramienta y su movimiento relativo respecto a la pieza— se escribe en un programa, y la máquina la ejecuta. La segunda: el programa se escribe por bloques, numerados N10, N20, N30… con incrementos de diez para poder insertar líneas después. Y la tercera: cada bloque lleva funciones preparatorias G (cómo moverse) y funciones auxiliares M (qué hacer).",
+"_head": "En pocas ideas",
+"_items": [
+"Es la materialización del flujo de información del tema 1: la información de cambio de forma…",
+"El programa se escribe por bloques , numerados N10, N20, N30… con incrementos de diez para…",
+"Cada bloque lleva funciones preparatorias G (cómo moverse) y funciones auxiliares M (qué…"
+]
 },
 {
 "t": "end",
@@ -3128,15 +3612,20 @@ window.REELS = [
 "say": "Vamos con la estructura de un programa. La cabecera fija unidades, tipo de cotas, tipo de avance y modo de velocidad. Olvidar G71 y programar en milímetros con la máquina en pulgadas es el error que destroza la pieza."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La estructura de un programa",
 "items": [
 "La cabecera fija unidades, tipo de cotas, tipo de avance y modo de velocidad.",
-"Olvidar G71 y programar en milímetros con la máquina en pulgadas es el error que destroza la…"
+"Olvidar G71 y programar en milímetros con la máquina en pulgadas es el error…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la cabecera fija unidades, tipo de cotas, tipo de avance y modo de velocidad. La segunda: olvidar G71 y programar en milímetros con la máquina en pulgadas es el error que destroza la pieza."
+"say": "La primera idea es esta: la cabecera fija unidades, tipo de cotas, tipo de avance y modo de velocidad. La segunda: olvidar G71 y programar en milímetros con la máquina en pulgadas es el error que destroza la pieza.",
+"_head": "En pocas ideas",
+"_items": [
+"La cabecera fija unidades, tipo de cotas, tipo de avance y modo de velocidad.",
+"Olvidar G71 y programar en milímetros con la máquina en pulgadas es el error que destroza la…"
+]
 },
 {
 "t": "end",
@@ -3203,16 +3692,30 @@ window.REELS = [
 "say": "Vamos con compensación de radio en fresadora. En fresadora hay que decirle a la máquina por qué lado de la trayectoria está la herramienta, porque se programa el perfil de la pieza, no el centro de la fresa. Y en las interpolaciones circulares, I y J son las coordenadas del centro referidas al punto de inicio : I=X_{c}-X_{0}, J=Y_{c}-Y_{0}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Compensación de radio en…",
 "items": [
-"En fresadora hay que decirle a la máquina por qué lado de la trayectoria está la herramienta…",
-"Y en las interpolaciones circulares, I y J son las coordenadas del centro referidas al punto…",
+"En fresadora hay que decirle a la máquina por qué lado de la trayectoria está…",
+"Y en las interpolaciones circulares, I y J son las coordenadas del centro…",
 "Ése es el cálculo que más falla."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en fresadora hay que decirle a la máquina por qué lado de la trayectoria está la herramienta, porque se programa el perfil de la pieza, no el centro de la fresa. La segunda: Y en las interpolaciones circulares, I y J son las coordenadas del centro referidas al punto de inicio : I=X_{c}-X_{0}, J=Y_{c}-Y_{0}. Y la tercera: ése es el cálculo que más falla."
+"say": "La primera idea es esta: en fresadora hay que decirle a la máquina por qué lado de la trayectoria está la herramienta, porque se programa el perfil de la pieza, no el centro de la fresa. La segunda: Y en las interpolaciones circulares, I y J son las coordenadas del centro referidas al punto de inicio : I=X_{c}-X_{0}, J=Y_{c}-Y_{0}. Y la tercera: ése es el cálculo que más falla.",
+"_head": "En pocas ideas",
+"_items": [
+"En fresadora hay que decirle a la máquina por qué lado de la trayectoria está la herramienta…",
+"Y en las interpolaciones circulares, I y J son las coordenadas del centro referidas al punto…",
+"Ése es el cálculo que más falla."
+]
 },
 {
 "t": "end",
@@ -3242,16 +3745,22 @@ window.REELS = [
 "say": "Vamos con velocidad de corte y revoluciones. En un torno, lo que importa para la herramienta es la velocidad de corte V_{c} (m/min), que es la velocidad con la que la superficie de la pieza pasa por el filo. Depende del material y de la herramienta (por ejemplo, 100–200 m/min en acero con metal duro)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Velocidad de corte y…",
 "items": [
-"En un torno, lo que importa para la herramienta es la velocidad de corte V_{c} (m/min), que es…",
-"Depende del material y de la herramienta (por ejemplo, 100–200 m/min en acero con metal duro).",
-"Lo que se programa es el giro N (rpm): V_{c}=(π DN)/1000 y N=(1000V_{c})/(π D), con D en mm."
+"En un torno, lo que importa para la herramienta es la velocidad de corte V_{c}…",
+"Depende del material y de la herramienta (por ejemplo, 100–200 m/min en acero…",
+"Lo que se programa es el giro N (rpm): V_{c}=(π DN)/1000 y N=(1000V_{c})/(π D)…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un torno, lo que importa para la herramienta es la velocidad de corte V_{c} (m/min), que es la velocidad con la que la superficie de la pieza pasa por el filo. La segunda: depende del material y de la herramienta (por ejemplo, 100–200 m/min en acero con metal duro). Y la tercera: lo que se programa es el giro N (rpm): V_{c}=(π DN)/1000 y N=(1000V_{c})/(π D), con D en mm."
+"say": "La primera idea es esta: en un torno, lo que importa para la herramienta es la velocidad de corte V_{c} (m/min), que es la velocidad con la que la superficie de la pieza pasa por el filo. La segunda: depende del material y de la herramienta (por ejemplo, 100–200 m/min en acero con metal duro). Y la tercera: lo que se programa es el giro N (rpm): V_{c}=(π DN)/1000 y N=(1000V_{c})/(π D), con D en mm.",
+"_head": "En pocas ideas",
+"_items": [
+"En un torno, lo que importa para la herramienta es la velocidad de corte V_{c} (m/min), que es…",
+"Depende del material y de la herramienta (por ejemplo, 100–200 m/min en acero con metal duro).",
+"Lo que se programa es el giro N (rpm): V_{c}=(π DN)/1000 y N=(1000V_{c})/(π D), con D en mm."
+]
 },
 {
 "t": "end",
@@ -3281,16 +3790,22 @@ window.REELS = [
 "say": "Vamos con cómo escribir un programa de torno. Estructura: cabecera (unidades, cotas absolutas o relativas, avance, velocidad, herramienta), refrentado (posicionar en X mayor que el diámetro y G1 hasta X0), desbastado (pasadas sucesivas, a mano o con ciclo) y acabado. Las trayectorias son G0 (rápido), G1 (recta con avance), G2/G3 (arco horario/antihorario)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo escribir un programa de…",
 "items": [
-"Estructura: cabecera (unidades, cotas absolutas o relativas, avance, velocidad, herramienta)…",
-"Las trayectorias son G0 (rápido), G1 (recta con avance), G2/G3 (arco horario/antihorario).",
-"En un arco, I y J dan el centro relativo al punto inicial : I=X_{c}-X_{0}, J=Y_{c}-Y_{0} (en…"
+"Estructura: cabecera (unidades, cotas absolutas o relativas, avance, velocidad…",
+"Las trayectorias son G0 (rápido), G1 (recta con avance), G2/G3 (arco…",
+"En un arco, I y J dan el centro relativo al punto inicial : I=X_{c}-X_{0}…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: estructura: cabecera (unidades, cotas absolutas o relativas, avance, velocidad, herramienta), refrentado (posicionar en X mayor que el diámetro y G1 hasta X0), desbastado (pasadas sucesivas, a mano o con ciclo) y acabado. La segunda: las trayectorias son G0 (rápido), G1 (recta con avance), G2/G3 (arco horario/antihorario). Y la tercera: en un arco, I y J dan el centro relativo al punto inicial : I=X_{c}-X_{0}, J=Y_{c}-Y_{0} (en torno, I y K para X y Z)."
+"say": "La primera idea es esta: estructura: cabecera (unidades, cotas absolutas o relativas, avance, velocidad, herramienta), refrentado (posicionar en X mayor que el diámetro y G1 hasta X0), desbastado (pasadas sucesivas, a mano o con ciclo) y acabado. La segunda: las trayectorias son G0 (rápido), G1 (recta con avance), G2/G3 (arco horario/antihorario). Y la tercera: en un arco, I y J dan el centro relativo al punto inicial : I=X_{c}-X_{0}, J=Y_{c}-Y_{0} (en torno, I y K para X y Z).",
+"_head": "En pocas ideas",
+"_items": [
+"Estructura: cabecera (unidades, cotas absolutas o relativas, avance, velocidad, herramienta)…",
+"Las trayectorias son G0 (rápido), G1 (recta con avance), G2/G3 (arco horario/antihorario).",
+"En un arco, I y J dan el centro relativo al punto inicial : I=X_{c}-X_{0}, J=Y_{c}-Y_{0} (en…"
+]
 },
 {
 "t": "end",

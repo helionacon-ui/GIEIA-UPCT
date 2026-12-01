@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de el flujo de diseño electrónico. Objetivo: entender las etapas por las que pasa un diseño — especificaciones, esquemático, simulación, huellas, colocación, ruteo, salida y montaje — y por qué el orden importa."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El flujo de diseño electrónico encadena especificación, esquema, simulación, layout y fabricación, con iteraciones entre fases.",
+"say": "Mira esta figura del tema. El flujo de diseño electrónico encadena especificación, esquema, simulación, layout y fabricación, con iteraciones entre fases."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,30 @@ window.REELS = [
 "say": "Vamos con diseñar una placa es un proceso, no un dibujo. El diseño electrónico sigue siempre la misma cadena: especificaciones → esquemático → simulación → huellas → colocación → ruteo → salida a fábrica → montaje → verificación. Cada etapa produce un fichero que alimenta a la siguiente y, si algo falla al final, casi siempre el error se coló en una etapa anterior (una huella equivocada, un pin mal conectado)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Diseñar una placa es un…",
 "items": [
-"El diseño electrónico sigue siempre la misma cadena: especificaciones → esquemático →…",
-"Cada etapa produce un fichero que alimenta a la siguiente y, si algo falla al final, casi…",
-"Por eso la asignatura insiste en comprobar pronto: simular antes de dibujar la placa y pasar…"
+"El diseño electrónico sigue siempre la misma cadena: especificaciones →…",
+"Cada etapa produce un fichero que alimenta a la siguiente y, si algo falla al…",
+"Por eso la asignatura insiste en comprobar pronto: simular antes de dibujar la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el diseño electrónico sigue siempre la misma cadena: especificaciones → esquemático → simulación → huellas → colocación → ruteo → salida a fábrica → montaje → verificación. La segunda: cada etapa produce un fichero que alimenta a la siguiente y, si algo falla al final, casi siempre el error se coló en una etapa anterior (una huella equivocada, un pin mal conectado). Y la tercera: por eso la asignatura insiste en comprobar pronto: simular antes de dibujar la placa y pasar el ERC antes de convertir a PCB."
+"say": "La primera idea es esta: el diseño electrónico sigue siempre la misma cadena: especificaciones → esquemático → simulación → huellas → colocación → ruteo → salida a fábrica → montaje → verificación. La segunda: cada etapa produce un fichero que alimenta a la siguiente y, si algo falla al final, casi siempre el error se coló en una etapa anterior (una huella equivocada, un pin mal conectado). Y la tercera: por eso la asignatura insiste en comprobar pronto: simular antes de dibujar la placa y pasar el ERC antes de convertir a PCB.",
+"_head": "En pocas ideas",
+"_items": [
+"El diseño electrónico sigue siempre la misma cadena: especificaciones → esquemático →…",
+"Cada etapa produce un fichero que alimenta a la siguiente y, si algo falla al final, casi…",
+"Por eso la asignatura insiste en comprobar pronto: simular antes de dibujar la placa y pasar…"
+]
 },
 {
 "t": "end",
@@ -95,16 +117,22 @@ window.REELS = [
 "say": "Vamos con dos programas, dos juegos de ficheros. Se usan dos herramientas con propósitos distintos. LTspice simula el circuito: el esquema es un.asc, los símbolos.asy, los modelos.lib/.mod y los resultados.raw."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Dos programas, dos juegos de…",
 "items": [
 "Se usan dos herramientas con propósitos distintos.",
-"LTspice simula el circuito: el esquema es un .asc , los símbolos .asy , los modelos .lib/.mod…",
-"DipTrace diseña la placa: esquemático .dch , librería de componentes .eli , librería de…"
+"LTspice simula el circuito: el esquema es un .asc , los símbolos .asy , los…",
+"DipTrace diseña la placa: esquemático .dch , librería de componentes .eli …"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se usan dos herramientas con propósitos distintos. La segunda: LTspice simula el circuito: el esquema es un.asc, los símbolos.asy, los modelos.lib/.mod y los resultados.raw. Y la tercera: dipTrace diseña la placa: esquemático.dch, librería de componentes.eli, librería de patrones (huellas).lib y la placa.dip."
+"say": "La primera idea es esta: se usan dos herramientas con propósitos distintos. La segunda: LTspice simula el circuito: el esquema es un.asc, los símbolos.asy, los modelos.lib/.mod y los resultados.raw. Y la tercera: dipTrace diseña la placa: esquemático.dch, librería de componentes.eli, librería de patrones (huellas).lib y la placa.dip.",
+"_head": "En pocas ideas",
+"_items": [
+"Se usan dos herramientas con propósitos distintos.",
+"LTspice simula el circuito: el esquema es un .asc , los símbolos .asy , los modelos .lib/.mod…",
+"DipTrace diseña la placa: esquemático .dch , librería de componentes .eli , librería de…"
+]
 },
 {
 "t": "end",
@@ -132,6 +160,14 @@ window.REELS = [
 "d": 6,
 "cap": "Los errores son mucho más baratos de corregir en la simulación que en la placa fabricada.",
 "say": "Vamos con las fases del diseño electrónico. Los errores son mucho más baratos de corregir en la simulación que en la placa fabricada."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El coste de un error crece de forma exponencial a medida que avanza el proyecto, de ahí el valor de la simulación temprana.",
+"say": "Mira esta figura del tema. El coste de un error crece de forma exponencial a medida que avanza el proyecto, de ahí el valor de la simulación temprana."
 },
 {
 "t": "steps",
@@ -182,6 +218,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · El flujo de diseño electrónico."
 },
 {
+"t": "img",
+"src": "reels-img/t1-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Recorre las etapas y comprueba qué fichero produce cada una.",
+"say": "Mira esta figura del tema. Recorre las etapas y comprueba qué fichero produce cada una."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -230,6 +274,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de fuentes de alimentación lineales. Objetivo: dimensionar una fuente lineal completa: transformador, rectificador, condensador de filtro y rizado, que es el problema teórico que aparece en todos los exámenes."
 },
 {
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Entre dos picos de la tensión rectificada el condensador entrega la corriente de carga y su tensión baja; esa bajada es el rizado.",
+"say": "Mira esta figura del tema. Entre dos picos de la tensión rectificada el condensador entrega la corriente de carga y su tensión baja; esa bajada es el rizado."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -270,16 +322,30 @@ window.REELS = [
 "say": "Vamos con la cadena de una fuente lineal: trafo, puente, condensador, regulador. Una fuente lineal tiene cuatro bloques: el transformador baja la tensión de red; el puente rectificador da una onda siempre positiva; el condensador la «alisa» (queda un rizado en diente de sierra); y el regulador da una salida fija. El condensador se carga en el pico y se descarga en el resto del ciclo: la tensión mínima es V_{min}=V_{pico}-V_{r} y debe seguir por encima de lo que el regulador necesita, V_{out}+V_{dropout}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El transformador adapta la tensión, el puente la rectifica, el condensador la alisa y el regulador la estabiliza.",
+"say": "Mira esta figura del tema. El transformador adapta la tensión, el puente la rectifica, el condensador la alisa y el regulador la estabiliza."
+},
+{
+"t": "mapa",
+"head": "La cadena de una fuente lineal…",
 "items": [
-"Una fuente lineal tiene cuatro bloques: el transformador baja la tensión de red; el puente…",
-"El condensador se carga en el pico y se descarga en el resto del ciclo: la tensión mínima es…",
-"El pico no es √2V_{sec} exacto: cada diodo en conducción resta ~0,7 V, y en un puente conducen…"
+"Una fuente lineal tiene cuatro bloques: el transformador baja la tensión de…",
+"El condensador se carga en el pico y se descarga en el resto del ciclo: la…",
+"El pico no es √2V_{sec} exacto: cada diodo en conducción resta ~0,7 V, y en un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una fuente lineal tiene cuatro bloques: el transformador baja la tensión de red; el puente rectificador da una onda siempre positiva; el condensador la «alisa» (queda un rizado en diente de sierra); y el regulador da una salida fija. La segunda: el condensador se carga en el pico y se descarga en el resto del ciclo: la tensión mínima es V_{min}=V_{pico}-V_{r} y debe seguir por encima de lo que el regulador necesita, V_{out}+V_{dropout}. Y la tercera: el pico no es √2V_{sec} exacto: cada diodo en conducción resta ~0,7 V, y en un puente conducen dos a la vez: V_{pico}=√2V_{sec}-1,4 V."
+"say": "La primera idea es esta: una fuente lineal tiene cuatro bloques: el transformador baja la tensión de red; el puente rectificador da una onda siempre positiva; el condensador la «alisa» (queda un rizado en diente de sierra); y el regulador da una salida fija. La segunda: el condensador se carga en el pico y se descarga en el resto del ciclo: la tensión mínima es V_{min}=V_{pico}-V_{r} y debe seguir por encima de lo que el regulador necesita, V_{out}+V_{dropout}. Y la tercera: el pico no es √2V_{sec} exacto: cada diodo en conducción resta ~0,7 V, y en un puente conducen dos a la vez: V_{pico}=√2V_{sec}-1,4 V.",
+"_head": "En pocas ideas",
+"_items": [
+"Una fuente lineal tiene cuatro bloques: el transformador baja la tensión de red; el puente…",
+"El condensador se carga en el pico y se descarga en el resto del ciclo: la tensión mínima es…",
+"El pico no es √2V_{sec} exacto: cada diodo en conducción resta ~0,7 V, y en un puente conducen…"
+]
 },
 {
 "t": "end",
@@ -309,16 +375,22 @@ window.REELS = [
 "say": "Vamos con el rizado y cómo calcular el condensador. Mientras el condensador alimenta la carga (sin ayuda del rectificador) pierde carga Q=It, y la caída es V_{r}=It/C. El tiempo t es lo que dura el hueco entre picos: 10 ms en onda completa (puente, a 50 Hz) y 20 ms en media onda."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El rizado y cómo calcular el…",
 "items": [
-"Mientras el condensador alimenta la carga (sin ayuda del rectificador) pierde carga Q=It, y la…",
-"El tiempo t es lo que dura el hueco entre picos: 10 ms en onda completa (puente, a 50 Hz) y 20…",
+"Mientras el condensador alimenta la carga (sin ayuda del rectificador) pierde…",
+"El tiempo t es lo que dura el hueco entre picos: 10 ms en onda completa…",
 "De ahí C=It/(V_{r})."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: mientras el condensador alimenta la carga (sin ayuda del rectificador) pierde carga Q=It, y la caída es V_{r}=It/C. La segunda: el tiempo t es lo que dura el hueco entre picos: 10 ms en onda completa (puente, a 50 Hz) y 20 ms en media onda. Y la tercera: de ahí C=It/(V_{r})."
+"say": "La primera idea es esta: mientras el condensador alimenta la carga (sin ayuda del rectificador) pierde carga Q=It, y la caída es V_{r}=It/C. La segunda: el tiempo t es lo que dura el hueco entre picos: 10 ms en onda completa (puente, a 50 Hz) y 20 ms en media onda. Y la tercera: de ahí C=It/(V_{r}).",
+"_head": "En pocas ideas",
+"_items": [
+"Mientras el condensador alimenta la carga (sin ayuda del rectificador) pierde carga Q=It, y la…",
+"El tiempo t es lo que dura el hueco entre picos: 10 ms en onda completa (puente, a 50 Hz) y 20…",
+"De ahí C=It/(V_{r})."
+]
 },
 {
 "t": "end",
@@ -386,6 +458,14 @@ window.REELS = [
 "say": "Vamos con cálculo del rectificador y del filtro."
 },
 {
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -446,6 +526,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Fuentes de alimentación lineales."
 },
 {
+"t": "img",
+"src": "reels-img/t2-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia C y la carga: el rizado y la tensión mínima se calculan al instante.",
+"say": "Mira esta figura del tema. Cambia C y la carga: el rizado y la tensión mínima se calculan al instante."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -494,6 +582,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de reguladores: zener, lineales y LDO. Objetivo: elegir y dimensionar el elemento estabilizador: zener con resistencia serie, regulador de tres terminales de la familia 78XX y reguladores de baja caída (LDO) como el LM1117 o el AMS1117."
 },
 {
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cuando el lineal disipa demasiado se pasa a un conmutado. Éste es el elevador: mueve D y mira cómo una bobina y un interruptor sacan más tensión de…",
+"say": "Mira esta figura del tema. Cuando el lineal disipa demasiado se pasa a un conmutado. Éste es el elevador: mueve D y mira cómo una bobina y un interruptor sacan más tensión de la que entra."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -534,16 +630,30 @@ window.REELS = [
 "say": "Vamos con regular es dar una tensión fija aunque cambien la entrada y la carga. El regulador más sencillo es el zener : una resistencia en serie y un zener en paralelo con la carga. El zener fija la tensión y la resistencia se queda con la diferencia."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La resistencia serie limita la corriente y el zener, polarizado en inversa, mantiene su tensión casi constante.",
+"say": "Mira esta figura del tema. La resistencia serie limita la corriente y el zener, polarizado en inversa, mantiene su tensión casi constante."
+},
+{
+"t": "mapa",
+"head": "Regular es dar una tensión fija…",
 "items": [
-"El regulador más sencillo es el zener : una resistencia en serie y un zener en paralelo con la…",
+"El regulador más sencillo es el zener : una resistencia en serie y un zener en…",
 "El zener fija la tensión y la resistencia se queda con la diferencia.",
-"La clave del diseño es el peor caso doble : con la entrada mínima y la carga máxima el zener…"
+"La clave del diseño es el peor caso doble : con la entrada mínima y la carga…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el regulador más sencillo es el zener : una resistencia en serie y un zener en paralelo con la carga. La segunda: el zener fija la tensión y la resistencia se queda con la diferencia. Y la tercera: la clave del diseño es el peor caso doble : con la entrada mínima y la carga máxima el zener aún debe conducir (I_{Z,min}); con la entrada máxima y la carga desconectada, toda la corriente va al zener y no debe superar I_{ZRM} ni su potencia."
+"say": "La primera idea es esta: el regulador más sencillo es el zener : una resistencia en serie y un zener en paralelo con la carga. La segunda: el zener fija la tensión y la resistencia se queda con la diferencia. Y la tercera: la clave del diseño es el peor caso doble : con la entrada mínima y la carga máxima el zener aún debe conducir (I_{Z,min}); con la entrada máxima y la carga desconectada, toda la corriente va al zener y no debe superar I_{ZRM} ni su potencia.",
+"_head": "En pocas ideas",
+"_items": [
+"El regulador más sencillo es el zener : una resistencia en serie y un zener en paralelo con la…",
+"El zener fija la tensión y la resistencia se queda con la diferencia.",
+"La clave del diseño es el peor caso doble : con la entrada mínima y la carga máxima el zener…"
+]
 },
 {
 "t": "end",
@@ -573,16 +683,30 @@ window.REELS = [
 "say": "Vamos con reguladores lineales: potencia perdida y caída mínima. Un regulador lineal (78xx, LM317, LDO) se comporta como una resistencia variable en serie con la carga: «quema» la diferencia de tensión. Potencia disipada: P_{d}=(V_{in}-V_{out})(I_{L}+I_{Q}) y rendimiento η≈ V_{out}/V_{in}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Por debajo de V_out más la caída mínima el regulador deja de regular; los LDO necesitan muy poco margen y desperdician menos.",
+"say": "Mira esta figura del tema. Por debajo de V_out más la caída mínima el regulador deja de regular; los LDO necesitan muy poco margen y desperdician menos."
+},
+{
+"t": "mapa",
+"head": "Reguladores lineales: potencia…",
 "items": [
-"Un regulador lineal (78xx, LM317, LDO) se comporta como una resistencia variable en serie con…",
-"Potencia disipada: P_{d}=(V_{in}-V_{out})(I_{L}+I_{Q}) y rendimiento η≈ V_{out}/V_{in}.",
-"Necesita una caída mínima (dropout): 2 V típico en un 7805, 0,2–0,5 V en un LDO; si la entrada…"
+"Un regulador lineal (78xx, LM317, LDO) se comporta como una resistencia…",
+"Potencia disipada: P_{d}=(V_{in}-V_{out})(I_{L}+I_{Q}) y rendimiento η≈…",
+"Necesita una caída mínima (dropout): 2 V típico en un 7805, 0,2–0,5 V en un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un regulador lineal (78xx, LM317, LDO) se comporta como una resistencia variable en serie con la carga: «quema» la diferencia de tensión. La segunda: potencia disipada: P_{d}=(V_{in}-V_{out})(I_{L}+I_{Q}) y rendimiento η≈ V_{out}/V_{in}. Y la tercera: necesita una caída mínima (dropout): 2 V típico en un 7805, 0,2–0,5 V en un LDO; si la entrada baja de V_{out}+V_{dropout}, la salida deja de estar regulada."
+"say": "La primera idea es esta: un regulador lineal (78xx, LM317, LDO) se comporta como una resistencia variable en serie con la carga: «quema» la diferencia de tensión. La segunda: potencia disipada: P_{d}=(V_{in}-V_{out})(I_{L}+I_{Q}) y rendimiento η≈ V_{out}/V_{in}. Y la tercera: necesita una caída mínima (dropout): 2 V típico en un 7805, 0,2–0,5 V en un LDO; si la entrada baja de V_{out}+V_{dropout}, la salida deja de estar regulada.",
+"_head": "En pocas ideas",
+"_items": [
+"Un regulador lineal (78xx, LM317, LDO) se comporta como una resistencia variable en serie con…",
+"Potencia disipada: P_{d}=(V_{in}-V_{out})(I_{L}+I_{Q}) y rendimiento η≈ V_{out}/V_{in}.",
+"Necesita una caída mínima (dropout): 2 V típico en un 7805, 0,2–0,5 V en un LDO; si la entrada…"
+]
 },
 {
 "t": "end",
@@ -610,6 +734,14 @@ window.REELS = [
 "d": 6,
 "cap": "Así el zener solo soporta una corriente pequeña.",
 "say": "Vamos con regulador zener con transistor. Un zener fija la tensión de referencia, y un transistor en serie suministra la corriente de carga. Así el zener solo soporta una corriente pequeña."
+},
+{
+"t": "img",
+"src": "reels-img/t3-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: valor máximo de R, valor normalizado y comprobación de corrientes y potencias.",
+"say": "Mira esta figura del tema. Sube el paso: valor máximo de R, valor normalizado y comprobación de corrientes y potencias."
 },
 {
 "t": "tex",
@@ -658,16 +790,22 @@ window.REELS = [
 "say": "Vamos con regulador LDO. Un LDO (low dropout) funciona con una diferencia de tensión de pocas décimas de voltio. Es la opción cuando la batería o la fuente tienen poco margen."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Regulador LDO",
 "items": [
-"Un LDO (low dropout) funciona con una diferencia de tensión de pocas décimas de voltio.",
+"Un LDO (low dropout) funciona con una diferencia de tensión de pocas décimas de…",
 "Es la opción cuando la batería o la fuente tienen poco margen.",
-"Atención a la corriente de reposo y a la estabilidad (condensador de salida con ESR adecuado)."
+"Atención a la corriente de reposo y a la estabilidad (condensador de salida con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un LDO (low dropout) funciona con una diferencia de tensión de pocas décimas de voltio. La segunda: es la opción cuando la batería o la fuente tienen poco margen. Y la tercera: atención a la corriente de reposo y a la estabilidad (condensador de salida con ESR adecuado)."
+"say": "La primera idea es esta: un LDO (low dropout) funciona con una diferencia de tensión de pocas décimas de voltio. La segunda: es la opción cuando la batería o la fuente tienen poco margen. Y la tercera: atención a la corriente de reposo y a la estabilidad (condensador de salida con ESR adecuado).",
+"_head": "En pocas ideas",
+"_items": [
+"Un LDO (low dropout) funciona con una diferencia de tensión de pocas décimas de voltio.",
+"Es la opción cuando la batería o la fuente tienen poco margen.",
+"Atención a la corriente de reposo y a la estabilidad (condensador de salida con ESR adecuado)."
+]
 },
 {
 "t": "text",
@@ -703,6 +841,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Reguladores: zener, lineales y LDO."
+},
+{
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Varía la tensión de entrada y la carga: observa la corriente del zener y la potencia disipada.",
+"say": "Mira esta figura del tema. Varía la tensión de entrada y la carga: observa la corriente del zener y la potencia disipada."
 },
 {
 "t": "steps",
@@ -753,16 +899,30 @@ window.REELS = [
 "say": "Vamos con regulador zener: cálculo de la resistencia serie. La resistencia serie de un zener se calcula para la peor situación (entrada mínima) y se comprueba en la máxima. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Regulador zener: cálculo de la…",
 "items": [
-"La resistencia serie de un zener se calcula para la peor situación (entrada mínima) y se…",
+"La resistencia serie de un zener se calcula para la peor situación (entrada…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la resistencia serie de un zener se calcula para la peor situación (entrada mínima) y se comprueba en la máxima. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: la resistencia serie de un zener se calcula para la peor situación (entrada mínima) y se comprueba en la máxima. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"La resistencia serie de un zener se calcula para la peor situación (entrada mínima) y se…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -790,6 +950,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: calcular si un componente necesita disipador y cuál, con el modelo de resistencias térmicas en serie entre la unión y el ambiente.",
 "say": "En un minuto, lo esencial de cálculo térmico y disipadores. Objetivo: calcular si un componente necesita disipador y cuál, con el modelo de resistencias térmicas en serie entre la unión y el ambiente."
+},
+{
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La temperatura de la unión es la ambiente más la potencia por la suma de resistencias térmicas desde la unión al aire.",
+"say": "Mira esta figura del tema. La temperatura de la unión es la ambiente más la potencia por la suma de resistencias térmicas desde la unión al aire."
 },
 {
 "t": "steps",
@@ -832,16 +1000,30 @@ window.REELS = [
 "say": "Vamos con el calor es una corriente y las resistencias térmicas se suman. La analogía térmica es idéntica a la eléctrica: potencia disipada P_{d} = corriente, temperatura = tensión, y resistencia térmica R_{th} (°C/W) = resistencia. Del chip (unión) al aire hay tres tramos en serie: unión–cápsula R_{jc}, cápsula–disipador R_{cs} (pasta térmica o mica) y disipador–ambiente R_{sa}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Prueba con y sin disipador: sin él, un TO-220 con 4 W supera con mucho los 125 °C.",
+"say": "Mira esta figura del tema. Prueba con y sin disipador: sin él, un TO-220 con 4 W supera con mucho los 125 °C."
+},
+{
+"t": "mapa",
+"head": "El calor es una corriente y las…",
 "items": [
-"La analogía térmica es idéntica a la eléctrica: potencia disipada P_{d} = corriente …",
-"Del chip (unión) al aire hay tres tramos en serie: unión–cápsula R_{jc}, cápsula–disipador…",
+"La analogía térmica es idéntica a la eléctrica: potencia disipada P_{d} =…",
+"Del chip (unión) al aire hay tres tramos en serie: unión–cápsula R_{jc}…",
 "Por tanto: T_{j}=T_{a}+P_{d}(R_{jc}+R_{cs}+R_{sa})."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la analogía térmica es idéntica a la eléctrica: potencia disipada P_{d} = corriente, temperatura = tensión, y resistencia térmica R_{th} (°C/W) = resistencia. La segunda: del chip (unión) al aire hay tres tramos en serie: unión–cápsula R_{jc}, cápsula–disipador R_{cs} (pasta térmica o mica) y disipador–ambiente R_{sa}. Y la tercera: por tanto: T_{j}=T_{a}+P_{d}(R_{jc}+R_{cs}+R_{sa})."
+"say": "La primera idea es esta: la analogía térmica es idéntica a la eléctrica: potencia disipada P_{d} = corriente, temperatura = tensión, y resistencia térmica R_{th} (°C/W) = resistencia. La segunda: del chip (unión) al aire hay tres tramos en serie: unión–cápsula R_{jc}, cápsula–disipador R_{cs} (pasta térmica o mica) y disipador–ambiente R_{sa}. Y la tercera: por tanto: T_{j}=T_{a}+P_{d}(R_{jc}+R_{cs}+R_{sa}).",
+"_head": "En pocas ideas",
+"_items": [
+"La analogía térmica es idéntica a la eléctrica: potencia disipada P_{d} = corriente …",
+"Del chip (unión) al aire hay tres tramos en serie: unión–cápsula R_{jc}, cápsula–disipador…",
+"Por tanto: T_{j}=T_{a}+P_{d}(R_{jc}+R_{cs}+R_{sa})."
+]
 },
 {
 "t": "end",
@@ -871,15 +1053,20 @@ window.REELS = [
 "say": "Vamos con método de elección del disipador. Pasos: (1) calcula P_{d} en el peor caso (por ejemplo (V_{in,max}-V_{out})I_{max}); (2) fija T_{j,max} (125 °C en silicio comercial, mejor diseñar a 100 °C) y la T_{a} más alta del equipo (con el aire caliente dentro de la caja); (3) calcula R_{th,max}=(T_{j,max}-T_{a})/(P_{d}); (4) resta R_{jc} y R_{cs}: lo que queda es la R_{sa} máxima que debe tener el disipador; (5) elige uno comercial con R_{sa} menor. Siempre se redondea hacia abajo (más disipador, no menos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Método de elección del disipador",
 "items": [
-"Pasos: (1) calcula P_{d} en el peor caso (por ejemplo (V_{in,max}-V_{out})I_{max}); (2) fija…",
+"Pasos: (1) calcula P_{d} en el peor caso (por ejemplo…",
 "Siempre se redondea hacia abajo (más disipador, no menos)."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: pasos: (1) calcula P_{d} en el peor caso (por ejemplo (V_{in,max}-V_{out})I_{max}); (2) fija T_{j,max} (125 °C en silicio comercial, mejor diseñar a 100 °C) y la T_{a} más alta del equipo (con el aire caliente dentro de la caja); (3) calcula R_{th,max}=(T_{j,max}-T_{a})/(P_{d}); (4) resta R_{jc} y R_{cs}: lo que queda es la R_{sa} máxima que debe tener el disipador; (5) elige uno comercial con R_{sa} menor. La segunda: siempre se redondea hacia abajo (más disipador, no menos)."
+"say": "La primera idea es esta: pasos: (1) calcula P_{d} en el peor caso (por ejemplo (V_{in,max}-V_{out})I_{max}); (2) fija T_{j,max} (125 °C en silicio comercial, mejor diseñar a 100 °C) y la T_{a} más alta del equipo (con el aire caliente dentro de la caja); (3) calcula R_{th,max}=(T_{j,max}-T_{a})/(P_{d}); (4) resta R_{jc} y R_{cs}: lo que queda es la R_{sa} máxima que debe tener el disipador; (5) elige uno comercial con R_{sa} menor. La segunda: siempre se redondea hacia abajo (más disipador, no menos).",
+"_head": "En pocas ideas",
+"_items": [
+"Pasos: (1) calcula P_{d} en el peor caso (por ejemplo (V_{in,max}-V_{out})I_{max}); (2) fija…",
+"Siempre se redondea hacia abajo (más disipador, no menos)."
+]
 },
 {
 "t": "end",
@@ -906,6 +1093,14 @@ window.REELS = [
 "d": 6,
 "cap": "La temperatura de la unión no debe superar el límite T_{j} del fabricante, y para evitarlo se usa un disipador.",
 "say": "Vamos con potencia disipada y temperatura. Todo componente que disipa potencia se calienta. La temperatura de la unión no debe superar el límite T_{j} del fabricante, y para evitarlo se usa un disipador."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Por encima de cierta temperatura ambiente el componente debe trabajar con menos potencia para no superar su temperatura de unión máxima.",
+"say": "Mira esta figura del tema. Por encima de cierta temperatura ambiente el componente debe trabajar con menos potencia para no superar su temperatura de unión máxima."
 },
 {
 "t": "tex",
@@ -966,6 +1161,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Cálculo térmico y disipadores."
 },
 {
+"t": "img",
+"src": "reels-img/t4-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1014,15 +1217,20 @@ window.REELS = [
 "say": "Vamos con elegir un disipador, paso a paso. El calor de un componente sigue un camino de resistencias térmicas en serie, igual que la corriente en un circuito. Con la potencia disipada y la temperatura máxima de la unión se obtiene la resistencia que debe tener el disipador."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Elegir un disipador, paso a paso",
 "items": [
-"El calor de un componente sigue un camino de resistencias térmicas en serie, igual que la…",
-"Con la potencia disipada y la temperatura máxima de la unión se obtiene la resistencia que…"
+"El calor de un componente sigue un camino de resistencias térmicas en serie…",
+"Con la potencia disipada y la temperatura máxima de la unión se obtiene la…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el calor de un componente sigue un camino de resistencias térmicas en serie, igual que la corriente en un circuito. La segunda: con la potencia disipada y la temperatura máxima de la unión se obtiene la resistencia que debe tener el disipador."
+"say": "La primera idea es esta: el calor de un componente sigue un camino de resistencias térmicas en serie, igual que la corriente en un circuito. La segunda: con la potencia disipada y la temperatura máxima de la unión se obtiene la resistencia que debe tener el disipador.",
+"_head": "En pocas ideas",
+"_items": [
+"El calor de un componente sigue un camino de resistencias térmicas en serie, igual que la…",
+"Con la potencia disipada y la temperatura máxima de la unión se obtiene la resistencia que…"
+]
 },
 {
 "t": "text",
@@ -1057,6 +1265,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: manejar LTspice: dibujar el esquema, elegir el análisis adecuado (.op, .tran, .ac, .dc, .noise), leer los resultados y hacer análisis…",
 "say": "En un minuto, lo esencial de simulación con LTspice. Objetivo: manejar LTspice: dibujar el esquema, elegir el análisis adecuado (.op,.tran,.ac,.dc,.noise), leer los resultados y hacer análisis estadístico con Monte Carlo."
+},
+{
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En el análisis AC el resultado es un diagrama de Bode: la frecuencia de corte está donde la ganancia cae 3 dB.",
+"say": "Mira esta figura del tema. En el análisis AC el resultado es un diagrama de Bode: la frecuencia de corte está donde la ganancia cae 3 dB."
 },
 {
 "t": "steps",
@@ -1099,16 +1315,30 @@ window.REELS = [
 "say": "Vamos con elegir el análisis: qué quieres ver. LTspice resuelve el mismo circuito de maneras distintas según la directiva que escribas. Un solo esquema vale para todos; lo que cambia es la directiva y las fuentes (para.ac la fuente debe llevar AC 1 )."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada directiva de simulación responde a una pregunta distinta: qué valores hay en reposo, cómo varía con una fuente, cómo evoluciona en el tiempo o…",
+"say": "Mira esta figura del tema. Cada directiva de simulación responde a una pregunta distinta: qué valores hay en reposo, cómo varía con una fuente, cómo evoluciona en el tiempo o cómo responde en frecuencia."
+},
+{
+"t": "mapa",
+"head": "Elegir el análisis: qué quieres…",
 "items": [
-"LTspice resuelve el mismo circuito de maneras distintas según la directiva que escribas.",
-"Pregúntate qué quieres saber : ¿la tensión de reposo? → .op ; ¿cómo evoluciona en el tiempo? →…",
-"Un solo esquema vale para todos; lo que cambia es la directiva y las fuentes (para .ac la…"
+"LTspice resuelve el mismo circuito de maneras distintas según la directiva que…",
+"Pregúntate qué quieres saber : ¿la tensión de reposo? → .op ; ¿cómo evoluciona…",
+"Un solo esquema vale para todos; lo que cambia es la directiva y las fuentes…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: LTspice resuelve el mismo circuito de maneras distintas según la directiva que escribas. La segunda: pregúntate qué quieres saber : ¿la tensión de reposo? →.op; ¿cómo evoluciona en el tiempo? →.tran; ¿cómo responde a cada frecuencia? →.ac; ¿la curva característica de un dispositivo? →.dc; ¿el ruido? →.noise; ¿cómo cambia al variar un valor? →.step. Y la tercera: un solo esquema vale para todos; lo que cambia es la directiva y las fuentes (para.ac la fuente debe llevar AC 1 )."
+"say": "La primera idea es esta: LTspice resuelve el mismo circuito de maneras distintas según la directiva que escribas. La segunda: pregúntate qué quieres saber : ¿la tensión de reposo? →.op; ¿cómo evoluciona en el tiempo? →.tran; ¿cómo responde a cada frecuencia? →.ac; ¿la curva característica de un dispositivo? →.dc; ¿el ruido? →.noise; ¿cómo cambia al variar un valor? →.step. Y la tercera: un solo esquema vale para todos; lo que cambia es la directiva y las fuentes (para.ac la fuente debe llevar AC 1 ).",
+"_head": "En pocas ideas",
+"_items": [
+"LTspice resuelve el mismo circuito de maneras distintas según la directiva que escribas.",
+"Pregúntate qué quieres saber : ¿la tensión de reposo? → .op ; ¿cómo evoluciona en el tiempo? →…",
+"Un solo esquema vale para todos; lo que cambia es la directiva y las fuentes (para .ac la…"
+]
 },
 {
 "t": "end",
@@ -1138,16 +1368,22 @@ window.REELS = [
 "say": "Vamos con transitorio, barridos y tolerancias. En.tran 0 20m 0 10u los números son: tiempo inicial de guardado (0), tiempo final (20 ms), tiempo en que se empieza a guardar (0) y paso máximo (10 µs). Regla: usar al menos 100–200 puntos por periodo de la señal más rápida, y simular varios periodos hasta que el régimen sea estacionario."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Transitorio, barridos y…",
 "items": [
-"En .tran 0 20m 0 10u los números son: tiempo inicial de guardado (0), tiempo final (20 ms)…",
-"Regla: usar al menos 100–200 puntos por periodo de la señal más rápida, y simular varios…",
-"Con .ac dec 100 1 1Meg : 100 puntos por década entre 1 Hz y 1 MHz, es decir, 600 puntos."
+"En .tran 0 20m 0 10u los números son: tiempo inicial de guardado (0), tiempo…",
+"Regla: usar al menos 100–200 puntos por periodo de la señal más rápida, y…",
+"Con .ac dec 100 1 1Meg : 100 puntos por década entre 1 Hz y 1 MHz, es decir…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en.tran 0 20m 0 10u los números son: tiempo inicial de guardado (0), tiempo final (20 ms), tiempo en que se empieza a guardar (0) y paso máximo (10 µs). La segunda: regla: usar al menos 100–200 puntos por periodo de la señal más rápida, y simular varios periodos hasta que el régimen sea estacionario. Y la tercera: con.ac dec 100 1 1Meg : 100 puntos por década entre 1 Hz y 1 MHz, es decir, 600 puntos."
+"say": "La primera idea es esta: en.tran 0 20m 0 10u los números son: tiempo inicial de guardado (0), tiempo final (20 ms), tiempo en que se empieza a guardar (0) y paso máximo (10 µs). La segunda: regla: usar al menos 100–200 puntos por periodo de la señal más rápida, y simular varios periodos hasta que el régimen sea estacionario. Y la tercera: con.ac dec 100 1 1Meg : 100 puntos por década entre 1 Hz y 1 MHz, es decir, 600 puntos.",
+"_head": "En pocas ideas",
+"_items": [
+"En .tran 0 20m 0 10u los números son: tiempo inicial de guardado (0), tiempo final (20 ms)…",
+"Regla: usar al menos 100–200 puntos por periodo de la señal más rápida, y simular varios…",
+"Con .ac dec 100 1 1Meg : 100 puntos por década entre 1 Hz y 1 MHz, es decir, 600 puntos."
+]
 },
 {
 "t": "end",
@@ -1175,6 +1411,14 @@ window.REELS = [
 "d": 6,
 "cap": "LTspice es una versión gratuita muy usada.",
 "say": "Vamos con qué es una simulación SPICE. SPICE resuelve las ecuaciones del circuito (nudos, mallas y modelos de componentes) para obtener tensiones y corrientes. LTspice es una versión gratuita muy usada."
+},
+{
+"t": "img",
+"src": "reels-img/t5-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Modifica R y C: la frecuencia de corte y los −3 dB se mueven.",
+"say": "Mira esta figura del tema. Modifica R y C: la frecuencia de corte y los −3 dB se mueven."
 },
 {
 "t": "steps",
@@ -1225,6 +1469,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Simulación con LTspice."
 },
 {
+"t": "img",
+"src": "reels-img/t5-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1273,6 +1525,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de captura de esquemáticos y creación de componentes. Objetivo: crear símbolos y librerías propias en DipTrace, capturar un esquema correcto y entender la relación entre símbolo, huella y netlist."
 },
 {
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El símbolo sirve para dibujar el esquema; la huella enlaza cada pin con su pad físico en la placa.",
+"say": "Mira esta figura del tema. El símbolo sirve para dibujar el esquema; la huella enlaza cada pin con su pad físico en la placa."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1313,16 +1573,30 @@ window.REELS = [
 "say": "Vamos con símbolo y patrón: dos mitades de un componente. Un componente en DipTrace tiene dos partes que se crean por separado y luego se enlazan. El símbolo (en la librería.eli ) es su dibujo en el esquema: la forma, los pines con su nombre y número y el tipo de pin."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Símbolo y patrón: dos mitades…",
 "items": [
-"Un componente en DipTrace tiene dos partes que se crean por separado y luego se enlazan.",
-"El símbolo (en la librería .eli ) es su dibujo en el esquema: la forma, los pines con su…",
-"El patrón o huella (en la librería .lib ) es lo que se ve en la placa: las pastillas (pads) y…"
+"Un componente en DipTrace tiene dos partes que se crean por separado y luego se…",
+"El símbolo (en la librería .eli ) es su dibujo en el esquema: la forma, los…",
+"El patrón o huella (en la librería .lib ) es lo que se ve en la placa: las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un componente en DipTrace tiene dos partes que se crean por separado y luego se enlazan. La segunda: el símbolo (en la librería.eli ) es su dibujo en el esquema: la forma, los pines con su nombre y número y el tipo de pin. Y la tercera: el patrón o huella (en la librería.lib ) es lo que se ve en la placa: las pastillas (pads) y su distancia, el taladro y el contorno de serigrafía."
+"say": "La primera idea es esta: un componente en DipTrace tiene dos partes que se crean por separado y luego se enlazan. La segunda: el símbolo (en la librería.eli ) es su dibujo en el esquema: la forma, los pines con su nombre y número y el tipo de pin. Y la tercera: el patrón o huella (en la librería.lib ) es lo que se ve en la placa: las pastillas (pads) y su distancia, el taladro y el contorno de serigrafía.",
+"_head": "En pocas ideas",
+"_items": [
+"Un componente en DipTrace tiene dos partes que se crean por separado y luego se enlazan.",
+"El símbolo (en la librería .eli ) es su dibujo en el esquema: la forma, los pines con su…",
+"El patrón o huella (en la librería .lib ) es lo que se ve en la placa: las pastillas (pads) y…"
+]
 },
 {
 "t": "end",
@@ -1352,16 +1626,30 @@ window.REELS = [
 "say": "Vamos con pasos para crear un componente y comprobar el esquema. Receta de examen: Component Editor → componente nuevo → nombre y referencia (R, C, U, Q…) → dibujar la forma → añadir pines (número, nombre, tipo) → asignar el patrón → guardar en la librería indicada. El tipo de pin importa para el ERC : si una salida se une a otra salida, o un pin de alimentación se declara como entrada, la comprobación avisa."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las etiquetas de red conectan puntos distantes y la comprobación de reglas eléctricas detecta errores antes de pasar a la placa.",
+"say": "Mira esta figura del tema. Las etiquetas de red conectan puntos distantes y la comprobación de reglas eléctricas detecta errores antes de pasar a la placa."
+},
+{
+"t": "mapa",
+"head": "Pasos para crear un componente…",
 "items": [
-"Receta de examen: Component Editor → componente nuevo → nombre y referencia (R, C, U, Q…) →…",
-"El tipo de pin importa para el ERC : si una salida se une a otra salida, o un pin de…",
-"Antes de pasar a placa se ejecutan el ERC y la comprobación de netlist; luego Convert to PCB ."
+"Receta de examen: Component Editor → componente nuevo → nombre y referencia (R…",
+"El tipo de pin importa para el ERC : si una salida se une a otra salida, o un…",
+"Antes de pasar a placa se ejecutan el ERC y la comprobación de netlist; luego…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta de examen: Component Editor → componente nuevo → nombre y referencia (R, C, U, Q…) → dibujar la forma → añadir pines (número, nombre, tipo) → asignar el patrón → guardar en la librería indicada. La segunda: el tipo de pin importa para el ERC : si una salida se une a otra salida, o un pin de alimentación se declara como entrada, la comprobación avisa. Y la tercera: antes de pasar a placa se ejecutan el ERC y la comprobación de netlist; luego Convert to PCB."
+"say": "La primera idea es esta: receta de examen: Component Editor → componente nuevo → nombre y referencia (R, C, U, Q…) → dibujar la forma → añadir pines (número, nombre, tipo) → asignar el patrón → guardar en la librería indicada. La segunda: el tipo de pin importa para el ERC : si una salida se une a otra salida, o un pin de alimentación se declara como entrada, la comprobación avisa. Y la tercera: antes de pasar a placa se ejecutan el ERC y la comprobación de netlist; luego Convert to PCB.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta de examen: Component Editor → componente nuevo → nombre y referencia (R, C, U, Q…) →…",
+"El tipo de pin importa para el ERC : si una salida se une a otra salida, o un pin de…",
+"Antes de pasar a placa se ejecutan el ERC y la comprobación de netlist; luego Convert to PCB ."
+]
 },
 {
 "t": "end",
@@ -1389,6 +1677,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con esquemático y símbolo."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia el tipo de encapsulado y observa cómo se reparten los pines y las pastillas.",
+"say": "Mira esta figura del tema. Cambia el tipo de encapsulado y observa cómo se reparten los pines y las pastillas."
 },
 {
 "t": "steps",
@@ -1494,6 +1790,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de componentes SMD y encapsulados. Objetivo: conocer los tamaños y códigos de los componentes de montaje superficial, sus ventajas frente al through-hole y lo que implican para el diseño y el montaje de la placa."
 },
 {
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El código de cuatro cifras indica largo y ancho en centésimas de pulgada; elegir tamaño es compromiso entre densidad y facilidad de montaje.",
+"say": "Mira esta figura del tema. El código de cuatro cifras indica largo y ancho en centésimas de pulgada; elegir tamaño es compromiso entre densidad y facilidad de montaje."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1534,16 +1838,30 @@ window.REELS = [
 "say": "Vamos con los códigos de los componentes SMD. En SMD no hay espacio para bandas de colores: se imprime un código numérico. En resistencias de 3 cifras, las dos primeras son significativas y la tercera es el número de ceros: 473 = 47 × 10³ = 47 kΩ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Los códigos de los componentes…",
 "items": [
 "En SMD no hay espacio para bandas de colores: se imprime un código numérico.",
-"En resistencias de 3 cifras , las dos primeras son significativas y la tercera es el número de…",
+"En resistencias de 3 cifras , las dos primeras son significativas y la tercera…",
 "Si aparece la letra R, es la coma: 4R7 = 4,7 Ω ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en SMD no hay espacio para bandas de colores: se imprime un código numérico. La segunda: en resistencias de 3 cifras, las dos primeras son significativas y la tercera es el número de ceros: 473 = 47 × 10³ = 47 kΩ. Y la tercera: si aparece la letra R, es la coma: 4R7 = 4,7 Ω."
+"say": "La primera idea es esta: en SMD no hay espacio para bandas de colores: se imprime un código numérico. La segunda: en resistencias de 3 cifras, las dos primeras son significativas y la tercera es el número de ceros: 473 = 47 × 10³ = 47 kΩ. Y la tercera: si aparece la letra R, es la coma: 4R7 = 4,7 Ω.",
+"_head": "En pocas ideas",
+"_items": [
+"En SMD no hay espacio para bandas de colores: se imprime un código numérico.",
+"En resistencias de 3 cifras , las dos primeras son significativas y la tercera es el número de…",
+"Si aparece la letra R, es la coma: 4R7 = 4,7 Ω ."
+]
 },
 {
 "t": "end",
@@ -1573,16 +1891,30 @@ window.REELS = [
 "say": "Vamos con tamaño, potencia y proceso de soldadura. El tamaño del encapsulado fija también la potencia : 0402 → 1/16 W; 0603 → 0,1 W; 0805 → 1/8 W; 1206 → 1/4 W; 2512 → 1 W. Para elegirlo: calcula P=V^{2}/R y deja un margen del 50 % o más."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia el valor y el tamaño: se calcula el código impreso y la potencia máxima.",
+"say": "Mira esta figura del tema. Cambia el valor y el tamaño: se calcula el código impreso y la potencia máxima."
+},
+{
+"t": "mapa",
+"head": "Tamaño, potencia y proceso de…",
 "items": [
-"El tamaño del encapsulado fija también la potencia : 0402 → 1/16 W; 0603 → 0,1 W; 0805 → 1/8…",
+"El tamaño del encapsulado fija también la potencia : 0402 → 1/16 W; 0603 → 0,1…",
 "Para elegirlo: calcula P=V^{2}/R y deja un margen del 50 % o más.",
-"Los integrados vienen en SOT-23 (transistores), SOT-223 y DPAK (reguladores con pastilla…"
+"Los integrados vienen en SOT-23 (transistores), SOT-223 y DPAK (reguladores con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el tamaño del encapsulado fija también la potencia : 0402 → 1/16 W; 0603 → 0,1 W; 0805 → 1/8 W; 1206 → 1/4 W; 2512 → 1 W. La segunda: para elegirlo: calcula P=V^{2}/R y deja un margen del 50 % o más. Y la tercera: los integrados vienen en SOT-23 (transistores), SOT-223 y DPAK (reguladores con pastilla térmica), SOIC, TSSOP, QFP, QFN y BGA; y sus equivalentes en agujero pasante son DIP, TO-92, TO-220 y TO-3."
+"say": "La primera idea es esta: el tamaño del encapsulado fija también la potencia : 0402 → 1/16 W; 0603 → 0,1 W; 0805 → 1/8 W; 1206 → 1/4 W; 2512 → 1 W. La segunda: para elegirlo: calcula P=V^{2}/R y deja un margen del 50 % o más. Y la tercera: los integrados vienen en SOT-23 (transistores), SOT-223 y DPAK (reguladores con pastilla térmica), SOIC, TSSOP, QFP, QFN y BGA; y sus equivalentes en agujero pasante son DIP, TO-92, TO-220 y TO-3.",
+"_head": "En pocas ideas",
+"_items": [
+"El tamaño del encapsulado fija también la potencia : 0402 → 1/16 W; 0603 → 0,1 W; 0805 → 1/8…",
+"Para elegirlo: calcula P=V^{2}/R y deja un margen del 50 % o más.",
+"Los integrados vienen en SOT-23 (transistores), SOT-223 y DPAK (reguladores con pastilla…"
+]
 },
 {
 "t": "end",
@@ -1610,6 +1942,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con componentes de montaje superficial."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada familia sirve a un tipo de componente; los QFN y BGA ocultan los contactos bajo el cuerpo y obligan a un montaje más cuidadoso.",
+"say": "Mira esta figura del tema. Cada familia sirve a un tipo de componente; los QFN y BGA ocultan los contactos bajo el cuerpo y obligan a un montaje más cuidadoso."
 },
 {
 "t": "steps",
@@ -1651,15 +1991,20 @@ window.REELS = [
 "say": "Vamos con soldadura y montaje. La soldadura en horno de refusión usa pasta de soldadura sobre los pads, colocación automática y calentamiento controlado. Para prototipo a mano, se usa soldador con punta fina y flujo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Soldadura y montaje",
 "items": [
-"La soldadura en horno de refusión usa pasta de soldadura sobre los pads, colocación automática…",
+"La soldadura en horno de refusión usa pasta de soldadura sobre los pads…",
 "Para prototipo a mano, se usa soldador con punta fina y flujo."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la soldadura en horno de refusión usa pasta de soldadura sobre los pads, colocación automática y calentamiento controlado. La segunda: para prototipo a mano, se usa soldador con punta fina y flujo."
+"say": "La primera idea es esta: la soldadura en horno de refusión usa pasta de soldadura sobre los pads, colocación automática y calentamiento controlado. La segunda: para prototipo a mano, se usa soldador con punta fina y flujo.",
+"_head": "En pocas ideas",
+"_items": [
+"La soldadura en horno de refusión usa pasta de soldadura sobre los pads, colocación automática…",
+"Para prototipo a mano, se usa soldador con punta fina y flujo."
+]
 },
 {
 "t": "text",
@@ -1744,6 +2089,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de filtros pasivos y activos. Objetivo: diseñar filtros RC pasivos y filtros activos con operacionales: frecuencia de corte, orden, factor Q y lectura del diagrama de Bode."
 },
 {
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La frecuencia de corte depende del producto R·C; por encima de ella la salida cae 20 dB por década.",
+"say": "Mira esta figura del tema. La frecuencia de corte depende del producto R·C; por encima de ella la salida cae 20 dB por década."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1784,16 +2137,30 @@ window.REELS = [
 "say": "Vamos con un filtro es un divisor de tensión que depende de la frecuencia. El filtro RC paso bajo es un divisor con un condensador: a baja frecuencia el condensador es un circuito abierto y todo pasa; a alta es un cortocircuito y no pasa nada. La frecuencia donde pasa justo el 70,7 % (−3 dB) es f_{c}=1/(2π RC)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube K: el pico de resonancia aumenta y, cerca de 3, el filtro se vuelve inestable.",
+"say": "Mira esta figura del tema. Sube K: el pico de resonancia aumenta y, cerca de 3, el filtro se vuelve inestable."
+},
+{
+"t": "mapa",
+"head": "Un filtro es un divisor de…",
 "items": [
-"El filtro RC paso bajo es un divisor con un condensador: a baja frecuencia el condensador es…",
+"El filtro RC paso bajo es un divisor con un condensador: a baja frecuencia el…",
 "La frecuencia donde pasa justo el 70,7 % (−3 dB) es f_{c}=1/(2π RC).",
-"A partir de ahí, la ganancia cae 20 dB por década (la señal se divide por 10 cada vez que la…"
+"A partir de ahí, la ganancia cae 20 dB por década (la señal se divide por 10…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el filtro RC paso bajo es un divisor con un condensador: a baja frecuencia el condensador es un circuito abierto y todo pasa; a alta es un cortocircuito y no pasa nada. La segunda: la frecuencia donde pasa justo el 70,7 % (−3 dB) es f_{c}=1/(2π RC). Y la tercera: A partir de ahí, la ganancia cae 20 dB por década (la señal se divide por 10 cada vez que la frecuencia se multiplica por 10), y la fase llega a −90°; en f_{c} vale −45°."
+"say": "La primera idea es esta: el filtro RC paso bajo es un divisor con un condensador: a baja frecuencia el condensador es un circuito abierto y todo pasa; a alta es un cortocircuito y no pasa nada. La segunda: la frecuencia donde pasa justo el 70,7 % (−3 dB) es f_{c}=1/(2π RC). Y la tercera: A partir de ahí, la ganancia cae 20 dB por década (la señal se divide por 10 cada vez que la frecuencia se multiplica por 10), y la fase llega a −90°; en f_{c} vale −45°.",
+"_head": "En pocas ideas",
+"_items": [
+"El filtro RC paso bajo es un divisor con un condensador: a baja frecuencia el condensador es…",
+"La frecuencia donde pasa justo el 70,7 % (−3 dB) es f_{c}=1/(2π RC).",
+"A partir de ahí, la ganancia cae 20 dB por década (la señal se divide por 10 cada vez que la…"
+]
 },
 {
 "t": "end",
@@ -1823,16 +2190,22 @@ window.REELS = [
 "say": "Vamos con filtros activos: Sallen-Key y el factor Q. Un filtro pasivo RC no puede dar una caída más rápida que 20 dB/déc sin cargar la etapa anterior. Con un amplificador operacional se encadenan etapas de segundo orden (40 dB/déc)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Filtros activos: Sallen-Key y…",
 "items": [
-"Un filtro pasivo RC no puede dar una caída más rápida que 20 dB/déc sin cargar la etapa…",
-"Con un amplificador operacional se encadenan etapas de segundo orden (40 dB/déc).",
-"El Sallen-Key con R y C iguales tiene f_{0}=1/(2π RC) y Q=1/(3-K), siendo K=1+R_{b}/R_{a} la…"
+"Un filtro pasivo RC no puede dar una caída más rápida que 20 dB/déc sin cargar…",
+"Con un amplificador operacional se encadenan etapas de segundo orden (40…",
+"El Sallen-Key con R y C iguales tiene f_{0}=1/(2π RC) y Q=1/(3-K), siendo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un filtro pasivo RC no puede dar una caída más rápida que 20 dB/déc sin cargar la etapa anterior. La segunda: con un amplificador operacional se encadenan etapas de segundo orden (40 dB/déc). Y la tercera: el Sallen-Key con R y C iguales tiene f_{0}=1/(2π RC) y Q=1/(3-K), siendo K=1+R_{b}/R_{a} la ganancia del amplificador."
+"say": "La primera idea es esta: un filtro pasivo RC no puede dar una caída más rápida que 20 dB/déc sin cargar la etapa anterior. La segunda: con un amplificador operacional se encadenan etapas de segundo orden (40 dB/déc). Y la tercera: el Sallen-Key con R y C iguales tiene f_{0}=1/(2π RC) y Q=1/(3-K), siendo K=1+R_{b}/R_{a} la ganancia del amplificador.",
+"_head": "En pocas ideas",
+"_items": [
+"Un filtro pasivo RC no puede dar una caída más rápida que 20 dB/déc sin cargar la etapa…",
+"Con un amplificador operacional se encadenan etapas de segundo orden (40 dB/déc).",
+"El Sallen-Key con R y C iguales tiene f_{0}=1/(2π RC) y Q=1/(3-K), siendo K=1+R_{b}/R_{a} la…"
+]
 },
 {
 "t": "end",
@@ -1860,6 +2233,14 @@ window.REELS = [
 "d": 6,
 "cap": "La frecuencia de corte marca el paso entre frecuencias que pasan y las que se atenúan.",
 "say": "Vamos con filtro pasivo: RC. Un filtro pasivo usa solo resistencias, condensadores y bobinas. La frecuencia de corte marca el paso entre frecuencias que pasan y las que se atenúan."
+},
+{
+"t": "img",
+"src": "reels-img/t8-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Según qué banda de frecuencias se quiera conservar, el filtro es de paso bajo, alto, banda o de rechazo.",
+"say": "Mira esta figura del tema. Según qué banda de frecuencias se quiera conservar, el filtro es de paso bajo, alto, banda o de rechazo."
 },
 {
 "t": "tex",
@@ -1921,6 +2302,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Filtros pasivos y activos."
 },
 {
+"t": "img",
+"src": "reels-img/t8-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1969,6 +2358,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de diseño de la PCB: colocación y ruteo. Objetivo: colocar los componentes y rutear la placa con criterio: anchos de pista según corriente, separaciones según tensión, planos de masa, vías y reglas de diseño."
 },
 {
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se sitúan los componentes por bloques funcionales y luego se unen con pistas; las vías permiten cambiar de capa cuando hace falta.",
+"say": "Mira esta figura del tema. Se sitúan los componentes por bloques funcionales y luego se unen con pistas; las vías permiten cambiar de capa cuando hace falta."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2009,15 +2406,28 @@ window.REELS = [
 "say": "Vamos con cuatro reglas que gobiernan una pista. Una pista de cobre es un conductor y obedece cuatro límites, que hay que respetar a la vez: (1) la corriente la calienta: más corriente exige más sección (ancho×espesor); (2) su resistencia R=ρ L/(wt) provoca caída de tensión (criterio: < 3 % en alimentación); (3) la separación con otras pistas depende de la tensión (0,6 mm hasta 50 V; 1,25 mm hasta 170 V; 2,5 mm a 250 V); (4) el fabricante impone mínimos (pista y aislamiento ≥ 0,15 mm, taladro ≥ 0,3 mm). Se calcula cada uno y se coge el más restrictivo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Modifica el ancho y la corriente: observa la elevación de temperatura y la caída de tensión.",
+"say": "Mira esta figura del tema. Modifica el ancho y la corriente: observa la elevación de temperatura y la caída de tensión."
+},
+{
+"t": "mapa",
+"head": "Cuatro reglas que gobiernan una…",
 "items": [
-"Una pista de cobre es un conductor y obedece cuatro límites, que hay que respetar a la vez…",
+"Una pista de cobre es un conductor y obedece cuatro límites, que hay que…",
 "Se calcula cada uno y se coge el más restrictivo."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una pista de cobre es un conductor y obedece cuatro límites, que hay que respetar a la vez: (1) la corriente la calienta: más corriente exige más sección (ancho×espesor); (2) su resistencia R=ρ L/(wt) provoca caída de tensión (criterio: < 3 % en alimentación); (3) la separación con otras pistas depende de la tensión (0,6 mm hasta 50 V; 1,25 mm hasta 170 V; 2,5 mm a 250 V); (4) el fabricante impone mínimos (pista y aislamiento ≥ 0,15 mm, taladro ≥ 0,3 mm). La segunda: se calcula cada uno y se coge el más restrictivo."
+"say": "La primera idea es esta: una pista de cobre es un conductor y obedece cuatro límites, que hay que respetar a la vez: (1) la corriente la calienta: más corriente exige más sección (ancho×espesor); (2) su resistencia R=ρ L/(wt) provoca caída de tensión (criterio: < 3 % en alimentación); (3) la separación con otras pistas depende de la tensión (0,6 mm hasta 50 V; 1,25 mm hasta 170 V; 2,5 mm a 250 V); (4) el fabricante impone mínimos (pista y aislamiento ≥ 0,15 mm, taladro ≥ 0,3 mm). La segunda: se calcula cada uno y se coge el más restrictivo.",
+"_head": "En pocas ideas",
+"_items": [
+"Una pista de cobre es un conductor y obedece cuatro límites, que hay que respetar a la vez…",
+"Se calcula cada uno y se coge el más restrictivo."
+]
 },
 {
 "t": "end",
@@ -2046,16 +2456,22 @@ window.REELS = [
 "say": "Vamos con ancho por corriente y vías. La fórmula de IPC-2221 relaciona la sección con la corriente y el calentamiento permitido: A=(I/(kΔ T^{0,44}))^{1/0,725} (mils²) con k=0,048 en capa externa y 0,024 en interna (la interna se enfría peor); el ancho es w=A/(1,378· oz). Valores de memoria para 35 µm y 10 °C: 1 A ≈ 0,3 mm; 2 A ≈ 0,8 mm; 3 A ≈ 1,4 mm; 5 A ≈ 2,8 mm."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ancho por corriente y vías",
 "items": [
-"La fórmula de IPC-2221 relaciona la sección con la corriente y el calentamiento permitido…",
-"Valores de memoria para 35 µm y 10 °C: 1 A ≈ 0,3 mm; 2 A ≈ 0,8 mm; 3 A ≈ 1,4 mm; 5 A ≈ 2,8 mm.",
-"Una vía de 0,3 mm admite unos 1 A: para más corriente se ponen varias en paralelo."
+"La fórmula de IPC-2221 relaciona la sección con la corriente y el calentamiento…",
+"Valores de memoria para 35 µm y 10 °C: 1 A ≈ 0,3 mm; 2 A ≈ 0,8 mm; 3 A ≈ 1,4…",
+"Una vía de 0,3 mm admite unos 1 A: para más corriente se ponen varias en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la fórmula de IPC-2221 relaciona la sección con la corriente y el calentamiento permitido: A=(I/(kΔ T^{0,44}))^{1/0,725} (mils²) con k=0,048 en capa externa y 0,024 en interna (la interna se enfría peor); el ancho es w=A/(1,378· oz). La segunda: valores de memoria para 35 µm y 10 °C: 1 A ≈ 0,3 mm; 2 A ≈ 0,8 mm; 3 A ≈ 1,4 mm; 5 A ≈ 2,8 mm. Y la tercera: una vía de 0,3 mm admite unos 1 A: para más corriente se ponen varias en paralelo."
+"say": "La primera idea es esta: la fórmula de IPC-2221 relaciona la sección con la corriente y el calentamiento permitido: A=(I/(kΔ T^{0,44}))^{1/0,725} (mils²) con k=0,048 en capa externa y 0,024 en interna (la interna se enfría peor); el ancho es w=A/(1,378· oz). La segunda: valores de memoria para 35 µm y 10 °C: 1 A ≈ 0,3 mm; 2 A ≈ 0,8 mm; 3 A ≈ 1,4 mm; 5 A ≈ 2,8 mm. Y la tercera: una vía de 0,3 mm admite unos 1 A: para más corriente se ponen varias en paralelo.",
+"_head": "En pocas ideas",
+"_items": [
+"La fórmula de IPC-2221 relaciona la sección con la corriente y el calentamiento permitido…",
+"Valores de memoria para 35 µm y 10 °C: 1 A ≈ 0,3 mm; 2 A ≈ 0,8 mm; 3 A ≈ 1,4 mm; 5 A ≈ 2,8 mm.",
+"Una vía de 0,3 mm admite unos 1 A: para más corriente se ponen varias en paralelo."
+]
 },
 {
 "t": "end",
@@ -2124,6 +2540,14 @@ window.REELS = [
 "say": "Vamos con ruteo de pistas."
 },
 {
+"t": "img",
+"src": "reels-img/t9-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Una placa multicapa reserva capas enteras a GND y alimentación; eso baja la impedancia y mejora la integridad de señal.",
+"say": "Mira esta figura del tema. Una placa multicapa reserva capas enteras a GND y alimentación; eso baja la impedancia y mejora la integridad de señal."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2169,6 +2593,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Diseño de la PCB: colocación y…."
+},
+{
+"t": "img",
+"src": "reels-img/t9-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -2219,6 +2651,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de salida a fábrica, DFM y normativa. Objetivo: generar y revisar los ficheros de fabricación (Gerber, Excellon, BOM), entender el diseño para fabricación (DFM) y conocer la normativa que afecta a la placa."
 },
 {
+"t": "img",
+"src": "reels-img/t10-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada fabricante publica sus límites mínimos; el DRC con esas reglas evita rechazos y sobrecostes.",
+"say": "Mira esta figura del tema. Cada fabricante publica sus límites mínimos; el DRC con esas reglas evita rechazos y sobrecostes."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2259,16 +2699,30 @@ window.REELS = [
 "say": "Vamos con del diseño a la placa real: los ficheros de fabricación. Al fabricante no se le envía la placa de DipTrace, sino ficheros neutros: un Gerber (RS-274X) por cada capa (cobre superior.GTL e inferior.GBL, máscaras.GTS/.GBS, serigrafías.GTO/.GBO, pasta.GTP, contorno.GKO ) y los taladros Excellon. Para el montaje se añade el BOM y el fichero de posiciones."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Del diseño a la placa real: los…",
 "items": [
-"Al fabricante no se le envía la placa de DipTrace, sino ficheros neutros: un Gerber (RS-274X)…",
+"Al fabricante no se le envía la placa de DipTrace, sino ficheros neutros: un…",
 "Para el montaje se añade el BOM y el fichero de posiciones .",
-"Antes de enviar conviene abrir los Gerber en un visor y comprobar que se ven todas las capas y…"
+"Antes de enviar conviene abrir los Gerber en un visor y comprobar que se ven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: al fabricante no se le envía la placa de DipTrace, sino ficheros neutros: un Gerber (RS-274X) por cada capa (cobre superior.GTL e inferior.GBL, máscaras.GTS/.GBS, serigrafías.GTO/.GBO, pasta.GTP, contorno.GKO ) y los taladros Excellon. La segunda: para el montaje se añade el BOM y el fichero de posiciones. Y la tercera: antes de enviar conviene abrir los Gerber en un visor y comprobar que se ven todas las capas y que el contorno es el esperado."
+"say": "La primera idea es esta: al fabricante no se le envía la placa de DipTrace, sino ficheros neutros: un Gerber (RS-274X) por cada capa (cobre superior.GTL e inferior.GBL, máscaras.GTS/.GBS, serigrafías.GTO/.GBO, pasta.GTP, contorno.GKO ) y los taladros Excellon. La segunda: para el montaje se añade el BOM y el fichero de posiciones. Y la tercera: antes de enviar conviene abrir los Gerber en un visor y comprobar que se ven todas las capas y que el contorno es el esperado.",
+"_head": "En pocas ideas",
+"_items": [
+"Al fabricante no se le envía la placa de DipTrace, sino ficheros neutros: un Gerber (RS-274X)…",
+"Para el montaje se añade el BOM y el fichero de posiciones .",
+"Antes de enviar conviene abrir los Gerber en un visor y comprobar que se ven todas las capas y…"
+]
 },
 {
 "t": "end",
@@ -2298,16 +2752,22 @@ window.REELS = [
 "say": "Vamos con DFM: diseñar pensando en que se pueda fabricar. DFM (Design For Manufacturing) es comprobar que el diseño cumple las capacidades del fabricante: pista y aislamiento ≥ 0,15 mm, taladro ≥ 0,3 mm, anillo ≥ 0,15 mm. Buenas prácticas: evitar ángulos agudos ( acid traps ), separar la serigrafía de los pads, usar teardrops en las uniones pista–pad y repartir el cobre para que la placa no se deforme."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "DFM: diseñar pensando en que se…",
 "items": [
-"DFM (Design For Manufacturing) es comprobar que el diseño cumple las capacidades del…",
-"Buenas prácticas: evitar ángulos agudos ( acid traps ), separar la serigrafía de los pads…",
-"El acabado importa: HASL (barato, irregular), ENIG (plano, para paso fino, más caro) u OSP…"
+"DFM (Design For Manufacturing) es comprobar que el diseño cumple las…",
+"Buenas prácticas: evitar ángulos agudos ( acid traps ), separar la serigrafía…",
+"El acabado importa: HASL (barato, irregular), ENIG (plano, para paso fino, más…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: DFM (Design For Manufacturing) es comprobar que el diseño cumple las capacidades del fabricante: pista y aislamiento ≥ 0,15 mm, taladro ≥ 0,3 mm, anillo ≥ 0,15 mm. La segunda: buenas prácticas: evitar ángulos agudos ( acid traps ), separar la serigrafía de los pads, usar teardrops en las uniones pista–pad y repartir el cobre para que la placa no se deforme. Y la tercera: el acabado importa: HASL (barato, irregular), ENIG (plano, para paso fino, más caro) u OSP (plano y económico, de vida corta)."
+"say": "La primera idea es esta: DFM (Design For Manufacturing) es comprobar que el diseño cumple las capacidades del fabricante: pista y aislamiento ≥ 0,15 mm, taladro ≥ 0,3 mm, anillo ≥ 0,15 mm. La segunda: buenas prácticas: evitar ángulos agudos ( acid traps ), separar la serigrafía de los pads, usar teardrops en las uniones pista–pad y repartir el cobre para que la placa no se deforme. Y la tercera: el acabado importa: HASL (barato, irregular), ENIG (plano, para paso fino, más caro) u OSP (plano y económico, de vida corta).",
+"_head": "En pocas ideas",
+"_items": [
+"DFM (Design For Manufacturing) es comprobar que el diseño cumple las capacidades del…",
+"Buenas prácticas: evitar ángulos agudos ( acid traps ), separar la serigrafía de los pads…",
+"El acabado importa: HASL (barato, irregular), ENIG (plano, para paso fino, más caro) u OSP…"
+]
 },
 {
 "t": "end",
@@ -2335,6 +2795,14 @@ window.REELS = [
 "d": 6,
 "cap": "Una placa difícil de fabricar cuesta más y tiene más fallos.",
 "say": "Vamos con qué es DFM. DFM (design for manufacturing) es diseñar pensando en cómo se fabricará la placa. Una placa difícil de fabricar cuesta más y tiene más fallos."
+},
+{
+"t": "img",
+"src": "reels-img/t10-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los Gerber describen cobre, máscara y serigrafía; el fichero de taladros y la lista de materiales completan el paquete de fabricación.",
+"say": "Mira esta figura del tema. Los Gerber describen cobre, máscara y serigrafía; el fichero de taladros y la lista de materiales completan el paquete de fabricación."
 },
 {
 "t": "steps",
@@ -2384,15 +2852,20 @@ window.REELS = [
 "say": "Vamos con normativa. La normativa de seguridad y de compatibilidad electromagnética (EMC) exige distancias de aislamiento y filtrado. Comprueba los requisitos del producto antes del diseño, no al final."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Normativa",
 "items": [
-"La normativa de seguridad y de compatibilidad electromagnética (EMC) exige distancias de…",
+"La normativa de seguridad y de compatibilidad electromagnética (EMC) exige…",
 "Comprueba los requisitos del producto antes del diseño, no al final."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la normativa de seguridad y de compatibilidad electromagnética (EMC) exige distancias de aislamiento y filtrado. La segunda: comprueba los requisitos del producto antes del diseño, no al final."
+"say": "La primera idea es esta: la normativa de seguridad y de compatibilidad electromagnética (EMC) exige distancias de aislamiento y filtrado. La segunda: comprueba los requisitos del producto antes del diseño, no al final.",
+"_head": "En pocas ideas",
+"_items": [
+"La normativa de seguridad y de compatibilidad electromagnética (EMC) exige distancias de…",
+"Comprueba los requisitos del producto antes del diseño, no al final."
+]
 },
 {
 "t": "end",
@@ -2419,6 +2892,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Salida a fábrica, DFM y normativa."
+},
+{
+"t": "img",
+"src": "reels-img/t10-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Activa y desactiva capas: es lo que verás en un visor Gerber antes de mandar a fabricar.",
+"say": "Mira esta figura del tema. Activa y desactiva capas: es lo que verás en un visor Gerber antes de mandar a fabricar."
 },
 {
 "t": "steps",

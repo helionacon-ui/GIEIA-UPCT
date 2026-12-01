@@ -16,16 +16,22 @@ window.REELS = [
 "say": "Vamos con el aire comprimido como fuente de energía. Un circuito neumático empieza siempre en el compresor y pasa por la unidad de mantenimiento (filtro, regulador de presión y a veces lubricador), que en los esquemas se dibuja simplificada como un rombo con una flecha. La presión de trabajo habitual en la industria es de 6 bar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El aire comprimido como fuente…",
 "items": [
-"Un circuito neumático empieza siempre en el compresor y pasa por la unidad de mantenimiento…",
+"Un circuito neumático empieza siempre en el compresor y pasa por la unidad de…",
 "La presión de trabajo habitual en la industria es de 6 bar .",
-"La ventaja del aire es que es barato, limpio y no se calienta; el inconveniente es que es…"
+"La ventaja del aire es que es barato, limpio y no se calienta; el inconveniente…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un circuito neumático empieza siempre en el compresor y pasa por la unidad de mantenimiento (filtro, regulador de presión y a veces lubricador), que en los esquemas se dibuja simplificada como un rombo con una flecha. La segunda: la presión de trabajo habitual en la industria es de 6 bar. Y la tercera: la ventaja del aire es que es barato, limpio y no se calienta; el inconveniente es que es compresible, así que la posición intermedia de un cilindro neumático nunca es precisa y la velocidad depende de la carga."
+"say": "La primera idea es esta: un circuito neumático empieza siempre en el compresor y pasa por la unidad de mantenimiento (filtro, regulador de presión y a veces lubricador), que en los esquemas se dibuja simplificada como un rombo con una flecha. La segunda: la presión de trabajo habitual en la industria es de 6 bar. Y la tercera: la ventaja del aire es que es barato, limpio y no se calienta; el inconveniente es que es compresible, así que la posición intermedia de un cilindro neumático nunca es precisa y la velocidad depende de la carga.",
+"_head": "En pocas ideas",
+"_items": [
+"Un circuito neumático empieza siempre en el compresor y pasa por la unidad de mantenimiento…",
+"La presión de trabajo habitual en la industria es de 6 bar .",
+"La ventaja del aire es que es barato, limpio y no se calienta; el inconveniente es que es…"
+]
 },
 {
 "t": "end",
@@ -55,16 +61,22 @@ window.REELS = [
 "say": "Vamos con cilindros: simple y doble efecto. El cilindro de simple efecto recibe aire por una sola cámara y vuelve por un muelle: sólo trabaja en un sentido. El cilindro de doble efecto recibe aire por las dos cámaras y empuja en ambos sentidos, que es el que se usa casi siempre."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cilindros: simple y doble efecto",
 "items": [
-"El cilindro de simple efecto recibe aire por una sola cámara y vuelve por un muelle: sólo…",
-"El cilindro de doble efecto recibe aire por las dos cámaras y empuja en ambos sentidos, que es…",
-"Se nombran con el formato 1A1 : el primer número es el grupo o cadena de mando, la letra A…"
+"El cilindro de simple efecto recibe aire por una sola cámara y vuelve por un…",
+"El cilindro de doble efecto recibe aire por las dos cámaras y empuja en ambos…",
+"Se nombran con el formato 1A1 : el primer número es el grupo o cadena de mando…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el cilindro de simple efecto recibe aire por una sola cámara y vuelve por un muelle: sólo trabaja en un sentido. La segunda: el cilindro de doble efecto recibe aire por las dos cámaras y empuja en ambos sentidos, que es el que se usa casi siempre. Y la tercera: se nombran con el formato 1A1 : el primer número es el grupo o cadena de mando, la letra A indica que es un actuador y el último número lo distingue dentro del grupo."
+"say": "La primera idea es esta: el cilindro de simple efecto recibe aire por una sola cámara y vuelve por un muelle: sólo trabaja en un sentido. La segunda: el cilindro de doble efecto recibe aire por las dos cámaras y empuja en ambos sentidos, que es el que se usa casi siempre. Y la tercera: se nombran con el formato 1A1 : el primer número es el grupo o cadena de mando, la letra A indica que es un actuador y el último número lo distingue dentro del grupo.",
+"_head": "En pocas ideas",
+"_items": [
+"El cilindro de simple efecto recibe aire por una sola cámara y vuelve por un muelle: sólo…",
+"El cilindro de doble efecto recibe aire por las dos cámaras y empuja en ambos sentidos, que es…",
+"Se nombran con el formato 1A1 : el primer número es el grupo o cadena de mando, la letra A…"
+]
 },
 {
 "t": "end",
@@ -172,16 +184,30 @@ window.REELS = [
 "say": "Vamos con cómo funciona un cilindro neumático. Un cilindro es un tubo con un émbolo: el aire comprimido empuja el émbolo y este mueve el vástago. La idea clave es la de la presión sobre un área: fuerza = presión × superficie."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Cómo funciona un cilindro…",
 "items": [
-"Un cilindro es un tubo con un émbolo: el aire comprimido empuja el émbolo y este mueve el…",
+"Un cilindro es un tubo con un émbolo: el aire comprimido empuja el émbolo y…",
 "La idea clave es la de la presión sobre un área: fuerza = presión × superficie .",
-"Un cilindro de simple efecto solo se empuja con aire en un sentido (vuelve con un muelle); uno…"
+"Un cilindro de simple efecto solo se empuja con aire en un sentido (vuelve con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un cilindro es un tubo con un émbolo: el aire comprimido empuja el émbolo y este mueve el vástago. La segunda: la idea clave es la de la presión sobre un área: fuerza = presión × superficie. Y la tercera: un cilindro de simple efecto solo se empuja con aire en un sentido (vuelve con un muelle); uno de doble efecto se empuja con aire en los dos sentidos y necesita una válvula 5/2 para mandarlo."
+"say": "La primera idea es esta: un cilindro es un tubo con un émbolo: el aire comprimido empuja el émbolo y este mueve el vástago. La segunda: la idea clave es la de la presión sobre un área: fuerza = presión × superficie. Y la tercera: un cilindro de simple efecto solo se empuja con aire en un sentido (vuelve con un muelle); uno de doble efecto se empuja con aire en los dos sentidos y necesita una válvula 5/2 para mandarlo.",
+"_head": "En pocas ideas",
+"_items": [
+"Un cilindro es un tubo con un émbolo: el aire comprimido empuja el émbolo y este mueve el…",
+"La idea clave es la de la presión sobre un área: fuerza = presión × superficie .",
+"Un cilindro de simple efecto solo se empuja con aire en un sentido (vuelve con un muelle); uno…"
+]
 },
 {
 "t": "end",
@@ -211,16 +237,22 @@ window.REELS = [
 "say": "Vamos con leer una válvula y estimar el consumo de aire. El símbolo de una válvula se lee como «cuadros»: cada cuadro es una posición, las flechas dicen por dónde pasa el aire y el nombre «5/2» significa 5 vías y 2 posiciones («3/2»: 3 vías y 2 posiciones, para simple efecto). Cuenta los orificios que salen de un cuadro y los cuadros: eso da el nombre."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Leer una válvula y estimar el…",
 "items": [
-"El símbolo de una válvula se lee como «cuadros»: cada cuadro es una posición, las flechas…",
+"El símbolo de una válvula se lee como «cuadros»: cada cuadro es una posición…",
 "Cuenta los orificios que salen de un cuadro y los cuadros: eso da el nombre.",
-"El consumo de aire se mide en litros normales (aire a presión atmosférica): el cilindro llena…"
+"El consumo de aire se mide en litros normales (aire a presión atmosférica): el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el símbolo de una válvula se lee como «cuadros»: cada cuadro es una posición, las flechas dicen por dónde pasa el aire y el nombre «5/2» significa 5 vías y 2 posiciones («3/2»: 3 vías y 2 posiciones, para simple efecto). La segunda: cuenta los orificios que salen de un cuadro y los cuadros: eso da el nombre. Y la tercera: el consumo de aire se mide en litros normales (aire a presión atmosférica): el cilindro llena cada ciclo un volumen igual a su sección por la carrera, pero ese aire está comprimido, así que se multiplica por la relación de presiones (p+1,013)/1,013 (con p en bar relativos)."
+"say": "La primera idea es esta: el símbolo de una válvula se lee como «cuadros»: cada cuadro es una posición, las flechas dicen por dónde pasa el aire y el nombre «5/2» significa 5 vías y 2 posiciones («3/2»: 3 vías y 2 posiciones, para simple efecto). La segunda: cuenta los orificios que salen de un cuadro y los cuadros: eso da el nombre. Y la tercera: el consumo de aire se mide en litros normales (aire a presión atmosférica): el cilindro llena cada ciclo un volumen igual a su sección por la carrera, pero ese aire está comprimido, así que se multiplica por la relación de presiones (p+1,013)/1,013 (con p en bar relativos).",
+"_head": "En pocas ideas",
+"_items": [
+"El símbolo de una válvula se lee como «cuadros»: cada cuadro es una posición, las flechas…",
+"Cuenta los orificios que salen de un cuadro y los cuadros: eso da el nombre.",
+"El consumo de aire se mide en litros normales (aire a presión atmosférica): el cilindro llena…"
+]
 },
 {
 "t": "end",
@@ -309,15 +341,20 @@ window.REELS = [
 "say": "Vamos con simbología. Cada elemento se dibuja con un símbolo normalizado (ISO 1219). Una válvula distribuidora se nombra por sus vías y posiciones: 3/2 significa tres vías y dos posiciones."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Simbología",
 "items": [
 "Cada elemento se dibuja con un símbolo normalizado (ISO 1219).",
-"Una válvula distribuidora se nombra por sus vías y posiciones: 3/2 significa tres vías y dos…"
+"Una válvula distribuidora se nombra por sus vías y posiciones: 3/2 significa…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada elemento se dibuja con un símbolo normalizado (ISO 1219). La segunda: una válvula distribuidora se nombra por sus vías y posiciones: 3/2 significa tres vías y dos posiciones."
+"say": "La primera idea es esta: cada elemento se dibuja con un símbolo normalizado (ISO 1219). La segunda: una válvula distribuidora se nombra por sus vías y posiciones: 3/2 significa tres vías y dos posiciones.",
+"_head": "En pocas ideas",
+"_items": [
+"Cada elemento se dibuja con un símbolo normalizado (ISO 1219).",
+"Una válvula distribuidora se nombra por sus vías y posiciones: 3/2 significa tres vías y dos…"
+]
 },
 {
 "t": "end",
@@ -394,16 +431,22 @@ window.REELS = [
 "say": "Vamos con mando directo e indirecto. En el mando directo el pulsador es la propia válvula que alimenta el cilindro. Sólo vale para cilindros pequeños, porque la válvula tendría que dar todo el caudal."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Mando directo e indirecto",
 "items": [
 "En el mando directo el pulsador es la propia válvula que alimenta el cilindro.",
-"Sólo vale para cilindros pequeños, porque la válvula tendría que dar todo el caudal.",
-"En el mando indirecto el pulsador es una válvula 3/2 pequeña que pilota neumáticamente la…"
+"Sólo vale para cilindros pequeños, porque la válvula tendría que dar todo el…",
+"En el mando indirecto el pulsador es una válvula 3/2 pequeña que pilota…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en el mando directo el pulsador es la propia válvula que alimenta el cilindro. La segunda: sólo vale para cilindros pequeños, porque la válvula tendría que dar todo el caudal. Y la tercera: en el mando indirecto el pulsador es una válvula 3/2 pequeña que pilota neumáticamente la válvula de potencia 5/2."
+"say": "La primera idea es esta: en el mando directo el pulsador es la propia válvula que alimenta el cilindro. La segunda: sólo vale para cilindros pequeños, porque la válvula tendría que dar todo el caudal. Y la tercera: en el mando indirecto el pulsador es una válvula 3/2 pequeña que pilota neumáticamente la válvula de potencia 5/2.",
+"_head": "En pocas ideas",
+"_items": [
+"En el mando directo el pulsador es la propia válvula que alimenta el cilindro.",
+"Sólo vale para cilindros pequeños, porque la válvula tendría que dar todo el caudal.",
+"En el mando indirecto el pulsador es una válvula 3/2 pequeña que pilota neumáticamente la…"
+]
 },
 {
 "t": "end",
@@ -472,16 +515,22 @@ window.REELS = [
 "say": "Vamos con el diagrama de estado o espacio-fase. Es la representación que acompaña a todo circuito neumático. En el eje horizontal van las fases (los pasos del ciclo, numerados 1, 2, 3…) y en el vertical la posición de cada cilindro, con dos niveles: 0 (dentro) y 1 (fuera)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El diagrama de estado o…",
 "items": [
 "Es la representación que acompaña a todo circuito neumático.",
-"En el eje horizontal van las fases (los pasos del ciclo, numerados 1, 2, 3…) y en el vertical…",
-"Se dibuja una línea quebrada por cada cilindro y se anotan sobre ella las señales que provocan…"
+"En el eje horizontal van las fases (los pasos del ciclo, numerados 1, 2, 3…) y…",
+"Se dibuja una línea quebrada por cada cilindro y se anotan sobre ella las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: es la representación que acompaña a todo circuito neumático. La segunda: en el eje horizontal van las fases (los pasos del ciclo, numerados 1, 2, 3…) y en el vertical la posición de cada cilindro, con dos niveles: 0 (dentro) y 1 (fuera). Y la tercera: se dibuja una línea quebrada por cada cilindro y se anotan sobre ella las señales que provocan cada cambio."
+"say": "La primera idea es esta: es la representación que acompaña a todo circuito neumático. La segunda: en el eje horizontal van las fases (los pasos del ciclo, numerados 1, 2, 3…) y en el vertical la posición de cada cilindro, con dos niveles: 0 (dentro) y 1 (fuera). Y la tercera: se dibuja una línea quebrada por cada cilindro y se anotan sobre ella las señales que provocan cada cambio.",
+"_head": "En pocas ideas",
+"_items": [
+"Es la representación que acompaña a todo circuito neumático.",
+"En el eje horizontal van las fases (los pasos del ciclo, numerados 1, 2, 3…) y en el vertical…",
+"Se dibuja una línea quebrada por cada cilindro y se anotan sobre ella las señales que provocan…"
+]
 },
 {
 "t": "end",
@@ -511,16 +560,30 @@ window.REELS = [
 "say": "Vamos con la notación abreviada de secuencias. Una secuencia de dos cilindros se escribe de forma compacta con el nombre del cilindro y el signo del movimiento: A+ B+ A− B− significa «avanza A, avanza B, retrocede A, retrocede B». Cuando una letra aparece dos veces con el mismo signo separada por otras, hay riesgo de solape de señal : la válvula recibe órdenes contradictorias en los dos pilotajes a la vez y se queda bloqueada."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "La notación abreviada de…",
 "items": [
-"Una secuencia de dos cilindros se escribe de forma compacta con el nombre del cilindro y el…",
-"Cuando una letra aparece dos veces con el mismo signo separada por otras, hay riesgo de solape…",
+"Una secuencia de dos cilindros se escribe de forma compacta con el nombre del…",
+"Cuando una letra aparece dos veces con el mismo signo separada por otras, hay…",
 "La solución clásica es el método cascada o usar un secuenciador."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una secuencia de dos cilindros se escribe de forma compacta con el nombre del cilindro y el signo del movimiento: A+ B+ A− B− significa «avanza A, avanza B, retrocede A, retrocede B». La segunda: cuando una letra aparece dos veces con el mismo signo separada por otras, hay riesgo de solape de señal : la válvula recibe órdenes contradictorias en los dos pilotajes a la vez y se queda bloqueada. Y la tercera: la solución clásica es el método cascada o usar un secuenciador."
+"say": "La primera idea es esta: una secuencia de dos cilindros se escribe de forma compacta con el nombre del cilindro y el signo del movimiento: A+ B+ A− B− significa «avanza A, avanza B, retrocede A, retrocede B». La segunda: cuando una letra aparece dos veces con el mismo signo separada por otras, hay riesgo de solape de señal : la válvula recibe órdenes contradictorias en los dos pilotajes a la vez y se queda bloqueada. Y la tercera: la solución clásica es el método cascada o usar un secuenciador.",
+"_head": "En pocas ideas",
+"_items": [
+"Una secuencia de dos cilindros se escribe de forma compacta con el nombre del cilindro y el…",
+"Cuando una letra aparece dos veces con el mismo signo separada por otras, hay riesgo de solape…",
+"La solución clásica es el método cascada o usar un secuenciador."
+]
 },
 {
 "t": "end",
@@ -550,16 +613,22 @@ window.REELS = [
 "say": "Vamos con de la secuencia abreviada al circuito. Una secuencia como A+ B+ B− A− se lee así: el cilindro A sale (+), después B sale, B vuelve (−), por último A vuelve. Cada símbolo es una fase."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "De la secuencia abreviada al…",
 "items": [
-"Una secuencia como A+ B+ B− A− se lee así: el cilindro A sale (+), después B sale, B vuelve…",
+"Una secuencia como A+ B+ B− A− se lee así: el cilindro A sale (+), después B…",
 "Cada símbolo es una fase .",
-"El diagrama espacio-fase dibuja una línea por cilindro con las fases numeradas, y señala dónde…"
+"El diagrama espacio-fase dibuja una línea por cilindro con las fases numeradas…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una secuencia como A+ B+ B− A− se lee así: el cilindro A sale (+), después B sale, B vuelve (−), por último A vuelve. La segunda: cada símbolo es una fase. Y la tercera: el diagrama espacio-fase dibuja una línea por cilindro con las fases numeradas, y señala dónde hace falta un final de carrera : cada movimiento termina en un sensor que da la orden de la fase siguiente (a1 = A fuera, a0 = A dentro, etc.)."
+"say": "La primera idea es esta: una secuencia como A+ B+ B− A− se lee así: el cilindro A sale (+), después B sale, B vuelve (−), por último A vuelve. La segunda: cada símbolo es una fase. Y la tercera: el diagrama espacio-fase dibuja una línea por cilindro con las fases numeradas, y señala dónde hace falta un final de carrera : cada movimiento termina en un sensor que da la orden de la fase siguiente (a1 = A fuera, a0 = A dentro, etc.).",
+"_head": "En pocas ideas",
+"_items": [
+"Una secuencia como A+ B+ B− A− se lee así: el cilindro A sale (+), después B sale, B vuelve…",
+"Cada símbolo es una fase .",
+"El diagrama espacio-fase dibuja una línea por cilindro con las fases numeradas, y señala dónde…"
+]
 },
 {
 "t": "end",
@@ -589,16 +658,22 @@ window.REELS = [
 "say": "Vamos con velocidad del vástago y señales solapadas. La velocidad sale del caudal: el aire que entra por segundo llena el volumen que el émbolo recorre, así que v=Q/A. Para frenar o regular un cilindro se estrangula el aire de salida (válvula reguladora de caudal con antirretorno), nunca el de entrada, porque estrangular la entrada hace el movimiento a golpes."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Velocidad del vástago y señales…",
 "items": [
-"La velocidad sale del caudal: el aire que entra por segundo llena el volumen que el émbolo…",
-"Para frenar o regular un cilindro se estrangula el aire de salida (válvula reguladora de…",
-"Para evitar las señales permanentes se usan dos recursos: el método en cascada (se dividen las…"
+"La velocidad sale del caudal: el aire que entra por segundo llena el volumen…",
+"Para frenar o regular un cilindro se estrangula el aire de salida (válvula…",
+"Para evitar las señales permanentes se usan dos recursos: el método en cascada…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la velocidad sale del caudal: el aire que entra por segundo llena el volumen que el émbolo recorre, así que v=Q/A. La segunda: para frenar o regular un cilindro se estrangula el aire de salida (válvula reguladora de caudal con antirretorno), nunca el de entrada, porque estrangular la entrada hace el movimiento a golpes. Y la tercera: para evitar las señales permanentes se usan dos recursos: el método en cascada (se dividen las fases en grupos donde ningún cilindro se repite, y solo un grupo recibe aire cada vez; con g grupos hacen falta g-1 válvulas de memoria) o los finales de carrera de rodillo escamoteable, que solo dan señal en un sentido."
+"say": "La primera idea es esta: la velocidad sale del caudal: el aire que entra por segundo llena el volumen que el émbolo recorre, así que v=Q/A. La segunda: para frenar o regular un cilindro se estrangula el aire de salida (válvula reguladora de caudal con antirretorno), nunca el de entrada, porque estrangular la entrada hace el movimiento a golpes. Y la tercera: para evitar las señales permanentes se usan dos recursos: el método en cascada (se dividen las fases en grupos donde ningún cilindro se repite, y solo un grupo recibe aire cada vez; con g grupos hacen falta g-1 válvulas de memoria) o los finales de carrera de rodillo escamoteable, que solo dan señal en un sentido.",
+"_head": "En pocas ideas",
+"_items": [
+"La velocidad sale del caudal: el aire que entra por segundo llena el volumen que el émbolo…",
+"Para frenar o regular un cilindro se estrangula el aire de salida (válvula reguladora de…",
+"Para evitar las señales permanentes se usan dos recursos: el método en cascada (se dividen las…"
+]
 },
 {
 "t": "end",
@@ -723,6 +798,14 @@ window.REELS = [
 "say": "Vamos con los dos circuitos. Se dibuja el de mando en vertical, con la línea de 24 V arriba y la de 0 V abajo, y una «rama» por cada función."
 },
 {
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -799,16 +882,22 @@ window.REELS = [
 "say": "Vamos con el enclavamiento: el circuito de marcha-paro. Es el montaje fundamental de toda la asignatura. Al pulsar P se excita R1; uno de sus contactos NA se cierra en paralelo con P y mantiene la bobina alimentada aunque se suelte el pulsador."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El enclavamiento: el circuito…",
 "items": [
 "Es el montaje fundamental de toda la asignatura.",
-"Al pulsar P se excita R1; uno de sus contactos NA se cierra en paralelo con P y mantiene la…",
+"Al pulsar P se excita R1; uno de sus contactos NA se cierra en paralelo con P y…",
 "Se le llama realimentación o autoalimentación ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: es el montaje fundamental de toda la asignatura. La segunda: al pulsar P se excita R1; uno de sus contactos NA se cierra en paralelo con P y mantiene la bobina alimentada aunque se suelte el pulsador. Y la tercera: se le llama realimentación o autoalimentación."
+"say": "La primera idea es esta: es el montaje fundamental de toda la asignatura. La segunda: al pulsar P se excita R1; uno de sus contactos NA se cierra en paralelo con P y mantiene la bobina alimentada aunque se suelte el pulsador. Y la tercera: se le llama realimentación o autoalimentación.",
+"_head": "En pocas ideas",
+"_items": [
+"Es el montaje fundamental de toda la asignatura.",
+"Al pulsar P se excita R1; uno de sus contactos NA se cierra en paralelo con P y mantiene la…",
+"Se le llama realimentación o autoalimentación ."
+]
 },
 {
 "t": "end",
@@ -876,16 +965,22 @@ window.REELS = [
 "say": "Vamos con qué es un enclavamiento (autorretención). Un pulsador de marcha solo da un pulso, pero el motor tiene que seguir funcionando cuando lo sueltas. Solución: el relé que arranca se « agarra a sí mismo » con un contacto auxiliar en paralelo con el pulsador."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es un enclavamiento…",
 "items": [
-"Un pulsador de marcha solo da un pulso, pero el motor tiene que seguir funcionando cuando lo…",
-"Solución: el relé que arranca se « agarra a sí mismo » con un contacto auxiliar en paralelo…",
+"Un pulsador de marcha solo da un pulso, pero el motor tiene que seguir…",
+"Solución: el relé que arranca se « agarra a sí mismo » con un contacto auxiliar…",
 "Así se recuerda que «ya se dio marcha»."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un pulsador de marcha solo da un pulso, pero el motor tiene que seguir funcionando cuando lo sueltas. La segunda: solución: el relé que arranca se « agarra a sí mismo » con un contacto auxiliar en paralelo con el pulsador. Y la tercera: así se recuerda que «ya se dio marcha»."
+"say": "La primera idea es esta: un pulsador de marcha solo da un pulso, pero el motor tiene que seguir funcionando cuando lo sueltas. La segunda: solución: el relé que arranca se « agarra a sí mismo » con un contacto auxiliar en paralelo con el pulsador. Y la tercera: así se recuerda que «ya se dio marcha».",
+"_head": "En pocas ideas",
+"_items": [
+"Un pulsador de marcha solo da un pulso, pero el motor tiene que seguir funcionando cuando lo…",
+"Solución: el relé que arranca se « agarra a sí mismo » con un contacto auxiliar en paralelo…",
+"Así se recuerda que «ya se dio marcha»."
+]
 },
 {
 "t": "end",
@@ -915,16 +1010,22 @@ window.REELS = [
 "say": "Vamos con contactos NA y NC, relés y temporizadores. Un contacto NA (normalmente abierto) cierra cuando el relé se activa; uno NC (normalmente cerrado) abre. Un relé tiene una bobina (que consume potencia, P=UI) y varios contactos que repiten su estado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Contactos NA y NC, relés y…",
 "items": [
-"Un contacto NA (normalmente abierto) cierra cuando el relé se activa; uno NC (normalmente…",
-"Un relé tiene una bobina (que consume potencia, P=UI) y varios contactos que repiten su estado.",
-"Un temporizador a la conexión (TON) cierra su contacto t segundos después de que se le dé…"
+"Un contacto NA (normalmente abierto) cierra cuando el relé se activa; uno NC…",
+"Un relé tiene una bobina (que consume potencia, P=UI) y varios contactos que…",
+"Un temporizador a la conexión (TON) cierra su contacto t segundos después de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un contacto NA (normalmente abierto) cierra cuando el relé se activa; uno NC (normalmente cerrado) abre. La segunda: un relé tiene una bobina (que consume potencia, P=UI) y varios contactos que repiten su estado. Y la tercera: un temporizador a la conexión (TON) cierra su contacto t segundos después de que se le dé tensión, y se usa para arranques escalonados o para conmutar estrella-triángulo."
+"say": "La primera idea es esta: un contacto NA (normalmente abierto) cierra cuando el relé se activa; uno NC (normalmente cerrado) abre. La segunda: un relé tiene una bobina (que consume potencia, P=UI) y varios contactos que repiten su estado. Y la tercera: un temporizador a la conexión (TON) cierra su contacto t segundos después de que se le dé tensión, y se usa para arranques escalonados o para conmutar estrella-triángulo.",
+"_head": "En pocas ideas",
+"_items": [
+"Un contacto NA (normalmente abierto) cierra cuando el relé se activa; uno NC (normalmente…",
+"Un relé tiene una bobina (que consume potencia, P=UI) y varios contactos que repiten su estado.",
+"Un temporizador a la conexión (TON) cierra su contacto t segundos después de que se le dé…"
+]
 },
 {
 "t": "end",
@@ -1072,6 +1173,14 @@ window.REELS = [
 "say": "Vamos con los dos circuitos, otra vez. Un contactor (KM1) está en los dos: sus contactos de potencia en uno y su bobina y contactos auxiliares en el otro. Esa es exactamente la razón de ser del contactor: una señal pequeña gobierna una potencia grande."
 },
 {
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1110,16 +1219,22 @@ window.REELS = [
 "say": "Vamos con el enclavamiento eléctrico entre contactores. Cada bobina se alimenta a través de un contacto NC del otro contactor. Si uno está cerrado, el otro no puede excitarse nunca, pase lo que pase en el resto del circuito."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El enclavamiento eléctrico…",
 "items": [
 "Cada bobina se alimenta a través de un contacto NC del otro contactor .",
-"Si uno está cerrado, el otro no puede excitarse nunca, pase lo que pase en el resto del…",
+"Si uno está cerrado, el otro no puede excitarse nunca, pase lo que pase en el…",
 "Es el enclavamiento mutuo y su ausencia es un cortocircuito entre fases."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada bobina se alimenta a través de un contacto NC del otro contactor. La segunda: si uno está cerrado, el otro no puede excitarse nunca, pase lo que pase en el resto del circuito. Y la tercera: es el enclavamiento mutuo y su ausencia es un cortocircuito entre fases."
+"say": "La primera idea es esta: cada bobina se alimenta a través de un contacto NC del otro contactor. La segunda: si uno está cerrado, el otro no puede excitarse nunca, pase lo que pase en el resto del circuito. Y la tercera: es el enclavamiento mutuo y su ausencia es un cortocircuito entre fases.",
+"_head": "En pocas ideas",
+"_items": [
+"Cada bobina se alimenta a través de un contacto NC del otro contactor .",
+"Si uno está cerrado, el otro no puede excitarse nunca, pase lo que pase en el resto del…",
+"Es el enclavamiento mutuo y su ausencia es un cortocircuito entre fases."
+]
 },
 {
 "t": "end",
@@ -1149,16 +1264,22 @@ window.REELS = [
 "say": "Vamos con qué pasa si se pierde una fase. Pregunta clásica. Si un motor trifásico en marcha pierde una fase, sigue girando (el campo de las dos restantes lo arrastra), pero la misma potencia tiene que pasar por dos conductores en vez de tres : la corriente en las fases que quedan sube bruscamente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué pasa si se pierde una fase",
 "items": [
 "Pregunta clásica.",
-"Si un motor trifásico en marcha pierde una fase, sigue girando (el campo de las dos restantes…",
-"El motor se calienta y acaba quemándose, salvo que el relé térmico detecte la sobreintensidad…"
+"Si un motor trifásico en marcha pierde una fase, sigue girando (el campo de las…",
+"El motor se calienta y acaba quemándose, salvo que el relé térmico detecte la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: pregunta clásica. La segunda: si un motor trifásico en marcha pierde una fase, sigue girando (el campo de las dos restantes lo arrastra), pero la misma potencia tiene que pasar por dos conductores en vez de tres : la corriente en las fases que quedan sube bruscamente. Y la tercera: el motor se calienta y acaba quemándose, salvo que el relé térmico detecte la sobreintensidad y dispare."
+"say": "La primera idea es esta: pregunta clásica. La segunda: si un motor trifásico en marcha pierde una fase, sigue girando (el campo de las dos restantes lo arrastra), pero la misma potencia tiene que pasar por dos conductores en vez de tres : la corriente en las fases que quedan sube bruscamente. Y la tercera: el motor se calienta y acaba quemándose, salvo que el relé térmico detecte la sobreintensidad y dispare.",
+"_head": "En pocas ideas",
+"_items": [
+"Pregunta clásica.",
+"Si un motor trifásico en marcha pierde una fase, sigue girando (el campo de las dos restantes…",
+"El motor se calienta y acaba quemándose, salvo que el relé térmico detecte la sobreintensidad…"
+]
 },
 {
 "t": "end",
@@ -1188,16 +1309,22 @@ window.REELS = [
 "say": "Vamos con los dos esquemas: potencia y mando. Todo arranque de motor se dibuja con dos esquemas. El de potencia lleva las tres fases (R-S-T) y los elementos que soportan la corriente del motor: seccionador, protección contra cortocircuito (fusibles o magnetotérmico), los contactos principales del contactor, el relé térmico (sobrecarga) y el motor."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Los dos esquemas: potencia y…",
 "items": [
 "Todo arranque de motor se dibuja con dos esquemas .",
-"El de potencia lleva las tres fases (R-S-T) y los elementos que soportan la corriente del…",
-"El de mando trabaja a baja tensión (24 V o 230 V) y lleva los pulsadores, la bobina del…"
+"El de potencia lleva las tres fases (R-S-T) y los elementos que soportan la…",
+"El de mando trabaja a baja tensión (24 V o 230 V) y lleva los pulsadores, la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todo arranque de motor se dibuja con dos esquemas. La segunda: el de potencia lleva las tres fases (R-S-T) y los elementos que soportan la corriente del motor: seccionador, protección contra cortocircuito (fusibles o magnetotérmico), los contactos principales del contactor, el relé térmico (sobrecarga) y el motor. Y la tercera: el de mando trabaja a baja tensión (24 V o 230 V) y lleva los pulsadores, la bobina del contactor y los contactos auxiliares."
+"say": "La primera idea es esta: todo arranque de motor se dibuja con dos esquemas. La segunda: el de potencia lleva las tres fases (R-S-T) y los elementos que soportan la corriente del motor: seccionador, protección contra cortocircuito (fusibles o magnetotérmico), los contactos principales del contactor, el relé térmico (sobrecarga) y el motor. Y la tercera: el de mando trabaja a baja tensión (24 V o 230 V) y lleva los pulsadores, la bobina del contactor y los contactos auxiliares.",
+"_head": "En pocas ideas",
+"_items": [
+"Todo arranque de motor se dibuja con dos esquemas .",
+"El de potencia lleva las tres fases (R-S-T) y los elementos que soportan la corriente del…",
+"El de mando trabaja a baja tensión (24 V o 230 V) y lleva los pulsadores, la bobina del…"
+]
 },
 {
 "t": "end",
@@ -1227,16 +1354,22 @@ window.REELS = [
 "say": "Vamos con corriente del motor y protecciones. La placa del motor da la potencia mecánica de salida P. La que absorbe de la red es mayor porque hay pérdidas: P_{abs}=P/η."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Corriente del motor y…",
 "items": [
 "La placa del motor da la potencia mecánica de salida P.",
 "La que absorbe de la red es mayor porque hay pérdidas: P_{abs}=P/η.",
-"Como es trifásico, P_{abs}=√3UIcosφ, y de ahí la corriente de línea I=P/(√3Ucosφη)."
+"Como es trifásico, P_{abs}=√3UIcosφ, y de ahí la corriente de línea…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la placa del motor da la potencia mecánica de salida P. La segunda: la que absorbe de la red es mayor porque hay pérdidas: P_{abs}=P/η. Y la tercera: como es trifásico, P_{abs}=√3UIcosφ, y de ahí la corriente de línea I=P/(√3Ucosφη)."
+"say": "La primera idea es esta: la placa del motor da la potencia mecánica de salida P. La segunda: la que absorbe de la red es mayor porque hay pérdidas: P_{abs}=P/η. Y la tercera: como es trifásico, P_{abs}=√3UIcosφ, y de ahí la corriente de línea I=P/(√3Ucosφη).",
+"_head": "En pocas ideas",
+"_items": [
+"La placa del motor da la potencia mecánica de salida P.",
+"La que absorbe de la red es mayor porque hay pérdidas: P_{abs}=P/η.",
+"Como es trifásico, P_{abs}=√3UIcosφ, y de ahí la corriente de línea I=P/(√3Ucosφη)."
+]
 },
 {
 "t": "end",
@@ -1361,16 +1494,30 @@ window.REELS = [
 "say": "Vamos con por qué no siempre vale el arranque directo. Un motor arrancando directo pide siete veces su corriente nominal. En motores pequeños no importa; a partir de unos 5 kW la caída de tensión en la línea molesta a toda la instalación y las compañías lo limitan."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Por qué no siempre vale el…",
 "items": [
 "Un motor arrancando directo pide siete veces su corriente nominal .",
-"En motores pequeños no importa; a partir de unos 5 kW la caída de tensión en la línea molesta…",
-"La solución clásica es arrancar con menos tensión por fase , aceptando que el par de arranque…"
+"En motores pequeños no importa; a partir de unos 5 kW la caída de tensión en la…",
+"La solución clásica es arrancar con menos tensión por fase , aceptando que el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un motor arrancando directo pide siete veces su corriente nominal. La segunda: en motores pequeños no importa; a partir de unos 5 kW la caída de tensión en la línea molesta a toda la instalación y las compañías lo limitan. Y la tercera: la solución clásica es arrancar con menos tensión por fase, aceptando que el par de arranque baje en la misma proporción."
+"say": "La primera idea es esta: un motor arrancando directo pide siete veces su corriente nominal. La segunda: en motores pequeños no importa; a partir de unos 5 kW la caída de tensión en la línea molesta a toda la instalación y las compañías lo limitan. Y la tercera: la solución clásica es arrancar con menos tensión por fase, aceptando que el par de arranque baje en la misma proporción.",
+"_head": "En pocas ideas",
+"_items": [
+"Un motor arrancando directo pide siete veces su corriente nominal .",
+"En motores pequeños no importa; a partir de unos 5 kW la caída de tensión en la línea molesta…",
+"La solución clásica es arrancar con menos tensión por fase , aceptando que el par de arranque…"
+]
 },
 {
 "t": "end",
@@ -1516,16 +1663,22 @@ window.REELS = [
 "say": "Vamos con por qué arrancar en estrella. Un motor asíncrono trifásico arrancado directamente en triángulo pide de la red unas 5–8 veces su corriente nominal, lo que provoca caídas de tensión y exige protecciones sobredimensionadas. Truco: arrancarlo en estrella."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Por qué arrancar en estrella",
 "items": [
-"Un motor asíncrono trifásico arrancado directamente en triángulo pide de la red unas 5–8 veces…",
+"Un motor asíncrono trifásico arrancado directamente en triángulo pide de la red…",
 "Truco: arrancarlo en estrella .",
-"En estrella cada devanado queda sometido a U/√3 (231 V en una red de 400 V) en lugar de a U…"
+"En estrella cada devanado queda sometido a U/√3 (231 V en una red de 400 V) en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un motor asíncrono trifásico arrancado directamente en triángulo pide de la red unas 5–8 veces su corriente nominal, lo que provoca caídas de tensión y exige protecciones sobredimensionadas. La segunda: truco: arrancarlo en estrella. Y la tercera: en estrella cada devanado queda sometido a U/√3 (231 V en una red de 400 V) en lugar de a U; con menos tensión, la corriente se reduce a un tercio."
+"say": "La primera idea es esta: un motor asíncrono trifásico arrancado directamente en triángulo pide de la red unas 5–8 veces su corriente nominal, lo que provoca caídas de tensión y exige protecciones sobredimensionadas. La segunda: truco: arrancarlo en estrella. Y la tercera: en estrella cada devanado queda sometido a U/√3 (231 V en una red de 400 V) en lugar de a U; con menos tensión, la corriente se reduce a un tercio.",
+"_head": "En pocas ideas",
+"_items": [
+"Un motor asíncrono trifásico arrancado directamente en triángulo pide de la red unas 5–8 veces…",
+"Truco: arrancarlo en estrella .",
+"En estrella cada devanado queda sometido a U/√3 (231 V en una red de 400 V) en lugar de a U…"
+]
 },
 {
 "t": "end",
@@ -1555,16 +1708,22 @@ window.REELS = [
 "say": "Vamos con los tres contactores y el temporizador. Se necesitan tres contactores: KM1 (línea, alimenta el motor), KM2 (estrella, une los tres finales de devanado) y KM3 (triángulo, conecta los devanados entre fases). Secuencia: pulso de marcha ⇒ KM1 y KM2 ⇒ el temporizador cuenta (unos segundos) ⇒ cae KM2, entra KM3 tras un pequeño retardo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Los tres contactores y el…",
 "items": [
-"Se necesitan tres contactores: KM1 (línea, alimenta el motor), KM2 (estrella, une los tres…",
-"Secuencia: pulso de marcha ⇒ KM1 y KM2 ⇒ el temporizador cuenta (unos segundos) ⇒ cae KM2…",
-"KM2 y KM3 jamás pueden estar a la vez (cortocircuito): se evita con un enclavamiento mutuo con…"
+"Se necesitan tres contactores: KM1 (línea, alimenta el motor), KM2 (estrella…",
+"Secuencia: pulso de marcha ⇒ KM1 y KM2 ⇒ el temporizador cuenta (unos segundos)…",
+"KM2 y KM3 jamás pueden estar a la vez (cortocircuito): se evita con un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se necesitan tres contactores: KM1 (línea, alimenta el motor), KM2 (estrella, une los tres finales de devanado) y KM3 (triángulo, conecta los devanados entre fases). La segunda: secuencia: pulso de marcha ⇒ KM1 y KM2 ⇒ el temporizador cuenta (unos segundos) ⇒ cae KM2, entra KM3 tras un pequeño retardo. Y la tercera: KM2 y KM3 jamás pueden estar a la vez (cortocircuito): se evita con un enclavamiento mutuo con contactos NC."
+"say": "La primera idea es esta: se necesitan tres contactores: KM1 (línea, alimenta el motor), KM2 (estrella, une los tres finales de devanado) y KM3 (triángulo, conecta los devanados entre fases). La segunda: secuencia: pulso de marcha ⇒ KM1 y KM2 ⇒ el temporizador cuenta (unos segundos) ⇒ cae KM2, entra KM3 tras un pequeño retardo. Y la tercera: KM2 y KM3 jamás pueden estar a la vez (cortocircuito): se evita con un enclavamiento mutuo con contactos NC.",
+"_head": "En pocas ideas",
+"_items": [
+"Se necesitan tres contactores: KM1 (línea, alimenta el motor), KM2 (estrella, une los tres…",
+"Secuencia: pulso de marcha ⇒ KM1 y KM2 ⇒ el temporizador cuenta (unos segundos) ⇒ cae KM2…",
+"KM2 y KM3 jamás pueden estar a la vez (cortocircuito): se evita con un enclavamiento mutuo con…"
+]
 },
 {
 "t": "end",
@@ -1641,15 +1800,20 @@ window.REELS = [
 "say": "Vamos con inversión de giro. Para invertir el giro se intercambian dos fases. Dos contactores se enclavan entre sí para que nunca se cierren a la vez."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Inversión de giro",
 "items": [
 "Para invertir el giro se intercambian dos fases.",
 "Dos contactores se enclavan entre sí para que nunca se cierren a la vez."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para invertir el giro se intercambian dos fases. La segunda: dos contactores se enclavan entre sí para que nunca se cierren a la vez."
+"say": "La primera idea es esta: para invertir el giro se intercambian dos fases. La segunda: dos contactores se enclavan entre sí para que nunca se cierren a la vez.",
+"_head": "En pocas ideas",
+"_items": [
+"Para invertir el giro se intercambian dos fases.",
+"Dos contactores se enclavan entre sí para que nunca se cierren a la vez."
+]
 },
 {
 "t": "text",
@@ -1734,15 +1898,20 @@ window.REELS = [
 "say": "Vamos con arranque estrella-triángulo, paso a paso. Conectar los devanados en estrella durante el arranque reduce la tensión por fase a 1/√3 de la de línea. Con eso la corriente de línea y el par de arranque quedan a un tercio de los valores en triángulo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Arranque estrella-triángulo…",
 "items": [
-"Conectar los devanados en estrella durante el arranque reduce la tensión por fase a 1/√3 de la…",
-"Con eso la corriente de línea y el par de arranque quedan a un tercio de los valores en…"
+"Conectar los devanados en estrella durante el arranque reduce la tensión por…",
+"Con eso la corriente de línea y el par de arranque quedan a un tercio de los…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: conectar los devanados en estrella durante el arranque reduce la tensión por fase a 1/√3 de la de línea. La segunda: con eso la corriente de línea y el par de arranque quedan a un tercio de los valores en triángulo."
+"say": "La primera idea es esta: conectar los devanados en estrella durante el arranque reduce la tensión por fase a 1/√3 de la de línea. La segunda: con eso la corriente de línea y el par de arranque quedan a un tercio de los valores en triángulo.",
+"_head": "En pocas ideas",
+"_items": [
+"Conectar los devanados en estrella durante el arranque reduce la tensión por fase a 1/√3 de la…",
+"Con eso la corriente de línea y el par de arranque quedan a un tercio de los valores en…"
+]
 },
 {
 "t": "text",
@@ -1779,16 +1948,22 @@ window.REELS = [
 "say": "Vamos con qué es y para qué sirve. El GRAFCET (norma IEC 60848) es un lenguaje gráfico para describir la secuencia de un automatismo, independientemente de la tecnología con la que se vaya a implementar. Es el paso intermedio entre el enunciado en castellano y el programa del PLC."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es y para qué sirve",
 "items": [
-"El GRAFCET (norma IEC 60848) es un lenguaje gráfico para describir la secuencia de un…",
+"El GRAFCET (norma IEC 60848) es un lenguaje gráfico para describir la secuencia…",
 "Es el paso intermedio entre el enunciado en castellano y el programa del PLC.",
-"Su virtud es que se traduce a diagrama de contactos de forma mecánica : cada etapa es una…"
+"Su virtud es que se traduce a diagrama de contactos de forma mecánica : cada…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el GRAFCET (norma IEC 60848) es un lenguaje gráfico para describir la secuencia de un automatismo, independientemente de la tecnología con la que se vaya a implementar. La segunda: es el paso intermedio entre el enunciado en castellano y el programa del PLC. Y la tercera: su virtud es que se traduce a diagrama de contactos de forma mecánica : cada etapa es una marca y cada transición una ecuación."
+"say": "La primera idea es esta: el GRAFCET (norma IEC 60848) es un lenguaje gráfico para describir la secuencia de un automatismo, independientemente de la tecnología con la que se vaya a implementar. La segunda: es el paso intermedio entre el enunciado en castellano y el programa del PLC. Y la tercera: su virtud es que se traduce a diagrama de contactos de forma mecánica : cada etapa es una marca y cada transición una ecuación.",
+"_head": "En pocas ideas",
+"_items": [
+"El GRAFCET (norma IEC 60848) es un lenguaje gráfico para describir la secuencia de un…",
+"Es el paso intermedio entre el enunciado en castellano y el programa del PLC.",
+"Su virtud es que se traduce a diagrama de contactos de forma mecánica : cada etapa es una…"
+]
 },
 {
 "t": "end",
@@ -1816,6 +1991,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con los cuatro elementos."
+},
+{
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: la etapa activa avanza solo cuando se cumple la receptividad de la transición.",
+"say": "Mira esta figura del tema. Sube el paso: la etapa activa avanza solo cuando se cumple la receptividad de la transición."
 },
 {
 "t": "steps",
@@ -1938,16 +2121,22 @@ window.REELS = [
 "say": "Vamos con etapas, transiciones y receptividades. El GRAFCET describe qué hace la máquina y en qué orden, sin hablar todavía de cables ni de PLC. La etapa inicial se dibuja con doble cuadrado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Etapas, transiciones y…",
 "items": [
-"El GRAFCET describe qué hace la máquina y en qué orden , sin hablar todavía de cables ni de…",
-"Tiene tres piezas: las etapas (cuadrados numerados: el sistema «está en» esa situación, y a…",
+"El GRAFCET describe qué hace la máquina y en qué orden , sin hablar todavía de…",
+"Tiene tres piezas: las etapas (cuadrados numerados: el sistema «está en» esa…",
 "La etapa inicial se dibuja con doble cuadrado."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el GRAFCET describe qué hace la máquina y en qué orden, sin hablar todavía de cables ni de PLC. La segunda: tiene tres piezas: las etapas (cuadrados numerados: el sistema «está en» esa situación, y a cada una se le asocian acciones), las transiciones (rayas que unen etapas) y las receptividades (la condición escrita junto a la raya: «cuando se cumpla esto, se pasa a la siguiente»). Y la tercera: la etapa inicial se dibuja con doble cuadrado."
+"say": "La primera idea es esta: el GRAFCET describe qué hace la máquina y en qué orden, sin hablar todavía de cables ni de PLC. La segunda: tiene tres piezas: las etapas (cuadrados numerados: el sistema «está en» esa situación, y a cada una se le asocian acciones), las transiciones (rayas que unen etapas) y las receptividades (la condición escrita junto a la raya: «cuando se cumpla esto, se pasa a la siguiente»). Y la tercera: la etapa inicial se dibuja con doble cuadrado.",
+"_head": "En pocas ideas",
+"_items": [
+"El GRAFCET describe qué hace la máquina y en qué orden , sin hablar todavía de cables ni de…",
+"Tiene tres piezas: las etapas (cuadrados numerados: el sistema «está en» esa situación, y a…",
+"La etapa inicial se dibuja con doble cuadrado."
+]
 },
 {
 "t": "end",
@@ -1977,16 +2166,22 @@ window.REELS = [
 "say": "Vamos con pasar del enunciado al GRAFCET. Receta: subraya los verbos de acción del enunciado (cada uno suele ser una etapa), anota las condiciones («cuando llegue a…», «tras 2 segundos…») como receptividades, dibuja la etapa inicial con su condición de arranque y cierra la secuencia volviendo a la inicial. Las receptividades pueden ser señales ( a ), flancos ( ↑a ), temporizaciones ( t/X7/2s : 2 s después de activarse la etapa 7) o combinaciones lógicas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Pasar del enunciado al GRAFCET",
 "items": [
-"Receta: subraya los verbos de acción del enunciado (cada uno suele ser una etapa), anota las…",
-"Las receptividades pueden ser señales ( a ), flancos ( ↑a ), temporizaciones ( t/X7/2s : 2 s…",
-"Para pasarlo a ecuaciones: X_{n+1}=(X_{n}· R_{n}+X_{n+1})·X_{n+2}: se activa al franquear y se…"
+"Receta: subraya los verbos de acción del enunciado (cada uno suele ser una…",
+"Las receptividades pueden ser señales ( a ), flancos ( ↑a ), temporizaciones (…",
+"Para pasarlo a ecuaciones: X_{n+1}=(X_{n}· R_{n}+X_{n+1})·X_{n+2}: se activa al…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta: subraya los verbos de acción del enunciado (cada uno suele ser una etapa), anota las condiciones («cuando llegue a…», «tras 2 segundos…») como receptividades, dibuja la etapa inicial con su condición de arranque y cierra la secuencia volviendo a la inicial. La segunda: las receptividades pueden ser señales ( a ), flancos ( ↑a ), temporizaciones ( t/X7/2s : 2 s después de activarse la etapa 7) o combinaciones lógicas. Y la tercera: para pasarlo a ecuaciones: X_{n+1}=(X_{n}· R_{n}+X_{n+1})·X_{n+2}: se activa al franquear y se mantiene hasta que se activa la siguiente."
+"say": "La primera idea es esta: receta: subraya los verbos de acción del enunciado (cada uno suele ser una etapa), anota las condiciones («cuando llegue a…», «tras 2 segundos…») como receptividades, dibuja la etapa inicial con su condición de arranque y cierra la secuencia volviendo a la inicial. La segunda: las receptividades pueden ser señales ( a ), flancos ( ↑a ), temporizaciones ( t/X7/2s : 2 s después de activarse la etapa 7) o combinaciones lógicas. Y la tercera: para pasarlo a ecuaciones: X_{n+1}=(X_{n}· R_{n}+X_{n+1})·X_{n+2}: se activa al franquear y se mantiene hasta que se activa la siguiente.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta: subraya los verbos de acción del enunciado (cada uno suele ser una etapa), anota las…",
+"Las receptividades pueden ser señales ( a ), flancos ( ↑a ), temporizaciones ( t/X7/2s : 2 s…",
+"Para pasarlo a ecuaciones: X_{n+1}=(X_{n}· R_{n}+X_{n+1})·X_{n+2}: se activa al franquear y se…"
+]
 },
 {
 "t": "end",
@@ -2063,15 +2258,20 @@ window.REELS = [
 "say": "Vamos con receptividades. La receptividad es la condición lógica de la transición: por ejemplo, I_{1}·I_{2}. Si es una señal de flanco, se marca con ↑ o ↓."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Receptividades",
 "items": [
-"La receptividad es la condición lógica de la transición: por ejemplo, I_{1}·I_{2}.",
+"La receptividad es la condición lógica de la transición: por ejemplo…",
 "Si es una señal de flanco, se marca con ↑ o ↓."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la receptividad es la condición lógica de la transición: por ejemplo, I_{1}·I_{2}. La segunda: si es una señal de flanco, se marca con ↑ o ↓."
+"say": "La primera idea es esta: la receptividad es la condición lógica de la transición: por ejemplo, I_{1}·I_{2}. La segunda: si es una señal de flanco, se marca con ↑ o ↓.",
+"_head": "En pocas ideas",
+"_items": [
+"La receptividad es la condición lógica de la transición: por ejemplo, I_{1}·I_{2}.",
+"Si es una señal de flanco, se marca con ↑ o ↓."
+]
 },
 {
 "t": "end",
@@ -2148,16 +2348,30 @@ window.REELS = [
 "say": "Vamos con el GRAFCET paso a paso: cómo evoluciona un ciclo. Un GRAFCET evoluciona siguiendo cinco reglas; aquí se ve la evolución de una secuencia lineal sencilla con un cilindro. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-12.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "El GRAFCET paso a paso: cómo…",
 "items": [
-"Un GRAFCET evoluciona siguiendo cinco reglas; aquí se ve la evolución de una secuencia lineal…",
+"Un GRAFCET evoluciona siguiendo cinco reglas; aquí se ve la evolución de una…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un GRAFCET evoluciona siguiendo cinco reglas; aquí se ve la evolución de una secuencia lineal sencilla con un cilindro. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: un GRAFCET evoluciona siguiendo cinco reglas; aquí se ve la evolución de una secuencia lineal sencilla con un cilindro. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Un GRAFCET evoluciona siguiendo cinco reglas; aquí se ve la evolución de una secuencia lineal…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -2187,16 +2401,22 @@ window.REELS = [
 "say": "Vamos con divergencia y convergencia en O (alternativa). Se dibuja con una línea horizontal simple. Desde una etapa salen varias ramas, cada una con su transición, y el proceso toma una sola."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Divergencia y convergencia en O…",
 "items": [
 "Se dibuja con una línea horizontal simple .",
-"Desde una etapa salen varias ramas, cada una con su transición, y el proceso toma una sola .",
-"La condición indispensable: las receptividades de las ramas deben ser mutuamente excluyentes ."
+"Desde una etapa salen varias ramas, cada una con su transición, y el proceso…",
+"La condición indispensable: las receptividades de las ramas deben ser…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se dibuja con una línea horizontal simple. La segunda: desde una etapa salen varias ramas, cada una con su transición, y el proceso toma una sola. Y la tercera: la condición indispensable: las receptividades de las ramas deben ser mutuamente excluyentes."
+"say": "La primera idea es esta: se dibuja con una línea horizontal simple. La segunda: desde una etapa salen varias ramas, cada una con su transición, y el proceso toma una sola. Y la tercera: la condición indispensable: las receptividades de las ramas deben ser mutuamente excluyentes.",
+"_head": "En pocas ideas",
+"_items": [
+"Se dibuja con una línea horizontal simple .",
+"Desde una etapa salen varias ramas, cada una con su transición, y el proceso toma una sola .",
+"La condición indispensable: las receptividades de las ramas deben ser mutuamente excluyentes ."
+]
 },
 {
 "t": "end",
@@ -2226,16 +2446,22 @@ window.REELS = [
 "say": "Vamos con divergencia y convergencia en Y (paralela). Se dibuja con doble línea horizontal. Una sola transición activa todas las ramas a la vez, que evolucionan de forma independiente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Divergencia y convergencia en Y…",
 "items": [
 "Se dibuja con doble línea horizontal .",
-"Una sola transición activa todas las ramas a la vez, que evolucionan de forma independiente.",
-"En la convergencia, la transición sólo se franquea cuando todas las últimas etapas de las…"
+"Una sola transición activa todas las ramas a la vez, que evolucionan de forma…",
+"En la convergencia, la transición sólo se franquea cuando todas las últimas…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se dibuja con doble línea horizontal. La segunda: una sola transición activa todas las ramas a la vez, que evolucionan de forma independiente. Y la tercera: en la convergencia, la transición sólo se franquea cuando todas las últimas etapas de las ramas están activas: es un punto de sincronización."
+"say": "La primera idea es esta: se dibuja con doble línea horizontal. La segunda: una sola transición activa todas las ramas a la vez, que evolucionan de forma independiente. Y la tercera: en la convergencia, la transición sólo se franquea cuando todas las últimas etapas de las ramas están activas: es un punto de sincronización.",
+"_head": "En pocas ideas",
+"_items": [
+"Se dibuja con doble línea horizontal .",
+"Una sola transición activa todas las ramas a la vez, que evolucionan de forma independiente.",
+"En la convergencia, la transición sólo se franquea cuando todas las últimas etapas de las…"
+]
 },
 {
 "t": "end",
@@ -2265,16 +2491,22 @@ window.REELS = [
 "say": "Vamos con saltos y bucles. Un salto es una rama de la alternativa que se salta varias etapas, dibujada con una flecha. Se usa para omitir una parte del ciclo según una condición."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Saltos y bucles",
 "items": [
-"Un salto es una rama de la alternativa que se salta varias etapas, dibujada con una flecha.",
+"Un salto es una rama de la alternativa que se salta varias etapas, dibujada con…",
 "Se usa para omitir una parte del ciclo según una condición.",
-"Un bucle es lo contrario: una rama que vuelve hacia atrás, para repetir una parte."
+"Un bucle es lo contrario: una rama que vuelve hacia atrás, para repetir una…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un salto es una rama de la alternativa que se salta varias etapas, dibujada con una flecha. La segunda: se usa para omitir una parte del ciclo según una condición. Y la tercera: un bucle es lo contrario: una rama que vuelve hacia atrás, para repetir una parte."
+"say": "La primera idea es esta: un salto es una rama de la alternativa que se salta varias etapas, dibujada con una flecha. La segunda: se usa para omitir una parte del ciclo según una condición. Y la tercera: un bucle es lo contrario: una rama que vuelve hacia atrás, para repetir una parte.",
+"_head": "En pocas ideas",
+"_items": [
+"Un salto es una rama de la alternativa que se salta varias etapas, dibujada con una flecha.",
+"Se usa para omitir una parte del ciclo según una condición.",
+"Un bucle es lo contrario: una rama que vuelve hacia atrás, para repetir una parte."
+]
 },
 {
 "t": "end",
@@ -2342,16 +2574,22 @@ window.REELS = [
 "say": "Vamos con marcha manual y automática. Muchos enunciados piden dos modos. Se resuelve con una divergencia en O justo después de la etapa inicial, con receptividades M/A y M̄/A : una rama es el ciclo automático y la otra el mando manual."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Marcha manual y automática",
 "items": [
 "Muchos enunciados piden dos modos .",
-"Se resuelve con una divergencia en O justo después de la etapa inicial , con receptividades…",
-"Y en la parte combinacional hay que acordarse de que los pilotos de modo (LMAN, LAUTO) se…"
+"Se resuelve con una divergencia en O justo después de la etapa inicial , con…",
+"Y en la parte combinacional hay que acordarse de que los pilotos de modo (LMAN…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: muchos enunciados piden dos modos. La segunda: se resuelve con una divergencia en O justo después de la etapa inicial, con receptividades M/A y M̄/A : una rama es el ciclo automático y la otra el mando manual. Y la tercera: Y en la parte combinacional hay que acordarse de que los pilotos de modo (LMAN, LAUTO) se activan con la unión en O de todas las etapas de su rama."
+"say": "La primera idea es esta: muchos enunciados piden dos modos. La segunda: se resuelve con una divergencia en O justo después de la etapa inicial, con receptividades M/A y M̄/A : una rama es el ciclo automático y la otra el mando manual. Y la tercera: Y en la parte combinacional hay que acordarse de que los pilotos de modo (LMAN, LAUTO) se activan con la unión en O de todas las etapas de su rama.",
+"_head": "En pocas ideas",
+"_items": [
+"Muchos enunciados piden dos modos .",
+"Se resuelve con una divergencia en O justo después de la etapa inicial , con receptividades…",
+"Y en la parte combinacional hay que acordarse de que los pilotos de modo (LMAN, LAUTO) se…"
+]
 },
 {
 "t": "end",
@@ -2381,16 +2619,30 @@ window.REELS = [
 "say": "Vamos con elegir camino (O) o hacer varias cosas a la vez (Y). Cuando el proceso elige un camino entre varios, hay una divergencia en O (línea simple): solo evoluciona una rama, la primera cuya receptividad se cumpla. Cuando todas las ramas ocurren a la vez, hay una divergencia en Y (doble línea): todas se activan al franquear la transición, y se espera al final a que acaben todas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Elegir camino (O) o hacer…",
 "items": [
-"Cuando el proceso elige un camino entre varios, hay una divergencia en O (línea simple): solo…",
-"Cuando todas las ramas ocurren a la vez, hay una divergencia en Y (doble línea): todas se…",
-"Regla de oro: en una alternativa, las receptividades han de ser excluyentes , es decir, nunca…"
+"Cuando el proceso elige un camino entre varios, hay una divergencia en O (línea…",
+"Cuando todas las ramas ocurren a la vez, hay una divergencia en Y (doble…",
+"Regla de oro: en una alternativa, las receptividades han de ser excluyentes …"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando el proceso elige un camino entre varios, hay una divergencia en O (línea simple): solo evoluciona una rama, la primera cuya receptividad se cumpla. La segunda: cuando todas las ramas ocurren a la vez, hay una divergencia en Y (doble línea): todas se activan al franquear la transición, y se espera al final a que acaben todas. Y la tercera: regla de oro: en una alternativa, las receptividades han de ser excluyentes, es decir, nunca ciertas a la vez; si no lo son, se niega la otra (a·b y b)."
+"say": "La primera idea es esta: cuando el proceso elige un camino entre varios, hay una divergencia en O (línea simple): solo evoluciona una rama, la primera cuya receptividad se cumpla. La segunda: cuando todas las ramas ocurren a la vez, hay una divergencia en Y (doble línea): todas se activan al franquear la transición, y se espera al final a que acaben todas. Y la tercera: regla de oro: en una alternativa, las receptividades han de ser excluyentes, es decir, nunca ciertas a la vez; si no lo son, se niega la otra (a·b y b).",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando el proceso elige un camino entre varios, hay una divergencia en O (línea simple): solo…",
+"Cuando todas las ramas ocurren a la vez, hay una divergencia en Y (doble línea): todas se…",
+"Regla de oro: en una alternativa, las receptividades han de ser excluyentes , es decir, nunca…"
+]
 },
 {
 "t": "end",
@@ -2420,16 +2672,22 @@ window.REELS = [
 "say": "Vamos con repeticiones, saltos y contadores. Para repetir una parte de la secuencia se usa un contador : una variable C_{1} que se incrementa en una etapa ( C1 := C1 + 1 ) y una alternativa que decide: si C_{1}=N se sale, si no se vuelve atrás ( C1 ). Hay que ponerlo a 0 al inicio (en la etapa inicial)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Repeticiones, saltos y…",
 "items": [
-"Para repetir una parte de la secuencia se usa un contador : una variable C_{1} que se…",
+"Para repetir una parte de la secuencia se usa un contador : una variable C_{1}…",
 "Hay que ponerlo a 0 al inicio (en la etapa inicial).",
-"Un salto de etapas (para evitar repetir una zona) se hace con una divergencia en O que se…"
+"Un salto de etapas (para evitar repetir una zona) se hace con una divergencia…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para repetir una parte de la secuencia se usa un contador : una variable C_{1} que se incrementa en una etapa ( C1 := C1 + 1 ) y una alternativa que decide: si C_{1}=N se sale, si no se vuelve atrás ( C1 ). La segunda: hay que ponerlo a 0 al inicio (en la etapa inicial). Y la tercera: un salto de etapas (para evitar repetir una zona) se hace con una divergencia en O que se salta las etapas intermedias y reconverge más abajo."
+"say": "La primera idea es esta: para repetir una parte de la secuencia se usa un contador : una variable C_{1} que se incrementa en una etapa ( C1 := C1 + 1 ) y una alternativa que decide: si C_{1}=N se sale, si no se vuelve atrás ( C1 ). La segunda: hay que ponerlo a 0 al inicio (en la etapa inicial). Y la tercera: un salto de etapas (para evitar repetir una zona) se hace con una divergencia en O que se salta las etapas intermedias y reconverge más abajo.",
+"_head": "En pocas ideas",
+"_items": [
+"Para repetir una parte de la secuencia se usa un contador : una variable C_{1} que se…",
+"Hay que ponerlo a 0 al inicio (en la etapa inicial).",
+"Un salto de etapas (para evitar repetir una zona) se hace con una divergencia en O que se…"
+]
 },
 {
 "t": "end",
@@ -2459,15 +2717,20 @@ window.REELS = [
 "say": "Vamos con estructura alternativa. Una estructura alternativa es una elección entre dos caminos. Solo uno se activa, según la receptividad de la bifurcación."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estructura alternativa",
 "items": [
 "La bifurcación se marca con una línea horizontal.",
 "En cada camino, la primera receptividad se evalúa en orden."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la bifurcación se marca con una línea horizontal. La segunda: en cada camino, la primera receptividad se evalúa en orden."
+"say": "La primera idea es esta: la bifurcación se marca con una línea horizontal. La segunda: en cada camino, la primera receptividad se evalúa en orden.",
+"_head": "En pocas ideas",
+"_items": [
+"La bifurcación se marca con una línea horizontal.",
+"En cada camino, la primera receptividad se evalúa en orden."
+]
 },
 {
 "t": "text",
@@ -2598,15 +2861,20 @@ window.REELS = [
 "say": "Vamos con qué es un PLC y por qué no es un ordenador. Un autómata programable es un ordenador industrial que ejecuta el programa cíclicamente y para siempre, con entradas y salidas aisladas galvánicamente y preparadas para el ruido eléctrico de una fábrica. La CPU típica de la asignatura es una Siemens S7-1200, CPU 1214C AC/DC/Rly, programada con TIA Portal : alimentación de 230 V alterna, entradas de 24 V continua y salidas por relé, que es lo que permite conmutar cargas de tensiones distintas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es un PLC y por qué no es…",
 "items": [
-"Un autómata programable es un ordenador industrial que ejecuta el programa cíclicamente y para…",
-"La CPU típica de la asignatura es una Siemens S7-1200, CPU 1214C AC/DC/Rly , programada con…"
+"Un autómata programable es un ordenador industrial que ejecuta el programa…",
+"La CPU típica de la asignatura es una Siemens S7-1200, CPU 1214C AC/DC/Rly …"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un autómata programable es un ordenador industrial que ejecuta el programa cíclicamente y para siempre, con entradas y salidas aisladas galvánicamente y preparadas para el ruido eléctrico de una fábrica. La segunda: la CPU típica de la asignatura es una Siemens S7-1200, CPU 1214C AC/DC/Rly, programada con TIA Portal : alimentación de 230 V alterna, entradas de 24 V continua y salidas por relé, que es lo que permite conmutar cargas de tensiones distintas."
+"say": "La primera idea es esta: un autómata programable es un ordenador industrial que ejecuta el programa cíclicamente y para siempre, con entradas y salidas aisladas galvánicamente y preparadas para el ruido eléctrico de una fábrica. La segunda: la CPU típica de la asignatura es una Siemens S7-1200, CPU 1214C AC/DC/Rly, programada con TIA Portal : alimentación de 230 V alterna, entradas de 24 V continua y salidas por relé, que es lo que permite conmutar cargas de tensiones distintas.",
+"_head": "En pocas ideas",
+"_items": [
+"Un autómata programable es un ordenador industrial que ejecuta el programa cíclicamente y para…",
+"La CPU típica de la asignatura es una Siemens S7-1200, CPU 1214C AC/DC/Rly , programada con…"
+]
 },
 {
 "t": "end",
@@ -2675,15 +2943,20 @@ window.REELS = [
 "say": "Vamos con direccionamiento en Siemens. Las marcas son la memoria del programa: no tienen patilla física y son las que se usan para las etapas del GRAFCET. Una marca especial, %M50.0 \"FirstScan\", vale 1 sólo durante el primer ciclo tras el arranque: es la que activa la etapa inicial."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Direccionamiento en Siemens",
 "items": [
-"Las marcas son la memoria del programa: no tienen patilla física y son las que se usan para…",
-"Una marca especial, %M50.0 \"FirstScan\" , vale 1 sólo durante el primer ciclo tras el arranque…"
+"Las marcas son la memoria del programa: no tienen patilla física y son las que…",
+"Una marca especial, %M50.0 \"FirstScan\" , vale 1 sólo durante el primer ciclo…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: las marcas son la memoria del programa: no tienen patilla física y son las que se usan para las etapas del GRAFCET. La segunda: una marca especial, %M50.0 \"FirstScan\", vale 1 sólo durante el primer ciclo tras el arranque: es la que activa la etapa inicial."
+"say": "La primera idea es esta: las marcas son la memoria del programa: no tienen patilla física y son las que se usan para las etapas del GRAFCET. La segunda: una marca especial, %M50.0 \"FirstScan\", vale 1 sólo durante el primer ciclo tras el arranque: es la que activa la etapa inicial.",
+"_head": "En pocas ideas",
+"_items": [
+"Las marcas son la memoria del programa: no tienen patilla física y son las que se usan para…",
+"Una marca especial, %M50.0 \"FirstScan\" , vale 1 sólo durante el primer ciclo tras el arranque…"
+]
 },
 {
 "t": "end",
@@ -2710,6 +2983,14 @@ window.REELS = [
 "d": 6,
 "cap": "Antes de programar hay que hacer la tabla de asignación de variables : una fila por señal con el nombre simbólico, la dirección y el tipo.",
 "say": "Vamos con conexionado y tabla de asignación. Antes de programar hay que hacer la tabla de asignación de variables : una fila por señal con el nombre simbólico, la dirección y el tipo. Es parte de la solución del examen y vale puntos."
+},
+{
+"t": "img",
+"src": "reels-img/t8-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -2751,16 +3032,22 @@ window.REELS = [
 "say": "Vamos con cómo piensa un autómata: el ciclo de scan. Un PLC repite siempre las mismas fases, sin parar: (1) lee todas las entradas y las guarda en una imagen; (2) ejecuta el programa usando esa imagen; (3) escribe las salidas; (4) gestiona comunicaciones y tareas internas. A esa vuelta completa se la llama ciclo de scan : T_{ciclo}=T_{lectura}+T_{programa}+T_{escritura}+T_{sistema}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo piensa un autómata: el…",
 "items": [
-"Un PLC repite siempre las mismas fases, sin parar: (1) lee todas las entradas y las guarda en…",
+"Un PLC repite siempre las mismas fases, sin parar: (1) lee todas las entradas y…",
 "A esa vuelta completa se la llama ciclo de scan …",
-"Consecuencia importante: el programa no ve la entrada «en directo» , sino su foto del…"
+"Consecuencia importante: el programa no ve la entrada «en directo» , sino su…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un PLC repite siempre las mismas fases, sin parar: (1) lee todas las entradas y las guarda en una imagen; (2) ejecuta el programa usando esa imagen; (3) escribe las salidas; (4) gestiona comunicaciones y tareas internas. La segunda: A esa vuelta completa se la llama ciclo de scan : T_{ciclo}=T_{lectura}+T_{programa}+T_{escritura}+T_{sistema}. Y la tercera: consecuencia importante: el programa no ve la entrada «en directo», sino su foto del principio del ciclo."
+"say": "La primera idea es esta: un PLC repite siempre las mismas fases, sin parar: (1) lee todas las entradas y las guarda en una imagen; (2) ejecuta el programa usando esa imagen; (3) escribe las salidas; (4) gestiona comunicaciones y tareas internas. La segunda: A esa vuelta completa se la llama ciclo de scan : T_{ciclo}=T_{lectura}+T_{programa}+T_{escritura}+T_{sistema}. Y la tercera: consecuencia importante: el programa no ve la entrada «en directo», sino su foto del principio del ciclo.",
+"_head": "En pocas ideas",
+"_items": [
+"Un PLC repite siempre las mismas fases, sin parar: (1) lee todas las entradas y las guarda en…",
+"A esa vuelta completa se la llama ciclo de scan …",
+"Consecuencia importante: el programa no ve la entrada «en directo» , sino su foto del…"
+]
 },
 {
 "t": "end",
@@ -2790,16 +3077,22 @@ window.REELS = [
 "say": "Vamos con direcciones y tabla de asignación. Antes de programar se hace la tabla de asignación : nombre simbólico, dirección y tipo de cada señal. En Siemens, %I0.3 es la entrada del byte 0, bit 3 (8 bits por byte, numerados 0–7); %Q1.5 la salida del byte 1, bit 5; %M son marcas (memoria interna)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Direcciones y tabla de…",
 "items": [
-"Antes de programar se hace la tabla de asignación : nombre simbólico, dirección y tipo de cada…",
-"En Siemens, %I0.3 es la entrada del byte 0, bit 3 (8 bits por byte, numerados 0–7); %Q1.5 la…",
-"Si el sensor es NC (por seguridad), en reposo da 1: hay que tenerlo en cuenta al programar (y…"
+"Antes de programar se hace la tabla de asignación : nombre simbólico, dirección…",
+"En Siemens, %I0.3 es la entrada del byte 0, bit 3 (8 bits por byte, numerados…",
+"Si el sensor es NC (por seguridad), en reposo da 1: hay que tenerlo en cuenta…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: antes de programar se hace la tabla de asignación : nombre simbólico, dirección y tipo de cada señal. La segunda: en Siemens, %I0.3 es la entrada del byte 0, bit 3 (8 bits por byte, numerados 0–7); %Q1.5 la salida del byte 1, bit 5; %M son marcas (memoria interna). Y la tercera: si el sensor es NC (por seguridad), en reposo da 1: hay que tenerlo en cuenta al programar (y un cable cortado se detecta como «sensor activado»)."
+"say": "La primera idea es esta: antes de programar se hace la tabla de asignación : nombre simbólico, dirección y tipo de cada señal. La segunda: en Siemens, %I0.3 es la entrada del byte 0, bit 3 (8 bits por byte, numerados 0–7); %Q1.5 la salida del byte 1, bit 5; %M son marcas (memoria interna). Y la tercera: si el sensor es NC (por seguridad), en reposo da 1: hay que tenerlo en cuenta al programar (y un cable cortado se detecta como «sensor activado»).",
+"_head": "En pocas ideas",
+"_items": [
+"Antes de programar se hace la tabla de asignación : nombre simbólico, dirección y tipo de cada…",
+"En Siemens, %I0.3 es la entrada del byte 0, bit 3 (8 bits por byte, numerados 0–7); %Q1.5 la…",
+"Si el sensor es NC (por seguridad), en reposo da 1: hay que tenerlo en cuenta al programar (y…"
+]
 },
 {
 "t": "end",
@@ -2964,6 +3257,14 @@ window.REELS = [
 "say": "Vamos con la regla de oro: dos partes separadas. Esa separación es la que hace la traducción mecánica y la que permite depurar: si una secuencia no avanza, el fallo está en la primera parte; si avanza pero no se mueve nada, en la segunda."
 },
 {
+"t": "img",
+"src": "reels-img/t9-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -3002,16 +3303,22 @@ window.REELS = [
 "say": "Vamos con la traducción de una transición. Se lee: «si la etapa anterior está activa y se cumple la receptividad, activa la siguiente y desactiva la anterior». Es la regla 3 del GRAFCET, literalmente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La traducción de una transición",
 "items": [
-"Se lee: «si la etapa anterior está activa y se cumple la receptividad, activa la siguiente y…",
+"Se lee: «si la etapa anterior está activa y se cumple la receptividad, activa…",
 "Es la regla 3 del GRAFCET, literalmente.",
 "El orden importa: primero el S de la siguiente, después el R de la anterior."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se lee: «si la etapa anterior está activa y se cumple la receptividad, activa la siguiente y desactiva la anterior». La segunda: es la regla 3 del GRAFCET, literalmente. Y la tercera: el orden importa: primero el S de la siguiente, después el R de la anterior."
+"say": "La primera idea es esta: se lee: «si la etapa anterior está activa y se cumple la receptividad, activa la siguiente y desactiva la anterior». La segunda: es la regla 3 del GRAFCET, literalmente. Y la tercera: el orden importa: primero el S de la siguiente, después el R de la anterior.",
+"_head": "En pocas ideas",
+"_items": [
+"Se lee: «si la etapa anterior está activa y se cumple la receptividad, activa la siguiente y…",
+"Es la regla 3 del GRAFCET, literalmente.",
+"El orden importa: primero el S de la siguiente, después el R de la anterior."
+]
 },
 {
 "t": "end",
@@ -3041,16 +3348,22 @@ window.REELS = [
 "say": "Vamos con la parte combinacional. Una salida se activa en todas las etapas que la tengan como acción. Se lee «V1 está activa en la etapa 12 o en la 22»."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La parte combinacional",
 "items": [
 "Una salida se activa en todas las etapas que la tengan como acción.",
 "Se lee «V1 está activa en la etapa 12 o en la 22».",
-"Si la acción es condicional , se añade el contacto correspondiente en serie dentro de su rama."
+"Si la acción es condicional , se añade el contacto correspondiente en serie…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una salida se activa en todas las etapas que la tengan como acción. La segunda: se lee «V1 está activa en la etapa 12 o en la 22». Y la tercera: si la acción es condicional, se añade el contacto correspondiente en serie dentro de su rama."
+"say": "La primera idea es esta: una salida se activa en todas las etapas que la tengan como acción. La segunda: se lee «V1 está activa en la etapa 12 o en la 22». Y la tercera: si la acción es condicional, se añade el contacto correspondiente en serie dentro de su rama.",
+"_head": "En pocas ideas",
+"_items": [
+"Una salida se activa en todas las etapas que la tengan como acción.",
+"Se lee «V1 está activa en la etapa 12 o en la 22».",
+"Si la acción es condicional , se añade el contacto correspondiente en serie dentro de su rama."
+]
 },
 {
 "t": "end",
@@ -3080,15 +3393,20 @@ window.REELS = [
 "say": "Vamos con temporizadores en KOP. La etapa alimenta la entrada IN del temporizador y la salida Q se usa como receptividad en el segmento de la transición. Al abandonar la etapa, IN cae y el temporizador se reinicia solo : por eso no hay que ponerlo a cero explícitamente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Temporizadores en KOP",
 "items": [
-"La etapa alimenta la entrada IN del temporizador y la salida Q se usa como receptividad en el…",
-"Al abandonar la etapa, IN cae y el temporizador se reinicia solo : por eso no hay que ponerlo…"
+"La etapa alimenta la entrada IN del temporizador y la salida Q se usa como…",
+"Al abandonar la etapa, IN cae y el temporizador se reinicia solo : por eso no…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la etapa alimenta la entrada IN del temporizador y la salida Q se usa como receptividad en el segmento de la transición. La segunda: al abandonar la etapa, IN cae y el temporizador se reinicia solo : por eso no hay que ponerlo a cero explícitamente."
+"say": "La primera idea es esta: la etapa alimenta la entrada IN del temporizador y la salida Q se usa como receptividad en el segmento de la transición. La segunda: al abandonar la etapa, IN cae y el temporizador se reinicia solo : por eso no hay que ponerlo a cero explícitamente.",
+"_head": "En pocas ideas",
+"_items": [
+"La etapa alimenta la entrada IN del temporizador y la salida Q se usa como receptividad en el…",
+"Al abandonar la etapa, IN cae y el temporizador se reinicia solo : por eso no hay que ponerlo…"
+]
 },
 {
 "t": "end",
@@ -3117,16 +3435,22 @@ window.REELS = [
 "say": "Vamos con traducir un GRAFCET a lenguaje de contactos (KOP). Pasar de GRAFCET a PLC es mecánico si se sigue siempre el mismo patrón. A cada etapa se le asigna una marca (E0→M0.0, E1→M0.1…)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Traducir un GRAFCET a lenguaje…",
 "items": [
 "Pasar de GRAFCET a PLC es mecánico si se sigue siempre el mismo patrón.",
 "A cada etapa se le asigna una marca (E0→M0.0, E1→M0.1…).",
-"La parte secuencial tiene un segmento por transición: «etapa anterior activa · receptividad…"
+"La parte secuencial tiene un segmento por transición: «etapa anterior activa ·…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: pasar de GRAFCET a PLC es mecánico si se sigue siempre el mismo patrón. La segunda: A cada etapa se le asigna una marca (E0→M0.0, E1→M0.1…). Y la tercera: la parte secuencial tiene un segmento por transición: «etapa anterior activa · receptividad cierta ⇒ activa (Set) la siguiente y desactiva (Reset) la anterior»."
+"say": "La primera idea es esta: pasar de GRAFCET a PLC es mecánico si se sigue siempre el mismo patrón. La segunda: A cada etapa se le asigna una marca (E0→M0.0, E1→M0.1…). Y la tercera: la parte secuencial tiene un segmento por transición: «etapa anterior activa · receptividad cierta ⇒ activa (Set) la siguiente y desactiva (Reset) la anterior».",
+"_head": "En pocas ideas",
+"_items": [
+"Pasar de GRAFCET a PLC es mecánico si se sigue siempre el mismo patrón.",
+"A cada etapa se le asigna una marca (E0→M0.0, E1→M0.1…).",
+"La parte secuencial tiene un segmento por transición: «etapa anterior activa · receptividad…"
+]
 },
 {
 "t": "end",
@@ -3156,16 +3480,22 @@ window.REELS = [
 "say": "Vamos con temporizadores y puesta en marcha. Una receptividad temporizada se programa con un TON : su entrada es la marca de la etapa, su tiempo PT es el de la receptividad y su salida Q (se pone a 1 al acabar el tiempo) se usa como condición de la transición. Si la etapa se desactiva antes del tiempo, el TON se reinicia solo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Temporizadores y puesta en…",
 "items": [
-"Una receptividad temporizada se programa con un TON : su entrada es la marca de la etapa, su…",
+"Una receptividad temporizada se programa con un TON : su entrada es la marca de…",
 "Si la etapa se desactiva antes del tiempo, el TON se reinicia solo.",
-"Cuidado con el orden: los segmentos se ejecutan de arriba abajo, y una marca puesta en un…"
+"Cuidado con el orden: los segmentos se ejecutan de arriba abajo, y una marca…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una receptividad temporizada se programa con un TON : su entrada es la marca de la etapa, su tiempo PT es el de la receptividad y su salida Q (se pone a 1 al acabar el tiempo) se usa como condición de la transición. La segunda: si la etapa se desactiva antes del tiempo, el TON se reinicia solo. Y la tercera: cuidado con el orden: los segmentos se ejecutan de arriba abajo, y una marca puesta en un segmento se ve ya en los siguientes del mismo ciclo; si dos transiciones seguidas pueden cumplirse a la vez, podrías saltarte una etapa."
+"say": "La primera idea es esta: una receptividad temporizada se programa con un TON : su entrada es la marca de la etapa, su tiempo PT es el de la receptividad y su salida Q (se pone a 1 al acabar el tiempo) se usa como condición de la transición. La segunda: si la etapa se desactiva antes del tiempo, el TON se reinicia solo. Y la tercera: cuidado con el orden: los segmentos se ejecutan de arriba abajo, y una marca puesta en un segmento se ve ya en los siguientes del mismo ciclo; si dos transiciones seguidas pueden cumplirse a la vez, podrías saltarte una etapa.",
+"_head": "En pocas ideas",
+"_items": [
+"Una receptividad temporizada se programa con un TON : su entrada es la marca de la etapa, su…",
+"Si la etapa se desactiva antes del tiempo, el TON se reinicia solo.",
+"Cuidado con el orden: los segmentos se ejecutan de arriba abajo, y una marca puesta en un…"
+]
 },
 {
 "t": "end",
@@ -3242,15 +3572,20 @@ window.REELS = [
 "say": "Vamos con esquema de contactos. En lenguaje de contactos, una bobina de salida se activa cuando su condición es verdadera. Las bobinas de marca se usan como memoria interna y se encadenan con contactos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Esquema de contactos",
 "items": [
-"En lenguaje de contactos, una bobina de salida se activa cuando su condición es verdadera.",
+"En lenguaje de contactos, una bobina de salida se activa cuando su condición es…",
 "Las bobinas de marca se usan como memoria interna y se encadenan con contactos."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en lenguaje de contactos, una bobina de salida se activa cuando su condición es verdadera. La segunda: las bobinas de marca se usan como memoria interna y se encadenan con contactos."
+"say": "La primera idea es esta: en lenguaje de contactos, una bobina de salida se activa cuando su condición es verdadera. La segunda: las bobinas de marca se usan como memoria interna y se encadenan con contactos.",
+"_head": "En pocas ideas",
+"_items": [
+"En lenguaje de contactos, una bobina de salida se activa cuando su condición es verdadera.",
+"Las bobinas de marca se usan como memoria interna y se encadenan con contactos."
+]
 },
 {
 "t": "end",
@@ -3325,6 +3660,14 @@ window.REELS = [
 "d": 6,
 "cap": "Se implementan con una divergencia en O inmediatamente después de la etapa inicial, con receptividades M/A y M̄/A .",
 "say": "Vamos con los modos de marcha. Se implementan con una divergencia en O inmediatamente después de la etapa inicial, con receptividades M/A y M̄/A. Y hay que acordarse de señalizarlos : los pilotos LMAN y LAUTO se activan con la O de todas las etapas de su rama."
+},
+{
+"t": "img",
+"src": "reels-img/t10-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -3445,16 +3788,22 @@ window.REELS = [
 "say": "Vamos con modos de marcha: manual y automático. Una máquina real no solo repite su ciclo: se puede pasar a manual, parar, rearmar tras un fallo…. En el GRAFCET esto se resuelve poniendo, justo después de la etapa inicial, una divergencia en O con una rama por modo (automático, manual, ciclo a ciclo)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Modos de marcha: manual y…",
 "items": [
-"Una máquina real no solo repite su ciclo: se puede pasar a manual , parar, rearmar tras un…",
-"En el GRAFCET esto se resuelve poniendo, justo después de la etapa inicial, una divergencia en…",
-"Cada modo tiene sus etapas y un piloto de modo que se enciende con la O de las etapas de la…"
+"Una máquina real no solo repite su ciclo: se puede pasar a manual , parar…",
+"En el GRAFCET esto se resuelve poniendo, justo después de la etapa inicial, una…",
+"Cada modo tiene sus etapas y un piloto de modo que se enciende con la O de las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una máquina real no solo repite su ciclo: se puede pasar a manual, parar, rearmar tras un fallo…. La segunda: en el GRAFCET esto se resuelve poniendo, justo después de la etapa inicial, una divergencia en O con una rama por modo (automático, manual, ciclo a ciclo). Y la tercera: cada modo tiene sus etapas y un piloto de modo que se enciende con la O de las etapas de la rama (L_{MAN}=X_{11}+X_{12}+X_{13})."
+"say": "La primera idea es esta: una máquina real no solo repite su ciclo: se puede pasar a manual, parar, rearmar tras un fallo…. La segunda: en el GRAFCET esto se resuelve poniendo, justo después de la etapa inicial, una divergencia en O con una rama por modo (automático, manual, ciclo a ciclo). Y la tercera: cada modo tiene sus etapas y un piloto de modo que se enciende con la O de las etapas de la rama (L_{MAN}=X_{11}+X_{12}+X_{13}).",
+"_head": "En pocas ideas",
+"_items": [
+"Una máquina real no solo repite su ciclo: se puede pasar a manual , parar, rearmar tras un…",
+"En el GRAFCET esto se resuelve poniendo, justo después de la etapa inicial, una divergencia en…",
+"Cada modo tiene sus etapas y un piloto de modo que se enciende con la O de las etapas de la…"
+]
 },
 {
 "t": "end",
@@ -3484,16 +3833,22 @@ window.REELS = [
 "say": "Vamos con fallos y emergencia. Un fallo es una combinación imposible de sensores: por ejemplo, un cilindro no puede estar a la vez «fuera» y «dentro» (F=S_{3}S_{4}+S_{5}S_{6}+S_{7}S_{8}). Al detectarlo se activa una etapa de fallo y se bloquean las receptividades de las demás ramas negando el fallo (F): la máquina se detiene en un estado conocido y espera el rearme (pulsador) para volver a la etapa inicial."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fallos y emergencia",
 "items": [
-"Un fallo es una combinación imposible de sensores: por ejemplo, un cilindro no puede estar a…",
-"Al detectarlo se activa una etapa de fallo y se bloquean las receptividades de las demás ramas…",
-"Una regla de seguridad irrenunciable: la parada de emergencia nunca se hace solo por programa…"
+"Un fallo es una combinación imposible de sensores: por ejemplo, un cilindro no…",
+"Al detectarlo se activa una etapa de fallo y se bloquean las receptividades de…",
+"Una regla de seguridad irrenunciable: la parada de emergencia nunca se hace…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un fallo es una combinación imposible de sensores: por ejemplo, un cilindro no puede estar a la vez «fuera» y «dentro» (F=S_{3}S_{4}+S_{5}S_{6}+S_{7}S_{8}). La segunda: al detectarlo se activa una etapa de fallo y se bloquean las receptividades de las demás ramas negando el fallo (F): la máquina se detiene en un estado conocido y espera el rearme (pulsador) para volver a la etapa inicial. Y la tercera: una regla de seguridad irrenunciable: la parada de emergencia nunca se hace solo por programa, sino cortando por hardware (contactos NC, relé de seguridad) la energía de los actuadores, porque el software puede bloquearse."
+"say": "La primera idea es esta: un fallo es una combinación imposible de sensores: por ejemplo, un cilindro no puede estar a la vez «fuera» y «dentro» (F=S_{3}S_{4}+S_{5}S_{6}+S_{7}S_{8}). La segunda: al detectarlo se activa una etapa de fallo y se bloquean las receptividades de las demás ramas negando el fallo (F): la máquina se detiene en un estado conocido y espera el rearme (pulsador) para volver a la etapa inicial. Y la tercera: una regla de seguridad irrenunciable: la parada de emergencia nunca se hace solo por programa, sino cortando por hardware (contactos NC, relé de seguridad) la energía de los actuadores, porque el software puede bloquearse.",
+"_head": "En pocas ideas",
+"_items": [
+"Un fallo es una combinación imposible de sensores: por ejemplo, un cilindro no puede estar a…",
+"Al detectarlo se activa una etapa de fallo y se bloquean las receptividades de las demás ramas…",
+"Una regla de seguridad irrenunciable: la parada de emergencia nunca se hace solo por programa…"
+]
 },
 {
 "t": "end",

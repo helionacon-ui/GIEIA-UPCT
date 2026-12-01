@@ -16,16 +16,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de estadística descriptiva. Objetivo: Organizar datos en tablas y gráficos, calcular medidas de centralización, posición y dispersión, e interpretar el diagrama de caja y bigotes detectando atípicos. Población: todos los individuos objeto de estudio."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estadística descriptiva",
 "items": [
-"Objetivo: Organizar datos en tablas y gráficos, calcular medidas de centralización, posición y…",
+"Objetivo: Organizar datos en tablas y gráficos, calcular medidas de…",
 "Población: todos los individuos objeto de estudio.",
-"Muestra : subconjunto representativo (se estudia por muestreo cuando el censo es inviable)."
+"Muestra : subconjunto representativo (se estudia por muestreo cuando el censo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Organizar datos en tablas y gráficos, calcular medidas de centralización, posición y dispersión, e interpretar el diagrama de caja y bigotes detectando atípicos. La segunda: población: todos los individuos objeto de estudio. Y la tercera: muestra : subconjunto representativo (se estudia por muestreo cuando el censo es inviable)."
+"say": "La primera idea es esta: objetivo: Organizar datos en tablas y gráficos, calcular medidas de centralización, posición y dispersión, e interpretar el diagrama de caja y bigotes detectando atípicos. La segunda: población: todos los individuos objeto de estudio. Y la tercera: muestra : subconjunto representativo (se estudia por muestreo cuando el censo es inviable).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Organizar datos en tablas y gráficos, calcular medidas de centralización, posición y…",
+"Población: todos los individuos objeto de estudio.",
+"Muestra : subconjunto representativo (se estudia por muestreo cuando el censo es inviable)."
+]
 },
 {
 "t": "end",
@@ -55,16 +61,22 @@ window.REELS = [
 "say": "Vamos con resumir datos: centro y dispersión. Los datos sueltos no dicen nada; hay que resumirlos con un número que dé el centro y otro que dé la dispersión. Centro: la media x (sensible a valores extremos) y la mediana (el valor central, robusta)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Resumir datos: centro y…",
 "items": [
-"Los datos sueltos no dicen nada; hay que resumirlos con un número que dé el centro y otro que…",
-"Centro: la media x (sensible a valores extremos) y la mediana (el valor central, robusta).",
-"Dispersión: la varianza (media de los cuadrados de las desviaciones respecto de la media) y su…"
+"Los datos sueltos no dicen nada; hay que resumirlos con un número que dé el…",
+"Centro: la media x (sensible a valores extremos) y la mediana (el valor…",
+"Dispersión: la varianza (media de los cuadrados de las desviaciones respecto de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los datos sueltos no dicen nada; hay que resumirlos con un número que dé el centro y otro que dé la dispersión. La segunda: centro: la media x (sensible a valores extremos) y la mediana (el valor central, robusta). Y la tercera: dispersión: la varianza (media de los cuadrados de las desviaciones respecto de la media) y su raíz, la desviación típica, en las mismas unidades que los datos."
+"say": "La primera idea es esta: los datos sueltos no dicen nada; hay que resumirlos con un número que dé el centro y otro que dé la dispersión. La segunda: centro: la media x (sensible a valores extremos) y la mediana (el valor central, robusta). Y la tercera: dispersión: la varianza (media de los cuadrados de las desviaciones respecto de la media) y su raíz, la desviación típica, en las mismas unidades que los datos.",
+"_head": "En pocas ideas",
+"_items": [
+"Los datos sueltos no dicen nada; hay que resumirlos con un número que dé el centro y otro que…",
+"Centro: la media x (sensible a valores extremos) y la mediana (el valor central, robusta).",
+"Dispersión: la varianza (media de los cuadrados de las desviaciones respecto de la media) y su…"
+]
 },
 {
 "t": "end",
@@ -94,16 +106,30 @@ window.REELS = [
 "say": "Vamos con cuantiles, atípicos y forma. Los cuartiles Q_{1},Q_{2},Q_{3} dividen los datos ordenados en cuatro partes iguales; el rango intercuartílico RI=Q_{3}-Q_{1} mide la dispersión del 50 % central y no se ve afectado por extremos. Regla del diagrama de caja: un dato es atípico si está por debajo de Q_{1}-1,5RI o por encima de Q_{3}+1,5RI."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En una distribución asimétrica la media se desplaza hacia la cola; por eso para datos con valores extremos se prefiere la mediana.",
+"say": "Mira esta figura del tema. En una distribución asimétrica la media se desplaza hacia la cola; por eso para datos con valores extremos se prefiere la mediana."
+},
+{
+"t": "mapa",
+"head": "Cuantiles, atípicos y forma",
 "items": [
-"Los cuartiles Q_{1},Q_{2},Q_{3} dividen los datos ordenados en cuatro partes iguales; el rango…",
-"Regla del diagrama de caja: un dato es atípico si está por debajo de Q_{1}-1,5RI o por encima…",
-"La asimetría indica hacia dónde se estira la cola (positiva: hacia la derecha, y entonces…"
+"Los cuartiles Q_{1},Q_{2},Q_{3} dividen los datos ordenados en cuatro partes…",
+"Regla del diagrama de caja: un dato es atípico si está por debajo de…",
+"La asimetría indica hacia dónde se estira la cola (positiva: hacia la derecha…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los cuartiles Q_{1},Q_{2},Q_{3} dividen los datos ordenados en cuatro partes iguales; el rango intercuartílico RI=Q_{3}-Q_{1} mide la dispersión del 50 % central y no se ve afectado por extremos. La segunda: regla del diagrama de caja: un dato es atípico si está por debajo de Q_{1}-1,5RI o por encima de Q_{3}+1,5RI. Y la tercera: la asimetría indica hacia dónde se estira la cola (positiva: hacia la derecha, y entonces media > mediana) y la curtosis compara el apuntamiento con la normal."
+"say": "La primera idea es esta: los cuartiles Q_{1},Q_{2},Q_{3} dividen los datos ordenados en cuatro partes iguales; el rango intercuartílico RI=Q_{3}-Q_{1} mide la dispersión del 50 % central y no se ve afectado por extremos. La segunda: regla del diagrama de caja: un dato es atípico si está por debajo de Q_{1}-1,5RI o por encima de Q_{3}+1,5RI. Y la tercera: la asimetría indica hacia dónde se estira la cola (positiva: hacia la derecha, y entonces media > mediana) y la curtosis compara el apuntamiento con la normal.",
+"_head": "En pocas ideas",
+"_items": [
+"Los cuartiles Q_{1},Q_{2},Q_{3} dividen los datos ordenados en cuatro partes iguales; el rango…",
+"Regla del diagrama de caja: un dato es atípico si está por debajo de Q_{1}-1,5RI o por encima…",
+"La asimetría indica hacia dónde se estira la cola (positiva: hacia la derecha, y entonces…"
+]
 },
 {
 "t": "end",
@@ -200,6 +226,14 @@ window.REELS = [
 "say": "Vamos con cómo mirar los datos."
 },
 {
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El diagrama de caja resume mínimo, cuartiles y máximo; los puntos aislados fuera de los bigotes son candidatos a valores atípicos.",
+"say": "Mira esta figura del tema. El diagrama de caja resume mínimo, cuartiles y máximo; los puntos aislados fuera de los bigotes son candidatos a valores atípicos."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -290,6 +324,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t1-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -338,16 +380,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen de prácticas, junio 2014) Los costes (€) de 11 programas informáticos son: 95, 110, 118, 120, 125, 130, 134, 140, 150, 165, 310. Calcular media, mediana, cuartiles, recorrido intercuartílico, los límites de los bigotes y decidir qué datos son atípicos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen de prácticas, junio 2014) Los costes (€) de 11 programas informáticos…",
-"Calcular media, mediana, cuartiles, recorrido intercuartílico, los límites de los bigotes y…",
-"¿Qué medida describe mejor el conjunto? ✓ Ver solución paso a paso Datos ordenados (n = 11)."
+"Enunciado (Tipo examen de prácticas, junio 2014) Los costes (€) de 11 programas…",
+"Calcular media, mediana, cuartiles, recorrido intercuartílico, los límites de…",
+"¿Qué medida describe mejor el conjunto? ✓ Ver solución paso a paso Datos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen de prácticas, junio 2014) Los costes (€) de 11 programas informáticos son: 95, 110, 118, 120, 125, 130, 134, 140, 150, 165, 310. La segunda: calcular media, mediana, cuartiles, recorrido intercuartílico, los límites de los bigotes y decidir qué datos son atípicos. Y la tercera: ¿Qué medida describe mejor el conjunto? ✓ Ver solución paso a paso Datos ordenados (n = 11)."
+"say": "La primera idea es esta: enunciado (Tipo examen de prácticas, junio 2014) Los costes (€) de 11 programas informáticos son: 95, 110, 118, 120, 125, 130, 134, 140, 150, 165, 310. La segunda: calcular media, mediana, cuartiles, recorrido intercuartílico, los límites de los bigotes y decidir qué datos son atípicos. Y la tercera: ¿Qué medida describe mejor el conjunto? ✓ Ver solución paso a paso Datos ordenados (n = 11).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen de prácticas, junio 2014) Los costes (€) de 11 programas informáticos…",
+"Calcular media, mediana, cuartiles, recorrido intercuartílico, los límites de los bigotes y…",
+"¿Qué medida describe mejor el conjunto? ✓ Ver solución paso a paso Datos ordenados (n = 11)."
+]
 },
 {
 "t": "end",
@@ -377,16 +425,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de introducción a la probabilidad. Objetivo: Manejar espacio muestral y sucesos, aplicar la regla de Laplace y las propiedades de la probabilidad, y resolver problemas con probabilidad condicionada, teorema de la probabilidad total y teorema de Bayes. Experimento aleatorio: se conocen los resultados posibles, no se puede predecir cuál saldrá y es repetible."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La probabilidad de un suceso es la proporción del espacio muestral que ocupa; la regla de la unión evita contar dos veces la zona común.",
+"say": "Mira esta figura del tema. La probabilidad de un suceso es la proporción del espacio muestral que ocupa; la regla de la unión evita contar dos veces la zona común."
+},
+{
+"t": "mapa",
+"head": "Introducción a la probabilidad",
 "items": [
-"Objetivo: Manejar espacio muestral y sucesos, aplicar la regla de Laplace y las propiedades de…",
-"Experimento aleatorio: se conocen los resultados posibles, no se puede predecir cuál saldrá y…",
-"El espacio muestral Ω es el conjunto de resultados posibles (discreto o continuo); un suceso…"
+"Objetivo: Manejar espacio muestral y sucesos, aplicar la regla de Laplace y las…",
+"Experimento aleatorio: se conocen los resultados posibles, no se puede predecir…",
+"El espacio muestral Ω es el conjunto de resultados posibles (discreto o…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Manejar espacio muestral y sucesos, aplicar la regla de Laplace y las propiedades de la probabilidad, y resolver problemas con probabilidad condicionada, teorema de la probabilidad total y teorema de Bayes. La segunda: experimento aleatorio: se conocen los resultados posibles, no se puede predecir cuál saldrá y es repetible. Y la tercera: el espacio muestral Ω es el conjunto de resultados posibles (discreto o continuo); un suceso es cualquier subconjunto de Ω."
+"say": "La primera idea es esta: objetivo: Manejar espacio muestral y sucesos, aplicar la regla de Laplace y las propiedades de la probabilidad, y resolver problemas con probabilidad condicionada, teorema de la probabilidad total y teorema de Bayes. La segunda: experimento aleatorio: se conocen los resultados posibles, no se puede predecir cuál saldrá y es repetible. Y la tercera: el espacio muestral Ω es el conjunto de resultados posibles (discreto o continuo); un suceso es cualquier subconjunto de Ω.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Manejar espacio muestral y sucesos, aplicar la regla de Laplace y las propiedades de…",
+"Experimento aleatorio: se conocen los resultados posibles, no se puede predecir cuál saldrá y…",
+"El espacio muestral Ω es el conjunto de resultados posibles (discreto o continuo); un suceso…"
+]
 },
 {
 "t": "end",
@@ -416,16 +478,22 @@ window.REELS = [
 "say": "Vamos con probabilidad como proporción. Si todos los resultados son igualmente probables, P(A)=(casos favorables)/(casos posibles). Si no, la probabilidad es un número entre 0 y 1 que cumple tres reglas: P(Ω)=1, no es negativa y la de una unión de sucesos incompatibles es la suma."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Probabilidad como proporción",
 "items": [
-"Si todos los resultados son igualmente probables, P(A)=(casos favorables)/(casos posibles).",
-"Si no, la probabilidad es un número entre 0 y 1 que cumple tres reglas: P(Ω)=1, no es negativa…",
-"De ahí salen P(A)=1-P(A) y P(A∪ B)=P(A)+P(B)-P(A∩ B) (si sumas sin restar, cuentas dos veces…"
+"Si todos los resultados son igualmente probables, P(A)=(casos…",
+"Si no, la probabilidad es un número entre 0 y 1 que cumple tres reglas: P(Ω)=1…",
+"De ahí salen P(A)=1-P(A) y P(A∪ B)=P(A)+P(B)-P(A∩ B) (si sumas sin restar…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si todos los resultados son igualmente probables, P(A)=(casos favorables)/(casos posibles). La segunda: si no, la probabilidad es un número entre 0 y 1 que cumple tres reglas: P(Ω)=1, no es negativa y la de una unión de sucesos incompatibles es la suma. Y la tercera: de ahí salen P(A)=1-P(A) y P(A∪ B)=P(A)+P(B)-P(A∩ B) (si sumas sin restar, cuentas dos veces la intersección)."
+"say": "La primera idea es esta: si todos los resultados son igualmente probables, P(A)=(casos favorables)/(casos posibles). La segunda: si no, la probabilidad es un número entre 0 y 1 que cumple tres reglas: P(Ω)=1, no es negativa y la de una unión de sucesos incompatibles es la suma. Y la tercera: de ahí salen P(A)=1-P(A) y P(A∪ B)=P(A)+P(B)-P(A∩ B) (si sumas sin restar, cuentas dos veces la intersección).",
+"_head": "En pocas ideas",
+"_items": [
+"Si todos los resultados son igualmente probables, P(A)=(casos favorables)/(casos posibles).",
+"Si no, la probabilidad es un número entre 0 y 1 que cumple tres reglas: P(Ω)=1, no es negativa…",
+"De ahí salen P(A)=1-P(A) y P(A∪ B)=P(A)+P(B)-P(A∩ B) (si sumas sin restar, cuentas dos veces…"
+]
 },
 {
 "t": "end",
@@ -455,16 +523,22 @@ window.REELS = [
 "say": "Vamos con condicionada, independencia y Bayes. P(A| B) es la probabilidad de A sabiendo que ha ocurrido B: se reduce el universo a B. Dos sucesos son independientes si saber uno no cambia la probabilidad del otro: P(A∩ B)=P(A)P(B)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Condicionada, independencia y…",
 "items": [
-"P(A| B) es la probabilidad de A sabiendo que ha ocurrido B: se reduce el universo a B.",
-"Dos sucesos son independientes si saber uno no cambia la probabilidad del otro: P(A∩…",
-"No es lo mismo que incompatibles (que, con probabilidades positivas, son dependientes )."
+"P(A| B) es la probabilidad de A sabiendo que ha ocurrido B: se reduce el…",
+"Dos sucesos son independientes si saber uno no cambia la probabilidad del otro…",
+"No es lo mismo que incompatibles (que, con probabilidades positivas, son…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: P(A| B) es la probabilidad de A sabiendo que ha ocurrido B: se reduce el universo a B. La segunda: dos sucesos son independientes si saber uno no cambia la probabilidad del otro: P(A∩ B)=P(A)P(B). Y la tercera: no es lo mismo que incompatibles (que, con probabilidades positivas, son dependientes )."
+"say": "La primera idea es esta: P(A| B) es la probabilidad de A sabiendo que ha ocurrido B: se reduce el universo a B. La segunda: dos sucesos son independientes si saber uno no cambia la probabilidad del otro: P(A∩ B)=P(A)P(B). Y la tercera: no es lo mismo que incompatibles (que, con probabilidades positivas, son dependientes ).",
+"_head": "En pocas ideas",
+"_items": [
+"P(A| B) es la probabilidad de A sabiendo que ha ocurrido B: se reduce el universo a B.",
+"Dos sucesos son independientes si saber uno no cambia la probabilidad del otro: P(A∩…",
+"No es lo mismo que incompatibles (que, con probabilidades positivas, son dependientes )."
+]
 },
 {
 "t": "end",
@@ -530,6 +604,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con probabilidad condicionada e independencia."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "tex",
@@ -697,16 +779,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 1 del examen de julio 2016) Sólo el 25 % de los solicitantes de empleo están cualificados; de ellos, el 20 % son universitarios, el 30 % de FP y el 50 % de Bachillerato."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Aunque el test acierta el 95 % de los enfermos, como casi todos están sanos, la mayoría de los positivos son falsos positivos: Bayes lo cuantifica.",
+"say": "Mira esta figura del tema. Aunque el test acierta el 95 % de los enfermos, como casi todos están sanos, la mayoría de los positivos son falsos positivos: Bayes lo cuantifica."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 1 del examen de julio 2016) Sólo el 25 % de los solicitantes de empleo…",
-"Entre los NO cualificados: 40 % universitarios, 40 % de FP y 20 % de Bachillerato. a) Definir…",
-"Datos: P(U| C)=0,2, P(F| C)=0,3, P(B| C)=0,5; P(U|C)=0,4, P(F|C)=0,4, P(B|C)=0,2. a) P(B∩…"
+"Enunciado (Problema 1 del examen de julio 2016) Sólo el 25 % de los…",
+"Entre los NO cualificados: 40 % universitarios, 40 % de FP y 20 % de…",
+"Datos: P(U| C)=0,2, P(F| C)=0,3, P(B| C)=0,5; P(U|C)=0,4, P(F|C)=0,4…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 1 del examen de julio 2016) Sólo el 25 % de los solicitantes de empleo están cualificados; de ellos, el 20 % son universitarios, el 30 % de FP y el 50 % de Bachillerato. La segunda: entre los NO cualificados: 40 % universitarios, 40 % de FP y 20 % de Bachillerato. a) Definir los sucesos y hallar el porcentaje de solicitantes de Bachillerato cualificados. b) Probabilidad de que un solicitante sea de FP. c) Entre los universitarios, ¿qué porcentaje no estaba cualificado? ✓ Ver solución paso a paso Sucesos : C = «cualificado» con P(C)=0,25 y P(C)=0,75; U, F, B = estudios. Y la tercera: datos: P(U| C)=0,2, P(F| C)=0,3, P(B| C)=0,5; P(U|C)=0,4, P(F|C)=0,4, P(B|C)=0,2. a) P(B∩ C)=P(C)P(B| C)=0,25·0,5=0,125 ⇒ el 12,5 %. b) Probabilidad total: P(F)=0,25·0,3+0,75·0,4=0,075+0,300=0,375 (37,5 %). c) Bayes: P(U)=0,25·0,2+0,75·0,4=0,05+0,30=0,35 ⇒ P(C| U)=(0,75·0,4)/0,35=0,30/0,35=0,857: el 85,7 % de los universitarios que solicitan empleo no estaba cualificado."
+"say": "La primera idea es esta: enunciado (Problema 1 del examen de julio 2016) Sólo el 25 % de los solicitantes de empleo están cualificados; de ellos, el 20 % son universitarios, el 30 % de FP y el 50 % de Bachillerato. La segunda: entre los NO cualificados: 40 % universitarios, 40 % de FP y 20 % de Bachillerato. a) Definir los sucesos y hallar el porcentaje de solicitantes de Bachillerato cualificados. b) Probabilidad de que un solicitante sea de FP. c) Entre los universitarios, ¿qué porcentaje no estaba cualificado? ✓ Ver solución paso a paso Sucesos : C = «cualificado» con P(C)=0,25 y P(C)=0,75; U, F, B = estudios. Y la tercera: datos: P(U| C)=0,2, P(F| C)=0,3, P(B| C)=0,5; P(U|C)=0,4, P(F|C)=0,4, P(B|C)=0,2. a) P(B∩ C)=P(C)P(B| C)=0,25·0,5=0,125 ⇒ el 12,5 %. b) Probabilidad total: P(F)=0,25·0,3+0,75·0,4=0,075+0,300=0,375 (37,5 %). c) Bayes: P(U)=0,25·0,2+0,75·0,4=0,05+0,30=0,35 ⇒ P(C| U)=(0,75·0,4)/0,35=0,30/0,35=0,857: el 85,7 % de los universitarios que solicitan empleo no estaba cualificado.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 1 del examen de julio 2016) Sólo el 25 % de los solicitantes de empleo…",
+"Entre los NO cualificados: 40 % universitarios, 40 % de FP y 20 % de Bachillerato. a) Definir…",
+"Datos: P(U| C)=0,2, P(F| C)=0,3, P(B| C)=0,5; P(U|C)=0,4, P(F|C)=0,4, P(B|C)=0,2. a) P(B∩…"
+]
 },
 {
 "t": "end",
@@ -736,16 +832,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de variables aleatorias unidimensionales. Objetivo: Manejar funciones de distribución, puntual de probabilidad y densidad, calcular media y varianza, y usar los modelos discretos y continuos y las distribuciones asociadas a la normal. Variable aleatoria: aplicación X:Ω→R."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Variables aleatorias…",
 "items": [
-"Objetivo: Manejar funciones de distribución, puntual de probabilidad y densidad, calcular…",
+"Objetivo: Manejar funciones de distribución, puntual de probabilidad y…",
 "Variable aleatoria: aplicación X:Ω→R.",
-"Su función de distribución F(x)=P(X≤ x) es no decreciente, continua por la derecha, con…"
+"Su función de distribución F(x)=P(X≤ x) es no decreciente, continua por la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Manejar funciones de distribución, puntual de probabilidad y densidad, calcular media y varianza, y usar los modelos discretos y continuos y las distribuciones asociadas a la normal. La segunda: variable aleatoria: aplicación X:Ω→R. Y la tercera: su función de distribución F(x)=P(X≤ x) es no decreciente, continua por la derecha, con F(-∞)=0 y F(+∞)=1."
+"say": "La primera idea es esta: objetivo: Manejar funciones de distribución, puntual de probabilidad y densidad, calcular media y varianza, y usar los modelos discretos y continuos y las distribuciones asociadas a la normal. La segunda: variable aleatoria: aplicación X:Ω→R. Y la tercera: su función de distribución F(x)=P(X≤ x) es no decreciente, continua por la derecha, con F(-∞)=0 y F(+∞)=1.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Manejar funciones de distribución, puntual de probabilidad y densidad, calcular…",
+"Variable aleatoria: aplicación X:Ω→R.",
+"Su función de distribución F(x)=P(X≤ x) es no decreciente, continua por la derecha, con…"
+]
 },
 {
 "t": "end",
@@ -775,16 +877,22 @@ window.REELS = [
 "say": "Vamos con variable aleatoria: un número que depende del azar. Una variable aleatoria asigna un número a cada resultado. Si toma valores sueltos (0, 1, 2…), es discreta y se describe con P(X=x); si cubre un intervalo, es continua y se describe con una densidad f (las probabilidades son áreas, y P(X=x)=0)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Variable aleatoria: un número…",
 "items": [
 "Una variable aleatoria asigna un número a cada resultado.",
-"Si toma valores sueltos (0, 1, 2…), es discreta y se describe con P(X=x); si cubre un…",
-"En ambos casos, la función de distribución F(x)=P(X≤ x) acumula probabilidad de menos infinito…"
+"Si toma valores sueltos (0, 1, 2…), es discreta y se describe con P(X=x); si…",
+"En ambos casos, la función de distribución F(x)=P(X≤ x) acumula probabilidad de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una variable aleatoria asigna un número a cada resultado. La segunda: si toma valores sueltos (0, 1, 2…), es discreta y se describe con P(X=x); si cubre un intervalo, es continua y se describe con una densidad f (las probabilidades son áreas, y P(X=x)=0). Y la tercera: en ambos casos, la función de distribución F(x)=P(X≤ x) acumula probabilidad de menos infinito a x."
+"say": "La primera idea es esta: una variable aleatoria asigna un número a cada resultado. La segunda: si toma valores sueltos (0, 1, 2…), es discreta y se describe con P(X=x); si cubre un intervalo, es continua y se describe con una densidad f (las probabilidades son áreas, y P(X=x)=0). Y la tercera: en ambos casos, la función de distribución F(x)=P(X≤ x) acumula probabilidad de menos infinito a x.",
+"_head": "En pocas ideas",
+"_items": [
+"Una variable aleatoria asigna un número a cada resultado.",
+"Si toma valores sueltos (0, 1, 2…), es discreta y se describe con P(X=x); si cubre un…",
+"En ambos casos, la función de distribución F(x)=P(X≤ x) acumula probabilidad de menos infinito…"
+]
 },
 {
 "t": "end",
@@ -814,16 +922,30 @@ window.REELS = [
 "say": "Vamos con qué modelo uso: Bernoulli, binomial, Poisson, exponencial, normal. Binomial: B(n,p): número de éxitos en n intentos independientes con prob. p. Poisson λ: número de sucesos raros en un intervalo (llamadas por hora, defectos por metro)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La binomial describe cuántos éxitos hay en n intentos independientes; cuando n crece su forma se parece a una campana.",
+"say": "Mira esta figura del tema. La binomial describe cuántos éxitos hay en n intentos independientes; cuando n crece su forma se parece a una campana."
+},
+{
+"t": "mapa",
+"head": "Qué modelo uso: Bernoulli…",
 "items": [
 "Binomial: B(n,p): número de éxitos en n intentos independientes con prob. p.",
-"Poisson λ: número de sucesos raros en un intervalo (llamadas por hora, defectos por metro).",
+"Poisson λ: número de sucesos raros en un intervalo (llamadas por hora, defectos…",
 "Exponencial : tiempo entre sucesos de Poisson (P(X>t)=e^{-λ t}, sin memoria)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: binomial: B(n,p): número de éxitos en n intentos independientes con prob. p. La segunda: poisson λ: número de sucesos raros en un intervalo (llamadas por hora, defectos por metro). Y la tercera: exponencial : tiempo entre sucesos de Poisson (P(X>t)=e^{-λ t}, sin memoria)."
+"say": "La primera idea es esta: binomial: B(n,p): número de éxitos en n intentos independientes con prob. p. La segunda: poisson λ: número de sucesos raros en un intervalo (llamadas por hora, defectos por metro). Y la tercera: exponencial : tiempo entre sucesos de Poisson (P(X>t)=e^{-λ t}, sin memoria).",
+"_head": "En pocas ideas",
+"_items": [
+"Binomial: B(n,p): número de éxitos en n intentos independientes con prob. p.",
+"Poisson λ: número de sucesos raros en un intervalo (llamadas por hora, defectos por metro).",
+"Exponencial : tiempo entre sucesos de Poisson (P(X>t)=e^{-λ t}, sin memoria)."
+]
 },
 {
 "t": "end",
@@ -988,6 +1110,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t3-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Casi todos los valores caen a menos de tres desviaciones típicas de la media; estandarizar permite usar una sola tabla para cualquier normal.",
+"say": "Mira esta figura del tema. Casi todos los valores caen a menos de tres desviaciones típicas de la media; estandarizar permite usar una sola tabla para cualquier normal."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1036,16 +1166,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 3 y 4 del examen de julio 2016) a) Al puerto llegan cruceros según Poisson de media 2/día y sólo caben 3; ¿probabilidad de tener que desviar alguno? b) El tiempo entre llegadas es exponencial de media 12 h: ¿probabilidad de que pasen más de 6 h? P(X>3)=1-P(X≤3)=1-e^{-2}(1+2+2+4/3)=1-0,8571=0,1429. b) T∼ Exp con media 12 ⇒ λ=1/12."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 3 y 4 del examen de julio 2016) a) Al puerto llegan cruceros según…",
-"Si a las 12 a.m. no ha llegado ninguno, ¿probabilidad de que pasen 6 h más? c) El volumen de…",
-"P(X>3)=1-P(X≤3)=1-e^{-2}(1+2+2+4/3)=1-0,8571=0,1429. b) T∼ Exp con media 12 ⇒ λ=1/12."
+"Enunciado (Problemas 3 y 4 del examen de julio 2016) a) Al puerto llegan…",
+"Si a las 12 a.m. no ha llegado ninguno, ¿probabilidad de que pasen 6 h más? c)…",
+"P(X>3)=1-P(X≤3)=1-e^{-2}(1+2+2+4/3)=1-0,8571=0,1429. b) T∼ Exp con media 12 ⇒…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 3 y 4 del examen de julio 2016) a) Al puerto llegan cruceros según Poisson de media 2/día y sólo caben 3; ¿probabilidad de tener que desviar alguno? b) El tiempo entre llegadas es exponencial de media 12 h: ¿probabilidad de que pasen más de 6 h? La segunda: si a las 12 a.m. no ha llegado ninguno, ¿probabilidad de que pasen 6 h más? c) El volumen de zumo es N(370,10) ml y la norma exige entre 356 y 384 ml: porcentaje válido, y probabilidad de que de 360 botes al menos 290 cumplan. ✓ Ver solución paso a paso a) X∼ P(2). Y la tercera: P(X>3)=1-P(X≤3)=1-e^{-2}(1+2+2+4/3)=1-0,8571=0,1429. b) T∼ Exp con media 12 ⇒ λ=1/12."
+"say": "La primera idea es esta: enunciado (Problemas 3 y 4 del examen de julio 2016) a) Al puerto llegan cruceros según Poisson de media 2/día y sólo caben 3; ¿probabilidad de tener que desviar alguno? b) El tiempo entre llegadas es exponencial de media 12 h: ¿probabilidad de que pasen más de 6 h? La segunda: si a las 12 a.m. no ha llegado ninguno, ¿probabilidad de que pasen 6 h más? c) El volumen de zumo es N(370,10) ml y la norma exige entre 356 y 384 ml: porcentaje válido, y probabilidad de que de 360 botes al menos 290 cumplan. ✓ Ver solución paso a paso a) X∼ P(2). Y la tercera: P(X>3)=1-P(X≤3)=1-e^{-2}(1+2+2+4/3)=1-0,8571=0,1429. b) T∼ Exp con media 12 ⇒ λ=1/12.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 3 y 4 del examen de julio 2016) a) Al puerto llegan cruceros según…",
+"Si a las 12 a.m. no ha llegado ninguno, ¿probabilidad de que pasen 6 h más? c) El volumen de…",
+"P(X>3)=1-P(X≤3)=1-e^{-2}(1+2+2+4/3)=1-0,8571=0,1429. b) T∼ Exp con media 12 ⇒ λ=1/12."
+]
 },
 {
 "t": "end",
@@ -1075,16 +1219,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de variables aleatorias bidimensionales. Objetivo: Trabajar con distribuciones conjuntas, marginales y condicionadas, estudiar la independencia y calcular covarianza y correlación. Un vector aleatorio (X,Y) describe dos características medidas sobre el mismo individuo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Variables aleatorias…",
 "items": [
-"Objetivo: Trabajar con distribuciones conjuntas, marginales y condicionadas, estudiar la…",
-"Un vector aleatorio (X,Y) describe dos características medidas sobre el mismo individuo.",
-"En el caso discreto se da la función puntual conjunta p(x_{i},y_{j})=P(X=x_{i},Y=y_{j}) en una…"
+"Objetivo: Trabajar con distribuciones conjuntas, marginales y condicionadas…",
+"Un vector aleatorio (X,Y) describe dos características medidas sobre el mismo…",
+"En el caso discreto se da la función puntual conjunta…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Trabajar con distribuciones conjuntas, marginales y condicionadas, estudiar la independencia y calcular covarianza y correlación. La segunda: un vector aleatorio (X,Y) describe dos características medidas sobre el mismo individuo. Y la tercera: en el caso discreto se da la función puntual conjunta p(x_{i},y_{j})=P(X=x_{i},Y=y_{j}) en una tabla de doble entrada, con ΣΣ p=1; en el continuo, la densidad conjunta f(x,y)≥0 con iint f=1."
+"say": "La primera idea es esta: objetivo: Trabajar con distribuciones conjuntas, marginales y condicionadas, estudiar la independencia y calcular covarianza y correlación. La segunda: un vector aleatorio (X,Y) describe dos características medidas sobre el mismo individuo. Y la tercera: en el caso discreto se da la función puntual conjunta p(x_{i},y_{j})=P(X=x_{i},Y=y_{j}) en una tabla de doble entrada, con ΣΣ p=1; en el continuo, la densidad conjunta f(x,y)≥0 con iint f=1.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Trabajar con distribuciones conjuntas, marginales y condicionadas, estudiar la…",
+"Un vector aleatorio (X,Y) describe dos características medidas sobre el mismo individuo.",
+"En el caso discreto se da la función puntual conjunta p(x_{i},y_{j})=P(X=x_{i},Y=y_{j}) en una…"
+]
 },
 {
 "t": "end",
@@ -1114,16 +1272,30 @@ window.REELS = [
 "say": "Vamos con tabla conjunta, marginales y condicionadas. Cuando se observan dos variables a la vez, la distribución conjunta p(x,y) es una tabla de doble entrada. Las marginales se obtienen sumando por filas o columnas (p_{X}(x)=Σ_{y}p(x,y)); las condicionadas dividen una fila por su total (p(y| x)=p(x,y)/p_{X}(x))."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sumando filas o columnas se obtienen las distribuciones marginales; dividiendo una celda por su marginal, las condicionadas.",
+"say": "Mira esta figura del tema. Sumando filas o columnas se obtienen las distribuciones marginales; dividiendo una celda por su marginal, las condicionadas."
+},
+{
+"t": "mapa",
+"head": "Tabla conjunta, marginales y…",
 "items": [
-"Cuando se observan dos variables a la vez, la distribución conjunta p(x,y) es una tabla de…",
-"Las marginales se obtienen sumando por filas o columnas (p_{X}(x)=Σ_{y}p(x,y)); las…",
-"Independencia: toda celda debe valer el producto de sus marginales; basta una que falle para…"
+"Cuando se observan dos variables a la vez, la distribución conjunta p(x,y) es…",
+"Las marginales se obtienen sumando por filas o columnas (p_{X}(x)=Σ_{y}p(x,y))…",
+"Independencia: toda celda debe valer el producto de sus marginales; basta una…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando se observan dos variables a la vez, la distribución conjunta p(x,y) es una tabla de doble entrada. La segunda: las marginales se obtienen sumando por filas o columnas (p_{X}(x)=Σ_{y}p(x,y)); las condicionadas dividen una fila por su total (p(y| x)=p(x,y)/p_{X}(x)). Y la tercera: independencia: toda celda debe valer el producto de sus marginales; basta una que falle para que sean dependientes."
+"say": "La primera idea es esta: cuando se observan dos variables a la vez, la distribución conjunta p(x,y) es una tabla de doble entrada. La segunda: las marginales se obtienen sumando por filas o columnas (p_{X}(x)=Σ_{y}p(x,y)); las condicionadas dividen una fila por su total (p(y| x)=p(x,y)/p_{X}(x)). Y la tercera: independencia: toda celda debe valer el producto de sus marginales; basta una que falle para que sean dependientes.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando se observan dos variables a la vez, la distribución conjunta p(x,y) es una tabla de…",
+"Las marginales se obtienen sumando por filas o columnas (p_{X}(x)=Σ_{y}p(x,y)); las…",
+"Independencia: toda celda debe valer el producto de sus marginales; basta una que falle para…"
+]
 },
 {
 "t": "end",
@@ -1153,16 +1325,22 @@ window.REELS = [
 "say": "Vamos con covarianza y correlación. La covarianza Cov(X,Y)=E[XY]-E[X]E[Y] mide si las variables se mueven juntas (positiva) o en sentido contrario (negativa). Depende de las unidades; el coeficiente de correlación ρ=Cov/(σ_{X}σ_{Y})∈[-1,1] no. |ρ|=1 indica relación lineal exacta."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Covarianza y correlación",
 "items": [
-"La covarianza Cov(X,Y)=E[XY]-E[X]E[Y] mide si las variables se mueven juntas (positiva) o en…",
-"Depende de las unidades; el coeficiente de correlación ρ=Cov/(σ_{X}σ_{Y})∈[-1,1] no. |ρ|=1…",
+"La covarianza Cov(X,Y)=E[XY]-E[X]E[Y] mide si las variables se mueven juntas…",
+"Depende de las unidades; el coeficiente de correlación…",
 "Ojo: independientes ⇒ ρ=0 , pero no al revés."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la covarianza Cov(X,Y)=E[XY]-E[X]E[Y] mide si las variables se mueven juntas (positiva) o en sentido contrario (negativa). La segunda: depende de las unidades; el coeficiente de correlación ρ=Cov/(σ_{X}σ_{Y})∈[-1,1] no. |ρ|=1 indica relación lineal exacta. Y la tercera: ojo: independientes ⇒ ρ=0, pero no al revés."
+"say": "La primera idea es esta: la covarianza Cov(X,Y)=E[XY]-E[X]E[Y] mide si las variables se mueven juntas (positiva) o en sentido contrario (negativa). La segunda: depende de las unidades; el coeficiente de correlación ρ=Cov/(σ_{X}σ_{Y})∈[-1,1] no. |ρ|=1 indica relación lineal exacta. Y la tercera: ojo: independientes ⇒ ρ=0, pero no al revés.",
+"_head": "En pocas ideas",
+"_items": [
+"La covarianza Cov(X,Y)=E[XY]-E[X]E[Y] mide si las variables se mueven juntas (positiva) o en…",
+"Depende de las unidades; el coeficiente de correlación ρ=Cov/(σ_{X}σ_{Y})∈[-1,1] no. |ρ|=1…",
+"Ojo: independientes ⇒ ρ=0 , pero no al revés."
+]
 },
 {
 "t": "end",
@@ -1290,6 +1468,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t4-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cuanto más alineados los puntos, más cerca de ±1 está r; una nube sin forma da r próximo a 0.",
+"say": "Mira esta figura del tema. Cuanto más alineados los puntos, más cerca de ±1 está r; una nube sin forma da r próximo a 0."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1338,16 +1524,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Ejemplo de los apuntes, tema 4) Se lanza 3 veces una moneda trucada con P(C)=2/3. Sea X = caras en el primer lanzamiento (0 o 1) e Y = caras totales."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Ejemplo de los apuntes, tema 4) Se lanza 3 veces una moneda trucada con P(C)=2/3.",
+"Enunciado (Ejemplo de los apuntes, tema 4) Se lanza 3 veces una moneda trucada…",
 "Sea X = caras en el primer lanzamiento (0 o 1) e Y = caras totales.",
-"La conjunta es: p(0,0)=1/27, p(0,1)=4/27, p(0,2)=4/27, p(1,1)=2/27, p(1,2)=8/27, p(1,3)=8/27."
+"La conjunta es: p(0,0)=1/27, p(0,1)=4/27, p(0,2)=4/27, p(1,1)=2/27…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Ejemplo de los apuntes, tema 4) Se lanza 3 veces una moneda trucada con P(C)=2/3. La segunda: sea X = caras en el primer lanzamiento (0 o 1) e Y = caras totales. Y la tercera: la conjunta es: p(0,0)=1/27, p(0,1)=4/27, p(0,2)=4/27, p(1,1)=2/27, p(1,2)=8/27, p(1,3)=8/27."
+"say": "La primera idea es esta: enunciado (Ejemplo de los apuntes, tema 4) Se lanza 3 veces una moneda trucada con P(C)=2/3. La segunda: sea X = caras en el primer lanzamiento (0 o 1) e Y = caras totales. Y la tercera: la conjunta es: p(0,0)=1/27, p(0,1)=4/27, p(0,2)=4/27, p(1,1)=2/27, p(1,2)=8/27, p(1,3)=8/27.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Ejemplo de los apuntes, tema 4) Se lanza 3 veces una moneda trucada con P(C)=2/3.",
+"Sea X = caras en el primer lanzamiento (0 o 1) e Y = caras totales.",
+"La conjunta es: p(0,0)=1/27, p(0,1)=4/27, p(0,2)=4/27, p(1,1)=2/27, p(1,2)=8/27, p(1,3)=8/27."
+]
 },
 {
 "t": "end",
@@ -1375,6 +1567,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Distinguir población, muestra y estadístico, conocer la distribución de la media, la varianza y la proporción muestrales, aplicar el…",
 "say": "En un minuto, lo esencial de muestreo y distribuciones muestrales. Objetivo: Distinguir población, muestra y estadístico, conocer la distribución de la media, la varianza y la proporción muestrales, aplicar el teorema central del límite y manejar los gráficos de control. Muestra aleatoria simple: de tamaño n: variables X_{1},…,X_{n} independientes y con la misma distribución que la población."
+},
+{
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Esa es la razón de que casi toda la inferencia use la normal: la media muestral siempre tiende a ella al aumentar el tamaño de la muestra.",
+"say": "Mira esta figura del tema. Esa es la razón de que casi toda la inferencia use la normal: la media muestral siempre tiende a ella al aumentar el tamaño de la muestra."
 },
 {
 "t": "steps",
@@ -1416,16 +1616,22 @@ window.REELS = [
 "say": "Vamos con población, muestra y distribución muestral. Un estadístico (como X) cambia de muestra en muestra: tiene su propia distribución, llamada distribución muestral. Dos resultados esenciales: E[X]=μ y Var(X)=σ^{2}/n."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Población, muestra y…",
 "items": [
-"Un estadístico (como X) cambia de muestra en muestra: tiene su propia distribución, llamada…",
+"Un estadístico (como X) cambia de muestra en muestra: tiene su propia…",
 "Dos resultados esenciales: E[X]=μ y Var(X)=σ^{2}/n.",
-"El error típico σ/√n mide cuánto fluctúa la media: para reducirlo a la mitad hay que…"
+"El error típico σ/√n mide cuánto fluctúa la media: para reducirlo a la mitad…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un estadístico (como X) cambia de muestra en muestra: tiene su propia distribución, llamada distribución muestral. La segunda: dos resultados esenciales: E[X]=μ y Var(X)=σ^{2}/n. Y la tercera: el error típico σ/√n mide cuánto fluctúa la media: para reducirlo a la mitad hay que cuadruplicar la muestra."
+"say": "La primera idea es esta: un estadístico (como X) cambia de muestra en muestra: tiene su propia distribución, llamada distribución muestral. La segunda: dos resultados esenciales: E[X]=μ y Var(X)=σ^{2}/n. Y la tercera: el error típico σ/√n mide cuánto fluctúa la media: para reducirlo a la mitad hay que cuadruplicar la muestra.",
+"_head": "En pocas ideas",
+"_items": [
+"Un estadístico (como X) cambia de muestra en muestra: tiene su propia distribución, llamada…",
+"Dos resultados esenciales: E[X]=μ y Var(X)=σ^{2}/n.",
+"El error típico σ/√n mide cuánto fluctúa la media: para reducirlo a la mitad hay que…"
+]
 },
 {
 "t": "end",
@@ -1455,16 +1661,30 @@ window.REELS = [
 "say": "Vamos con las distribuciones muestrales: Z, t, χ² y F. Si se conoce σ: (X-μ)/(σ/√n)∼ N(0,1). Si hay que estimar σ con S, la distribución es una t de Student con n-1 grados de libertad (colas más pesadas que la normal; tiende a ella al crecer n)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La t de Student tiene colas más pesadas que la normal porque la desviación típica muestral también varía de muestra en muestra.",
+"say": "Mira esta figura del tema. La t de Student tiene colas más pesadas que la normal porque la desviación típica muestral también varía de muestra en muestra."
+},
+{
+"t": "mapa",
+"head": "Las distribuciones muestrales…",
 "items": [
 "Si se conoce σ: (X-μ)/(σ/√n)∼ N(0,1).",
-"Si hay que estimar σ con S, la distribución es una t de Student con n-1 grados de libertad…",
-"Para varianzas: ((n-1)S^{2})/(σ^{2})∼χ^{2}_{n-1}; y el cociente de dos varianzas de…"
+"Si hay que estimar σ con S, la distribución es una t de Student con n-1 grados…",
+"Para varianzas: ((n-1)S^{2})/(σ^{2})∼χ^{2}_{n-1}; y el cociente de dos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si se conoce σ: (X-μ)/(σ/√n)∼ N(0,1). La segunda: si hay que estimar σ con S, la distribución es una t de Student con n-1 grados de libertad (colas más pesadas que la normal; tiende a ella al crecer n). Y la tercera: para varianzas: ((n-1)S^{2})/(σ^{2})∼χ^{2}_{n-1}; y el cociente de dos varianzas de poblaciones normales sigue una F."
+"say": "La primera idea es esta: si se conoce σ: (X-μ)/(σ/√n)∼ N(0,1). La segunda: si hay que estimar σ con S, la distribución es una t de Student con n-1 grados de libertad (colas más pesadas que la normal; tiende a ella al crecer n). Y la tercera: para varianzas: ((n-1)S^{2})/(σ^{2})∼χ^{2}_{n-1}; y el cociente de dos varianzas de poblaciones normales sigue una F.",
+"_head": "En pocas ideas",
+"_items": [
+"Si se conoce σ: (X-μ)/(σ/√n)∼ N(0,1).",
+"Si hay que estimar σ con S, la distribución es una t de Student con n-1 grados de libertad…",
+"Para varianzas: ((n-1)S^{2})/(σ^{2})∼χ^{2}_{n-1}; y el cociente de dos varianzas de…"
+]
 },
 {
 "t": "end",
@@ -1601,16 +1821,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) El peso de una pieza tiene media 500 g y desviación típica 20 g (distribución desconocida). Obsérvese que para un dato individual sería 2P(Z>5/20)=2P(Z>0,25)=0,80: promediar 40 piezas reduce muchísimo la variabilidad. c) Con n = 5: σ_{X}=20/(√5)=8,944 ⇒ LC = 500, LCS = 500+3·8,944=526,8 g y LCI = 473,2 g."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) El peso de una pieza tiene media 500 g y desviación típica 20 g…",
-"Se toman muestras de 40 piezas. a) ¿Cuál es la distribución aproximada de la media muestral?…",
-"Obsérvese que para un dato individual sería 2P(Z>5/20)=2P(Z>0,25)=0,80: promediar 40 piezas…"
+"Enunciado (Tipo examen) El peso de una pieza tiene media 500 g y desviación…",
+"Se toman muestras de 40 piezas. a) ¿Cuál es la distribución aproximada de la…",
+"Obsérvese que para un dato individual sería 2P(Z>5/20)=2P(Z>0,25)=0,80…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) El peso de una pieza tiene media 500 g y desviación típica 20 g (distribución desconocida). La segunda: se toman muestras de 40 piezas. a) ¿Cuál es la distribución aproximada de la media muestral? b) Probabilidad de que la media de una muestra se aleje más de 5 g de 500. c) Si el proceso se controla con un gráfico X de muestras de n = 5, ¿entre qué límites deben estar las medias? ✓ Ver solución paso a paso a) Por el TCL (n = 40 ≥ 30): X≈ N(500, 20/(√40)=3,162) g. b) P(|X-500|>5)=2P(Z>5/3,162)=2P(Z>1,58)=2(1-0,9429)=0,1142. Y la tercera: obsérvese que para un dato individual sería 2P(Z>5/20)=2P(Z>0,25)=0,80: promediar 40 piezas reduce muchísimo la variabilidad. c) Con n = 5: σ_{X}=20/(√5)=8,944 ⇒ LC = 500, LCS = 500+3·8,944=526,8 g y LCI = 473,2 g."
+"say": "La primera idea es esta: enunciado (Tipo examen) El peso de una pieza tiene media 500 g y desviación típica 20 g (distribución desconocida). La segunda: se toman muestras de 40 piezas. a) ¿Cuál es la distribución aproximada de la media muestral? b) Probabilidad de que la media de una muestra se aleje más de 5 g de 500. c) Si el proceso se controla con un gráfico X de muestras de n = 5, ¿entre qué límites deben estar las medias? ✓ Ver solución paso a paso a) Por el TCL (n = 40 ≥ 30): X≈ N(500, 20/(√40)=3,162) g. b) P(|X-500|>5)=2P(Z>5/3,162)=2P(Z>1,58)=2(1-0,9429)=0,1142. Y la tercera: obsérvese que para un dato individual sería 2P(Z>5/20)=2P(Z>0,25)=0,80: promediar 40 piezas reduce muchísimo la variabilidad. c) Con n = 5: σ_{X}=20/(√5)=8,944 ⇒ LC = 500, LCS = 500+3·8,944=526,8 g y LCI = 473,2 g.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) El peso de una pieza tiene media 500 g y desviación típica 20 g…",
+"Se toman muestras de 40 piezas. a) ¿Cuál es la distribución aproximada de la media muestral?…",
+"Obsérvese que para un dato individual sería 2P(Z>5/20)=2P(Z>0,25)=0,80: promediar 40 piezas…"
+]
 },
 {
 "t": "end",
@@ -1638,6 +1872,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Evaluar estimadores por sesgo y varianza, construir intervalos de confianza para la media, la proporción, la varianza y la diferencia de…",
 "say": "En un minuto, lo esencial de estimación puntual y por intervalos. Objetivo: Evaluar estimadores por sesgo y varianza, construir intervalos de confianza para la media, la proporción, la varianza y la diferencia de medias, y determinar el tamaño muestral necesario. Estimador: estadístico que aproxima un parámetro."
+},
+{
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: error típico, valor crítico, margen de error e interpretación.",
+"say": "Mira esta figura del tema. Sube el paso: error típico, valor crítico, margen de error e interpretación."
 },
 {
 "t": "steps",
@@ -1680,16 +1922,22 @@ window.REELS = [
 "say": "Vamos con estimar con un número y con un intervalo. Una estimación puntual es un número (x para μ); un intervalo de confianza da un rango que, si repitieras el muestreo muchas veces, contendría el parámetro verdadero en el (1-α) % de las ocasiones. «Confianza del 95 %» no significa «el parámetro está dentro con 95 % de probabilidad» una vez calculado el intervalo: el parámetro es fijo; el intervalo es el aleatorio."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estimar con un número y con un…",
 "items": [
-"Una estimación puntual es un número (x para μ); un intervalo de confianza da un rango que, si…",
-"«Confianza del 95 %» no significa «el parámetro está dentro con 95 % de probabilidad» una vez…",
-"Un buen estimador es insesgado (E[θ]=θ) y de varianza pequeña; el ECM=Var+sesgo^{2} los…"
+"Una estimación puntual es un número (x para μ); un intervalo de confianza da un…",
+"«Confianza del 95 %» no significa «el parámetro está dentro con 95 % de…",
+"Un buen estimador es insesgado (E[θ]=θ) y de varianza pequeña; el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una estimación puntual es un número (x para μ); un intervalo de confianza da un rango que, si repitieras el muestreo muchas veces, contendría el parámetro verdadero en el (1-α) % de las ocasiones. La segunda: «Confianza del 95 %» no significa «el parámetro está dentro con 95 % de probabilidad» una vez calculado el intervalo: el parámetro es fijo; el intervalo es el aleatorio. Y la tercera: un buen estimador es insesgado (E[θ]=θ) y de varianza pequeña; el ECM=Var+sesgo^{2} los combina."
+"say": "La primera idea es esta: una estimación puntual es un número (x para μ); un intervalo de confianza da un rango que, si repitieras el muestreo muchas veces, contendría el parámetro verdadero en el (1-α) % de las ocasiones. La segunda: «Confianza del 95 %» no significa «el parámetro está dentro con 95 % de probabilidad» una vez calculado el intervalo: el parámetro es fijo; el intervalo es el aleatorio. Y la tercera: un buen estimador es insesgado (E[θ]=θ) y de varianza pequeña; el ECM=Var+sesgo^{2} los combina.",
+"_head": "En pocas ideas",
+"_items": [
+"Una estimación puntual es un número (x para μ); un intervalo de confianza da un rango que, si…",
+"«Confianza del 95 %» no significa «el parámetro está dentro con 95 % de probabilidad» una vez…",
+"Un buen estimador es insesgado (E[θ]=θ) y de varianza pequeña; el ECM=Var+sesgo^{2} los…"
+]
 },
 {
 "t": "end",
@@ -1719,8 +1967,16 @@ window.REELS = [
 "say": "Vamos con la plantilla de todo intervalo y el tamaño de muestra. Casi todos tienen la forma estimación ± valor crítico × error típico. Para la media con σ desconocida: x± t_{1-α/2;n-1}S/√n."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El intervalo es la estimación central más y menos el margen de error, que depende de la confianza, la variabilidad y el tamaño de muestra.",
+"say": "Mira esta figura del tema. El intervalo es la estimación central más y menos el margen de error, que depende de la confianza, la variabilidad y el tamaño de muestra."
+},
+{
+"t": "mapa",
+"head": "La plantilla de todo intervalo…",
 "items": [
 "Casi todos tienen la forma estimación ± valor crítico × error típico .",
 "Para la media con σ desconocida: x± t_{1-α/2;n-1}S/√n.",
@@ -1728,7 +1984,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: casi todos tienen la forma estimación ± valor crítico × error típico. La segunda: para la media con σ desconocida: x± t_{1-α/2;n-1}S/√n. Y la tercera: el término tras el ± es el margen de error E."
+"say": "La primera idea es esta: casi todos tienen la forma estimación ± valor crítico × error típico. La segunda: para la media con σ desconocida: x± t_{1-α/2;n-1}S/√n. Y la tercera: el término tras el ± es el margen de error E.",
+"_head": "En pocas ideas",
+"_items": [
+"Casi todos tienen la forma estimación ± valor crítico × error típico .",
+"Para la media con σ desconocida: x± t_{1-α/2;n-1}S/√n.",
+"El término tras el ± es el margen de error E."
+]
 },
 {
 "t": "end",
@@ -1795,6 +2057,14 @@ window.REELS = [
 "d": 6,
 "cap": "No es «el parámetro cae dentro con probabilidad 0,95».",
 "say": "Vamos con intervalos de confianza. Un intervalo al 95 % significa: si repitieses el experimento muchas veces, el 95 % de los intervalos construidos contendrían el verdadero valor. No es «el parámetro cae dentro con probabilidad 0,95»."
+},
+{
+"t": "img",
+"src": "reels-img/t6-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La confianza se refiere al procedimiento, no a un intervalo concreto: repetido muchas veces, el 95 % de los intervalos contiene el valor verdadero.",
+"say": "Mira esta figura del tema. La confianza se refiere al procedimiento, no a un intervalo concreto: repetido muchas veces, el 95 % de los intervalos contiene el valor verdadero."
 },
 {
 "t": "tex",
@@ -1891,16 +2161,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 5 del examen de julio 2016) Duración (en cientos de horas) de 10 dispositivos: 3,4 · 1,2 · 2 · 0,9 · 2,4 · 1,7 · 2,1 · 2,5 · 1,8 · 1. Resultado teórico : población normal con σ desconocida ⇒ (X-μ)/(S/√n)∼ t_{n-1}=t_{9}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 5 del examen de julio 2016) Duración (en cientos de horas) de 10…",
-"Asumiendo normalidad: a) intervalo de confianza al 98 % para la duración promedio, indicando…",
-"Resultado teórico : población normal con σ desconocida ⇒ (X-μ)/(S/√n)∼ t_{n-1}=t_{9}."
+"Enunciado (Problema 5 del examen de julio 2016) Duración (en cientos de horas)…",
+"Asumiendo normalidad: a) intervalo de confianza al 98 % para la duración…",
+"Resultado teórico : población normal con σ desconocida ⇒ (X-μ)/(S/√n)∼…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 5 del examen de julio 2016) Duración (en cientos de horas) de 10 dispositivos: 3,4 · 1,2 · 2 · 0,9 · 2,4 · 1,7 · 2,1 · 2,5 · 1,8 · 1. La segunda: asumiendo normalidad: a) intervalo de confianza al 98 % para la duración promedio, indicando los resultados teóricos usados. b) Si σ^{2}=0,58 fuera conocida, ¿qué tamaño muestral hace falta para un margen de error inferior a 10 horas con 98 % de confianza? ✓ Ver solución paso a paso a) x=19/10=1,90 · Σ x_{i}^{2}=41,36 ⇒ τ^{2}=41,36/10-1,9^{2}=0,526 ⇒ S^{2}=10/9(0,526)=0,5844 ⇒ S=0,7645. Y la tercera: resultado teórico : población normal con σ desconocida ⇒ (X-μ)/(S/√n)∼ t_{n-1}=t_{9}."
+"say": "La primera idea es esta: enunciado (Problema 5 del examen de julio 2016) Duración (en cientos de horas) de 10 dispositivos: 3,4 · 1,2 · 2 · 0,9 · 2,4 · 1,7 · 2,1 · 2,5 · 1,8 · 1. La segunda: asumiendo normalidad: a) intervalo de confianza al 98 % para la duración promedio, indicando los resultados teóricos usados. b) Si σ^{2}=0,58 fuera conocida, ¿qué tamaño muestral hace falta para un margen de error inferior a 10 horas con 98 % de confianza? ✓ Ver solución paso a paso a) x=19/10=1,90 · Σ x_{i}^{2}=41,36 ⇒ τ^{2}=41,36/10-1,9^{2}=0,526 ⇒ S^{2}=10/9(0,526)=0,5844 ⇒ S=0,7645. Y la tercera: resultado teórico : población normal con σ desconocida ⇒ (X-μ)/(S/√n)∼ t_{n-1}=t_{9}.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 5 del examen de julio 2016) Duración (en cientos de horas) de 10…",
+"Asumiendo normalidad: a) intervalo de confianza al 98 % para la duración promedio, indicando…",
+"Resultado teórico : población normal con σ desconocida ⇒ (X-μ)/(S/√n)∼ t_{n-1}=t_{9}."
+]
 },
 {
 "t": "end",
@@ -1930,16 +2214,22 @@ window.REELS = [
 "say": "Vamos con intervalo de confianza para la media con σ conocida. Un intervalo de confianza da un rango de valores plausibles para la media poblacional a partir de una muestra. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Intervalo de confianza para la…",
 "items": [
-"Un intervalo de confianza da un rango de valores plausibles para la media poblacional a partir…",
+"Un intervalo de confianza da un rango de valores plausibles para la media…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un intervalo de confianza da un rango de valores plausibles para la media poblacional a partir de una muestra. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: un intervalo de confianza da un rango de valores plausibles para la media poblacional a partir de una muestra. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Un intervalo de confianza da un rango de valores plausibles para la media poblacional a partir…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1967,6 +2257,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Plantear hipótesis y regiones críticas, decidir con el p-valor, aplicar los contrastes para una y dos poblaciones y usar los test de bondad…",
 "say": "En un minuto, lo esencial de contrastes de hipótesis y bondad de ajuste. Objetivo: Plantear hipótesis y regiones críticas, decidir con el p-valor, aplicar los contrastes para una y dos poblaciones y usar los test de bondad de ajuste (ji-cuadrado, Kolmogorov-Smirnov y Shapiro-Wilk). Hipótesis nula H_{0}: la que se supone cierta mientras no haya evidencia en contra (siempre con el signo =)."
+},
+{
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Solo hay dos aciertos y dos errores; el p-valor resume cuánta evidencia hay contra H₀ y se compara con el nivel de significación α.",
+"say": "Mira esta figura del tema. Solo hay dos aciertos y dos errores; el p-valor resume cuánta evidencia hay contra H₀ y se compara con el nivel de significación α."
 },
 {
 "t": "steps",
@@ -2009,16 +2307,22 @@ window.REELS = [
 "say": "Vamos con la lógica de un contraste. Se plantean dos hipótesis: la nula H_{0} (el statu quo: «no hay efecto», μ=μ_{0}) y la alternativa H_{1} (lo que se quiere probar). Se calcula un estadístico con los datos y se pregunta: si H_{0} fuera cierta, ¿qué probabilidad había de un resultado tan extremo como el observado?"
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La lógica de un contraste",
 "items": [
-"Se plantean dos hipótesis: la nula H_{0} (el statu quo: «no hay efecto», μ=μ_{0}) y la…",
-"Se calcula un estadístico con los datos y se pregunta: si H_{0} fuera cierta, ¿qué…",
+"Se plantean dos hipótesis: la nula H_{0} (el statu quo: «no hay efecto»…",
+"Se calcula un estadístico con los datos y se pregunta: si H_{0} fuera cierta…",
 "Esa probabilidad es el p-valor ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se plantean dos hipótesis: la nula H_{0} (el statu quo: «no hay efecto», μ=μ_{0}) y la alternativa H_{1} (lo que se quiere probar). La segunda: se calcula un estadístico con los datos y se pregunta: si H_{0} fuera cierta, ¿qué probabilidad había de un resultado tan extremo como el observado? Y la tercera: esa probabilidad es el p-valor."
+"say": "La primera idea es esta: se plantean dos hipótesis: la nula H_{0} (el statu quo: «no hay efecto», μ=μ_{0}) y la alternativa H_{1} (lo que se quiere probar). La segunda: se calcula un estadístico con los datos y se pregunta: si H_{0} fuera cierta, ¿qué probabilidad había de un resultado tan extremo como el observado? Y la tercera: esa probabilidad es el p-valor.",
+"_head": "En pocas ideas",
+"_items": [
+"Se plantean dos hipótesis: la nula H_{0} (el statu quo: «no hay efecto», μ=μ_{0}) y la…",
+"Se calcula un estadístico con los datos y se pregunta: si H_{0} fuera cierta, ¿qué…",
+"Esa probabilidad es el p-valor ."
+]
 },
 {
 "t": "end",
@@ -2048,8 +2352,8 @@ window.REELS = [
 "say": "Vamos con qué contraste uso. Media con σ conocida: Z. Media con σ desconocida: t de Student."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué contraste uso",
 "items": [
 "Media con σ conocida: Z.",
 "Media con σ desconocida: t de Student.",
@@ -2057,7 +2361,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: media con σ conocida: Z. La segunda: media con σ desconocida: t de Student. Y la tercera: proporción: Z con p_{0}."
+"say": "La primera idea es esta: media con σ conocida: Z. La segunda: media con σ desconocida: t de Student. Y la tercera: proporción: Z con p_{0}.",
+"_head": "En pocas ideas",
+"_items": [
+"Media con σ conocida: Z.",
+"Media con σ desconocida: t de Student.",
+"Proporción: Z con p_{0}."
+]
 },
 {
 "t": "end",
@@ -2085,6 +2395,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con la lógica del contraste."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mover el valor crítico reduce un error a costa del otro; solo aumentar el tamaño de muestra reduce ambos a la vez.",
+"say": "Mira esta figura del tema. Mover el valor crítico reduce un error a costa del otro; solo aumentar el tamaño de muestra reduce ambos a la vez."
 },
 {
 "t": "steps",
@@ -2194,6 +2512,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t7-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2242,15 +2568,28 @@ window.REELS = [
 "say": "Vamos con contraste de hipótesis paso a paso. Un contraste sigue cinco pasos fijos: hipótesis, estadístico de contraste, región crítica, decisión y conclusión. Se puede decidir comparando el estadístico con el valor crítico o comparando el p-valor con α; los dos métodos dan la misma respuesta."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: la zona naranja es la región crítica y la azul el p-valor. El estadístico cae dentro de la región crítica, así que se rechaza H₀.",
+"say": "Mira esta figura del tema. Sube el paso: la zona naranja es la región crítica y la azul el p-valor. El estadístico cae dentro de la región crítica, así que se rechaza H₀."
+},
+{
+"t": "mapa",
+"head": "Contraste de hipótesis paso a…",
 "items": [
-"Un contraste sigue cinco pasos fijos: hipótesis, estadístico de contraste, región crítica…",
-"Se puede decidir comparando el estadístico con el valor crítico o comparando el p-valor con α…"
+"Un contraste sigue cinco pasos fijos: hipótesis, estadístico de contraste…",
+"Se puede decidir comparando el estadístico con el valor crítico o comparando el…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un contraste sigue cinco pasos fijos: hipótesis, estadístico de contraste, región crítica, decisión y conclusión. La segunda: se puede decidir comparando el estadístico con el valor crítico o comparando el p-valor con α; los dos métodos dan la misma respuesta."
+"say": "La primera idea es esta: un contraste sigue cinco pasos fijos: hipótesis, estadístico de contraste, región crítica, decisión y conclusión. La segunda: se puede decidir comparando el estadístico con el valor crítico o comparando el p-valor con α; los dos métodos dan la misma respuesta.",
+"_head": "En pocas ideas",
+"_items": [
+"Un contraste sigue cinco pasos fijos: hipótesis, estadístico de contraste, región crítica…",
+"Se puede decidir comparando el estadístico con el valor crítico o comparando el p-valor con α…"
+]
 },
 {
 "t": "text",
@@ -2287,16 +2626,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 1 del segundo parcial, mayo 2022) Una empresa no admite partidas con más de un 0,002 de pistachos que no se abren. De 1200 pistachos tostados, 3 no se abrieron. a) ¿Debería comprar el producto, con α=0,05? b) Intervalo de confianza al 97 % para esa proporción. ✓ Ver solución paso a paso a) p=3/1200=0,0025."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 1 del segundo parcial, mayo 2022) Una empresa no admite partidas con más…",
-"De 1200 pistachos tostados, 3 no se abrieron. a) ¿Debería comprar el producto, con α=0,05? b)…",
-"Lo que preocupa a la empresa es que la proporción supere 0,002, así que: H_{0}:p≤0,002 frente…"
+"Enunciado (Problema 1 del segundo parcial, mayo 2022) Una empresa no admite…",
+"De 1200 pistachos tostados, 3 no se abrieron. a) ¿Debería comprar el producto…",
+"Lo que preocupa a la empresa es que la proporción supere 0,002, así que…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 1 del segundo parcial, mayo 2022) Una empresa no admite partidas con más de un 0,002 de pistachos que no se abren. La segunda: de 1200 pistachos tostados, 3 no se abrieron. a) ¿Debería comprar el producto, con α=0,05? b) Intervalo de confianza al 97 % para esa proporción. ✓ Ver solución paso a paso a) p=3/1200=0,0025. Y la tercera: lo que preocupa a la empresa es que la proporción supere 0,002, así que: H_{0}:p≤0,002 frente a H_{1}:p>0,002 (unilateral derecha)."
+"say": "La primera idea es esta: enunciado (Problema 1 del segundo parcial, mayo 2022) Una empresa no admite partidas con más de un 0,002 de pistachos que no se abren. La segunda: de 1200 pistachos tostados, 3 no se abrieron. a) ¿Debería comprar el producto, con α=0,05? b) Intervalo de confianza al 97 % para esa proporción. ✓ Ver solución paso a paso a) p=3/1200=0,0025. Y la tercera: lo que preocupa a la empresa es que la proporción supere 0,002, así que: H_{0}:p≤0,002 frente a H_{1}:p>0,002 (unilateral derecha).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 1 del segundo parcial, mayo 2022) Una empresa no admite partidas con más…",
+"De 1200 pistachos tostados, 3 no se abrieron. a) ¿Debería comprar el producto, con α=0,05? b)…",
+"Lo que preocupa a la empresa es que la proporción supere 0,002, así que: H_{0}:p≤0,002 frente…"
+]
 },
 {
 "t": "end",
@@ -2324,6 +2669,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Estimar la recta por mínimos cuadrados, interpretar R² y los contrastes sobre los parámetros, construir intervalos de confianza y de…",
 "say": "En un minuto, lo esencial de el modelo de regresión lineal simple. Objetivo: Estimar la recta por mínimos cuadrados, interpretar R² y los contrastes sobre los parámetros, construir intervalos de confianza y de predicción, y validar las hipótesis del modelo. Mínimos cuadrados: minimizando Σ e_{i}^{2} se obtiene."
+},
+{
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: medias, sumas de cuadrados, b1, b0, R² y predicción.",
+"say": "Mira esta figura del tema. Sube el paso: medias, sumas de cuadrados, b1, b0, R² y predicción."
 },
 {
 "t": "steps",
@@ -2366,16 +2719,30 @@ window.REELS = [
 "say": "Vamos con ajustar una recta por mínimos cuadrados. El modelo y=β_{0}+β_{1}x+ε supone que la relación media es una recta y que el error ε es normal de media 0 y varianza constante. La recta de mínimos cuadrados es la que hace mínima la suma de los cuadrados de los residuos e_{i}=y_{i}-y_{i}; sus coeficientes son β_{1}=S_{xy}/S_{xx} y β_{0}=y-β_{1}x."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada residuo es la distancia vertical entre el dato y la recta; la de mínimos cuadrados hace mínima la suma de sus cuadrados.",
+"say": "Mira esta figura del tema. Cada residuo es la distancia vertical entre el dato y la recta; la de mínimos cuadrados hace mínima la suma de sus cuadrados."
+},
+{
+"t": "mapa",
+"head": "Ajustar una recta por mínimos…",
 "items": [
-"El modelo y=β_{0}+β_{1}x+ε supone que la relación media es una recta y que el error ε es…",
-"La recta de mínimos cuadrados es la que hace mínima la suma de los cuadrados de los residuos…",
+"El modelo y=β_{0}+β_{1}x+ε supone que la relación media es una recta y que el…",
+"La recta de mínimos cuadrados es la que hace mínima la suma de los cuadrados de…",
 "La pendiente se interpreta como el cambio medio de y por unidad de x."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el modelo y=β_{0}+β_{1}x+ε supone que la relación media es una recta y que el error ε es normal de media 0 y varianza constante. La segunda: la recta de mínimos cuadrados es la que hace mínima la suma de los cuadrados de los residuos e_{i}=y_{i}-y_{i}; sus coeficientes son β_{1}=S_{xy}/S_{xx} y β_{0}=y-β_{1}x. Y la tercera: la pendiente se interpreta como el cambio medio de y por unidad de x."
+"say": "La primera idea es esta: el modelo y=β_{0}+β_{1}x+ε supone que la relación media es una recta y que el error ε es normal de media 0 y varianza constante. La segunda: la recta de mínimos cuadrados es la que hace mínima la suma de los cuadrados de los residuos e_{i}=y_{i}-y_{i}; sus coeficientes son β_{1}=S_{xy}/S_{xx} y β_{0}=y-β_{1}x. Y la tercera: la pendiente se interpreta como el cambio medio de y por unidad de x.",
+"_head": "En pocas ideas",
+"_items": [
+"El modelo y=β_{0}+β_{1}x+ε supone que la relación media es una recta y que el error ε es…",
+"La recta de mínimos cuadrados es la que hace mínima la suma de los cuadrados de los residuos…",
+"La pendiente se interpreta como el cambio medio de y por unidad de x."
+]
 },
 {
 "t": "end",
@@ -2405,16 +2772,22 @@ window.REELS = [
 "say": "Vamos con bondad del ajuste, inferencia y predicción. El coeficiente de determinación R^{2}=r^{2} es la fracción de variabilidad de y explicada por la recta. Para saber si hay relación lineal real se contrasta H_{0}:β_{1}=0 con t=β_{1}/(σ/√(S_{xx}))∼ t_{n-2}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Bondad del ajuste, inferencia y…",
 "items": [
-"El coeficiente de determinación R^{2}=r^{2} es la fracción de variabilidad de y explicada por…",
-"Para saber si hay relación lineal real se contrasta H_{0}:β_{1}=0 con t=β_{1}/(σ/√(S_{xx}))∼…",
-"Hay que distinguir dos intervalos: el de la respuesta media en x_{0} y el de predicción de un…"
+"El coeficiente de determinación R^{2}=r^{2} es la fracción de variabilidad de y…",
+"Para saber si hay relación lineal real se contrasta H_{0}:β_{1}=0 con…",
+"Hay que distinguir dos intervalos: el de la respuesta media en x_{0} y el de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el coeficiente de determinación R^{2}=r^{2} es la fracción de variabilidad de y explicada por la recta. La segunda: para saber si hay relación lineal real se contrasta H_{0}:β_{1}=0 con t=β_{1}/(σ/√(S_{xx}))∼ t_{n-2}. Y la tercera: hay que distinguir dos intervalos: el de la respuesta media en x_{0} y el de predicción de un nuevo valor, que es más ancho (suma la variabilidad del error individual: un «+1» dentro de la raíz)."
+"say": "La primera idea es esta: el coeficiente de determinación R^{2}=r^{2} es la fracción de variabilidad de y explicada por la recta. La segunda: para saber si hay relación lineal real se contrasta H_{0}:β_{1}=0 con t=β_{1}/(σ/√(S_{xx}))∼ t_{n-2}. Y la tercera: hay que distinguir dos intervalos: el de la respuesta media en x_{0} y el de predicción de un nuevo valor, que es más ancho (suma la variabilidad del error individual: un «+1» dentro de la raíz).",
+"_head": "En pocas ideas",
+"_items": [
+"El coeficiente de determinación R^{2}=r^{2} es la fracción de variabilidad de y explicada por…",
+"Para saber si hay relación lineal real se contrasta H_{0}:β_{1}=0 con t=β_{1}/(σ/√(S_{xx}))∼…",
+"Hay que distinguir dos intervalos: el de la respuesta media en x_{0} y el de predicción de un…"
+]
 },
 {
 "t": "end",
@@ -2555,6 +2928,14 @@ window.REELS = [
 "say": "Vamos con usar el modelo con cuidado."
 },
 {
+"t": "img",
+"src": "reels-img/t8-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un R² alto no basta: si los residuos muestran una curva o se abren como un abanico, el modelo lineal no es adecuado.",
+"say": "Mira esta figura del tema. Un R² alto no basta: si los residuos muestran una curva o se abren como un abanico, el modelo lineal no es adecuado."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2592,6 +2973,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t8-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -2642,16 +3031,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 7 del examen de julio 2016) Para 26 empresas se tiene la producción y (miles de t) y el número de operarios x: Σ y=546, Σ y^{2}=11734, Σ x=325, Σ x^{2}=4169, Σ xy=6987. a) Recta de regresión, bondad del ajuste y producción estimada para 30 operarios (¿es fiable?). b) Con y=0,6x-0,2 y varianza residual 0,8, ¿se puede afirmar que la pendiente supera 0,5? ✓ Ver solución paso a paso a) x=325/26=12,5, y=546/26=21. R^{2}=(S_{xy}^{2})/(S_{xx}S_{yy})=(162^{2})/(106,5·268)=26244/28542=0,9195: el modelo explica el 91,95 % de la variabilidad de la producción; el ajuste es muy bueno."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 7 del examen de julio 2016) Para 26 empresas se tiene la producción y…",
-"S_{xx}=4169-26(12,5)^{2}=4169-4062,5=106,5 · S_{xy}=6987-26(12,5)(21)=6987-6825=162 ·…",
-"R^{2}=(S_{xy}^{2})/(S_{xx}S_{yy})=(162^{2})/(106,5·268)=26244/28542=0,9195: el modelo explica…"
+"Enunciado (Problema 7 del examen de julio 2016) Para 26 empresas se tiene la…",
+"S_{xx}=4169-26(12,5)^{2}=4169-4062,5=106,5 ·…",
+"R^{2}=(S_{xy}^{2})/(S_{xx}S_{yy})=(162^{2})/(106,5·268)=26244/28542=0,9195: el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 7 del examen de julio 2016) Para 26 empresas se tiene la producción y (miles de t) y el número de operarios x: Σ y=546, Σ y^{2}=11734, Σ x=325, Σ x^{2}=4169, Σ xy=6987. a) Recta de regresión, bondad del ajuste y producción estimada para 30 operarios (¿es fiable?). b) Con y=0,6x-0,2 y varianza residual 0,8, ¿se puede afirmar que la pendiente supera 0,5? ✓ Ver solución paso a paso a) x=325/26=12,5, y=546/26=21. La segunda: s_{xx}=4169-26(12,5)^{2}=4169-4062,5=106,5 · S_{xy}=6987-26(12,5)(21)=6987-6825=162 · S_{yy}=11734-26(21)^{2}=11734-11466=268. β_{1}=162/106,5=1,521 y β_{0}=21-1,521(12,5)=1,987 ⇒ y=1,987+1,521x: cada operario adicional aporta 1521 toneladas de producción media. Y la tercera: R^{2}=(S_{xy}^{2})/(S_{xx}S_{yy})=(162^{2})/(106,5·268)=26244/28542=0,9195: el modelo explica el 91,95 % de la variabilidad de la producción; el ajuste es muy bueno."
+"say": "La primera idea es esta: enunciado (Problema 7 del examen de julio 2016) Para 26 empresas se tiene la producción y (miles de t) y el número de operarios x: Σ y=546, Σ y^{2}=11734, Σ x=325, Σ x^{2}=4169, Σ xy=6987. a) Recta de regresión, bondad del ajuste y producción estimada para 30 operarios (¿es fiable?). b) Con y=0,6x-0,2 y varianza residual 0,8, ¿se puede afirmar que la pendiente supera 0,5? ✓ Ver solución paso a paso a) x=325/26=12,5, y=546/26=21. La segunda: s_{xx}=4169-26(12,5)^{2}=4169-4062,5=106,5 · S_{xy}=6987-26(12,5)(21)=6987-6825=162 · S_{yy}=11734-26(21)^{2}=11734-11466=268. β_{1}=162/106,5=1,521 y β_{0}=21-1,521(12,5)=1,987 ⇒ y=1,987+1,521x: cada operario adicional aporta 1521 toneladas de producción media. Y la tercera: R^{2}=(S_{xy}^{2})/(S_{xx}S_{yy})=(162^{2})/(106,5·268)=26244/28542=0,9195: el modelo explica el 91,95 % de la variabilidad de la producción; el ajuste es muy bueno.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 7 del examen de julio 2016) Para 26 empresas se tiene la producción y…",
+"S_{xx}=4169-26(12,5)^{2}=4169-4062,5=106,5 · S_{xy}=6987-26(12,5)(21)=6987-6825=162 ·…",
+"R^{2}=(S_{xy}^{2})/(S_{xx}S_{yy})=(162^{2})/(106,5·268)=26244/28542=0,9195: el modelo explica…"
+]
 },
 {
 "t": "end",

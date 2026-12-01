@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de la empresa. Objetivo: definir qué es una empresa, clasificarla por tamaño, sector y forma jurídica, y entender sus objetivos y su función económica."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,22 @@ window.REELS = [
 "say": "Vamos con qué es una empresa y para qué sirve. Una empresa es una unidad económica que combina recursos (trabajo, capital, tecnología, materias primas) para producir bienes o servicios y venderlos, buscando unos objetivos. Hay tres ideas que los exámenes confunden: la empresa (la unidad económica que produce), la sociedad (la forma jurídica que adopta: SL, SA, cooperativa…) y el establecimiento (el lugar físico, una fábrica o una tienda)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es una empresa y para qué…",
 "items": [
-"Una empresa es una unidad económica que combina recursos (trabajo, capital, tecnología…",
-"Hay tres ideas que los exámenes confunden: la empresa (la unidad económica que produce), la…",
+"Una empresa es una unidad económica que combina recursos (trabajo, capital…",
+"Hay tres ideas que los exámenes confunden: la empresa (la unidad económica que…",
 "Una empresa puede tener varios establecimientos y una sola forma jurídica."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una empresa es una unidad económica que combina recursos (trabajo, capital, tecnología, materias primas) para producir bienes o servicios y venderlos, buscando unos objetivos. La segunda: hay tres ideas que los exámenes confunden: la empresa (la unidad económica que produce), la sociedad (la forma jurídica que adopta: SL, SA, cooperativa…) y el establecimiento (el lugar físico, una fábrica o una tienda). Y la tercera: una empresa puede tener varios establecimientos y una sola forma jurídica."
+"say": "La primera idea es esta: una empresa es una unidad económica que combina recursos (trabajo, capital, tecnología, materias primas) para producir bienes o servicios y venderlos, buscando unos objetivos. La segunda: hay tres ideas que los exámenes confunden: la empresa (la unidad económica que produce), la sociedad (la forma jurídica que adopta: SL, SA, cooperativa…) y el establecimiento (el lugar físico, una fábrica o una tienda). Y la tercera: una empresa puede tener varios establecimientos y una sola forma jurídica.",
+"_head": "En pocas ideas",
+"_items": [
+"Una empresa es una unidad económica que combina recursos (trabajo, capital, tecnología…",
+"Hay tres ideas que los exámenes confunden: la empresa (la unidad económica que produce), la…",
+"Una empresa puede tener varios establecimientos y una sola forma jurídica."
+]
 },
 {
 "t": "end",
@@ -95,16 +109,30 @@ window.REELS = [
 "say": "Vamos con costes, punto muerto y rentabilidad. Los costes fijos (CF) no dependen de lo que se produce (alquiler, amortización, sueldos fijos); los variables (c_{v}) crecen con cada unidad (materiales, energía de proceso). Cada unidad vendida deja un margen de contribución p-c_{v} que ayuda a pagar los fijos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El punto muerto es la cantidad en que los ingresos igualan a los costes totales; el margen de contribución cubre los costes fijos.",
+"say": "Mira esta figura del tema. El punto muerto es la cantidad en que los ingresos igualan a los costes totales; el margen de contribución cubre los costes fijos."
+},
+{
+"t": "mapa",
+"head": "Costes, punto muerto y…",
 "items": [
-"Los costes fijos (CF) no dependen de lo que se produce (alquiler, amortización, sueldos…",
-"Cada unidad vendida deja un margen de contribución p-c_{v} que ayuda a pagar los fijos.",
-"El punto muerto es el volumen en el que el margen acumulado iguala a los costes fijos…"
+"Los costes fijos (CF) no dependen de lo que se produce (alquiler, amortización…",
+"Cada unidad vendida deja un margen de contribución p-c_{v} que ayuda a pagar…",
+"El punto muerto es el volumen en el que el margen acumulado iguala a los costes…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los costes fijos (CF) no dependen de lo que se produce (alquiler, amortización, sueldos fijos); los variables (c_{v}) crecen con cada unidad (materiales, energía de proceso). La segunda: cada unidad vendida deja un margen de contribución p-c_{v} que ayuda a pagar los fijos. Y la tercera: el punto muerto es el volumen en el que el margen acumulado iguala a los costes fijos: Q^{*}=CF/(p-c_{v})."
+"say": "La primera idea es esta: los costes fijos (CF) no dependen de lo que se produce (alquiler, amortización, sueldos fijos); los variables (c_{v}) crecen con cada unidad (materiales, energía de proceso). La segunda: cada unidad vendida deja un margen de contribución p-c_{v} que ayuda a pagar los fijos. Y la tercera: el punto muerto es el volumen en el que el margen acumulado iguala a los costes fijos: Q^{*}=CF/(p-c_{v}).",
+"_head": "En pocas ideas",
+"_items": [
+"Los costes fijos (CF) no dependen de lo que se produce (alquiler, amortización, sueldos…",
+"Cada unidad vendida deja un margen de contribución p-c_{v} que ayuda a pagar los fijos.",
+"El punto muerto es el volumen en el que el margen acumulado iguala a los costes fijos…"
+]
 },
 {
 "t": "end",
@@ -180,6 +208,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · La empresa."
 },
 {
+"t": "img",
+"src": "reels-img/t1-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La clasificación europea combina el número de empleados con el volumen de negocio para distinguir micro, pequeña, mediana y gran empresa.",
+"say": "Mira esta figura del tema. La clasificación europea combina el número de empleados con el volumen de negocio para distinguir micro, pequeña, mediana y gran empresa."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -228,6 +264,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de la empresa y su entorno. Objetivo: analizar el entorno general y específico de la empresa con las herramientas habituales (PESTEL, cinco fuerzas, DAFO) y entender la responsabilidad social."
 },
 {
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El entorno general afecta a todas las empresas y el específico a las de un sector; el análisis PESTEL ordena el primero.",
+"say": "Mira esta figura del tema. El entorno general afecta a todas las empresas y el específico a las de un sector; el análisis PESTEL ordena el primero."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -268,16 +312,22 @@ window.REELS = [
 "say": "Vamos con del entorno general al sector. El entorno de una empresa son todos los factores externos que la afectan y que no controla. El entorno general (igual para todas las empresas de una zona) se analiza con el PESTEL : políticos, económicos, socioculturales, tecnológicos, ecológicos y legales."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Del entorno general al sector",
 "items": [
-"El entorno de una empresa son todos los factores externos que la afectan y que no controla.",
+"El entorno de una empresa son todos los factores externos que la afectan y que…",
 "Se estudia en dos capas.",
-"El entorno general (igual para todas las empresas de una zona) se analiza con el PESTEL …"
+"El entorno general (igual para todas las empresas de una zona) se analiza con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el entorno de una empresa son todos los factores externos que la afectan y que no controla. La segunda: se estudia en dos capas. Y la tercera: el entorno general (igual para todas las empresas de una zona) se analiza con el PESTEL : políticos, económicos, socioculturales, tecnológicos, ecológicos y legales."
+"say": "La primera idea es esta: el entorno de una empresa son todos los factores externos que la afectan y que no controla. La segunda: se estudia en dos capas. Y la tercera: el entorno general (igual para todas las empresas de una zona) se analiza con el PESTEL : políticos, económicos, socioculturales, tecnológicos, ecológicos y legales.",
+"_head": "En pocas ideas",
+"_items": [
+"El entorno de una empresa son todos los factores externos que la afectan y que no controla.",
+"Se estudia en dos capas.",
+"El entorno general (igual para todas las empresas de una zona) se analiza con el PESTEL …"
+]
 },
 {
 "t": "end",
@@ -307,16 +357,22 @@ window.REELS = [
 "say": "Vamos con DAFO: de lo que ves a lo que haces. El DAFO cruza lo interno (debilidades y fortalezas de la empresa) con lo externo (amenazas y oportunidades del entorno). Lo interno se controla, lo externo no."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "DAFO: de lo que ves a lo que…",
 "items": [
-"El DAFO cruza lo interno (debilidades y fortalezas de la empresa) con lo externo (amenazas y…",
+"El DAFO cruza lo interno (debilidades y fortalezas de la empresa) con lo…",
 "Lo interno se controla, lo externo no.",
-"Para decidir, se combinan en cuatro tipos de estrategia: ofensiva (fortaleza que aprovecha una…"
+"Para decidir, se combinan en cuatro tipos de estrategia: ofensiva (fortaleza…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el DAFO cruza lo interno (debilidades y fortalezas de la empresa) con lo externo (amenazas y oportunidades del entorno). La segunda: lo interno se controla, lo externo no. Y la tercera: para decidir, se combinan en cuatro tipos de estrategia: ofensiva (fortaleza que aprovecha una oportunidad: crecer), defensiva (fortaleza que protege de una amenaza), de reorientación (corregir una debilidad para aprovechar una oportunidad) y de supervivencia (debilidad frente a una amenaza: replegarse)."
+"say": "La primera idea es esta: el DAFO cruza lo interno (debilidades y fortalezas de la empresa) con lo externo (amenazas y oportunidades del entorno). La segunda: lo interno se controla, lo externo no. Y la tercera: para decidir, se combinan en cuatro tipos de estrategia: ofensiva (fortaleza que aprovecha una oportunidad: crecer), defensiva (fortaleza que protege de una amenaza), de reorientación (corregir una debilidad para aprovechar una oportunidad) y de supervivencia (debilidad frente a una amenaza: replegarse).",
+"_head": "En pocas ideas",
+"_items": [
+"El DAFO cruza lo interno (debilidades y fortalezas de la empresa) con lo externo (amenazas y…",
+"Lo interno se controla, lo externo no.",
+"Para decidir, se combinan en cuatro tipos de estrategia: ofensiva (fortaleza que aprovecha una…"
+]
 },
 {
 "t": "end",
@@ -344,6 +400,14 @@ window.REELS = [
 "d": 6,
 "cap": "La empresa no actúa en el vacío: su éxito depende de clientes, competidores, proveedores, la tecnología, la economía y…",
 "say": "Vamos con el entorno de la empresa. La empresa no actúa en el vacío: su éxito depende de clientes, competidores, proveedores, la tecnología, la economía y la legislación."
+},
+{
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Rivalidad, entrada de competidores, sustitutivos y poder de proveedores y clientes determinan la rentabilidad de la industria.",
+"say": "Mira esta figura del tema. Rivalidad, entrada de competidores, sustitutivos y poder de proveedores y clientes determinan la rentabilidad de la industria."
 },
 {
 "t": "steps",
@@ -390,6 +454,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · La empresa y su entorno."
+},
+{
+"t": "img",
+"src": "reels-img/t2-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
 },
 {
 "t": "steps",
@@ -440,6 +512,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de gestión empresarial. Objetivo: entender las funciones directivas (planificar, organizar, dirigir y controlar), los tipos de estructura organizativa y el proceso de toma de decisiones."
 },
 {
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se planifica, se organiza, se dirige y se controla, y el resultado del control retroalimenta la planificación siguiente.",
+"say": "Mira esta figura del tema. Se planifica, se organiza, se dirige y se controla, y el resultado del control retroalimenta la planificación siguiente."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -480,16 +560,22 @@ window.REELS = [
 "say": "Vamos con funciones directivas y estructuras. Dirigir una empresa es repetir un ciclo: planificar (decidir qué y cómo), organizar (repartir tareas y autoridad), dirigir (motivar, coordinar) y controlar (comparar con lo previsto y corregir). El ámbito de control (subordinados por jefe) decide la altura: pocos subordinados ⇒ estructura alta; muchos ⇒ plana."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Funciones directivas y…",
 "items": [
-"Dirigir una empresa es repetir un ciclo: planificar (decidir qué y cómo), organizar (repartir…",
-"La estructura es el organigrama: la lineal tiene unidad de mando, es simple pero poco…",
-"El ámbito de control (subordinados por jefe) decide la altura: pocos subordinados ⇒ estructura…"
+"Dirigir una empresa es repetir un ciclo: planificar (decidir qué y cómo)…",
+"La estructura es el organigrama: la lineal tiene unidad de mando, es simple…",
+"El ámbito de control (subordinados por jefe) decide la altura: pocos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dirigir una empresa es repetir un ciclo: planificar (decidir qué y cómo), organizar (repartir tareas y autoridad), dirigir (motivar, coordinar) y controlar (comparar con lo previsto y corregir). La segunda: la estructura es el organigrama: la lineal tiene unidad de mando, es simple pero poco flexible; la funcional usa especialistas, pero con mando múltiple; la lineal-funcional (staff) mantiene la línea de mando y añade asesores sin autoridad sobre la línea; la divisional se organiza por producto, zona o cliente; la matricial da doble dependencia para trabajar por proyectos. Y la tercera: el ámbito de control (subordinados por jefe) decide la altura: pocos subordinados ⇒ estructura alta; muchos ⇒ plana."
+"say": "La primera idea es esta: dirigir una empresa es repetir un ciclo: planificar (decidir qué y cómo), organizar (repartir tareas y autoridad), dirigir (motivar, coordinar) y controlar (comparar con lo previsto y corregir). La segunda: la estructura es el organigrama: la lineal tiene unidad de mando, es simple pero poco flexible; la funcional usa especialistas, pero con mando múltiple; la lineal-funcional (staff) mantiene la línea de mando y añade asesores sin autoridad sobre la línea; la divisional se organiza por producto, zona o cliente; la matricial da doble dependencia para trabajar por proyectos. Y la tercera: el ámbito de control (subordinados por jefe) decide la altura: pocos subordinados ⇒ estructura alta; muchos ⇒ plana.",
+"_head": "En pocas ideas",
+"_items": [
+"Dirigir una empresa es repetir un ciclo: planificar (decidir qué y cómo), organizar (repartir…",
+"La estructura es el organigrama: la lineal tiene unidad de mando, es simple pero poco…",
+"El ámbito de control (subordinados por jefe) decide la altura: pocos subordinados ⇒ estructura…"
+]
 },
 {
 "t": "end",
@@ -519,16 +605,30 @@ window.REELS = [
 "say": "Vamos con decidir con una matriz de decisión. Una decisión se modela con una matriz : filas = alternativas, columnas = estados de la naturaleza (lo que no controlas), celdas = resultado. Los criterios pueden dar respuestas distintas, y eso es normal."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
+},
+{
+"t": "mapa",
+"head": "Decidir con una matriz de…",
 "items": [
-"Una decisión se modela con una matriz : filas = alternativas, columnas = estados de la…",
-"Hay tres situaciones: en certeza se conoce el estado; en riesgo se conocen las probabilidades…",
+"Una decisión se modela con una matriz : filas = alternativas, columnas =…",
+"Hay tres situaciones: en certeza se conoce el estado; en riesgo se conocen las…",
 "Los criterios pueden dar respuestas distintas, y eso es normal."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una decisión se modela con una matriz : filas = alternativas, columnas = estados de la naturaleza (lo que no controlas), celdas = resultado. La segunda: hay tres situaciones: en certeza se conoce el estado; en riesgo se conocen las probabilidades (se maximiza el valor esperado); en incertidumbre no se conocen y se aplica un criterio según la actitud: Laplace (media, todos los estados igual de probables), Wald o maximin (pesimista: se elige la alternativa con el mejor «peor caso»), maximax (optimista), Hurwicz (α·máx+(1-α)·mín, mezcla ambos con un coeficiente de optimismo α) y Savage (minimiza el máximo arrepentimiento, es decir, la diferencia con la mejor decisión de cada estado). Y la tercera: los criterios pueden dar respuestas distintas, y eso es normal."
+"say": "La primera idea es esta: una decisión se modela con una matriz : filas = alternativas, columnas = estados de la naturaleza (lo que no controlas), celdas = resultado. La segunda: hay tres situaciones: en certeza se conoce el estado; en riesgo se conocen las probabilidades (se maximiza el valor esperado); en incertidumbre no se conocen y se aplica un criterio según la actitud: Laplace (media, todos los estados igual de probables), Wald o maximin (pesimista: se elige la alternativa con el mejor «peor caso»), maximax (optimista), Hurwicz (α·máx+(1-α)·mín, mezcla ambos con un coeficiente de optimismo α) y Savage (minimiza el máximo arrepentimiento, es decir, la diferencia con la mejor decisión de cada estado). Y la tercera: los criterios pueden dar respuestas distintas, y eso es normal.",
+"_head": "En pocas ideas",
+"_items": [
+"Una decisión se modela con una matriz : filas = alternativas, columnas = estados de la…",
+"Hay tres situaciones: en certeza se conoce el estado; en riesgo se conocen las probabilidades…",
+"Los criterios pueden dar respuestas distintas, y eso es normal."
+]
 },
 {
 "t": "end",
@@ -606,16 +706,30 @@ window.REELS = [
 "say": "Vamos con estructura organizativa. La estructura define quién depende de quién. Puede ser funcional (por áreas), divisional (por producto o mercado) o matricial (dos ejes de mando a la vez)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La estructura organizativa define líneas de mando: lineal y funcional son jerárquicas; divisional agrupa por producto o zona; matricial combina dos…",
+"say": "Mira esta figura del tema. La estructura organizativa define líneas de mando: lineal y funcional son jerárquicas; divisional agrupa por producto o zona; matricial combina dos dependencias."
+},
+{
+"t": "mapa",
+"head": "Estructura organizativa",
 "items": [
 "La estructura define quién depende de quién.",
-"Puede ser funcional (por áreas), divisional (por producto o mercado) o matricial (dos ejes de…",
+"Puede ser funcional (por áreas), divisional (por producto o mercado) o…",
 "Cada una tiene ventajas en coordinación y en flexibilidad."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la estructura define quién depende de quién. La segunda: puede ser funcional (por áreas), divisional (por producto o mercado) o matricial (dos ejes de mando a la vez). Y la tercera: cada una tiene ventajas en coordinación y en flexibilidad."
+"say": "La primera idea es esta: la estructura define quién depende de quién. La segunda: puede ser funcional (por áreas), divisional (por producto o mercado) o matricial (dos ejes de mando a la vez). Y la tercera: cada una tiene ventajas en coordinación y en flexibilidad.",
+"_head": "En pocas ideas",
+"_items": [
+"La estructura define quién depende de quién.",
+"Puede ser funcional (por áreas), divisional (por producto o mercado) o matricial (dos ejes de…",
+"Cada una tiene ventajas en coordinación y en flexibilidad."
+]
 },
 {
 "t": "text",
@@ -741,16 +855,22 @@ window.REELS = [
 "say": "Vamos con productividad: cuánto sacas por lo que gastas. La productividad compara lo que se produce con lo que se consume. La parcial usa un solo factor (unidades por hora, por operario, por kg) y sirve para ver cómo va ese recurso concreto."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Productividad: cuánto sacas por…",
 "items": [
 "La productividad compara lo que se produce con lo que se consume.",
-"La parcial usa un solo factor (unidades por hora, por operario, por kg) y sirve para ver cómo…",
-"La global mide todo junto: valor de la producción dividido entre el coste de todos los…"
+"La parcial usa un solo factor (unidades por hora, por operario, por kg) y sirve…",
+"La global mide todo junto: valor de la producción dividido entre el coste de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la productividad compara lo que se produce con lo que se consume. La segunda: la parcial usa un solo factor (unidades por hora, por operario, por kg) y sirve para ver cómo va ese recurso concreto. Y la tercera: la global mide todo junto: valor de la producción dividido entre el coste de todos los factores."
+"say": "La primera idea es esta: la productividad compara lo que se produce con lo que se consume. La segunda: la parcial usa un solo factor (unidades por hora, por operario, por kg) y sirve para ver cómo va ese recurso concreto. Y la tercera: la global mide todo junto: valor de la producción dividido entre el coste de todos los factores.",
+"_head": "En pocas ideas",
+"_items": [
+"La productividad compara lo que se produce con lo que se consume.",
+"La parcial usa un solo factor (unidades por hora, por operario, por kg) y sirve para ver cómo…",
+"La global mide todo junto: valor de la producción dividido entre el coste de todos los…"
+]
 },
 {
 "t": "end",
@@ -780,16 +900,30 @@ window.REELS = [
 "say": "Vamos con curva de experiencia y OEE. La curva de experiencia dice que cada vez que se duplica la producción acumulada, el coste unitario baja un porcentaje fijo: con una «curva del 80 %», cada duplicación lo deja al 80 %. Se modela con C_{n}=C_{1}n^{log_{2}λ} (con λ=0,8, log_{2}λ=-0,322)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La curva de aprendizaje expresa que la productividad mejora de forma regular conforme se acumula experiencia.",
+"say": "Mira esta figura del tema. La curva de aprendizaje expresa que la productividad mejora de forma regular conforme se acumula experiencia."
+},
+{
+"t": "mapa",
+"head": "Curva de experiencia y OEE",
 "items": [
-"La curva de experiencia dice que cada vez que se duplica la producción acumulada, el coste…",
+"La curva de experiencia dice que cada vez que se duplica la producción…",
 "Se modela con C_{n}=C_{1}n^{log_{2}λ} (con λ=0,8, log_{2}λ=-0,322).",
-"Por eso las empresas ganan cuota con volumen: bajan costes más rápido que sus rivales."
+"Por eso las empresas ganan cuota con volumen: bajan costes más rápido que sus…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la curva de experiencia dice que cada vez que se duplica la producción acumulada, el coste unitario baja un porcentaje fijo: con una «curva del 80 %», cada duplicación lo deja al 80 %. La segunda: se modela con C_{n}=C_{1}n^{log_{2}λ} (con λ=0,8, log_{2}λ=-0,322). Y la tercera: por eso las empresas ganan cuota con volumen: bajan costes más rápido que sus rivales."
+"say": "La primera idea es esta: la curva de experiencia dice que cada vez que se duplica la producción acumulada, el coste unitario baja un porcentaje fijo: con una «curva del 80 %», cada duplicación lo deja al 80 %. La segunda: se modela con C_{n}=C_{1}n^{log_{2}λ} (con λ=0,8, log_{2}λ=-0,322). Y la tercera: por eso las empresas ganan cuota con volumen: bajan costes más rápido que sus rivales.",
+"_head": "En pocas ideas",
+"_items": [
+"La curva de experiencia dice que cada vez que se duplica la producción acumulada, el coste…",
+"Se modela con C_{n}=C_{1}n^{log_{2}λ} (con λ=0,8, log_{2}λ=-0,322).",
+"Por eso las empresas ganan cuota con volumen: bajan costes más rápido que sus rivales."
+]
 },
 {
 "t": "end",
@@ -817,6 +951,14 @@ window.REELS = [
 "d": 6,
 "cap": "Cuanto mayor es el resultado por recurso, más productiva es la empresa.",
 "say": "Vamos con productividad. La productividad mide cuánto se produce con cada unidad de recurso utilizada. Cuanto mayor es el resultado por recurso, más productiva es la empresa."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La productividad compara lo producido con los recursos empleados; puede medirse respecto a un factor o a todos ellos.",
+"say": "Mira esta figura del tema. La productividad compara lo producido con los recursos empleados; puede medirse respecto a un factor o a todos ellos."
 },
 {
 "t": "tex",
@@ -928,6 +1070,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · La función de producción y la…."
 },
 {
+"t": "img",
+"src": "reels-img/t4-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -976,6 +1126,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de diseño del sistema productivo. Objetivo: tomar decisiones sobre producto, proceso, capacidad, localización y distribución en planta, y evaluar inversiones con VAN, TIR y plazo de recuperación."
 },
 {
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: flujos, descuento, VAN, TIR y plazo de recuperación.",
+"say": "Mira esta figura del tema. Sube el paso: flujos, descuento, VAN, TIR y plazo de recuperación."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1016,16 +1174,22 @@ window.REELS = [
 "say": "Vamos con capacidad y localización: elegir dónde y cuánto. La capacidad es lo máximo que se puede producir. Se distingue la proyectada (diseño, ideal), la efectiva (descontando paradas y mantenimiento programados) y la real (lo producido)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Capacidad y localización…",
 "items": [
 "La capacidad es lo máximo que se puede producir.",
-"Se distingue la proyectada (diseño, ideal), la efectiva (descontando paradas y mantenimiento…",
+"Se distingue la proyectada (diseño, ideal), la efectiva (descontando paradas y…",
 "Utilización = real/proyectada; eficiencia = real/efectiva."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la capacidad es lo máximo que se puede producir. La segunda: se distingue la proyectada (diseño, ideal), la efectiva (descontando paradas y mantenimiento programados) y la real (lo producido). Y la tercera: utilización = real/proyectada; eficiencia = real/efectiva."
+"say": "La primera idea es esta: la capacidad es lo máximo que se puede producir. La segunda: se distingue la proyectada (diseño, ideal), la efectiva (descontando paradas y mantenimiento programados) y la real (lo producido). Y la tercera: utilización = real/proyectada; eficiencia = real/efectiva.",
+"_head": "En pocas ideas",
+"_items": [
+"La capacidad es lo máximo que se puede producir.",
+"Se distingue la proyectada (diseño, ideal), la efectiva (descontando paradas y mantenimiento…",
+"Utilización = real/proyectada; eficiencia = real/efectiva."
+]
 },
 {
 "t": "end",
@@ -1055,16 +1219,30 @@ window.REELS = [
 "say": "Vamos con evaluar una inversión: VAN, TIR y payback. Invertir es pagar hoy para cobrar flujos de caja en el futuro, y como un euro de hoy vale más que uno futuro, hay que descontar cada flujo a la tasa k: el flujo del año t vale Q_{t}/(1+k)^{t}. El VAN es la suma de esos flujos descontados menos la inversión inicial (que está en el año 0 y no se descuenta ); se acepta si VAN>0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El VAN descuenta los flujos futuros al presente; si es positivo, el proyecto crea valor por encima de la rentabilidad exigida.",
+"say": "Mira esta figura del tema. El VAN descuenta los flujos futuros al presente; si es positivo, el proyecto crea valor por encima de la rentabilidad exigida."
+},
+{
+"t": "mapa",
+"head": "Evaluar una inversión: VAN, TIR…",
 "items": [
-"Invertir es pagar hoy para cobrar flujos de caja en el futuro, y como un euro de hoy vale más…",
-"El VAN es la suma de esos flujos descontados menos la inversión inicial (que está en el año 0…",
-"La TIR es la tasa que anula el VAN: se acepta si supera a k (y, si son coherentes, VAN y TIR…"
+"Invertir es pagar hoy para cobrar flujos de caja en el futuro, y como un euro…",
+"El VAN es la suma de esos flujos descontados menos la inversión inicial (que…",
+"La TIR es la tasa que anula el VAN: se acepta si supera a k (y, si son…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: invertir es pagar hoy para cobrar flujos de caja en el futuro, y como un euro de hoy vale más que uno futuro, hay que descontar cada flujo a la tasa k: el flujo del año t vale Q_{t}/(1+k)^{t}. La segunda: el VAN es la suma de esos flujos descontados menos la inversión inicial (que está en el año 0 y no se descuenta ); se acepta si VAN>0. Y la tercera: la TIR es la tasa que anula el VAN: se acepta si supera a k (y, si son coherentes, VAN y TIR dan la misma decisión)."
+"say": "La primera idea es esta: invertir es pagar hoy para cobrar flujos de caja en el futuro, y como un euro de hoy vale más que uno futuro, hay que descontar cada flujo a la tasa k: el flujo del año t vale Q_{t}/(1+k)^{t}. La segunda: el VAN es la suma de esos flujos descontados menos la inversión inicial (que está en el año 0 y no se descuenta ); se acepta si VAN>0. Y la tercera: la TIR es la tasa que anula el VAN: se acepta si supera a k (y, si son coherentes, VAN y TIR dan la misma decisión).",
+"_head": "En pocas ideas",
+"_items": [
+"Invertir es pagar hoy para cobrar flujos de caja en el futuro, y como un euro de hoy vale más…",
+"El VAN es la suma de esos flujos descontados menos la inversión inicial (que está en el año 0…",
+"La TIR es la tasa que anula el VAN: se acepta si supera a k (y, si son coherentes, VAN y TIR…"
+]
 },
 {
 "t": "end",
@@ -1152,15 +1330,20 @@ window.REELS = [
 "say": "Vamos con localización. La localización de la planta depende del coste del transporte, la mano de obra, la proximidad a los clientes y los incentivos. Se evalúa con un método de puntos ponderados: cada factor recibe un peso y una puntuación."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Localización",
 "items": [
-"La localización de la planta depende del coste del transporte, la mano de obra, la proximidad…",
-"Se evalúa con un método de puntos ponderados: cada factor recibe un peso y una puntuación."
+"La localización de la planta depende del coste del transporte, la mano de obra…",
+"Se evalúa con un método de puntos ponderados: cada factor recibe un peso y una…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la localización de la planta depende del coste del transporte, la mano de obra, la proximidad a los clientes y los incentivos. La segunda: se evalúa con un método de puntos ponderados: cada factor recibe un peso y una puntuación."
+"say": "La primera idea es esta: la localización de la planta depende del coste del transporte, la mano de obra, la proximidad a los clientes y los incentivos. La segunda: se evalúa con un método de puntos ponderados: cada factor recibe un peso y una puntuación.",
+"_head": "En pocas ideas",
+"_items": [
+"La localización de la planta depende del coste del transporte, la mano de obra, la proximidad…",
+"Se evalúa con un método de puntos ponderados: cada factor recibe un peso y una puntuación."
+]
 },
 {
 "t": "end",
@@ -1187,6 +1370,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Diseño del sistema productivo."
+},
+{
+"t": "img",
+"src": "reels-img/t5-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El punto óptimo se desplaza hacia los orígenes y destinos con mayor volumen transportado, ponderando coordenadas por volumen.",
+"say": "Mira esta figura del tema. El punto óptimo se desplaza hacia los orígenes y destinos con mayor volumen transportado, ponderando coordenadas por volumen."
 },
 {
 "t": "steps",
@@ -1237,15 +1428,28 @@ window.REELS = [
 "say": "Vamos con VAN y TIR, paso a paso. El VAN descuenta cada flujo al año 0 y compara el resultado con la inversión. La TIR es la tasa que lo anula, y el plazo de recuperación indica cuándo se recupera el desembolso."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
+},
+{
+"t": "mapa",
+"head": "VAN y TIR, paso a paso",
 "items": [
 "El VAN descuenta cada flujo al año 0 y compara el resultado con la inversión.",
-"La TIR es la tasa que lo anula, y el plazo de recuperación indica cuándo se recupera el…"
+"La TIR es la tasa que lo anula, y el plazo de recuperación indica cuándo se…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el VAN descuenta cada flujo al año 0 y compara el resultado con la inversión. La segunda: la TIR es la tasa que lo anula, y el plazo de recuperación indica cuándo se recupera el desembolso."
+"say": "La primera idea es esta: el VAN descuenta cada flujo al año 0 y compara el resultado con la inversión. La segunda: la TIR es la tasa que lo anula, y el plazo de recuperación indica cuándo se recupera el desembolso.",
+"_head": "En pocas ideas",
+"_items": [
+"El VAN descuenta cada flujo al año 0 y compara el resultado con la inversión.",
+"La TIR es la tasa que lo anula, y el plazo de recuperación indica cuándo se recupera el…"
+]
 },
 {
 "t": "end",
@@ -1272,6 +1476,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: calcular el pedido óptimo, el punto de pedido y el stock de seguridad, aplicar la clasificación ABC y resolver un MRP sencillo.",
 "say": "En un minuto, lo esencial de planificación de la producción y gestión de stocks. Objetivo: calcular el pedido óptimo, el punto de pedido y el stock de seguridad, aplicar la clasificación ABC y resolver un MRP sencillo."
+},
+{
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Pedidos grandes encarecen el almacén y pedidos pequeños multiplican los costes de pedido; el óptimo está donde ambos se igualan.",
+"say": "Mira esta figura del tema. Pedidos grandes encarecen el almacén y pedidos pequeños multiplican los costes de pedido; el óptimo está donde ambos se igualan."
 },
 {
 "t": "steps",
@@ -1314,16 +1526,22 @@ window.REELS = [
 "say": "Vamos con el problema del inventario: pedir mucho o pedir poco. Tener stock cuesta (almacén, capital inmovilizado, obsolescencia: el coste de posesión H, por unidad y año). No tenerlo también (cada pedido tiene un coste de lanzamiento S, y la falta de existencias para el cliente es peor)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El problema del inventario…",
 "items": [
-"Tener stock cuesta (almacén, capital inmovilizado, obsolescencia: el coste de posesión H, por…",
-"No tenerlo también (cada pedido tiene un coste de lanzamiento S, y la falta de existencias…",
-"Si pedimos poco y a menudo, pagamos muchos pedidos; si pedimos mucho y de golpe, pagamos mucho…"
+"Tener stock cuesta (almacén, capital inmovilizado, obsolescencia: el coste de…",
+"No tenerlo también (cada pedido tiene un coste de lanzamiento S, y la falta de…",
+"Si pedimos poco y a menudo, pagamos muchos pedidos; si pedimos mucho y de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: tener stock cuesta (almacén, capital inmovilizado, obsolescencia: el coste de posesión H, por unidad y año). La segunda: no tenerlo también (cada pedido tiene un coste de lanzamiento S, y la falta de existencias para el cliente es peor). Y la tercera: si pedimos poco y a menudo, pagamos muchos pedidos; si pedimos mucho y de golpe, pagamos mucho almacén."
+"say": "La primera idea es esta: tener stock cuesta (almacén, capital inmovilizado, obsolescencia: el coste de posesión H, por unidad y año). La segunda: no tenerlo también (cada pedido tiene un coste de lanzamiento S, y la falta de existencias para el cliente es peor). Y la tercera: si pedimos poco y a menudo, pagamos muchos pedidos; si pedimos mucho y de golpe, pagamos mucho almacén.",
+"_head": "En pocas ideas",
+"_items": [
+"Tener stock cuesta (almacén, capital inmovilizado, obsolescencia: el coste de posesión H, por…",
+"No tenerlo también (cada pedido tiene un coste de lanzamiento S, y la falta de existencias…",
+"Si pedimos poco y a menudo, pagamos muchos pedidos; si pedimos mucho y de golpe, pagamos mucho…"
+]
 },
 {
 "t": "end",
@@ -1353,16 +1571,22 @@ window.REELS = [
 "say": "Vamos con cuándo pedir y el stock de seguridad. El EOQ dice cuánto pedir; el punto de pedido dice cuándo : hay que lanzar el pedido cuando el stock alcance lo que se va a consumir durante el plazo de entrega, d· L, más un stock de seguridad SS=zσ_{L} que cubre las variaciones de la demanda o del plazo (z=1,65 para un nivel de servicio del 95 %, 2,33 para el 99 %). A más servicio, más stock de seguridad y más coste."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cuándo pedir y el stock de…",
 "items": [
-"El EOQ dice cuánto pedir; el punto de pedido dice cuándo : hay que lanzar el pedido cuando el…",
+"El EOQ dice cuánto pedir; el punto de pedido dice cuándo : hay que lanzar el…",
 "A más servicio, más stock de seguridad y más coste.",
-"Con descuentos por cantidad el coste total incluye el precio de compra: se calcula el Q^{*} de…"
+"Con descuentos por cantidad el coste total incluye el precio de compra: se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el EOQ dice cuánto pedir; el punto de pedido dice cuándo : hay que lanzar el pedido cuando el stock alcance lo que se va a consumir durante el plazo de entrega, d· L, más un stock de seguridad SS=zσ_{L} que cubre las variaciones de la demanda o del plazo (z=1,65 para un nivel de servicio del 95 %, 2,33 para el 99 %). La segunda: A más servicio, más stock de seguridad y más coste. Y la tercera: con descuentos por cantidad el coste total incluye el precio de compra: se calcula el Q^{*} de cada tramo, se comprueba que sea factible (que caiga dentro del tramo; si no, se usa el mínimo del tramo) y se compara el coste total."
+"say": "La primera idea es esta: el EOQ dice cuánto pedir; el punto de pedido dice cuándo : hay que lanzar el pedido cuando el stock alcance lo que se va a consumir durante el plazo de entrega, d· L, más un stock de seguridad SS=zσ_{L} que cubre las variaciones de la demanda o del plazo (z=1,65 para un nivel de servicio del 95 %, 2,33 para el 99 %). La segunda: A más servicio, más stock de seguridad y más coste. Y la tercera: con descuentos por cantidad el coste total incluye el precio de compra: se calcula el Q^{*} de cada tramo, se comprueba que sea factible (que caiga dentro del tramo; si no, se usa el mínimo del tramo) y se compara el coste total.",
+"_head": "En pocas ideas",
+"_items": [
+"El EOQ dice cuánto pedir; el punto de pedido dice cuándo : hay que lanzar el pedido cuando el…",
+"A más servicio, más stock de seguridad y más coste.",
+"Con descuentos por cantidad el coste total incluye el precio de compra: se calcula el Q^{*} de…"
+]
 },
 {
 "t": "end",
@@ -1390,6 +1614,14 @@ window.REELS = [
 "d": 6,
 "cap": "La planificación decide qué fabricar, cuánto y cuándo, teniendo en cuenta la demanda, la capacidad y los inventarios.",
 "say": "Vamos con planificación de la producción. La planificación decide qué fabricar, cuánto y cuándo, teniendo en cuenta la demanda, la capacidad y los inventarios."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
 },
 {
 "t": "tex",
@@ -1451,15 +1683,28 @@ window.REELS = [
 "say": "Vamos con gestión de stock: punto de pedido. El punto de pedido es el nivel de stock en el que se lanza un pedido nuevo, para que llegue antes de agotarse. Se calcula con la demanda durante el plazo de entrega más el stock de seguridad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El inventario medio es la mitad del lote; el punto de pedido se calcula para que el pedido llegue cuando se agote el stock.",
+"say": "Mira esta figura del tema. El inventario medio es la mitad del lote; el punto de pedido se calcula para que el pedido llegue cuando se agote el stock."
+},
+{
+"t": "mapa",
+"head": "Gestión de stock: punto de…",
 "items": [
-"El punto de pedido es el nivel de stock en el que se lanza un pedido nuevo, para que llegue…",
+"El punto de pedido es el nivel de stock en el que se lanza un pedido nuevo…",
 "Se calcula con la demanda durante el plazo de entrega más el stock de seguridad."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el punto de pedido es el nivel de stock en el que se lanza un pedido nuevo, para que llegue antes de agotarse. La segunda: se calcula con la demanda durante el plazo de entrega más el stock de seguridad."
+"say": "La primera idea es esta: el punto de pedido es el nivel de stock en el que se lanza un pedido nuevo, para que llegue antes de agotarse. La segunda: se calcula con la demanda durante el plazo de entrega más el stock de seguridad.",
+"_head": "En pocas ideas",
+"_items": [
+"El punto de pedido es el nivel de stock en el que se lanza un pedido nuevo, para que llegue…",
+"Se calcula con la demanda durante el plazo de entrega más el stock de seguridad."
+]
 },
 {
 "t": "end",
@@ -1536,6 +1781,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de gestión de la calidad. Objetivo: manejar las herramientas básicas de la calidad, calcular los límites de un gráfico de control y evaluar la capacidad del proceso con Cp y Cpk."
 },
 {
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El Pareto ordena los defectos por frecuencia y su acumulado muestra dónde concentrar el esfuerzo de mejora.",
+"say": "Mira esta figura del tema. El Pareto ordena los defectos por frecuencia y su acumulado muestra dónde concentrar el esfuerzo de mejora."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1576,16 +1829,30 @@ window.REELS = [
 "say": "Vamos con control estadístico: ¿está estable el proceso?. Todo proceso varía. La variación tiene causas comunes (siempre presentes, pequeñas, forman parte del proceso) y causas asignables (una herramienta gastada, un lote malo, un operario nuevo)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los límites a tres sigmas separan la variación natural de las causas asignables, que hay que investigar.",
+"say": "Mira esta figura del tema. Los límites a tres sigmas separan la variación natural de las causas asignables, que hay que investigar."
+},
+{
+"t": "mapa",
+"head": "Control estadístico: ¿está…",
 "items": [
 "Todo proceso varía.",
-"La variación tiene causas comunes (siempre presentes, pequeñas, forman parte del proceso) y…",
-"El gráfico de control distingue unas de otras: se toman muestras pequeñas a intervalos, se…"
+"La variación tiene causas comunes (siempre presentes, pequeñas, forman parte…",
+"El gráfico de control distingue unas de otras: se toman muestras pequeñas a…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todo proceso varía. La segunda: la variación tiene causas comunes (siempre presentes, pequeñas, forman parte del proceso) y causas asignables (una herramienta gastada, un lote malo, un operario nuevo). Y la tercera: el gráfico de control distingue unas de otras: se toman muestras pequeñas a intervalos, se dibuja la media X y el recorrido R de cada una y se trazan límites (media global ± A_{2}R; para el recorrido, D_{3}R y D_{4}R)."
+"say": "La primera idea es esta: todo proceso varía. La segunda: la variación tiene causas comunes (siempre presentes, pequeñas, forman parte del proceso) y causas asignables (una herramienta gastada, un lote malo, un operario nuevo). Y la tercera: el gráfico de control distingue unas de otras: se toman muestras pequeñas a intervalos, se dibuja la media X y el recorrido R de cada una y se trazan límites (media global ± A_{2}R; para el recorrido, D_{3}R y D_{4}R).",
+"_head": "En pocas ideas",
+"_items": [
+"Todo proceso varía.",
+"La variación tiene causas comunes (siempre presentes, pequeñas, forman parte del proceso) y…",
+"El gráfico de control distingue unas de otras: se toman muestras pequeñas a intervalos, se…"
+]
 },
 {
 "t": "end",
@@ -1615,16 +1882,22 @@ window.REELS = [
 "say": "Vamos con capacidad: Cp frente a Cpk. Que un proceso esté estable no significa que sea capaz. La capacidad compara la variación natural del proceso (6σ) con la tolerancia (LSE-LIE)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Capacidad: Cp frente a Cpk",
 "items": [
 "Que un proceso esté estable no significa que sea capaz .",
-"La capacidad compara la variación natural del proceso (6σ) con la tolerancia (LSE-LIE).",
+"La capacidad compara la variación natural del proceso (6σ) con la tolerancia…",
 "C_{p} solo mide la anchura : ¿cabe la campana en la tolerancia?"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: que un proceso esté estable no significa que sea capaz. La segunda: la capacidad compara la variación natural del proceso (6σ) con la tolerancia (LSE-LIE). Y la tercera: c_{p} solo mide la anchura : ¿cabe la campana en la tolerancia?"
+"say": "La primera idea es esta: que un proceso esté estable no significa que sea capaz. La segunda: la capacidad compara la variación natural del proceso (6σ) con la tolerancia (LSE-LIE). Y la tercera: c_{p} solo mide la anchura : ¿cabe la campana en la tolerancia?",
+"_head": "En pocas ideas",
+"_items": [
+"Que un proceso esté estable no significa que sea capaz .",
+"La capacidad compara la variación natural del proceso (6σ) con la tolerancia (LSE-LIE).",
+"C_{p} solo mide la anchura : ¿cabe la campana en la tolerancia?"
+]
 },
 {
 "t": "end",
@@ -1652,6 +1925,14 @@ window.REELS = [
 "d": 6,
 "cap": "Se mide y se controla en todo el proceso, no solo al final.",
 "say": "Vamos con calidad. La calidad es el grado en que un producto cumple las especificaciones y satisface al cliente. Se mide y se controla en todo el proceso, no solo al final."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
 },
 {
 "t": "steps",
@@ -1796,6 +2077,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de gestión de proyectos: PERT y CPM. Objetivo: construir la red de un proyecto, calcular tiempos, holguras y camino crítico, y estimar la probabilidad de cumplir un plazo."
 },
 {
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: pasada hacia delante, pasada hacia atrás y holguras.",
+"say": "Mira esta figura del tema. Sube el paso: pasada hacia delante, pasada hacia atrás y holguras."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1836,16 +2125,30 @@ window.REELS = [
 "say": "Vamos con planificar un proyecto: la red y el camino crítico. Un proyecto es un conjunto de actividades con precedencias (una no puede empezar hasta que acaben las anteriores). La holgura total H_{T}=LS-ES es lo que se puede retrasar una actividad sin retrasar el proyecto."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El Gantt coloca cada actividad en el tiempo; las críticas quedan encadenadas sin hueco entre ellas.",
+"say": "Mira esta figura del tema. El Gantt coloca cada actividad en el tiempo; las críticas quedan encadenadas sin hueco entre ellas."
+},
+{
+"t": "mapa",
+"head": "Planificar un proyecto: la red…",
 "items": [
-"Un proyecto es un conjunto de actividades con precedencias (una no puede empezar hasta que…",
-"Se dibuja como una red y se calculan, hacia adelante, el inicio y fin más tempranos (ES…",
-"La holgura total H_{T}=LS-ES es lo que se puede retrasar una actividad sin retrasar el…"
+"Un proyecto es un conjunto de actividades con precedencias (una no puede…",
+"Se dibuja como una red y se calculan, hacia adelante, el inicio y fin más…",
+"La holgura total H_{T}=LS-ES es lo que se puede retrasar una actividad sin…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un proyecto es un conjunto de actividades con precedencias (una no puede empezar hasta que acaben las anteriores). La segunda: se dibuja como una red y se calculan, hacia adelante, el inicio y fin más tempranos (ES, EF=ES+t; si una actividad tiene varias precedentes, empieza cuando acaba la última, el máximo de los EF); y, hacia atrás desde la fecha final, el fin y el inicio más tardíos (LF, LS=LF-t; si tiene varias sucesoras, el mínimo de los LS). Y la tercera: la holgura total H_{T}=LS-ES es lo que se puede retrasar una actividad sin retrasar el proyecto."
+"say": "La primera idea es esta: un proyecto es un conjunto de actividades con precedencias (una no puede empezar hasta que acaben las anteriores). La segunda: se dibuja como una red y se calculan, hacia adelante, el inicio y fin más tempranos (ES, EF=ES+t; si una actividad tiene varias precedentes, empieza cuando acaba la última, el máximo de los EF); y, hacia atrás desde la fecha final, el fin y el inicio más tardíos (LF, LS=LF-t; si tiene varias sucesoras, el mínimo de los LS). Y la tercera: la holgura total H_{T}=LS-ES es lo que se puede retrasar una actividad sin retrasar el proyecto.",
+"_head": "En pocas ideas",
+"_items": [
+"Un proyecto es un conjunto de actividades con precedencias (una no puede empezar hasta que…",
+"Se dibuja como una red y se calculan, hacia adelante, el inicio y fin más tempranos (ES…",
+"La holgura total H_{T}=LS-ES es lo que se puede retrasar una actividad sin retrasar el…"
+]
 },
 {
 "t": "end",
@@ -1875,16 +2178,22 @@ window.REELS = [
 "say": "Vamos con PERT: duraciones inciertas y probabilidad de plazo. Cuando la duración es incierta se dan tres estimaciones: optimista a, más probable m y pesimista b. La duración esperada es t_{e}=(a+4m+b)/6 y la varianza (b-a)^{2}/36."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "PERT: duraciones inciertas y…",
 "items": [
-"Cuando la duración es incierta se dan tres estimaciones: optimista a, más probable m y…",
+"Cuando la duración es incierta se dan tres estimaciones: optimista a, más…",
 "La duración esperada es t_{e}=(a+4m+b)/6 y la varianza (b-a)^{2}/36.",
 "Con ellas se calcula el camino crítico como antes."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando la duración es incierta se dan tres estimaciones: optimista a, más probable m y pesimista b. La segunda: la duración esperada es t_{e}=(a+4m+b)/6 y la varianza (b-a)^{2}/36. Y la tercera: con ellas se calcula el camino crítico como antes."
+"say": "La primera idea es esta: cuando la duración es incierta se dan tres estimaciones: optimista a, más probable m y pesimista b. La segunda: la duración esperada es t_{e}=(a+4m+b)/6 y la varianza (b-a)^{2}/36. Y la tercera: con ellas se calcula el camino crítico como antes.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando la duración es incierta se dan tres estimaciones: optimista a, más probable m y…",
+"La duración esperada es t_{e}=(a+4m+b)/6 y la varianza (b-a)^{2}/36.",
+"Con ellas se calcula el camino crítico como antes."
+]
 },
 {
 "t": "end",
@@ -1912,6 +2221,14 @@ window.REELS = [
 "d": 6,
 "cap": "Las tareas se ordenan en una red: cada actividad tiene predecesoras y sucesoras.",
 "say": "Vamos con red de actividades. Las tareas se ordenan en una red: cada actividad tiene predecesoras y sucesoras. Cada tarea tiene una duración estimada."
+},
+{
+"t": "img",
+"src": "reels-img/t8-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las actividades del camino crítico no tienen holgura: cualquier retraso en ellas retrasa todo el proyecto.",
+"say": "Mira esta figura del tema. Las actividades del camino crítico no tienen holgura: cualquier retraso en ellas retrasa todo el proyecto."
 },
 {
 "t": "steps",
@@ -2058,16 +2375,30 @@ window.REELS = [
 "say": "Vamos con CPM paso a paso: camino crítico y holguras. El método CPM calcula la duración mínima de un proyecto y qué actividades no admiten retraso. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen de problemas."
+},
+{
+"t": "mapa",
+"head": "CPM paso a paso: camino crítico…",
 "items": [
-"El método CPM calcula la duración mínima de un proyecto y qué actividades no admiten retraso.",
+"El método CPM calcula la duración mínima de un proyecto y qué actividades no…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el método CPM calcula la duración mínima de un proyecto y qué actividades no admiten retraso. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: el método CPM calcula la duración mínima de un proyecto y qué actividades no admiten retraso. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"El método CPM calcula la duración mínima de un proyecto y qué actividades no admiten retraso.",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",

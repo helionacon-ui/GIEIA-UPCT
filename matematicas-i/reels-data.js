@@ -16,16 +16,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de conceptos básicos y números complejos. Objetivo: Manejar lógica elemental, conjuntos, aplicaciones (inyectiva, sobreyectiva, biyectiva), inducción y los números complejos en forma binómica y polar. El tema empieza con el lenguaje: proposiciones, conectores (¬, ∧, ∨, →, ↔), tautologías (modus ponens, modus tollens, leyes de Morgan) y los métodos de demostración : directo, reducción al absurdo e inducción (probar P(1) y que P(n) ⇒ P(n+1))."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Conceptos básicos y números…",
 "items": [
-"Objetivo: Manejar lógica elemental, conjuntos, aplicaciones (inyectiva, sobreyectiva…",
-"El tema empieza con el lenguaje: proposiciones , conectores (¬, ∧, ∨, →, ↔), tautologías…",
+"Objetivo: Manejar lógica elemental, conjuntos, aplicaciones (inyectiva…",
+"El tema empieza con el lenguaje: proposiciones , conectores (¬, ∧, ∨, →, ↔)…",
 "En clase se demuestran así 1+2+…+n=(n(n+1))/2 y (1+…+n)^{2}=1^{3}+…+n^{3}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Manejar lógica elemental, conjuntos, aplicaciones (inyectiva, sobreyectiva, biyectiva), inducción y los números complejos en forma binómica y polar. La segunda: el tema empieza con el lenguaje: proposiciones, conectores (¬, ∧, ∨, →, ↔), tautologías (modus ponens, modus tollens, leyes de Morgan) y los métodos de demostración : directo, reducción al absurdo e inducción (probar P(1) y que P(n) ⇒ P(n+1)). Y la tercera: en clase se demuestran así 1+2+…+n=(n(n+1))/2 y (1+…+n)^{2}=1^{3}+…+n^{3}."
+"say": "La primera idea es esta: objetivo: Manejar lógica elemental, conjuntos, aplicaciones (inyectiva, sobreyectiva, biyectiva), inducción y los números complejos en forma binómica y polar. La segunda: el tema empieza con el lenguaje: proposiciones, conectores (¬, ∧, ∨, →, ↔), tautologías (modus ponens, modus tollens, leyes de Morgan) y los métodos de demostración : directo, reducción al absurdo e inducción (probar P(1) y que P(n) ⇒ P(n+1)). Y la tercera: en clase se demuestran así 1+2+…+n=(n(n+1))/2 y (1+…+n)^{2}=1^{3}+…+n^{3}.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Manejar lógica elemental, conjuntos, aplicaciones (inyectiva, sobreyectiva…",
+"El tema empieza con el lenguaje: proposiciones , conectores (¬, ∧, ∨, →, ↔), tautologías…",
+"En clase se demuestran así 1+2+…+n=(n(n+1))/2 y (1+…+n)^{2}=1^{3}+…+n^{3}."
+]
 },
 {
 "t": "end",
@@ -94,16 +100,22 @@ window.REELS = [
 "say": "Vamos con los complejos sin misterio. Los números complejos aparecen porque x^{2}+1=0 no tiene solución entre los reales. En vez de resignarse, se inventa un símbolo i con la propiedad i^{2}=-1 y se construye un conjunto nuevo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Los complejos sin misterio",
 "items": [
-"Los números complejos aparecen porque x^{2}+1=0 no tiene solución entre los reales.",
-"En vez de resignarse, se inventa un símbolo i con la propiedad i^{2}=-1 y se construye un…",
-"No hay nada más místico que eso: es la misma operación mental que inventar los negativos para…"
+"Los números complejos aparecen porque x^{2}+1=0 no tiene solución entre los…",
+"En vez de resignarse, se inventa un símbolo i con la propiedad i^{2}=-1 y se…",
+"No hay nada más místico que eso: es la misma operación mental que inventar los…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los números complejos aparecen porque x^{2}+1=0 no tiene solución entre los reales. La segunda: en vez de resignarse, se inventa un símbolo i con la propiedad i^{2}=-1 y se construye un conjunto nuevo. Y la tercera: no hay nada más místico que eso: es la misma operación mental que inventar los negativos para poder restar 3 − 5, o las fracciones para dividir 1 entre 3."
+"say": "La primera idea es esta: los números complejos aparecen porque x^{2}+1=0 no tiene solución entre los reales. La segunda: en vez de resignarse, se inventa un símbolo i con la propiedad i^{2}=-1 y se construye un conjunto nuevo. Y la tercera: no hay nada más místico que eso: es la misma operación mental que inventar los negativos para poder restar 3 − 5, o las fracciones para dividir 1 entre 3.",
+"_head": "En pocas ideas",
+"_items": [
+"Los números complejos aparecen porque x^{2}+1=0 no tiene solución entre los reales.",
+"En vez de resignarse, se inventa un símbolo i con la propiedad i^{2}=-1 y se construye un…",
+"No hay nada más místico que eso: es la misma operación mental que inventar los negativos para…"
+]
 },
 {
 "t": "end",
@@ -133,16 +145,22 @@ window.REELS = [
 "say": "Vamos con por qué la forma polar lo resuelve todo. Multiplicar en binómica es engorroso. En polar es trivial: los módulos se multiplican y los argumentos se suman."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Por qué la forma polar lo…",
 "items": [
 "Multiplicar en binómica es engorroso.",
 "En polar es trivial: los módulos se multiplican y los argumentos se suman .",
-"Y por tanto elevar a una potencia es elevar el módulo y multiplicar el ángulo, que es la…"
+"Y por tanto elevar a una potencia es elevar el módulo y multiplicar el ángulo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: multiplicar en binómica es engorroso. La segunda: en polar es trivial: los módulos se multiplican y los argumentos se suman. Y la tercera: Y por tanto elevar a una potencia es elevar el módulo y multiplicar el ángulo, que es la fórmula de De Moivre."
+"say": "La primera idea es esta: multiplicar en binómica es engorroso. La segunda: en polar es trivial: los módulos se multiplican y los argumentos se suman. Y la tercera: Y por tanto elevar a una potencia es elevar el módulo y multiplicar el ángulo, que es la fórmula de De Moivre.",
+"_head": "En pocas ideas",
+"_items": [
+"Multiplicar en binómica es engorroso.",
+"En polar es trivial: los módulos se multiplican y los argumentos se suman .",
+"Y por tanto elevar a una potencia es elevar el módulo y multiplicar el ángulo, que es la…"
+]
 },
 {
 "t": "end",
@@ -170,6 +188,14 @@ window.REELS = [
 "d": 6,
 "cap": "Se dibuja como el punto (a,b): sumar es sumar vectores y multiplicar es girar y escalar.",
 "say": "Vamos con los números complejos como puntos del plano. Z=a+bi con i^{2}=-1. Se dibuja como el punto (a,b): sumar es sumar vectores y multiplicar es girar y escalar."
+},
+{
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El módulo es la distancia al origen y el argumento el ángulo con el eje real. Multiplicar por z equivale a escalar por |z| y girar θ.",
+"say": "Mira esta figura del tema. El módulo es la distancia al origen y el argumento el ángulo con el eje real. Multiplicar por z equivale a escalar por |z| y girar θ."
 },
 {
 "t": "tex",
@@ -289,16 +315,22 @@ window.REELS = [
 "say": "Vamos con por qué los complejos son necesarios. Toda ecuación polinómica de grado n tiene n raíces complejas contando multiplicidades (teorema fundamental del álgebra). En un polinomio con coeficientes reales, las raíces complejas aparecen en parejas conjugadas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Por qué los complejos son…",
 "items": [
-"Toda ecuación polinómica de grado n tiene n raíces complejas contando multiplicidades (teorema…",
-"En un polinomio con coeficientes reales, las raíces complejas aparecen en parejas conjugadas .",
-"Esto es lo que usarás en ecuaciones diferenciales, circuitos con corriente alterna y…"
+"Toda ecuación polinómica de grado n tiene n raíces complejas contando…",
+"En un polinomio con coeficientes reales, las raíces complejas aparecen en…",
+"Esto es lo que usarás en ecuaciones diferenciales, circuitos con corriente…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: toda ecuación polinómica de grado n tiene n raíces complejas contando multiplicidades (teorema fundamental del álgebra). La segunda: en un polinomio con coeficientes reales, las raíces complejas aparecen en parejas conjugadas. Y la tercera: esto es lo que usarás en ecuaciones diferenciales, circuitos con corriente alterna y estabilidad de sistemas."
+"say": "La primera idea es esta: toda ecuación polinómica de grado n tiene n raíces complejas contando multiplicidades (teorema fundamental del álgebra). La segunda: en un polinomio con coeficientes reales, las raíces complejas aparecen en parejas conjugadas. Y la tercera: esto es lo que usarás en ecuaciones diferenciales, circuitos con corriente alterna y estabilidad de sistemas.",
+"_head": "En pocas ideas",
+"_items": [
+"Toda ecuación polinómica de grado n tiene n raíces complejas contando multiplicidades (teorema…",
+"En un polinomio con coeficientes reales, las raíces complejas aparecen en parejas conjugadas .",
+"Esto es lo que usarás en ecuaciones diferenciales, circuitos con corriente alterna y…"
+]
 },
 {
 "t": "end",
@@ -326,6 +358,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t1-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Aquí n = 6: seis raíces equiespaciadas 60°. El primer vértice está en φ/n, el argumento de w dividido entre n.",
+"say": "Mira esta figura del tema. Aquí n = 6: seis raíces equiespaciadas 60°. El primer vértice está en φ/n, el argumento de w dividido entre n."
 },
 {
 "t": "steps",
@@ -375,15 +415,28 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Calcula ((1+i)^{10})/((√3-i)^{4}) y las raíces cúbicas de -8. ✓ Ver solución paso a paso 1+i=√2_{45^{°}} → (1+i)^{10}=2^{5}_{450^{°}}=32_{90^{°}}=32i. √3-i=2_{-30^{°}} → (√3-i)^{4}=16_{-120^{°}}. Cociente: 2_{210^{°}}=2(cos210^{°}+isin210^{°})=-√3-i. -8=8_{180^{°}}: raíces 2_{60^{°}}=1+√3 i, 2_{180^{°}}=-2, 2_{300^{°}}=1-√3 i."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-11.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Calcula ((1+i)^{10})/((√3-i)^{4}) y las raíces cúbicas de -8. ✓ Ver solución paso a…",
-"Cociente: 2_{210^{°}}=2(cos210^{°}+isin210^{°})=-√3-i. -8=8_{180^{°}}: raíces 2_{60^{°}}=1+√3…"
+"Enunciado Calcula ((1+i)^{10})/((√3-i)^{4}) y las raíces cúbicas de -8. ✓ Ver…",
+"Cociente: 2_{210^{°}}=2(cos210^{°}+isin210^{°})=-√3-i. -8=8_{180^{°}}: raíces…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Calcula ((1+i)^{10})/((√3-i)^{4}) y las raíces cúbicas de -8. ✓ Ver solución paso a paso 1+i=√2_{45^{°}} → (1+i)^{10}=2^{5}_{450^{°}}=32_{90^{°}}=32i. √3-i=2_{-30^{°}} → (√3-i)^{4}=16_{-120^{°}}. La segunda: cociente: 2_{210^{°}}=2(cos210^{°}+isin210^{°})=-√3-i. -8=8_{180^{°}}: raíces 2_{60^{°}}=1+√3 i, 2_{180^{°}}=-2, 2_{300^{°}}=1-√3 i."
+"say": "La primera idea es esta: enunciado Calcula ((1+i)^{10})/((√3-i)^{4}) y las raíces cúbicas de -8. ✓ Ver solución paso a paso 1+i=√2_{45^{°}} → (1+i)^{10}=2^{5}_{450^{°}}=32_{90^{°}}=32i. √3-i=2_{-30^{°}} → (√3-i)^{4}=16_{-120^{°}}. La segunda: cociente: 2_{210^{°}}=2(cos210^{°}+isin210^{°})=-√3-i. -8=8_{180^{°}}: raíces 2_{60^{°}}=1+√3 i, 2_{180^{°}}=-2, 2_{300^{°}}=1-√3 i.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Calcula ((1+i)^{10})/((√3-i)^{4}) y las raíces cúbicas de -8. ✓ Ver solución paso a…",
+"Cociente: 2_{210^{°}}=2(cos210^{°}+isin210^{°})=-√3-i. -8=8_{180^{°}}: raíces 2_{60^{°}}=1+√3…"
+]
 },
 {
 "t": "end",
@@ -412,16 +465,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de matrices, determinantes y sistemas. Objetivo: Operar con matrices, calcular rango, determinantes e inversas (Gauss-Jordan, adjunta), factorizar LU y discutir y resolver sistemas con Rouché-Frobenius y Cramer. Las transformaciones elementales por filas (intercambiar, multiplicar por un escalar no nulo, sumar un múltiplo de otra) no cambian el rango: dos matrices son equivalentes si y solo si tienen el mismo rango."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Matrices, determinantes y…",
 "items": [
-"Objetivo: Operar con matrices, calcular rango, determinantes e inversas (Gauss-Jordan…",
-"Las transformaciones elementales por filas (intercambiar, multiplicar por un escalar no nulo…",
+"Objetivo: Operar con matrices, calcular rango, determinantes e inversas…",
+"Las transformaciones elementales por filas (intercambiar, multiplicar por un…",
 "Una matriz cuadrada es regular (rango n) ⇔ invertible ⇔ |A|≠0."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Operar con matrices, calcular rango, determinantes e inversas (Gauss-Jordan, adjunta), factorizar LU y discutir y resolver sistemas con Rouché-Frobenius y Cramer. La segunda: las transformaciones elementales por filas (intercambiar, multiplicar por un escalar no nulo, sumar un múltiplo de otra) no cambian el rango: dos matrices son equivalentes si y solo si tienen el mismo rango. Y la tercera: una matriz cuadrada es regular (rango n) ⇔ invertible ⇔ |A|≠0."
+"say": "La primera idea es esta: objetivo: Operar con matrices, calcular rango, determinantes e inversas (Gauss-Jordan, adjunta), factorizar LU y discutir y resolver sistemas con Rouché-Frobenius y Cramer. La segunda: las transformaciones elementales por filas (intercambiar, multiplicar por un escalar no nulo, sumar un múltiplo de otra) no cambian el rango: dos matrices son equivalentes si y solo si tienen el mismo rango. Y la tercera: una matriz cuadrada es regular (rango n) ⇔ invertible ⇔ |A|≠0.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Operar con matrices, calcular rango, determinantes e inversas (Gauss-Jordan…",
+"Las transformaciones elementales por filas (intercambiar, multiplicar por un escalar no nulo…",
+"Una matriz cuadrada es regular (rango n) ⇔ invertible ⇔ |A|≠0."
+]
 },
 {
 "t": "end",
@@ -449,6 +516,14 @@ window.REELS = [
 "d": 6,
 "cap": "La interpretación que de verdad ayuda: el rango es cuánta información independiente contiene la matriz.",
 "say": "Vamos con qué es realmente el rango. La interpretación que de verdad ayuda: el rango es cuánta información independiente contiene la matriz. Si un sistema de cinco ecuaciones tiene rango 3, es que en realidad sólo había tres ecuaciones distintas y las otras dos eran repeticiones disfrazadas."
+},
+{
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada fila no nula tiene un pivote; el número de pivotes es el rango. Compara rg A con rg de la ampliada para clasificar el sistema.",
+"say": "Mira esta figura del tema. Cada fila no nula tiene un pivote; el número de pivotes es el rango. Compara rg A con rg de la ampliada para clasificar el sistema."
 },
 {
 "t": "steps",
@@ -529,16 +604,22 @@ window.REELS = [
 "say": "Vamos con la factorización LU, para qué sirve de verdad. LU parece un capricho hasta que se entiende el motivo. Resolver un sistema por Gauss cuesta del orden de n^{3}/3 operaciones."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La factorización LU, para qué…",
 "items": [
 "LU parece un capricho hasta que se entiende el motivo.",
 "Resolver un sistema por Gauss cuesta del orden de n^{3}/3 operaciones.",
-"Si tienes que resolver el mismo sistema con veinte términos independientes distintos —cosa…"
+"Si tienes que resolver el mismo sistema con veinte términos independientes…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: LU parece un capricho hasta que se entiende el motivo. La segunda: resolver un sistema por Gauss cuesta del orden de n^{3}/3 operaciones. Y la tercera: si tienes que resolver el mismo sistema con veinte términos independientes distintos —cosa habitual en ingeniería: la misma estructura con veinte estados de carga— hacer Gauss veinte veces es absurdo."
+"say": "La primera idea es esta: LU parece un capricho hasta que se entiende el motivo. La segunda: resolver un sistema por Gauss cuesta del orden de n^{3}/3 operaciones. Y la tercera: si tienes que resolver el mismo sistema con veinte términos independientes distintos —cosa habitual en ingeniería: la misma estructura con veinte estados de carga— hacer Gauss veinte veces es absurdo.",
+"_head": "En pocas ideas",
+"_items": [
+"LU parece un capricho hasta que se entiende el motivo.",
+"Resolver un sistema por Gauss cuesta del orden de n^{3}/3 operaciones.",
+"Si tienes que resolver el mismo sistema con veinte términos independientes distintos —cosa…"
+]
 },
 {
 "t": "end",
@@ -605,6 +686,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con el determinante."
+},
+{
+"t": "img",
+"src": "reels-img/t2-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El determinante mide cuánto escala las áreas (si es 0, el paralelogramo se aplasta en una recta). Un sistema 2×2 son dos rectas: se cortan, son…",
+"say": "Mira esta figura del tema. El determinante mide cuánto escala las áreas (si es 0, el paralelogramo se aplasta en una recta). Un sistema 2×2 son dos rectas: se cortan, son paralelas o coinciden (Rouché-Frobenius)."
 },
 {
 "t": "steps",
@@ -761,16 +850,30 @@ window.REELS = [
 "say": "Vamos con eliminación gaussiana paso a paso. Para resolver un sistema sin invertir nada, se escribe la matriz ampliada [A|b] y se hacen operaciones entre filas hasta que quede triangular. Cada operación se anota como F_{i} ← F_{i} - kF_{j} y no cambia la solución."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-11.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada paso marca el pivote y la fila que cambia, muestra la operación entre filas y, al final, despeja las incógnitas y las comprueba en las…",
+"say": "Mira esta figura del tema. Cada paso marca el pivote y la fila que cambia, muestra la operación entre filas y, al final, despeja las incógnitas y las comprueba en las ecuaciones originales."
+},
+{
+"t": "mapa",
+"head": "Eliminación gaussiana paso a…",
 "items": [
-"Para resolver un sistema sin invertir nada, se escribe la matriz ampliada [A|b] y se hacen…",
+"Para resolver un sistema sin invertir nada, se escribe la matriz ampliada [A|b]…",
 "Cada operación se anota como F_{i} ← F_{i} - kF_{j} y no cambia la solución.",
 "Luego se despeja de abajo arriba."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para resolver un sistema sin invertir nada, se escribe la matriz ampliada [A|b] y se hacen operaciones entre filas hasta que quede triangular. La segunda: cada operación se anota como F_{i} ← F_{i} - kF_{j} y no cambia la solución. Y la tercera: luego se despeja de abajo arriba."
+"say": "La primera idea es esta: para resolver un sistema sin invertir nada, se escribe la matriz ampliada [A|b] y se hacen operaciones entre filas hasta que quede triangular. La segunda: cada operación se anota como F_{i} ← F_{i} - kF_{j} y no cambia la solución. Y la tercera: luego se despeja de abajo arriba.",
+"_head": "En pocas ideas",
+"_items": [
+"Para resolver un sistema sin invertir nada, se escribe la matriz ampliada [A|b] y se hacen…",
+"Cada operación se anota como F_{i} ← F_{i} - kF_{j} y no cambia la solución.",
+"Luego se despeja de abajo arriba."
+]
 },
 {
 "t": "text",
@@ -808,16 +911,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Ejemplo del apunte de LU del curso) Resuelve por factorización LU: x+2y+4z=11, 2x+5y+2z=3, 4x+y-z=6. ✓ Ver solución paso a paso Gauss sobre A con F_{2}-2F_{1}, F_{3}-4F_{1}, F_{3}+7F_{2}: U=1 2 4 0 1 -6 0 0 -59, L=1 0 0 2 1 0 4 -7 1. UX=Y: z=171/59, y=-95/59, x=155/59."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Ejemplo del apunte de LU del curso) Resuelve por factorización LU: x+2y+4z=11…",
+"Enunciado (Ejemplo del apunte de LU del curso) Resuelve por factorización LU…",
 "LY=B: Y=(11,-19,-171).",
 "UX=Y: z=171/59, y=-95/59, x=155/59."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Ejemplo del apunte de LU del curso) Resuelve por factorización LU: x+2y+4z=11, 2x+5y+2z=3, 4x+y-z=6. ✓ Ver solución paso a paso Gauss sobre A con F_{2}-2F_{1}, F_{3}-4F_{1}, F_{3}+7F_{2}: U=1 2 4 0 1 -6 0 0 -59, L=1 0 0 2 1 0 4 -7 1. La segunda: LY=B: Y=(11,-19,-171). Y la tercera: UX=Y: z=171/59, y=-95/59, x=155/59."
+"say": "La primera idea es esta: enunciado (Ejemplo del apunte de LU del curso) Resuelve por factorización LU: x+2y+4z=11, 2x+5y+2z=3, 4x+y-z=6. ✓ Ver solución paso a paso Gauss sobre A con F_{2}-2F_{1}, F_{3}-4F_{1}, F_{3}+7F_{2}: U=1 2 4 0 1 -6 0 0 -59, L=1 0 0 2 1 0 4 -7 1. La segunda: LY=B: Y=(11,-19,-171). Y la tercera: UX=Y: z=171/59, y=-95/59, x=155/59.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Ejemplo del apunte de LU del curso) Resuelve por factorización LU: x+2y+4z=11…",
+"LY=B: Y=(11,-19,-171).",
+"UX=Y: z=171/59, y=-95/59, x=155/59."
+]
 },
 {
 "t": "end",
@@ -847,16 +956,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de espacios vectoriales. Objetivo: Reconocer subespacios, pasar entre generadores, base, ecuaciones paramétricas y cartesianas, calcular dimensión, coordenadas, cambios de base, suma e intersección. Un subespacio es un subconjunto cerrado para la suma y el producto por escalares (contiene al 0)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un plano o una recta es subespacio solo si pasa por el origen. Si la ecuación tiene término independiente (x+y+z = 1), no lo es.",
+"say": "Mira esta figura del tema. Un plano o una recta es subespacio solo si pasa por el origen. Si la ecuación tiene término independiente (x+y+z = 1), no lo es."
+},
+{
+"t": "mapa",
+"head": "Espacios vectoriales",
 "items": [
-"Objetivo: Reconocer subespacios, pasar entre generadores, base, ecuaciones paramétricas y…",
-"Un subespacio es un subconjunto cerrado para la suma y el producto por escalares (contiene al…",
+"Objetivo: Reconocer subespacios, pasar entre generadores, base, ecuaciones…",
+"Un subespacio es un subconjunto cerrado para la suma y el producto por…",
 "En ℝ³ los subespacios son {0}, rectas y planos por el origen, y ℝ³."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Reconocer subespacios, pasar entre generadores, base, ecuaciones paramétricas y cartesianas, calcular dimensión, coordenadas, cambios de base, suma e intersección. La segunda: un subespacio es un subconjunto cerrado para la suma y el producto por escalares (contiene al 0). Y la tercera: en ℝ³ los subespacios son {0}, rectas y planos por el origen, y ℝ³."
+"say": "La primera idea es esta: objetivo: Reconocer subespacios, pasar entre generadores, base, ecuaciones paramétricas y cartesianas, calcular dimensión, coordenadas, cambios de base, suma e intersección. La segunda: un subespacio es un subconjunto cerrado para la suma y el producto por escalares (contiene al 0). Y la tercera: en ℝ³ los subespacios son {0}, rectas y planos por el origen, y ℝ³.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Reconocer subespacios, pasar entre generadores, base, ecuaciones paramétricas y…",
+"Un subespacio es un subconjunto cerrado para la suma y el producto por escalares (contiene al…",
+"En ℝ³ los subespacios son {0}, rectas y planos por el origen, y ℝ³."
+]
 },
 {
 "t": "end",
@@ -1042,6 +1165,14 @@ window.REELS = [
 "say": "Vamos con independencia lineal, base y dimensión. En la práctica se reduce todo a escalonar una matriz y contar pivotes."
 },
 {
+"t": "img",
+"src": "reels-img/t3-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las coordenadas dicen cuántos pasos dar en cada vector de la base. Cambiar de base cambia las coordenadas, no el vector.",
+"say": "Mira esta figura del tema. Las coordenadas dicen cuántos pasos dar en cada vector de la base. Cambiar de base cambia las coordenadas, no el vector."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1087,6 +1218,14 @@ window.REELS = [
 "d": 6,
 "cap": "Las coordenadas cambian, pero el vector es el mismo.",
 "say": "Vamos con cambio de base. Las coordenadas cambian, pero el vector es el mismo. Es un cálculo muy habitual en examen, y se resuelve de forma mecánica con Gauss."
+},
+{
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
 },
 {
 "t": "tex",
@@ -1185,16 +1324,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Parcial 21-22, problema 1) En ℝ⁴, U=⟨(1,0,1,0),(1,1,0,1),(1,2,2,1)⟩ y V={x-y-z+t=0}. Base de U+V y de U∩V. ✓ Ver solución paso a paso Base de V: (1,1,0,0),(1,0,1,0),(-1,0,0,1) (dim 3)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Parcial 21-22, problema 1) En ℝ⁴, U=⟨(1,0,1,0),(1,1,0,1),(1,2,2,1)⟩ y V={x-y-z+t=0}.",
-"Base de U+V y de U∩V. ✓ Ver solución paso a paso Base de V: (1,1,0,0),(1,0,1,0),(-1,0,0,1)…",
+"Enunciado (Parcial 21-22, problema 1) En ℝ⁴, U=⟨(1,0,1,0),(1,1,0,1),(1,2,2,1)⟩…",
+"Base de U+V y de U∩V. ✓ Ver solución paso a paso Base de V…",
 "U tiene dim 3 (rango 3)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Parcial 21-22, problema 1) En ℝ⁴, U=⟨(1,0,1,0),(1,1,0,1),(1,2,2,1)⟩ y V={x-y-z+t=0}. La segunda: base de U+V y de U∩V. ✓ Ver solución paso a paso Base de V: (1,1,0,0),(1,0,1,0),(-1,0,0,1) (dim 3). Y la tercera: U tiene dim 3 (rango 3)."
+"say": "La primera idea es esta: enunciado (Parcial 21-22, problema 1) En ℝ⁴, U=⟨(1,0,1,0),(1,1,0,1),(1,2,2,1)⟩ y V={x-y-z+t=0}. La segunda: base de U+V y de U∩V. ✓ Ver solución paso a paso Base de V: (1,1,0,0),(1,0,1,0),(-1,0,0,1) (dim 3). Y la tercera: U tiene dim 3 (rango 3).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Parcial 21-22, problema 1) En ℝ⁴, U=⟨(1,0,1,0),(1,1,0,1),(1,2,2,1)⟩ y V={x-y-z+t=0}.",
+"Base de U+V y de U∩V. ✓ Ver solución paso a paso Base de V: (1,1,0,0),(1,0,1,0),(-1,0,0,1)…",
+"U tiene dim 3 (rango 3)."
+]
 },
 {
 "t": "end",
@@ -1224,16 +1369,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de aplicaciones lineales. Objetivo: Determinar aplicaciones lineales, su matriz en distintas bases, núcleo e imagen, clasificarlas y cambiar de base con el esquema de composición. f: V → W es lineal si f(α u+β v)=α f(u)+β f(v)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Aplicaciones lineales",
 "items": [
-"Objetivo: Determinar aplicaciones lineales, su matriz en distintas bases, núcleo e imagen…",
+"Objetivo: Determinar aplicaciones lineales, su matriz en distintas bases…",
 "f: V → W es lineal si f(α u+β v)=α f(u)+β f(v).",
-"Queda determinada por las imágenes de una base ( teorema de existencia y unicidad )."
+"Queda determinada por las imágenes de una base ( teorema de existencia y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Determinar aplicaciones lineales, su matriz en distintas bases, núcleo e imagen, clasificarlas y cambiar de base con el esquema de composición. La segunda: f: V → W es lineal si f(α u+β v)=α f(u)+β f(v). Y la tercera: queda determinada por las imágenes de una base ( teorema de existencia y unicidad )."
+"say": "La primera idea es esta: objetivo: Determinar aplicaciones lineales, su matriz en distintas bases, núcleo e imagen, clasificarlas y cambiar de base con el esquema de composición. La segunda: f: V → W es lineal si f(α u+β v)=α f(u)+β f(v). Y la tercera: queda determinada por las imágenes de una base ( teorema de existencia y unicidad ).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Determinar aplicaciones lineales, su matriz en distintas bases, núcleo e imagen…",
+"f: V → W es lineal si f(α u+β v)=α f(u)+β f(v).",
+"Queda determinada por las imágenes de una base ( teorema de existencia y unicidad )."
+]
 },
 {
 "t": "end",
@@ -1263,16 +1422,30 @@ window.REELS = [
 "say": "Vamos con una aplicación lineal es una matriz disfrazada. Las columnas de la matriz son las imágenes de los vectores de la base de partida, escritas en la base de llegada. La idea central del tema, y la que hay que llevarse: toda aplicación lineal entre espacios de dimensión finita es, en el fondo, multiplicar por una matriz."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La flecha naranja es f(e₁), la azul f(e₂): son las columnas de A. Una aplicación lineal queda determinada por lo que hace con la base.",
+"say": "Mira esta figura del tema. La flecha naranja es f(e₁), la azul f(e₂): son las columnas de A. Una aplicación lineal queda determinada por lo que hace con la base."
+},
+{
+"t": "mapa",
+"head": "Una aplicación lineal es una…",
 "items": [
-"La idea central del tema, y la que hay que llevarse: toda aplicación lineal entre espacios de…",
+"La idea central del tema, y la que hay que llevarse: toda aplicación lineal…",
 "Lo único que hay que decidir es en qué bases.",
-"Porque una aplicación lineal queda completamente determinada por lo que hace a los vectores de…"
+"Porque una aplicación lineal queda completamente determinada por lo que hace a…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la idea central del tema, y la que hay que llevarse: toda aplicación lineal entre espacios de dimensión finita es, en el fondo, multiplicar por una matriz. La segunda: lo único que hay que decidir es en qué bases. Y la tercera: porque una aplicación lineal queda completamente determinada por lo que hace a los vectores de una base."
+"say": "La primera idea es esta: la idea central del tema, y la que hay que llevarse: toda aplicación lineal entre espacios de dimensión finita es, en el fondo, multiplicar por una matriz. La segunda: lo único que hay que decidir es en qué bases. Y la tercera: porque una aplicación lineal queda completamente determinada por lo que hace a los vectores de una base.",
+"_head": "En pocas ideas",
+"_items": [
+"La idea central del tema, y la que hay que llevarse: toda aplicación lineal entre espacios de…",
+"Lo único que hay que decidir es en qué bases.",
+"Porque una aplicación lineal queda completamente determinada por lo que hace a los vectores de…"
+]
 },
 {
 "t": "end",
@@ -1378,16 +1551,22 @@ window.REELS = [
 "say": "Vamos con el esquema del cambio de base. La misma aplicación tiene matrices distintas en bases distintas, y los exámenes piden pasar de una a otra. La forma de no perderse es leerlo de derecha a izquierda, como se aplican las matrices: primero llevo las coordenadas de B a C, luego aplico f, luego paso de C′ a B′."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El esquema del cambio de base",
 "items": [
-"La misma aplicación tiene matrices distintas en bases distintas, y los exámenes piden pasar de…",
-"La forma de no perderse es leerlo de derecha a izquierda , como se aplican las matrices…",
+"La misma aplicación tiene matrices distintas en bases distintas, y los exámenes…",
+"La forma de no perderse es leerlo de derecha a izquierda , como se aplican las…",
 "donde P es la matriz de cambio de base."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la misma aplicación tiene matrices distintas en bases distintas, y los exámenes piden pasar de una a otra. La segunda: la forma de no perderse es leerlo de derecha a izquierda, como se aplican las matrices: primero llevo las coordenadas de B a C, luego aplico f, luego paso de C′ a B′. Y la tercera: donde P es la matriz de cambio de base."
+"say": "La primera idea es esta: la misma aplicación tiene matrices distintas en bases distintas, y los exámenes piden pasar de una a otra. La segunda: la forma de no perderse es leerlo de derecha a izquierda, como se aplican las matrices: primero llevo las coordenadas de B a C, luego aplico f, luego paso de C′ a B′. Y la tercera: donde P es la matriz de cambio de base.",
+"_head": "En pocas ideas",
+"_items": [
+"La misma aplicación tiene matrices distintas en bases distintas, y los exámenes piden pasar de…",
+"La forma de no perderse es leerlo de derecha a izquierda , como se aplican las matrices…",
+"donde P es la matriz de cambio de base."
+]
 },
 {
 "t": "end",
@@ -1453,6 +1632,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con núcleo e imagen."
+},
+{
+"t": "img",
+"src": "reels-img/t4-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Lo que el núcleo aplasta en el 0 es dimensión que la imagen pierde: la dimensión del dominio se reparte entre núcleo e imagen.",
+"say": "Mira esta figura del tema. Lo que el núcleo aplasta en el 0 es dimensión que la imagen pierde: la dimensión del dominio se reparte entre núcleo e imagen."
 },
 {
 "t": "tex",
@@ -1600,16 +1787,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Enero 2016, problema 1) f:R^{3}→R^{2} con f(1,-1,3)=(3,-1), f(0,3,4)∈ker f, f(0,0,1)=(1,0). a) M_{C_{3}C_{2}}(f). b) Ker f y (ker f)^{⊥}. c) M_{BC_{2}}(f) con B={(-1,1,0),(0,-1,1),(0,0,1)}. ✓ Ver solución paso a paso a) M=3 0 1 -1 0 01 0 0 -1 3 0 3 4 1^{-1}=-4/3 -4/3 1 -1 0 0. Comprobación: f(0,3,4)=(-4+4,0)=0 ✓. b) ker f: -4/3x-4/3y+z=0, x=0 ⇒ ker f=⟨(0,3,4)⟩."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Enero 2016, problema 1) f:R^{3}→R^{2} con f(1,-1,3)=(3,-1), f(0,3,4)∈ker f…",
-"Comprobación: f(0,3,4)=(-4+4,0)=0 ✓. b) ker f: -4/3x-4/3y+z=0, x=0 ⇒ ker f=⟨(0,3,4)⟩.",
-"(ker f)^{⊥}={3y+4z=0}=⟨(1,0,0),(0,4,-3)⟩ (también lo generan las filas de M). c) M_{BC_{2}}=M·…"
+"Enunciado (Enero 2016, problema 1) f:R^{3}→R^{2} con f(1,-1,3)=(3,-1)…",
+"Comprobación: f(0,3,4)=(-4+4,0)=0 ✓. b) ker f: -4/3x-4/3y+z=0, x=0 ⇒ ker…",
+"(ker f)^{⊥}={3y+4z=0}=⟨(1,0,0),(0,4,-3)⟩ (también lo generan las filas de M).…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Enero 2016, problema 1) f:R^{3}→R^{2} con f(1,-1,3)=(3,-1), f(0,3,4)∈ker f, f(0,0,1)=(1,0). a) M_{C_{3}C_{2}}(f). b) Ker f y (ker f)^{⊥}. c) M_{BC_{2}}(f) con B={(-1,1,0),(0,-1,1),(0,0,1)}. ✓ Ver solución paso a paso a) M=3 0 1 -1 0 01 0 0 -1 3 0 3 4 1^{-1}=-4/3 -4/3 1 -1 0 0. La segunda: comprobación: f(0,3,4)=(-4+4,0)=0 ✓. b) ker f: -4/3x-4/3y+z=0, x=0 ⇒ ker f=⟨(0,3,4)⟩. Y la tercera: (ker f)^{⊥}={3y+4z=0}=⟨(1,0,0),(0,4,-3)⟩ (también lo generan las filas de M). c) M_{BC_{2}}=M· M_{BC_{3}}=M-1 0 0 1 -1 0 0 1 1=0 7/3 1 1 0 0."
+"say": "La primera idea es esta: enunciado (Enero 2016, problema 1) f:R^{3}→R^{2} con f(1,-1,3)=(3,-1), f(0,3,4)∈ker f, f(0,0,1)=(1,0). a) M_{C_{3}C_{2}}(f). b) Ker f y (ker f)^{⊥}. c) M_{BC_{2}}(f) con B={(-1,1,0),(0,-1,1),(0,0,1)}. ✓ Ver solución paso a paso a) M=3 0 1 -1 0 01 0 0 -1 3 0 3 4 1^{-1}=-4/3 -4/3 1 -1 0 0. La segunda: comprobación: f(0,3,4)=(-4+4,0)=0 ✓. b) ker f: -4/3x-4/3y+z=0, x=0 ⇒ ker f=⟨(0,3,4)⟩. Y la tercera: (ker f)^{⊥}={3y+4z=0}=⟨(1,0,0),(0,4,-3)⟩ (también lo generan las filas de M). c) M_{BC_{2}}=M· M_{BC_{3}}=M-1 0 0 1 -1 0 0 1 1=0 7/3 1 1 0 0.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Enero 2016, problema 1) f:R^{3}→R^{2} con f(1,-1,3)=(3,-1), f(0,3,4)∈ker f…",
+"Comprobación: f(0,3,4)=(-4+4,0)=0 ✓. b) ker f: -4/3x-4/3y+z=0, x=0 ⇒ ker f=⟨(0,3,4)⟩.",
+"(ker f)^{⊥}={3y+4z=0}=⟨(1,0,0),(0,4,-3)⟩ (también lo generan las filas de M). c) M_{BC_{2}}=M·…"
+]
 },
 {
 "t": "end",
@@ -1639,16 +1832,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de diagonalización de matrices. Objetivo: Calcular valores y vectores propios, decidir si una matriz (o endomorfismo) es diagonalizable, hallar P y D, y usar A^{n}=PD^{n}P^{-1}. Esquema del curso: polinomio característico p(λ)=|A-λ I|; valores propios = raíces; multiplicidad algebraica m(λ_{i}); subespacio propio V_{λ_{i}}=ker(A-λ_{i}I) con dim V_{λ_{i}}=n-rg(A-λ_{i}I) y siempre 1≤dim V_{λ_{i}}≤ m(λ_{i})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Diagonalización de matrices",
 "items": [
-"Objetivo: Calcular valores y vectores propios, decidir si una matriz (o endomorfismo) es…",
-"Esquema del curso: polinomio característico p(λ)=|A-λ I|; valores propios = raíces…",
-"Caracterización: A es diagonalizable ⇔ todos los valores propios son reales y dim…"
+"Objetivo: Calcular valores y vectores propios, decidir si una matriz (o…",
+"Esquema del curso: polinomio característico p(λ)=|A-λ I|; valores propios =…",
+"Caracterización: A es diagonalizable ⇔ todos los valores propios son reales y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular valores y vectores propios, decidir si una matriz (o endomorfismo) es diagonalizable, hallar P y D, y usar A^{n}=PD^{n}P^{-1}. La segunda: esquema del curso: polinomio característico p(λ)=|A-λ I|; valores propios = raíces; multiplicidad algebraica m(λ_{i}); subespacio propio V_{λ_{i}}=ker(A-λ_{i}I) con dim V_{λ_{i}}=n-rg(A-λ_{i}I) y siempre 1≤dim V_{λ_{i}}≤ m(λ_{i}). Y la tercera: caracterización: A es diagonalizable ⇔ todos los valores propios son reales y dim V_{λ_{i}}=m(λ_{i}) para cada uno."
+"say": "La primera idea es esta: objetivo: Calcular valores y vectores propios, decidir si una matriz (o endomorfismo) es diagonalizable, hallar P y D, y usar A^{n}=PD^{n}P^{-1}. La segunda: esquema del curso: polinomio característico p(λ)=|A-λ I|; valores propios = raíces; multiplicidad algebraica m(λ_{i}); subespacio propio V_{λ_{i}}=ker(A-λ_{i}I) con dim V_{λ_{i}}=n-rg(A-λ_{i}I) y siempre 1≤dim V_{λ_{i}}≤ m(λ_{i}). Y la tercera: caracterización: A es diagonalizable ⇔ todos los valores propios son reales y dim V_{λ_{i}}=m(λ_{i}) para cada uno.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular valores y vectores propios, decidir si una matriz (o endomorfismo) es…",
+"Esquema del curso: polinomio característico p(λ)=|A-λ I|; valores propios = raíces…",
+"Caracterización: A es diagonalizable ⇔ todos los valores propios son reales y dim…"
+]
 },
 {
 "t": "end",
@@ -1676,6 +1875,14 @@ window.REELS = [
 "d": 6,
 "cap": "Una matriz representa una aplicación lineal vista desde una base concreta .",
 "say": "Vamos con qué se busca al diagonalizar. Una matriz representa una aplicación lineal vista desde una base concreta. Cambiando de base, la misma aplicación tiene otra matriz."
+},
+{
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la base de autovectores la acción de A es multiplicar cada coordenada por λ. Por eso Aⁿ se calcula elevando los λ a n.",
+"say": "Mira esta figura del tema. En la base de autovectores la acción de A es multiplicar cada coordenada por λ. Por eso Aⁿ se calcula elevando los λ a n."
 },
 {
 "t": "steps",
@@ -1755,6 +1962,14 @@ window.REELS = [
 "say": "Vamos con para qué sirve: potencias y límites. El uso estrella es calcular A^{k}. donde D^{k} es trivial: cada elemento de la diagonal elevado a k."
 },
 {
+"t": "img",
+"src": "reels-img/t5-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El círculo se deforma en una elipse cuyos semiejes están sobre los autovectores (aquí A simétrica). En esa base, A es la matriz diagonal D.",
+"say": "Mira esta figura del tema. El círculo se deforma en una elipse cuyos semiejes están sobre los autovectores (aquí A simétrica). En esa base, A es la matriz diagonal D."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1791,6 +2006,14 @@ window.REELS = [
 "d": 6,
 "cap": "Si encuentras una base de vectores propios, en esa base la matriz es diagonal .",
 "say": "Vamos con qué buscan los valores y vectores propios. Un vector propio es una dirección que la matriz no gira : solo la estira o la encoge, por el valor propio λ. Si encuentras una base de vectores propios, en esa base la matriz es diagonal."
+},
+{
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: valores propios, vectores propios, P y D, y la fórmula de Aⁿ.",
+"say": "Mira esta figura del tema. Sube el paso: valores propios, vectores propios, P y D, y la fórmula de Aⁿ."
 },
 {
 "t": "tex",
@@ -1880,6 +2103,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1927,15 +2158,20 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Parcial 21-22, problema 3) A=2 0 12 3 k 6 0 0 4. a) ¿Para qué k es diagonalizable? b) Para k=1, D y P. c) A^{10}. ✓ Ver solución paso a paso a) |A-λ I|=(2-λ)(k-λ)(4-λ): si k≠2,4 hay tres valores distintos y es diagonalizable. k=2: V_{2}=⟨(0,1,0)⟩, dimensión 1 < 2: no diagonalizable. k=4: V_{4}=⟨(-2,0,1),(0,1,0)⟩, dimensión 2: sí. b) k=1: V_{2}=⟨(1,3,0)⟩, V_{4}=⟨(-2,0,1)⟩, V_{1}=⟨(0,1,0)⟩; P=1 -2 0 3 0 1 0 1 0, D=diag(2,4,1). c) A^{10}=Pdiag(2^{10},4^{10},1)P^{-1}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Parcial 21-22, problema 3) A=2 0 12 3 k 6 0 0 4. a) ¿Para qué k es diagonalizable?…",
+"Enunciado (Parcial 21-22, problema 3) A=2 0 12 3 k 6 0 0 4. a) ¿Para qué k es…",
 "Solución oficial."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Parcial 21-22, problema 3) A=2 0 12 3 k 6 0 0 4. a) ¿Para qué k es diagonalizable? b) Para k=1, D y P. c) A^{10}. ✓ Ver solución paso a paso a) |A-λ I|=(2-λ)(k-λ)(4-λ): si k≠2,4 hay tres valores distintos y es diagonalizable. k=2: V_{2}=⟨(0,1,0)⟩, dimensión 1 < 2: no diagonalizable. k=4: V_{4}=⟨(-2,0,1),(0,1,0)⟩, dimensión 2: sí. b) k=1: V_{2}=⟨(1,3,0)⟩, V_{4}=⟨(-2,0,1)⟩, V_{1}=⟨(0,1,0)⟩; P=1 -2 0 3 0 1 0 1 0, D=diag(2,4,1). c) A^{10}=Pdiag(2^{10},4^{10},1)P^{-1}. La segunda: solución oficial."
+"say": "La primera idea es esta: enunciado (Parcial 21-22, problema 3) A=2 0 12 3 k 6 0 0 4. a) ¿Para qué k es diagonalizable? b) Para k=1, D y P. c) A^{10}. ✓ Ver solución paso a paso a) |A-λ I|=(2-λ)(k-λ)(4-λ): si k≠2,4 hay tres valores distintos y es diagonalizable. k=2: V_{2}=⟨(0,1,0)⟩, dimensión 1 < 2: no diagonalizable. k=4: V_{4}=⟨(-2,0,1),(0,1,0)⟩, dimensión 2: sí. b) k=1: V_{2}=⟨(1,3,0)⟩, V_{4}=⟨(-2,0,1)⟩, V_{1}=⟨(0,1,0)⟩; P=1 -2 0 3 0 1 0 1 0, D=diag(2,4,1). c) A^{10}=Pdiag(2^{10},4^{10},1)P^{-1}. La segunda: solución oficial.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Parcial 21-22, problema 3) A=2 0 12 3 k 6 0 0 4. a) ¿Para qué k es diagonalizable?…",
+"Solución oficial."
+]
 },
 {
 "t": "end",
@@ -1964,16 +2200,22 @@ window.REELS = [
 "say": "Vamos con diagonalización de una matriz simétrica 2×2. Diagonalizar es hallar una base de vectores propios; con ella las potencias de la matriz se calculan elevando solo la diagonal. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Diagonalización de una matriz…",
 "items": [
-"Diagonalizar es hallar una base de vectores propios; con ella las potencias de la matriz se…",
+"Diagonalizar es hallar una base de vectores propios; con ella las potencias de…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: diagonalizar es hallar una base de vectores propios; con ella las potencias de la matriz se calculan elevando solo la diagonal. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: diagonalizar es hallar una base de vectores propios; con ella las potencias de la matriz se calculan elevando solo la diagonal. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Diagonalizar es hallar una base de vectores propios; con ella las potencias de la matriz se…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -2003,16 +2245,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de espacio vectorial euclídeo. Objetivo: Trabajar con productos escalares (matriz de Gram), normas, ángulos, ortogonalidad, Gram-Schmidt, complemento ortogonal, proyecciones y endomorfismos geométricos. Un producto escalar es bilineal, simétrico y definido positivo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Espacio vectorial euclídeo",
 "items": [
-"Objetivo: Trabajar con productos escalares (matriz de Gram), normas, ángulos, ortogonalidad…",
+"Objetivo: Trabajar con productos escalares (matriz de Gram), normas, ángulos…",
 "Un producto escalar es bilineal, simétrico y definido positivo.",
-"Respecto a una base B queda determinado por la matriz de Gram G=(⟨ u_{i},u_{j}⟩), simétrica: ⟨…"
+"Respecto a una base B queda determinado por la matriz de Gram G=(⟨…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Trabajar con productos escalares (matriz de Gram), normas, ángulos, ortogonalidad, Gram-Schmidt, complemento ortogonal, proyecciones y endomorfismos geométricos. La segunda: un producto escalar es bilineal, simétrico y definido positivo. Y la tercera: respecto a una base B queda determinado por la matriz de Gram G=(⟨ u_{i},u_{j}⟩), simétrica: ⟨ u,v⟩=u_{B}^{t}Gv_{B}."
+"say": "La primera idea es esta: objetivo: Trabajar con productos escalares (matriz de Gram), normas, ángulos, ortogonalidad, Gram-Schmidt, complemento ortogonal, proyecciones y endomorfismos geométricos. La segunda: un producto escalar es bilineal, simétrico y definido positivo. Y la tercera: respecto a una base B queda determinado por la matriz de Gram G=(⟨ u_{i},u_{j}⟩), simétrica: ⟨ u,v⟩=u_{B}^{t}Gv_{B}.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Trabajar con productos escalares (matriz de Gram), normas, ángulos, ortogonalidad…",
+"Un producto escalar es bilineal, simétrico y definido positivo.",
+"Respecto a una base B queda determinado por la matriz de Gram G=(⟨ u_{i},u_{j}⟩), simétrica: ⟨…"
+]
 },
 {
 "t": "end",
@@ -2042,16 +2298,22 @@ window.REELS = [
 "say": "Vamos con añadir geometría al álgebra. Hasta ahora, en un espacio vectorial se podía sumar y escalar, pero no había forma de hablar de longitudes ni de ángulos. Un espacio vectorial con producto escalar se llama euclídeo, y a partir de ahí se puede hacer geometría en dimensión 5 o en el espacio de los polinomios, aunque no se pueda dibujar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Añadir geometría al álgebra",
 "items": [
-"Hasta ahora, en un espacio vectorial se podía sumar y escalar, pero no había forma de hablar…",
-"Un espacio vectorial con producto escalar se llama euclídeo , y a partir de ahí se puede hacer…",
-"La desigualdad clave: es la de Cauchy-Schwarz, |u·v|≤‖u‖‖v‖, que es la que garantiza que el…"
+"Hasta ahora, en un espacio vectorial se podía sumar y escalar, pero no había…",
+"Un espacio vectorial con producto escalar se llama euclídeo , y a partir de ahí…",
+"La desigualdad clave: es la de Cauchy-Schwarz, |u·v|≤‖u‖‖v‖, que es la que…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: hasta ahora, en un espacio vectorial se podía sumar y escalar, pero no había forma de hablar de longitudes ni de ángulos. La segunda: un espacio vectorial con producto escalar se llama euclídeo, y a partir de ahí se puede hacer geometría en dimensión 5 o en el espacio de los polinomios, aunque no se pueda dibujar. Y la tercera: la desigualdad clave: es la de Cauchy-Schwarz, |u·v|≤‖u‖‖v‖, que es la que garantiza que el coseno de arriba está entre −1 y 1 y por tanto que el ángulo tiene sentido."
+"say": "La primera idea es esta: hasta ahora, en un espacio vectorial se podía sumar y escalar, pero no había forma de hablar de longitudes ni de ángulos. La segunda: un espacio vectorial con producto escalar se llama euclídeo, y a partir de ahí se puede hacer geometría en dimensión 5 o en el espacio de los polinomios, aunque no se pueda dibujar. Y la tercera: la desigualdad clave: es la de Cauchy-Schwarz, |u·v|≤‖u‖‖v‖, que es la que garantiza que el coseno de arriba está entre −1 y 1 y por tanto que el ángulo tiene sentido.",
+"_head": "En pocas ideas",
+"_items": [
+"Hasta ahora, en un espacio vectorial se podía sumar y escalar, pero no había forma de hablar…",
+"Un espacio vectorial con producto escalar se llama euclídeo , y a partir de ahí se puede hacer…",
+"La desigualdad clave: es la de Cauchy-Schwarz, |u·v|≤‖u‖‖v‖, que es la que garantiza que el…"
+]
 },
 {
 "t": "end",
@@ -2081,16 +2343,22 @@ window.REELS = [
 "say": "Vamos con bases ortonormales: por qué merecen la pena. Una base es ortogonal si sus vectores son perpendiculares dos a dos, y ortonormal si además tienen norma 1. La ventaja es enorme y conviene verla con un ejemplo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Bases ortonormales: por qué…",
 "items": [
-"Una base es ortogonal si sus vectores son perpendiculares dos a dos, y ortonormal si además…",
+"Una base es ortogonal si sus vectores son perpendiculares dos a dos, y…",
 "La ventaja es enorme y conviene verla con un ejemplo.",
-"Calcular las coordenadas de un vector en una base cualquiera exige resolver un sistema ."
+"Calcular las coordenadas de un vector en una base cualquiera exige resolver un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una base es ortogonal si sus vectores son perpendiculares dos a dos, y ortonormal si además tienen norma 1. La segunda: la ventaja es enorme y conviene verla con un ejemplo. Y la tercera: calcular las coordenadas de un vector en una base cualquiera exige resolver un sistema."
+"say": "La primera idea es esta: una base es ortogonal si sus vectores son perpendiculares dos a dos, y ortonormal si además tienen norma 1. La segunda: la ventaja es enorme y conviene verla con un ejemplo. Y la tercera: calcular las coordenadas de un vector en una base cualquiera exige resolver un sistema.",
+"_head": "En pocas ideas",
+"_items": [
+"Una base es ortogonal si sus vectores son perpendiculares dos a dos, y ortonormal si además…",
+"La ventaja es enorme y conviene verla con un ejemplo.",
+"Calcular las coordenadas de un vector en una base cualquiera exige resolver un sistema ."
+]
 },
 {
 "t": "end",
@@ -2120,16 +2388,30 @@ window.REELS = [
 "say": "Vamos con proyección ortogonal: la mejor aproximación. Dado un subespacio W y un vector x que no está en él, la proyección ortogonal p de x sobre W es el vector de W más cercano a x. Y se caracteriza por una propiedad muy visual: el resto x-p es perpendicular a todo W."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Restar la proyección deja lo perpendicular: e₂ es ortogonal a e₁. Se repite con cada vector nuevo.",
+"say": "Mira esta figura del tema. Restar la proyección deja lo perpendicular: e₂ es ortogonal a e₁. Se repite con cada vector nuevo."
+},
+{
+"t": "mapa",
+"head": "Proyección ortogonal: la mejor…",
 "items": [
-"Dado un subespacio W y un vector x que no está en él, la proyección ortogonal p de x sobre W…",
-"Y se caracteriza por una propiedad muy visual: el resto x-p es perpendicular a todo W.",
+"Dado un subespacio W y un vector x que no está en él, la proyección ortogonal p…",
+"Y se caracteriza por una propiedad muy visual: el resto x-p es perpendicular a…",
 "Esa caracterización es el método de cálculo."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dado un subespacio W y un vector x que no está en él, la proyección ortogonal p de x sobre W es el vector de W más cercano a x. La segunda: Y se caracteriza por una propiedad muy visual: el resto x-p es perpendicular a todo W. Y la tercera: esa caracterización es el método de cálculo."
+"say": "La primera idea es esta: dado un subespacio W y un vector x que no está en él, la proyección ortogonal p de x sobre W es el vector de W más cercano a x. La segunda: Y se caracteriza por una propiedad muy visual: el resto x-p es perpendicular a todo W. Y la tercera: esa caracterización es el método de cálculo.",
+"_head": "En pocas ideas",
+"_items": [
+"Dado un subespacio W y un vector x que no está en él, la proyección ortogonal p de x sobre W…",
+"Y se caracteriza por una propiedad muy visual: el resto x-p es perpendicular a todo W.",
+"Esa caracterización es el método de cálculo."
+]
 },
 {
 "t": "end",
@@ -2207,6 +2489,14 @@ window.REELS = [
 "d": 6,
 "cap": "Si W tiene una base ortogonal {w_{i}}, se suman las proyecciones sobre cada w_{i}.",
 "say": "Vamos con proyección ortogonal. La proyección de v sobre un subespacio W es el vector de W más cercano a v. Si W tiene una base ortogonal {w_{i}}, se suman las proyecciones sobre cada w_{i}."
+},
+{
+"t": "img",
+"src": "reels-img/t6-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El vector v se descompone en una parte paralela a u y otra perpendicular. Gram-Schmidt aplica esa resta una y otra vez para fabricar bases…",
+"say": "Mira esta figura del tema. El vector v se descompone en una parte paralela a u y otra perpendicular. Gram-Schmidt aplica esa resta una y otra vez para fabricar bases ortogonales."
 },
 {
 "t": "tex",
@@ -2342,15 +2632,20 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Enero 2013, problema 4) Con el producto usual: a) a, b, c para que {(1,-2,3),(-2,2,2),(a,b,c)} sea ortogonal."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado (Enero 2013, problema 4) Con el producto usual: a) a, b, c para que…",
-"Con v_{3}=(5,4,1): c) coordenadas de u=(12,-6,6) en B. d) Distancia de u al plano 5x+4y+z=0. ✓…"
+"Con v_{3}=(5,4,1): c) coordenadas de u=(12,-6,6) en B. d) Distancia de u al…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Enero 2013, problema 4) Con el producto usual: a) a, b, c para que {(1,-2,3),(-2,2,2),(a,b,c)} sea ortogonal. La segunda: con v_{3}=(5,4,1): c) coordenadas de u=(12,-6,6) en B. d) Distancia de u al plano 5x+4y+z=0. ✓ Ver solución paso a paso a) a-2b+3c=0, -2a+2b+2c=0 ⇒ a=5c, b=4c: v_{3}=(5c,4c,c). b) Tres vectores ortogonales no nulos son LI ⇒ base. c) Base ortogonal: α_{i}=⟨ u,v_{i}⟩/‖v_{i}‖^{2}: α_{1}=(12+12+18)/14=3, α_{2}=(-24-12+12)/12=-2, α_{3}=(60-24+6)/42=1: u=(3,-2,1)_{B}. d) El plano es v_{3}^{⊥}: d=(|⟨ u,v_{3}⟩|)/(‖v_{3}‖)=42/(√42)=√42≈6,48."
+"say": "La primera idea es esta: enunciado (Enero 2013, problema 4) Con el producto usual: a) a, b, c para que {(1,-2,3),(-2,2,2),(a,b,c)} sea ortogonal. La segunda: con v_{3}=(5,4,1): c) coordenadas de u=(12,-6,6) en B. d) Distancia de u al plano 5x+4y+z=0. ✓ Ver solución paso a paso a) a-2b+3c=0, -2a+2b+2c=0 ⇒ a=5c, b=4c: v_{3}=(5c,4c,c). b) Tres vectores ortogonales no nulos son LI ⇒ base. c) Base ortogonal: α_{i}=⟨ u,v_{i}⟩/‖v_{i}‖^{2}: α_{1}=(12+12+18)/14=3, α_{2}=(-24-12+12)/12=-2, α_{3}=(60-24+6)/42=1: u=(3,-2,1)_{B}. d) El plano es v_{3}^{⊥}: d=(|⟨ u,v_{3}⟩|)/(‖v_{3}‖)=42/(√42)=√42≈6,48.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Enero 2013, problema 4) Con el producto usual: a) a, b, c para que…",
+"Con v_{3}=(5,4,1): c) coordenadas de u=(12,-6,6) en B. d) Distancia de u al plano 5x+4y+z=0. ✓…"
+]
 },
 {
 "t": "end",
@@ -2379,16 +2674,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de programación lineal. Objetivo: Plantear problemas de optimización lineal, dibujar la región factible y resolverlos por el método gráfico y el de los vértices. Un problema de programación lineal maximiza o minimiza una función objetivo lineal z=c_{1}x+c_{2}y sujeta a restricciones lineales (desigualdades) y a x,y≥0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: rectas, región factible, vértices y valor de Z.",
+"say": "Mira esta figura del tema. Sube el paso: rectas, región factible, vértices y valor de Z."
+},
+{
+"t": "mapa",
+"head": "Programación lineal",
 "items": [
-"Objetivo: Plantear problemas de optimización lineal, dibujar la región factible y resolverlos…",
-"Un problema de programación lineal maximiza o minimiza una función objetivo lineal…",
-"El conjunto de soluciones de las restricciones es la región factible , un polígono convexo…"
+"Objetivo: Plantear problemas de optimización lineal, dibujar la región factible…",
+"Un problema de programación lineal maximiza o minimiza una función objetivo…",
+"El conjunto de soluciones de las restricciones es la región factible , un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Plantear problemas de optimización lineal, dibujar la región factible y resolverlos por el método gráfico y el de los vértices. La segunda: un problema de programación lineal maximiza o minimiza una función objetivo lineal z=c_{1}x+c_{2}y sujeta a restricciones lineales (desigualdades) y a x,y≥0. Y la tercera: el conjunto de soluciones de las restricciones es la región factible, un polígono convexo (acotado o no)."
+"say": "La primera idea es esta: objetivo: Plantear problemas de optimización lineal, dibujar la región factible y resolverlos por el método gráfico y el de los vértices. La segunda: un problema de programación lineal maximiza o minimiza una función objetivo lineal z=c_{1}x+c_{2}y sujeta a restricciones lineales (desigualdades) y a x,y≥0. Y la tercera: el conjunto de soluciones de las restricciones es la región factible, un polígono convexo (acotado o no).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Plantear problemas de optimización lineal, dibujar la región factible y resolverlos…",
+"Un problema de programación lineal maximiza o minimiza una función objetivo lineal…",
+"El conjunto de soluciones de las restricciones es la región factible , un polígono convexo…"
+]
 },
 {
 "t": "end",
@@ -2416,6 +2725,14 @@ window.REELS = [
 "d": 6,
 "cap": "El problema es siempre el mismo: repartir recursos limitados para sacar el máximo provecho .",
 "say": "Vamos con de qué va la programación lineal. El problema es siempre el mismo: repartir recursos limitados para sacar el máximo provecho. Una fábrica con horas de máquina y kilos de material limitados que quiere maximizar el beneficio; una dieta que debe cubrir unos mínimos nutricionales al mínimo coste."
+},
+{
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con región acotada y no vacía hay máximo y mínimo. Si no está acotada, depende de hacia dónde crece la función; si es vacía, el problema es…",
+"say": "Mira esta figura del tema. Con región acotada y no vacía hay máximo y mínimo. Si no está acotada, depende de hacia dónde crece la función; si es vacía, el problema es infactible."
 },
 {
 "t": "steps",
@@ -2457,16 +2774,30 @@ window.REELS = [
 "say": "Vamos con por qué la solución está en un vértice. De ahí el método gráfico, que es el que se pide en el examen: dibujar la región, calcular todos los vértices, evaluar z en cada uno y elegir el mejor. No hay que probar puntos interiores: no pueden ganar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La función objetivo es una familia de rectas paralelas. Al desplazarla en el sentido que mejora, la última vez que toca la región factible es en un…",
+"say": "Mira esta figura del tema. La función objetivo es una familia de rectas paralelas. Al desplazarla en el sentido que mejora, la última vez que toca la región factible es en un vértice. Por eso basta evaluar los vértices."
+},
+{
+"t": "mapa",
+"head": "Por qué la solución está en un…",
 "items": [
-"Las restricciones definen una región factible : el conjunto de puntos que cumplen todas a la…",
-"Al ser intersección de semiplanos, es un polígono convexo (o una región no acotada).",
-"La función objetivo z=c_{1}x+c_{2}y tiene curvas de nivel que son rectas paralelas entre sí."
+"Las restricciones definen una región factible : el conjunto de puntos que…",
+"Al ser intersección de semiplanos, es un polígono convexo (o una región no…",
+"La función objetivo z=c_{1}x+c_{2}y tiene curvas de nivel que son rectas…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: las restricciones definen una región factible : el conjunto de puntos que cumplen todas a la vez. La segunda: al ser intersección de semiplanos, es un polígono convexo (o una región no acotada). Y la tercera: la función objetivo z=c_{1}x+c_{2}y tiene curvas de nivel que son rectas paralelas entre sí."
+"say": "La primera idea es esta: las restricciones definen una región factible : el conjunto de puntos que cumplen todas a la vez. La segunda: al ser intersección de semiplanos, es un polígono convexo (o una región no acotada). Y la tercera: la función objetivo z=c_{1}x+c_{2}y tiene curvas de nivel que son rectas paralelas entre sí.",
+"_head": "En pocas ideas",
+"_items": [
+"Las restricciones definen una región factible : el conjunto de puntos que cumplen todas a la…",
+"Al ser intersección de semiplanos, es un polígono convexo (o una región no acotada).",
+"La función objetivo z=c_{1}x+c_{2}y tiene curvas de nivel que son rectas paralelas entre sí."
+]
 },
 {
 "t": "end",
@@ -2496,15 +2827,20 @@ window.REELS = [
 "say": "Vamos con los casos raros, que también caen. Un detalle que se olvida: en un problema de maximizar con región no acotada puede no haber solución, pero el mismo problema minimizando sí la tiene. La acotación importa sólo en la dirección en la que se optimiza."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Los casos raros, que también…",
 "items": [
-"Un detalle que se olvida: en un problema de maximizar con región no acotada puede no haber…",
+"Un detalle que se olvida: en un problema de maximizar con región no acotada…",
 "La acotación importa sólo en la dirección en la que se optimiza."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un detalle que se olvida: en un problema de maximizar con región no acotada puede no haber solución, pero el mismo problema minimizando sí la tiene. La segunda: la acotación importa sólo en la dirección en la que se optimiza."
+"say": "La primera idea es esta: un detalle que se olvida: en un problema de maximizar con región no acotada puede no haber solución, pero el mismo problema minimizando sí la tiene. La segunda: la acotación importa sólo en la dirección en la que se optimiza.",
+"_head": "En pocas ideas",
+"_items": [
+"Un detalle que se olvida: en un problema de maximizar con región no acotada puede no haber…",
+"La acotación importa sólo en la dirección en la que se optimiza."
+]
 },
 {
 "t": "end",
@@ -2578,6 +2914,14 @@ window.REELS = [
 "d": 6,
 "cap": "La dualidad asocia a cada problema otro (el dual) con el mismo valor óptimo; las variables del dual son los precios sombra : cuánto mejora el óptimo…",
 "say": "Vamos con símplex: la idea. La dualidad asocia a cada problema otro (el dual) con el mismo valor óptimo; las variables del dual son los precios sombra : cuánto mejora el óptimo por cada unidad extra de un recurso."
+},
+{
+"t": "img",
+"src": "reels-img/t7-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
 },
 {
 "t": "steps",
@@ -2667,16 +3011,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo del tema 7 de las diapositivas) Una fábrica produce dos piezas. Cada unidad de A necesita 1 h de corte y 1 h de montaje; cada unidad de B, 1 h de corte y 3 h de montaje."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado (Tipo del tema 7 de las diapositivas) Una fábrica produce dos piezas.",
-"Cada unidad de A necesita 1 h de corte y 1 h de montaje; cada unidad de B, 1 h de corte y 3 h…",
-"Hay 4 h de corte y 6 h de montaje, y como máximo se pueden vender 3 unidades de A."
+"Cada unidad de A necesita 1 h de corte y 1 h de montaje; cada unidad de B, 1 h…",
+"Hay 4 h de corte y 6 h de montaje, y como máximo se pueden vender 3 unidades de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo del tema 7 de las diapositivas) Una fábrica produce dos piezas. La segunda: cada unidad de A necesita 1 h de corte y 1 h de montaje; cada unidad de B, 1 h de corte y 3 h de montaje. Y la tercera: hay 4 h de corte y 6 h de montaje, y como máximo se pueden vender 3 unidades de A."
+"say": "La primera idea es esta: enunciado (Tipo del tema 7 de las diapositivas) Una fábrica produce dos piezas. La segunda: cada unidad de A necesita 1 h de corte y 1 h de montaje; cada unidad de B, 1 h de corte y 3 h de montaje. Y la tercera: hay 4 h de corte y 6 h de montaje, y como máximo se pueden vender 3 unidades de A.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo del tema 7 de las diapositivas) Una fábrica produce dos piezas.",
+"Cada unidad de A necesita 1 h de corte y 1 h de montaje; cada unidad de B, 1 h de corte y 3 h…",
+"Hay 4 h de corte y 6 h de montaje, y como máximo se pueden vender 3 unidades de A."
+]
 },
 {
 "t": "end",
@@ -2706,16 +3056,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de cálculo diferencial de una variable. Objetivo: Calcular límites (incluidos los del tipo 1^{∞} y con L'Hôpital), estudiar continuidad y derivabilidad, aplicar Bolzano, Rolle y el valor medio, representar funciones y usar Taylor y Newton. Límites: indeterminaciones 0/0, ∞/∞, ∞-∞, 0·∞, 1^{∞}, 0^{0}, ∞^{0}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Cálculo diferencial de una…",
 "items": [
-"Objetivo: Calcular límites (incluidos los del tipo 1^{∞} y con L'Hôpital), estudiar…",
+"Objetivo: Calcular límites (incluidos los del tipo 1^{∞} y con L'Hôpital)…",
 "Límites: indeterminaciones 0/0, ∞/∞, ∞-∞, 0·∞, 1^{∞}, 0^{0}, ∞^{0}.",
-"Para 1^{∞}: lím f^{g}=e^{lím g(f-1)} (sale en el examen de enero 2016 y mayo 2014)."
+"Para 1^{∞}: lím f^{g}=e^{lím g(f-1)} (sale en el examen de enero 2016 y mayo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular límites (incluidos los del tipo 1^{∞} y con L'Hôpital), estudiar continuidad y derivabilidad, aplicar Bolzano, Rolle y el valor medio, representar funciones y usar Taylor y Newton. La segunda: límites: indeterminaciones 0/0, ∞/∞, ∞-∞, 0·∞, 1^{∞}, 0^{0}, ∞^{0}. Y la tercera: para 1^{∞}: lím f^{g}=e^{lím g(f-1)} (sale en el examen de enero 2016 y mayo 2014)."
+"say": "La primera idea es esta: objetivo: Calcular límites (incluidos los del tipo 1^{∞} y con L'Hôpital), estudiar continuidad y derivabilidad, aplicar Bolzano, Rolle y el valor medio, representar funciones y usar Taylor y Newton. La segunda: límites: indeterminaciones 0/0, ∞/∞, ∞-∞, 0·∞, 1^{∞}, 0^{0}, ∞^{0}. Y la tercera: para 1^{∞}: lím f^{g}=e^{lím g(f-1)} (sale en el examen de enero 2016 y mayo 2014).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular límites (incluidos los del tipo 1^{∞} y con L'Hôpital), estudiar…",
+"Límites: indeterminaciones 0/0, ∞/∞, ∞-∞, 0·∞, 1^{∞}, 0^{0}, ∞^{0}.",
+"Para 1^{∞}: lím f^{g}=e^{lím g(f-1)} (sale en el examen de enero 2016 y mayo 2014)."
+]
 },
 {
 "t": "end",
@@ -2743,6 +3107,14 @@ window.REELS = [
 "d": 6,
 "cap": "Y la segunda derivada mide cómo cambia la primera: la concavidad .",
 "say": "Vamos con la derivada, dos lecturas. Y la segunda derivada mide cómo cambia la primera: la concavidad. Si f''>0 la curva se abre hacia arriba y la tangente queda por debajo; si f''<0, al revés."
+},
+{
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La pendiente de la secante es el cociente incremental; su límite es la derivada. Todo lo demás (extremos, crecimiento, aproximación) sale de ahí.",
+"say": "Mira esta figura del tema. La pendiente de la secante es el cociente incremental; su límite es la derivada. Todo lo demás (extremos, crecimiento, aproximación) sale de ahí."
 },
 {
 "t": "steps",
@@ -2783,16 +3155,30 @@ window.REELS = [
 "say": "Vamos con taylor: sustituir una función por un polinomio. La idea de Taylor es la más rentable del cálculo: cerca de un punto, casi cualquier función se parece a un polinomio, y los polinomios se manejan fácilmente. El primer término es el valor; con el segundo ya tienes la recta tangente; con el tercero, una parábola que además acierta la curvatura."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada término de Taylor corrige la curvatura que el anterior no recogía. Cerca de a casi no se distinguen; lejos, se separan.",
+"say": "Mira esta figura del tema. Cada término de Taylor corrige la curvatura que el anterior no recogía. Cerca de a casi no se distinguen; lejos, se separan."
+},
+{
+"t": "mapa",
+"head": "Taylor: sustituir una función…",
 "items": [
-"La idea de Taylor es la más rentable del cálculo: cerca de un punto, casi cualquier función se…",
-"El primer término es el valor; con el segundo ya tienes la recta tangente; con el tercero, una…",
-"Cada término nuevo mejora la aproximación cerca de a , y sólo cerca: lejos del punto la…"
+"La idea de Taylor es la más rentable del cálculo: cerca de un punto, casi…",
+"El primer término es el valor; con el segundo ya tienes la recta tangente; con…",
+"Cada término nuevo mejora la aproximación cerca de a , y sólo cerca: lejos del…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la idea de Taylor es la más rentable del cálculo: cerca de un punto, casi cualquier función se parece a un polinomio, y los polinomios se manejan fácilmente. La segunda: el primer término es el valor; con el segundo ya tienes la recta tangente; con el tercero, una parábola que además acierta la curvatura. Y la tercera: cada término nuevo mejora la aproximación cerca de a, y sólo cerca: lejos del punto la aproximación se degrada, a veces catastróficamente."
+"say": "La primera idea es esta: la idea de Taylor es la más rentable del cálculo: cerca de un punto, casi cualquier función se parece a un polinomio, y los polinomios se manejan fácilmente. La segunda: el primer término es el valor; con el segundo ya tienes la recta tangente; con el tercero, una parábola que además acierta la curvatura. Y la tercera: cada término nuevo mejora la aproximación cerca de a, y sólo cerca: lejos del punto la aproximación se degrada, a veces catastróficamente.",
+"_head": "En pocas ideas",
+"_items": [
+"La idea de Taylor es la más rentable del cálculo: cerca de un punto, casi cualquier función se…",
+"El primer término es el valor; con el segundo ya tienes la recta tangente; con el tercero, una…",
+"Cada término nuevo mejora la aproximación cerca de a , y sólo cerca: lejos del punto la…"
+]
 },
 {
 "t": "end",
@@ -2822,16 +3208,22 @@ window.REELS = [
 "say": "Vamos con para qué sirve Taylor en un examen: los límites. La regla práctica para no truncar mal: desarrolla hasta el orden del denominador. Si el denominador es x^{3}, necesitas el numerador hasta x^{3}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Para qué sirve Taylor en un…",
 "items": [
 "La aplicación más rentable es resolver indeterminaciones sin L'Hôpital.",
-"Un límite del tipo 0/0 se resuelve sustituyendo numerador y denominador por sus desarrollos y…",
-"Con L'Hôpital harían falta tres derivaciones sucesivas y es fácil equivocarse; con Taylor se…"
+"Un límite del tipo 0/0 se resuelve sustituyendo numerador y denominador por sus…",
+"Con L'Hôpital harían falta tres derivaciones sucesivas y es fácil equivocarse…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la aplicación más rentable es resolver indeterminaciones sin L'Hôpital. La segunda: un límite del tipo 0/0 se resuelve sustituyendo numerador y denominador por sus desarrollos y simplificando. Y la tercera: con L'Hôpital harían falta tres derivaciones sucesivas y es fácil equivocarse; con Taylor se ve de un vistazo."
+"say": "La primera idea es esta: la aplicación más rentable es resolver indeterminaciones sin L'Hôpital. La segunda: un límite del tipo 0/0 se resuelve sustituyendo numerador y denominador por sus desarrollos y simplificando. Y la tercera: con L'Hôpital harían falta tres derivaciones sucesivas y es fácil equivocarse; con Taylor se ve de un vistazo.",
+"_head": "En pocas ideas",
+"_items": [
+"La aplicación más rentable es resolver indeterminaciones sin L'Hôpital.",
+"Un límite del tipo 0/0 se resuelve sustituyendo numerador y denominador por sus desarrollos y…",
+"Con L'Hôpital harían falta tres derivaciones sucesivas y es fácil equivocarse; con Taylor se…"
+]
 },
 {
 "t": "end",
@@ -3095,16 +3487,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Enero 2016, problema 4) lím_{x→ a}(2-()/xa)^{tan(π x)/2a}. (Mayo 2014) lím_{x→∞}(√((x^{2}-x)/(x^{2}-1)))^{(x+1)/3}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado (Enero 2016, problema 4) lím_{x→ a}(2-()/xa)^{tan(π x)/2a}.",
 "(Mayo 2014) lím_{x→∞}(√((x^{2}-x)/(x^{2}-1)))^{(x+1)/3}.",
-"(Mayo 2014) En el desarrollo de McLaurin de e^{ax} aparece 36x^{3}: halla a. ✓ Ver solución…"
+"(Mayo 2014) En el desarrollo de McLaurin de e^{ax} aparece 36x^{3}: halla a. ✓…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Enero 2016, problema 4) lím_{x→ a}(2-()/xa)^{tan(π x)/2a}. La segunda: (Mayo 2014) lím_{x→∞}(√((x^{2}-x)/(x^{2}-1)))^{(x+1)/3}. Y la tercera: (Mayo 2014) En el desarrollo de McLaurin de e^{ax} aparece 36x^{3}: halla a. ✓ Ver solución paso a paso 1) Es 1^{∞}: L=e^{límtan(π x)/2a(1-()/xa)}."
+"say": "La primera idea es esta: enunciado (Enero 2016, problema 4) lím_{x→ a}(2-()/xa)^{tan(π x)/2a}. La segunda: (Mayo 2014) lím_{x→∞}(√((x^{2}-x)/(x^{2}-1)))^{(x+1)/3}. Y la tercera: (Mayo 2014) En el desarrollo de McLaurin de e^{ax} aparece 36x^{3}: halla a. ✓ Ver solución paso a paso 1) Es 1^{∞}: L=e^{límtan(π x)/2a(1-()/xa)}.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Enero 2016, problema 4) lím_{x→ a}(2-()/xa)^{tan(π x)/2a}.",
+"(Mayo 2014) lím_{x→∞}(√((x^{2}-x)/(x^{2}-1)))^{(x+1)/3}.",
+"(Mayo 2014) En el desarrollo de McLaurin de e^{ax} aparece 36x^{3}: halla a. ✓ Ver solución…"
+]
 },
 {
 "t": "end",
@@ -3134,16 +3532,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de integral de Riemann. Objetivo: Entender la integral como límite de sumas, aplicar Barrow, dominar las técnicas de integración (partes, cambio, racionales, trigonométricas, irracionales) y calcular áreas y volúmenes. La integral de Riemann es el límite de las sumas Σ f(ξ_{i})Δ x_{i} cuando la partición se afina; toda función continua en [a,b] es integrable."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El área acumulada hasta x crece, al avanzar h, en una tira de altura f(x). De ahí F′ = f, y de ahí la regla de Barrow.",
+"say": "Mira esta figura del tema. El área acumulada hasta x crece, al avanzar h, en una tira de altura f(x). De ahí F′ = f, y de ahí la regla de Barrow."
+},
+{
+"t": "mapa",
+"head": "Integral de Riemann",
 "items": [
-"Objetivo: Entender la integral como límite de sumas, aplicar Barrow, dominar las técnicas de…",
-"La integral de Riemann es el límite de las sumas Σ f(ξ_{i})Δ x_{i} cuando la partición se…",
-"Teorema fundamental : F(x)=∫_{a}^{x}f es derivable con F'=f; Barrow : ∫_{a}^{b}f=F(b)-F(a)."
+"Objetivo: Entender la integral como límite de sumas, aplicar Barrow, dominar…",
+"La integral de Riemann es el límite de las sumas Σ f(ξ_{i})Δ x_{i} cuando la…",
+"Teorema fundamental : F(x)=∫_{a}^{x}f es derivable con F'=f; Barrow …"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Entender la integral como límite de sumas, aplicar Barrow, dominar las técnicas de integración (partes, cambio, racionales, trigonométricas, irracionales) y calcular áreas y volúmenes. La segunda: la integral de Riemann es el límite de las sumas Σ f(ξ_{i})Δ x_{i} cuando la partición se afina; toda función continua en [a,b] es integrable. Y la tercera: teorema fundamental : F(x)=∫_{a}^{x}f es derivable con F'=f; Barrow : ∫_{a}^{b}f=F(b)-F(a)."
+"say": "La primera idea es esta: objetivo: Entender la integral como límite de sumas, aplicar Barrow, dominar las técnicas de integración (partes, cambio, racionales, trigonométricas, irracionales) y calcular áreas y volúmenes. La segunda: la integral de Riemann es el límite de las sumas Σ f(ξ_{i})Δ x_{i} cuando la partición se afina; toda función continua en [a,b] es integrable. Y la tercera: teorema fundamental : F(x)=∫_{a}^{x}f es derivable con F'=f; Barrow : ∫_{a}^{b}f=F(b)-F(a).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Entender la integral como límite de sumas, aplicar Barrow, dominar las técnicas de…",
+"La integral de Riemann es el límite de las sumas Σ f(ξ_{i})Δ x_{i} cuando la partición se…",
+"Teorema fundamental : F(x)=∫_{a}^{x}f es derivable con F'=f; Barrow : ∫_{a}^{b}f=F(b)-F(a)."
+]
 },
 {
 "t": "end",
@@ -3171,6 +3583,14 @@ window.REELS = [
 "d": 6,
 "cap": "Que esas dos cosas estén relacionadas no es obvio en absoluto, y es el contenido del teorema fundamental del cálculo : si F es una primitiva de f…",
 "say": "Vamos con qué es integrar, antes de las técnicas. Que esas dos cosas estén relacionadas no es obvio en absoluto, y es el contenido del teorema fundamental del cálculo : si F es una primitiva de f, entonces. Ese resultado es el que convierte un problema de áreas (sumar infinitos rectángulos) en un problema algebraico (encontrar una primitiva y restar)."
+},
+{
+"t": "img",
+"src": "reels-img/t9-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
 },
 {
 "t": "steps",
@@ -3211,8 +3631,8 @@ window.REELS = [
 "say": "Vamos con las cuatro técnicas y cuándo usar cada una. A rcos · L ogaritmos · P otencias · E xponenciales · S enos y cosenos. Se toma como u la que aparezca antes en esa lista."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las cuatro técnicas y cuándo…",
 "items": [
 "A rcos · L ogaritmos · P otencias · E xponenciales · S enos y cosenos",
 "Se toma como u la que aparezca antes en esa lista.",
@@ -3220,7 +3640,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: A rcos · L ogaritmos · P otencias · E xponenciales · S enos y cosenos. La segunda: se toma como u la que aparezca antes en esa lista. Y la tercera: en ∫ x e^{x} dx: la potencia va antes que la exponencial, luego u=x."
+"say": "La primera idea es esta: A rcos · L ogaritmos · P otencias · E xponenciales · S enos y cosenos. La segunda: se toma como u la que aparezca antes en esa lista. Y la tercera: en ∫ x e^{x} dx: la potencia va antes que la exponencial, luego u=x.",
+"_head": "En pocas ideas",
+"_items": [
+"A rcos · L ogaritmos · P otencias · E xponenciales · S enos y cosenos",
+"Se toma como u la que aparezca antes en esa lista.",
+"En ∫ x e^{x} dx: la potencia va antes que la exponencial, luego u=x."
+]
 },
 {
 "t": "end",
@@ -3250,16 +3676,30 @@ window.REELS = [
 "say": "Vamos con las aplicaciones que caen. Los límites a y b salen de resolver f(x)=g(x). Y hay que comprobar cuál va arriba en cada tramo: si se cruzan, se parte la integral."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si las curvas se cruzan, el techo cambia de una a otra: hay que partir la integral en cada punto de corte.",
+"say": "Mira esta figura del tema. Si las curvas se cruzan, el techo cambia de una a otra: hay que partir la integral en cada punto de corte."
+},
+{
+"t": "mapa",
+"head": "Las aplicaciones que caen",
 "items": [
 "Los límites a y b salen de resolver f(x)=g(x).",
-"Y hay que comprobar cuál va arriba en cada tramo: si se cruzan, se parte la integral.",
+"Y hay que comprobar cuál va arriba en cada tramo: si se cruzan, se parte la…",
 "El cuadrado se olvida constantemente; es el error número uno de este apartado."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los límites a y b salen de resolver f(x)=g(x). La segunda: Y hay que comprobar cuál va arriba en cada tramo: si se cruzan, se parte la integral. Y la tercera: el cuadrado se olvida constantemente; es el error número uno de este apartado."
+"say": "La primera idea es esta: los límites a y b salen de resolver f(x)=g(x). La segunda: Y hay que comprobar cuál va arriba en cada tramo: si se cruzan, se parte la integral. Y la tercera: el cuadrado se olvida constantemente; es el error número uno de este apartado.",
+"_head": "En pocas ideas",
+"_items": [
+"Los límites a y b salen de resolver f(x)=g(x).",
+"Y hay que comprobar cuál va arriba en cada tramo: si se cruzan, se parte la integral.",
+"El cuadrado se olvida constantemente; es el error número uno de este apartado."
+]
 },
 {
 "t": "end",
@@ -3484,8 +3924,8 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Junio 2015) ∫(x+3)/(√(x^{2}+2x+2))dx. (Enero 2014) ∫_{0}^{π^{2}}cos√xdx."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado (Junio 2015) ∫(x+3)/(√(x^{2}+2x+2))dx.",
 "(Enero 2014) ∫_{0}^{π^{2}}cos√xdx.",
@@ -3493,7 +3933,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Junio 2015) ∫(x+3)/(√(x^{2}+2x+2))dx. La segunda: (Enero 2014) ∫_{0}^{π^{2}}cos√xdx. Y la tercera: (Enero 2015) ∫(x^{2}-2)/(x^{3}(x^{2}+1))dx. ✓ Ver solución paso a paso 1) x^{2}+2x+2=(x+1)^{2}+1; x+3=(x+1)+2: ∫((x+1)dx)/(√((x+1)^{2}+1))+2∫dx/(√((x+1)^{2}+1))=√(x^{2}+2x+2)+2arcsenh(x+1)+C."
+"say": "La primera idea es esta: enunciado (Junio 2015) ∫(x+3)/(√(x^{2}+2x+2))dx. La segunda: (Enero 2014) ∫_{0}^{π^{2}}cos√xdx. Y la tercera: (Enero 2015) ∫(x^{2}-2)/(x^{3}(x^{2}+1))dx. ✓ Ver solución paso a paso 1) x^{2}+2x+2=(x+1)^{2}+1; x+3=(x+1)+2: ∫((x+1)dx)/(√((x+1)^{2}+1))+2∫dx/(√((x+1)^{2}+1))=√(x^{2}+2x+2)+2arcsenh(x+1)+C.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Junio 2015) ∫(x+3)/(√(x^{2}+2x+2))dx.",
+"(Enero 2014) ∫_{0}^{π^{2}}cos√xdx.",
+"(Enero 2015) ∫(x^{2}-2)/(x^{3}(x^{2}+1))dx. ✓ Ver solución paso a paso 1)…"
+]
 },
 {
 "t": "end",
@@ -3523,16 +3969,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de topología en ℝⁿ y continuidad de varias variables. Objetivo: Manejar bolas, abiertos, cerrados, frontera y compactos; calcular límites dobles (direccionales, polares) y estudiar la continuidad de funciones de varias variables. Límite doble: debe ser el mismo por cualquier camino."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Topología en ℝⁿ y continuidad…",
 "items": [
-"Objetivo: Manejar bolas, abiertos, cerrados, frontera y compactos; calcular límites dobles…",
-"En ℝⁿ la distancia euclídea define bolas ; un conjunto es abierto si todo punto tiene una bola…",
+"Objetivo: Manejar bolas, abiertos, cerrados, frontera y compactos; calcular…",
+"En ℝⁿ la distancia euclídea define bolas ; un conjunto es abierto si todo punto…",
 "Límite doble: debe ser el mismo por cualquier camino."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Manejar bolas, abiertos, cerrados, frontera y compactos; calcular límites dobles (direccionales, polares) y estudiar la continuidad de funciones de varias variables. La segunda: en ℝⁿ la distancia euclídea define bolas; un conjunto es abierto si todo punto tiene una bola dentro, cerrado si contiene su frontera, acotado si cabe en una bola, compacto si es cerrado y acotado (Weierstrass: una función continua en un compacto alcanza máximo y mínimo; es lo que justifica el problema de la placa de temperatura de septiembre 2015). Y la tercera: límite doble: debe ser el mismo por cualquier camino."
+"say": "La primera idea es esta: objetivo: Manejar bolas, abiertos, cerrados, frontera y compactos; calcular límites dobles (direccionales, polares) y estudiar la continuidad de funciones de varias variables. La segunda: en ℝⁿ la distancia euclídea define bolas; un conjunto es abierto si todo punto tiene una bola dentro, cerrado si contiene su frontera, acotado si cabe en una bola, compacto si es cerrado y acotado (Weierstrass: una función continua en un compacto alcanza máximo y mínimo; es lo que justifica el problema de la placa de temperatura de septiembre 2015). Y la tercera: límite doble: debe ser el mismo por cualquier camino.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Manejar bolas, abiertos, cerrados, frontera y compactos; calcular límites dobles…",
+"En ℝⁿ la distancia euclídea define bolas ; un conjunto es abierto si todo punto tiene una bola…",
+"Límite doble: debe ser el mismo por cualquier camino."
+]
 },
 {
 "t": "end",
@@ -3562,16 +4022,30 @@ window.REELS = [
 "say": "Vamos con por qué los límites de varias variables son más difíciles. Para demostrar que un límite NO existe:, basta encontrar dos caminos que den valores distintos. Es fácil."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Te dan una banda sombreada de altura ε; tú debes encontrar un δ tal que la gráfica sobre (a−δ, a+δ) no se salga de ella.",
+"say": "Mira esta figura del tema. Te dan una banda sombreada de altura ε; tú debes encontrar un δ tal que la gráfica sobre (a−δ, a+δ) no se salga de ella."
+},
+{
+"t": "mapa",
+"head": "Por qué los límites de varias…",
 "items": [
-"En una variable, acercarse a un punto se puede hacer sólo de dos maneras: por la izquierda y…",
+"En una variable, acercarse a un punto se puede hacer sólo de dos maneras: por…",
 "Si los dos límites laterales coinciden, el límite existe.",
-"En dos variables hay infinitas formas de acercarse a un punto: por cualquier recta, por…"
+"En dos variables hay infinitas formas de acercarse a un punto: por cualquier…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en una variable, acercarse a un punto se puede hacer sólo de dos maneras: por la izquierda y por la derecha. La segunda: si los dos límites laterales coinciden, el límite existe. Y la tercera: en dos variables hay infinitas formas de acercarse a un punto: por cualquier recta, por cualquier parábola, en espiral."
+"say": "La primera idea es esta: en una variable, acercarse a un punto se puede hacer sólo de dos maneras: por la izquierda y por la derecha. La segunda: si los dos límites laterales coinciden, el límite existe. Y la tercera: en dos variables hay infinitas formas de acercarse a un punto: por cualquier recta, por cualquier parábola, en espiral.",
+"_head": "En pocas ideas",
+"_items": [
+"En una variable, acercarse a un punto se puede hacer sólo de dos maneras: por la izquierda y…",
+"Si los dos límites laterales coinciden, el límite existe.",
+"En dos variables hay infinitas formas de acercarse a un punto: por cualquier recta, por…"
+]
 },
 {
 "t": "end",
@@ -3601,8 +4075,8 @@ window.REELS = [
 "say": "Vamos con los caminos que hay que probar, en orden. 1) Límites direccionales:, sustituyendo y=mx. Si el resultado depende de m, el límite no existe y has terminado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Los caminos que hay que probar…",
 "items": [
 "1) Límites direccionales: , sustituyendo y=mx.",
 "Si el resultado depende de m , el límite no existe y has terminado.",
@@ -3610,7 +4084,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: 1) Límites direccionales:, sustituyendo y=mx. La segunda: si el resultado depende de m, el límite no existe y has terminado. Y la tercera: depende de m: con m=0 da 0 y con m=1 da 1/2."
+"say": "La primera idea es esta: 1) Límites direccionales:, sustituyendo y=mx. La segunda: si el resultado depende de m, el límite no existe y has terminado. Y la tercera: depende de m: con m=0 da 0 y con m=1 da 1/2.",
+"_head": "En pocas ideas",
+"_items": [
+"1) Límites direccionales: , sustituyendo y=mx.",
+"Si el resultado depende de m , el límite no existe y has terminado.",
+"Depende de m: con m=0 da 0 y con m=1 da 1/2."
+]
 },
 {
 "t": "end",
@@ -3640,16 +4120,22 @@ window.REELS = [
 "say": "Vamos con polares y continuidad. Cuando se sospecha que el límite sí existe, el método es pasar a polares : x=rcosθ, y=rsinθ. Acercarse al origen es hacer r→0, sea cual sea θ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Polares y continuidad",
 "items": [
-"Cuando se sospecha que el límite sí existe, el método es pasar a polares : x=rcosθ, y=rsinθ.",
+"Cuando se sospecha que el límite sí existe, el método es pasar a polares …",
 "Acercarse al origen es hacer r→0, sea cual sea θ.",
 "Si al sustituir queda algo de la forma"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando se sospecha que el límite sí existe, el método es pasar a polares : x=rcosθ, y=rsinθ. La segunda: acercarse al origen es hacer r→0, sea cual sea θ. Y la tercera: si al sustituir queda algo de la forma."
+"say": "La primera idea es esta: cuando se sospecha que el límite sí existe, el método es pasar a polares : x=rcosθ, y=rsinθ. La segunda: acercarse al origen es hacer r→0, sea cual sea θ. Y la tercera: si al sustituir queda algo de la forma.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando se sospecha que el límite sí existe, el método es pasar a polares : x=rcosθ, y=rsinθ.",
+"Acercarse al origen es hacer r→0, sea cual sea θ.",
+"Si al sustituir queda algo de la forma"
+]
 },
 {
 "t": "end",
@@ -3716,6 +4202,14 @@ window.REELS = [
 "d": 6,
 "cap": "En varias hay infinitas , y el límite solo existe si todas dan el mismo valor.",
 "say": "Vamos con límites en varias variables. En una variable hay dos formas de llegar a un punto (izquierda y derecha). En varias hay infinitas, y el límite solo existe si todas dan el mismo valor."
+},
+{
+"t": "img",
+"src": "reels-img/t10-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En una variable solo hay dos lados; en el plano, infinitos. Los iterados, las rectas y las curvas sirven para refutar; las polares con acotación…",
+"say": "Mira esta figura del tema. En una variable solo hay dos lados; en el plano, infinitos. Los iterados, las rectas y las curvas sirven para refutar; las polares con acotación, para demostrar."
 },
 {
 "t": "steps",
@@ -3850,16 +4344,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Junio 2015 / Mayo 2014) f(x,y)=2xy/(√(x^{2}+y^{2})) si (x,y)≠(0,0), f(0,0)=0. Estudia la continuidad en (0,0). ✓ Ver solución paso a paso En polares f=(2r^{2}cosθsinθ)/r=rsin2θ, y |f|≤ r→0=f(0,0): es continua en el origen."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Junio 2015 / Mayo 2014) f(x,y)=2xy/(√(x^{2}+y^{2})) si (x,y)≠(0,0), f(0,0)=0.",
+"Enunciado (Junio 2015 / Mayo 2014) f(x,y)=2xy/(√(x^{2}+y^{2})) si (x,y)≠(0,0)…",
 "Estudia la continuidad en (0,0). ✓ Ver solución paso a paso En polares…",
 "(Con 3xy en vez de 2xy, igual.)"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Junio 2015 / Mayo 2014) f(x,y)=2xy/(√(x^{2}+y^{2})) si (x,y)≠(0,0), f(0,0)=0. La segunda: estudia la continuidad en (0,0). ✓ Ver solución paso a paso En polares f=(2r^{2}cosθsinθ)/r=rsin2θ, y |f|≤ r→0=f(0,0): es continua en el origen. Y la tercera: (Con 3xy en vez de 2xy, igual.)."
+"say": "La primera idea es esta: enunciado (Junio 2015 / Mayo 2014) f(x,y)=2xy/(√(x^{2}+y^{2})) si (x,y)≠(0,0), f(0,0)=0. La segunda: estudia la continuidad en (0,0). ✓ Ver solución paso a paso En polares f=(2r^{2}cosθsinθ)/r=rsin2θ, y |f|≤ r→0=f(0,0): es continua en el origen. Y la tercera: (Con 3xy en vez de 2xy, igual.).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Junio 2015 / Mayo 2014) f(x,y)=2xy/(√(x^{2}+y^{2})) si (x,y)≠(0,0), f(0,0)=0.",
+"Estudia la continuidad en (0,0). ✓ Ver solución paso a paso En polares…",
+"(Con 3xy en vez de 2xy, igual.)"
+]
 },
 {
 "t": "end",
@@ -3889,16 +4389,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de cálculo diferencial de varias variables. Objetivo: Calcular derivadas parciales y direccionales, gradiente, jacobiana y diferencial; decidir la diferenciabilidad; derivar funciones implícitas y compuestas; hallar extremos libres y condicionados (Lagrange). Derivadas parciales: por definición en puntos conflictivos: f_{x}(0,0)=lím(f(h,0)-f(0,0))/h."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Cálculo diferencial de varias…",
 "items": [
-"Objetivo: Calcular derivadas parciales y direccionales, gradiente, jacobiana y diferencial…",
-"Derivadas parciales: por definición en puntos conflictivos: f_{x}(0,0)=lím(f(h,0)-f(0,0))/h.",
+"Objetivo: Calcular derivadas parciales y direccionales, gradiente, jacobiana y…",
+"Derivadas parciales: por definición en puntos conflictivos…",
 "Derivada direccional D_{v}f(0,0)=lím(f(tv)-f(0,0))/t con v unitario."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular derivadas parciales y direccionales, gradiente, jacobiana y diferencial; decidir la diferenciabilidad; derivar funciones implícitas y compuestas; hallar extremos libres y condicionados (Lagrange). La segunda: derivadas parciales: por definición en puntos conflictivos: f_{x}(0,0)=lím(f(h,0)-f(0,0))/h. Y la tercera: derivada direccional D_{v}f(0,0)=lím(f(tv)-f(0,0))/t con v unitario."
+"say": "La primera idea es esta: objetivo: Calcular derivadas parciales y direccionales, gradiente, jacobiana y diferencial; decidir la diferenciabilidad; derivar funciones implícitas y compuestas; hallar extremos libres y condicionados (Lagrange). La segunda: derivadas parciales: por definición en puntos conflictivos: f_{x}(0,0)=lím(f(h,0)-f(0,0))/h. Y la tercera: derivada direccional D_{v}f(0,0)=lím(f(tv)-f(0,0))/t con v unitario.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular derivadas parciales y direccionales, gradiente, jacobiana y diferencial…",
+"Derivadas parciales: por definición en puntos conflictivos: f_{x}(0,0)=lím(f(h,0)-f(0,0))/h.",
+"Derivada direccional D_{v}f(0,0)=lím(f(tv)-f(0,0))/t con v unitario."
+]
 },
 {
 "t": "end",
@@ -3966,16 +4480,30 @@ window.REELS = [
 "say": "Vamos con diferenciabilidad: más que tener parciales. La condición suficiente que se usa en la práctica: si las derivadas parciales existen y son continuas en un entorno del punto, la función es diferenciable allí. Como casi todas las funciones de los ejercicios son polinomios, cocientes o composiciones de elementales, basta con comprobar que el denominador no se anula."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si la superficie es suave, al ampliar el punto se confunde con su plano tangente. Las dos parciales fijan la inclinación del plano.",
+"say": "Mira esta figura del tema. Si la superficie es suave, al ampliar el punto se confunde con su plano tangente. Las dos parciales fijan la inclinación del plano."
+},
+{
+"t": "mapa",
+"head": "Diferenciabilidad: más que…",
 "items": [
 "Aquí hay una diferencia importante respecto a una variable.",
 "En una variable, derivable implica continua y punto.",
-"En varias variables, que existan las parciales no garantiza nada : hay funciones con las dos…"
+"En varias variables, que existan las parciales no garantiza nada : hay…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: aquí hay una diferencia importante respecto a una variable. La segunda: en una variable, derivable implica continua y punto. Y la tercera: en varias variables, que existan las parciales no garantiza nada : hay funciones con las dos parciales en el origen que ni siquiera son continuas allí."
+"say": "La primera idea es esta: aquí hay una diferencia importante respecto a una variable. La segunda: en una variable, derivable implica continua y punto. Y la tercera: en varias variables, que existan las parciales no garantiza nada : hay funciones con las dos parciales en el origen que ni siquiera son continuas allí.",
+"_head": "En pocas ideas",
+"_items": [
+"Aquí hay una diferencia importante respecto a una variable.",
+"En una variable, derivable implica continua y punto.",
+"En varias variables, que existan las parciales no garantiza nada : hay funciones con las dos…"
+]
 },
 {
 "t": "end",
@@ -4005,16 +4533,22 @@ window.REELS = [
 "say": "Vamos con extremos: el criterio del hessiano. Paso 1 · Puntos críticos.: Resolver el sistema ∇ f=0, es decir f_{x}=0 y f_{y}=0 a la vez. Normalmente es un sistema no lineal y es la parte más laboriosa."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Extremos: el criterio del…",
 "items": [
-"Paso 1 · Puntos críticos.: Resolver el sistema ∇ f=0, es decir f_{x}=0 y f_{y}=0 a la vez.",
+"Paso 1 · Puntos críticos.: Resolver el sistema ∇ f=0, es decir f_{x}=0 y…",
 "Normalmente es un sistema no lineal y es la parte más laboriosa.",
-"El punto de silla es la novedad respecto a una variable: un punto donde la función tiene…"
+"El punto de silla es la novedad respecto a una variable: un punto donde la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: paso 1 · Puntos críticos.: Resolver el sistema ∇ f=0, es decir f_{x}=0 y f_{y}=0 a la vez. La segunda: normalmente es un sistema no lineal y es la parte más laboriosa. Y la tercera: el punto de silla es la novedad respecto a una variable: un punto donde la función tiene mínimo en una dirección y máximo en otra, como el centro de una silla de montar."
+"say": "La primera idea es esta: paso 1 · Puntos críticos.: Resolver el sistema ∇ f=0, es decir f_{x}=0 y f_{y}=0 a la vez. La segunda: normalmente es un sistema no lineal y es la parte más laboriosa. Y la tercera: el punto de silla es la novedad respecto a una variable: un punto donde la función tiene mínimo en una dirección y máximo en otra, como el centro de una silla de montar.",
+"_head": "En pocas ideas",
+"_items": [
+"Paso 1 · Puntos críticos.: Resolver el sistema ∇ f=0, es decir f_{x}=0 y f_{y}=0 a la vez.",
+"Normalmente es un sistema no lineal y es la parte más laboriosa.",
+"El punto de silla es la novedad respecto a una variable: un punto donde la función tiene…"
+]
 },
 {
 "t": "end",
@@ -4088,6 +4622,14 @@ window.REELS = [
 "d": 6,
 "cap": "Dibuja el «árbol» de dependencias y suma un término por cada camino de la variable final hasta f.",
 "say": "Vamos con regla de la cadena. Dibuja el «árbol» de dependencias y suma un término por cada camino de la variable final hasta f."
+},
+{
+"t": "img",
+"src": "reels-img/t11-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Dibuja el árbol de dependencias de la variable final a la inicial, multiplica las derivadas a lo largo de cada rama y suma las ramas.",
+"say": "Mira esta figura del tema. Dibuja el árbol de dependencias de la variable final a la inicial, multiplica las derivadas a lo largo de cada rama y suma las ramas."
 },
 {
 "t": "tex",
@@ -4222,16 +4764,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Septiembre 2015, problema 3) Placa x^{2}+y^{2}≤1 con temperatura T=2x^{2}+y^{2}-y. Puntos más fríos y más calientes."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Septiembre 2015, problema 3) Placa x^{2}+y^{2}≤1 con temperatura T=2x^{2}+y^{2}-y.",
+"Enunciado (Septiembre 2015, problema 3) Placa x^{2}+y^{2}≤1 con temperatura…",
 "Puntos más fríos y más calientes.",
-"(Mayo 2014) Para f=3xy/(√(x^{2}+y^{2})) (0 en el origen): derivada direccional en (0,0) según…"
+"(Mayo 2014) Para f=3xy/(√(x^{2}+y^{2})) (0 en el origen): derivada direccional…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Septiembre 2015, problema 3) Placa x^{2}+y^{2}≤1 con temperatura T=2x^{2}+y^{2}-y. La segunda: puntos más fríos y más calientes. Y la tercera: (Mayo 2014) Para f=3xy/(√(x^{2}+y^{2})) (0 en el origen): derivada direccional en (0,0) según v=(2,-3), parciales y diferenciabilidad. ✓ Ver solución paso a paso Placa: interior ∇ T=(4x,2y-1)=0⇒(0,1/2), T=-1/4."
+"say": "La primera idea es esta: enunciado (Septiembre 2015, problema 3) Placa x^{2}+y^{2}≤1 con temperatura T=2x^{2}+y^{2}-y. La segunda: puntos más fríos y más calientes. Y la tercera: (Mayo 2014) Para f=3xy/(√(x^{2}+y^{2})) (0 en el origen): derivada direccional en (0,0) según v=(2,-3), parciales y diferenciabilidad. ✓ Ver solución paso a paso Placa: interior ∇ T=(4x,2y-1)=0⇒(0,1/2), T=-1/4.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Septiembre 2015, problema 3) Placa x^{2}+y^{2}≤1 con temperatura T=2x^{2}+y^{2}-y.",
+"Puntos más fríos y más calientes.",
+"(Mayo 2014) Para f=3xy/(√(x^{2}+y^{2})) (0 en el origen): derivada direccional en (0,0) según…"
+]
 },
 {
 "t": "end",
@@ -4261,16 +4809,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de integral múltiple. Objetivo: Describir recintos, aplicar Fubini, cambiar a polares, cilíndricas y esféricas, y calcular áreas, volúmenes y masas. Fubini: iint_{Ω} f=∫_{a}^{b}∫_{g_{1}(x)}^{g_{2}(x)}fdydx (o al revés)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t12-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada columna tiene la base dA = dx·dy y la altura f(x,y). Fubini permite calcular la suma como dos integrales simples encadenadas.",
+"say": "Mira esta figura del tema. Cada columna tiene la base dA = dx·dy y la altura f(x,y). Fubini permite calcular la suma como dos integrales simples encadenadas."
+},
+{
+"t": "mapa",
+"head": "Integral múltiple",
 "items": [
-"Objetivo: Describir recintos, aplicar Fubini, cambiar a polares, cilíndricas y esféricas, y…",
+"Objetivo: Describir recintos, aplicar Fubini, cambiar a polares, cilíndricas y…",
 "Fubini: iint_{Ω} f=∫_{a}^{b}∫_{g_{1}(x)}^{g_{2}(x)}fdydx (o al revés).",
-"La dificultad del examen está en describir Ω : dibuja, halla los cortes de las curvas y decide…"
+"La dificultad del examen está en describir Ω : dibuja, halla los cortes de las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Describir recintos, aplicar Fubini, cambiar a polares, cilíndricas y esféricas, y calcular áreas, volúmenes y masas. La segunda: fubini: iint_{Ω} f=∫_{a}^{b}∫_{g_{1}(x)}^{g_{2}(x)}fdydx (o al revés). Y la tercera: la dificultad del examen está en describir Ω : dibuja, halla los cortes de las curvas y decide el orden de integración; a veces hay que partir el recinto."
+"say": "La primera idea es esta: objetivo: Describir recintos, aplicar Fubini, cambiar a polares, cilíndricas y esféricas, y calcular áreas, volúmenes y masas. La segunda: fubini: iint_{Ω} f=∫_{a}^{b}∫_{g_{1}(x)}^{g_{2}(x)}fdydx (o al revés). Y la tercera: la dificultad del examen está en describir Ω : dibuja, halla los cortes de las curvas y decide el orden de integración; a veces hay que partir el recinto.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Describir recintos, aplicar Fubini, cambiar a polares, cilíndricas y esféricas, y…",
+"Fubini: iint_{Ω} f=∫_{a}^{b}∫_{g_{1}(x)}^{g_{2}(x)}fdydx (o al revés).",
+"La dificultad del examen está en describir Ω : dibuja, halla los cortes de las curvas y decide…"
+]
 },
 {
 "t": "end",
@@ -4300,16 +4862,30 @@ window.REELS = [
 "say": "Vamos con qué calcula una integral doble. Igual que ∫_{a}^{b} f(x)dx suma rectangulitos y da un área, la integral doble. suma prismas de base dA y altura f(x,y), y da un volumen bajo la superficie."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t12-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
+},
+{
+"t": "mapa",
+"head": "Qué calcula una integral doble",
 "items": [
 "Igual que ∫_{a}^{b} f(x)dx suma rectangulitos y da un área, la integral doble",
 "suma prismas de base dA y altura f(x,y), y da un volumen bajo la superficie.",
-"Y con f=1 da directamente el área del recinto D, cosa que se usa constantemente como…"
+"Y con f=1 da directamente el área del recinto D, cosa que se usa constantemente…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: igual que ∫_{a}^{b} f(x)dx suma rectangulitos y da un área, la integral doble. La segunda: suma prismas de base dA y altura f(x,y), y da un volumen bajo la superficie. Y la tercera: Y con f=1 da directamente el área del recinto D, cosa que se usa constantemente como comprobación."
+"say": "La primera idea es esta: igual que ∫_{a}^{b} f(x)dx suma rectangulitos y da un área, la integral doble. La segunda: suma prismas de base dA y altura f(x,y), y da un volumen bajo la superficie. Y la tercera: Y con f=1 da directamente el área del recinto D, cosa que se usa constantemente como comprobación.",
+"_head": "En pocas ideas",
+"_items": [
+"Igual que ∫_{a}^{b} f(x)dx suma rectangulitos y da un área, la integral doble",
+"suma prismas de base dA y altura f(x,y), y da un volumen bajo la superficie.",
+"Y con f=1 da directamente el área del recinto D, cosa que se usa constantemente como…"
+]
 },
 {
 "t": "end",
@@ -4339,16 +4915,22 @@ window.REELS = [
 "say": "Vamos con cómo se escriben los límites, sin equivocarse. Dibuja siempre el recinto.: No es un consejo decorativo: sin el dibujo es prácticamente imposible escribir bien los límites, y con él sale solo. Traza una flecha vertical (para dy dx) y mira por dónde entra y por dónde sale: ésos son los dos límites interiores."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo se escriben los límites…",
 "items": [
-"La regla que no falla: los límites de la integral de dentro pueden depender de la variable de…",
+"La regla que no falla: los límites de la integral de dentro pueden depender de…",
 "Si te sale una x en los límites exteriores, está mal.",
 "El cambio de orden: es una pregunta clásica, y por dos motivos."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la regla que no falla: los límites de la integral de dentro pueden depender de la variable de fuera; los de la de fuera tienen que ser números. La segunda: si te sale una x en los límites exteriores, está mal. Y la tercera: el cambio de orden: es una pregunta clásica, y por dos motivos."
+"say": "La primera idea es esta: la regla que no falla: los límites de la integral de dentro pueden depender de la variable de fuera; los de la de fuera tienen que ser números. La segunda: si te sale una x en los límites exteriores, está mal. Y la tercera: el cambio de orden: es una pregunta clásica, y por dos motivos.",
+"_head": "En pocas ideas",
+"_items": [
+"La regla que no falla: los límites de la integral de dentro pueden depender de la variable de…",
+"Si te sale una x en los límites exteriores, está mal.",
+"El cambio de orden: es una pregunta clásica, y por dos motivos."
+]
 },
 {
 "t": "end",
@@ -4378,16 +4960,30 @@ window.REELS = [
 "say": "Vamos con coordenadas polares: cuándo y cómo. La r del elemento de área es obligatoria: y es el error más repetido del tema. Viene del jacobiano del cambio, y tiene una explicación geométrica simple: un rectangulito en polares de lados dr y dθ no es un rectángulo de área drdθ, sino un trozo de corona de área rdrdθ, porque el arco mide rdθ y crece al alejarse del centro."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t12-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La celda cuadrada de (u,v) se transforma en un paralelogramo en (x,y); |J| mide cuánto cambia su área. Olvidarlo es el error más común.",
+"say": "Mira esta figura del tema. La celda cuadrada de (u,v) se transforma en un paralelogramo en (x,y); |J| mide cuánto cambia su área. Olvidarlo es el error más común."
+},
+{
+"t": "mapa",
+"head": "Coordenadas polares: cuándo y…",
 "items": [
 "La r del elemento de área es obligatoria: y es el error más repetido del tema.",
-"Viene del jacobiano del cambio, y tiene una explicación geométrica simple: un rectangulito en…",
-"El ejemplo que justifica el método.: La integral iint e^{-(x^{2}+y^{2})}dA sobre el disco…"
+"Viene del jacobiano del cambio, y tiene una explicación geométrica simple: un…",
+"El ejemplo que justifica el método.: La integral iint e^{-(x^{2}+y^{2})}dA…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la r del elemento de área es obligatoria: y es el error más repetido del tema. La segunda: viene del jacobiano del cambio, y tiene una explicación geométrica simple: un rectangulito en polares de lados dr y dθ no es un rectángulo de área drdθ, sino un trozo de corona de área rdrdθ, porque el arco mide rdθ y crece al alejarse del centro. Y la tercera: el ejemplo que justifica el método.: La integral iint e^{-(x^{2}+y^{2})}dA sobre el disco unidad es inabordable en cartesianas."
+"say": "La primera idea es esta: la r del elemento de área es obligatoria: y es el error más repetido del tema. La segunda: viene del jacobiano del cambio, y tiene una explicación geométrica simple: un rectangulito en polares de lados dr y dθ no es un rectángulo de área drdθ, sino un trozo de corona de área rdrdθ, porque el arco mide rdθ y crece al alejarse del centro. Y la tercera: el ejemplo que justifica el método.: La integral iint e^{-(x^{2}+y^{2})}dA sobre el disco unidad es inabordable en cartesianas.",
+"_head": "En pocas ideas",
+"_items": [
+"La r del elemento de área es obligatoria: y es el error más repetido del tema.",
+"Viene del jacobiano del cambio, y tiene una explicación geométrica simple: un rectangulito en…",
+"El ejemplo que justifica el método.: La integral iint e^{-(x^{2}+y^{2})}dA sobre el disco…"
+]
 },
 {
 "t": "end",
@@ -4583,16 +5179,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Enero 2015) iint_{Ω} x√(1-x^{2}-y^{2})dydx, Ω={x^{2}+y^{2}≤1,x≥0,y≥0}. (Enero 2014) iiint_{Ω}(x^{2}+y^{2}+z^{2}) con Ω={x^{2}+y^{2}≤1, 0≤ z≤1}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Enero 2015) iint_{Ω} x√(1-x^{2}-y^{2})dydx, Ω={x^{2}+y^{2}≤1,x≥0,y≥0}.",
+"Enunciado (Enero 2015) iint_{Ω} x√(1-x^{2}-y^{2})dydx…",
 "(Enero 2014) iiint_{Ω}(x^{2}+y^{2}+z^{2}) con Ω={x^{2}+y^{2}≤1, 0≤ z≤1}.",
-"(Junio 2015) iint_{Ω} xy, Ω={0≤ y≤ x+2, 4x^{2}+9y^{2}≤36}. ✓ Ver solución paso a paso 1)…"
+"(Junio 2015) iint_{Ω} xy, Ω={0≤ y≤ x+2, 4x^{2}+9y^{2}≤36}. ✓ Ver solución paso…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Enero 2015) iint_{Ω} x√(1-x^{2}-y^{2})dydx, Ω={x^{2}+y^{2}≤1,x≥0,y≥0}. La segunda: (Enero 2014) iiint_{Ω}(x^{2}+y^{2}+z^{2}) con Ω={x^{2}+y^{2}≤1, 0≤ z≤1}. Y la tercera: (Junio 2015) iint_{Ω} xy, Ω={0≤ y≤ x+2, 4x^{2}+9y^{2}≤36}. ✓ Ver solución paso a paso 1) Polares: ∫_{0}^{π/2}∫_{0}^{1} rcosθ√(1-r^{2})rdrdθ=1·π/16=π/16."
+"say": "La primera idea es esta: enunciado (Enero 2015) iint_{Ω} x√(1-x^{2}-y^{2})dydx, Ω={x^{2}+y^{2}≤1,x≥0,y≥0}. La segunda: (Enero 2014) iiint_{Ω}(x^{2}+y^{2}+z^{2}) con Ω={x^{2}+y^{2}≤1, 0≤ z≤1}. Y la tercera: (Junio 2015) iint_{Ω} xy, Ω={0≤ y≤ x+2, 4x^{2}+9y^{2}≤36}. ✓ Ver solución paso a paso 1) Polares: ∫_{0}^{π/2}∫_{0}^{1} rcosθ√(1-r^{2})rdrdθ=1·π/16=π/16.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Enero 2015) iint_{Ω} x√(1-x^{2}-y^{2})dydx, Ω={x^{2}+y^{2}≤1,x≥0,y≥0}.",
+"(Enero 2014) iiint_{Ω}(x^{2}+y^{2}+z^{2}) con Ω={x^{2}+y^{2}≤1, 0≤ z≤1}.",
+"(Junio 2015) iint_{Ω} xy, Ω={0≤ y≤ x+2, 4x^{2}+9y^{2}≤36}. ✓ Ver solución paso a paso 1)…"
+]
 },
 {
 "t": "end",
@@ -4622,16 +5224,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de ecuaciones diferenciales. Objetivo: Clasificar y resolver EDO de primer orden: variables separadas, homogéneas, lineales, Bernoulli y exactas; y lineales de orden superior con coeficientes constantes. Una EDO de primer orden y'=f(x,y) tiene una familia de soluciones con una constante; una condición inicial fija la curva."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t13-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Una EDO de orden 1 tiene una familia con una constante; con una condición inicial queda una sola curva. Crecimiento, desintegración o enfriamiento…",
+"say": "Mira esta figura del tema. Una EDO de orden 1 tiene una familia con una constante; con una condición inicial queda una sola curva. Crecimiento, desintegración o enfriamiento son este mismo patrón."
+},
+{
+"t": "mapa",
+"head": "Ecuaciones diferenciales",
 "items": [
-"Objetivo: Clasificar y resolver EDO de primer orden: variables separadas, homogéneas…",
-"Una EDO de primer orden y'=f(x,y) tiene una familia de soluciones con una constante; una…",
+"Objetivo: Clasificar y resolver EDO de primer orden: variables separadas…",
+"Una EDO de primer orden y'=f(x,y) tiene una familia de soluciones con una…",
 "Clasificar bien es el 80 % del problema."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Clasificar y resolver EDO de primer orden: variables separadas, homogéneas, lineales, Bernoulli y exactas; y lineales de orden superior con coeficientes constantes. La segunda: una EDO de primer orden y'=f(x,y) tiene una familia de soluciones con una constante; una condición inicial fija la curva. Y la tercera: clasificar bien es el 80 % del problema."
+"say": "La primera idea es esta: objetivo: Clasificar y resolver EDO de primer orden: variables separadas, homogéneas, lineales, Bernoulli y exactas; y lineales de orden superior con coeficientes constantes. La segunda: una EDO de primer orden y'=f(x,y) tiene una familia de soluciones con una constante; una condición inicial fija la curva. Y la tercera: clasificar bien es el 80 % del problema.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Clasificar y resolver EDO de primer orden: variables separadas, homogéneas…",
+"Una EDO de primer orden y'=f(x,y) tiene una familia de soluciones con una constante; una…",
+"Clasificar bien es el 80 % del problema."
+]
 },
 {
 "t": "end",
@@ -4661,16 +5277,22 @@ window.REELS = [
 "say": "Vamos con qué es una ecuación diferencial. Una ecuación normal tiene por incógnita un número. Resolverla es encontrar todas las funciones que la cumplen."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es una ecuación diferencial",
 "items": [
 "Una ecuación normal tiene por incógnita un número .",
 "Resolverla es encontrar todas las funciones que la cumplen.",
-"Normalmente hay infinitas, que forman la solución general con tantas constantes arbitrarias…"
+"Normalmente hay infinitas, que forman la solución general con tantas constantes…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una ecuación normal tiene por incógnita un número. La segunda: resolverla es encontrar todas las funciones que la cumplen. Y la tercera: normalmente hay infinitas, que forman la solución general con tantas constantes arbitrarias como el orden de la ecuación."
+"say": "La primera idea es esta: una ecuación normal tiene por incógnita un número. La segunda: resolverla es encontrar todas las funciones que la cumplen. Y la tercera: normalmente hay infinitas, que forman la solución general con tantas constantes arbitrarias como el orden de la ecuación.",
+"_head": "En pocas ideas",
+"_items": [
+"Una ecuación normal tiene por incógnita un número .",
+"Resolverla es encontrar todas las funciones que la cumplen.",
+"Normalmente hay infinitas, que forman la solución general con tantas constantes arbitrarias…"
+]
 },
 {
 "t": "end",
@@ -4700,16 +5322,22 @@ window.REELS = [
 "say": "Vamos con las tres de primer orden que hay que reconocer. El orden en que hay que intentarlo.: Primero mira si es separable, que es lo más fácil. Si no, mira si es lineal, que se reconoce porque la y y la y' aparecen a la primera potencia y sin multiplicarse entre sí."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las tres de primer orden que…",
 "items": [
-"1 · Variables separables.: Se reconoce porque se puede escribir como y'=f(x)g(y).",
+"1 · Variables separables.: Se reconoce porque se puede escribir como…",
 "2 · Lineal de primer orden: , y'+P(x)y=Q(x).",
 "3 · Exacta.: De la forma Mdx+Ndy=0 con ∂ M/∂ y=∂ N/∂ x."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: 1 · Variables separables.: Se reconoce porque se puede escribir como y'=f(x)g(y). La segunda: 2 · Lineal de primer orden:, y'+P(x)y=Q(x). Y la tercera: 3 · Exacta.: De la forma Mdx+Ndy=0 con ∂ M/∂ y=∂ N/∂ x."
+"say": "La primera idea es esta: 1 · Variables separables.: Se reconoce porque se puede escribir como y'=f(x)g(y). La segunda: 2 · Lineal de primer orden:, y'+P(x)y=Q(x). Y la tercera: 3 · Exacta.: De la forma Mdx+Ndy=0 con ∂ M/∂ y=∂ N/∂ x.",
+"_head": "En pocas ideas",
+"_items": [
+"1 · Variables separables.: Se reconoce porque se puede escribir como y'=f(x)g(y).",
+"2 · Lineal de primer orden: , y'+P(x)y=Q(x).",
+"3 · Exacta.: De la forma Mdx+Ndy=0 con ∂ M/∂ y=∂ N/∂ x."
+]
 },
 {
 "t": "end",
@@ -4739,16 +5367,22 @@ window.REELS = [
 "say": "Vamos con lineales de segundo orden con coeficientes constantes. Son las que aparecen en vibraciones y circuitos, y tienen un método completamente mecánico. Homogénea:, ay''+by'+cy=0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lineales de segundo orden con…",
 "items": [
-"Son las que aparecen en vibraciones y circuitos, y tienen un método completamente mecánico.",
+"Son las que aparecen en vibraciones y circuitos, y tienen un método…",
 "Homogénea: , ay''+by'+cy=0.",
 "Se prueba y=e^{rx}, lo que lleva a la ecuación característica ar^{2}+br+c=0."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: son las que aparecen en vibraciones y circuitos, y tienen un método completamente mecánico. La segunda: homogénea:, ay''+by'+cy=0. Y la tercera: se prueba y=e^{rx}, lo que lleva a la ecuación característica ar^{2}+br+c=0."
+"say": "La primera idea es esta: son las que aparecen en vibraciones y circuitos, y tienen un método completamente mecánico. La segunda: homogénea:, ay''+by'+cy=0. Y la tercera: se prueba y=e^{rx}, lo que lleva a la ecuación característica ar^{2}+br+c=0.",
+"_head": "En pocas ideas",
+"_items": [
+"Son las que aparecen en vibraciones y circuitos, y tienen un método completamente mecánico.",
+"Homogénea: , ay''+by'+cy=0.",
+"Se prueba y=e^{rx}, lo que lleva a la ecuación característica ar^{2}+br+c=0."
+]
 },
 {
 "t": "end",
@@ -4776,6 +5410,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con primer orden: cómo reconocer el tipo."
+},
+{
+"t": "img",
+"src": "reels-img/t13-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano."
 },
 {
 "t": "tex",
@@ -4897,6 +5539,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t13-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En este orden se prueba casi siempre: separable, homogénea, exacta, lineal, Bernoulli. Identificar el tipo antes de calcular ahorra la mitad del…",
+"say": "Mira esta figura del tema. En este orden se prueba casi siempre: separable, homogénea, exacta, lineal, Bernoulli. Identificar el tipo antes de calcular ahorra la mitad del tiempo."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -4944,16 +5594,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Junio 2015, problema 5) xy+y^{2}+x^{2}+y'x^{2}=0. (Enero 2014) y'+2xy=2xe^{-x^{2}}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado (Junio 2015, problema 5) xy+y^{2}+x^{2}+y'x^{2}=0.",
 "(Enero 2014) y'+2xy=2xe^{-x^{2}}.",
-"(Enero 2015) 3x+y-2+y'(x-2)=0. ✓ Ver solución paso a paso 1) y'=-(x^{2}+xy+y^{2})/(x^{2})…"
+"(Enero 2015) 3x+y-2+y'(x-2)=0. ✓ Ver solución paso a paso 1)…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Junio 2015, problema 5) xy+y^{2}+x^{2}+y'x^{2}=0. La segunda: (Enero 2014) y'+2xy=2xe^{-x^{2}}. Y la tercera: (Enero 2015) 3x+y-2+y'(x-2)=0. ✓ Ver solución paso a paso 1) y'=-(x^{2}+xy+y^{2})/(x^{2}), homogénea. y=ux: u+xu'=-(1+u+u^{2})⇒ xu'=-(u+1)^{2}⇒∫du/((u+1)^{2})=-∫dx/x⇒-1/(u+1)=-ln|x|+C."
+"say": "La primera idea es esta: enunciado (Junio 2015, problema 5) xy+y^{2}+x^{2}+y'x^{2}=0. La segunda: (Enero 2014) y'+2xy=2xe^{-x^{2}}. Y la tercera: (Enero 2015) 3x+y-2+y'(x-2)=0. ✓ Ver solución paso a paso 1) y'=-(x^{2}+xy+y^{2})/(x^{2}), homogénea. y=ux: u+xu'=-(1+u+u^{2})⇒ xu'=-(u+1)^{2}⇒∫du/((u+1)^{2})=-∫dx/x⇒-1/(u+1)=-ln|x|+C.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Junio 2015, problema 5) xy+y^{2}+x^{2}+y'x^{2}=0.",
+"(Enero 2014) y'+2xy=2xe^{-x^{2}}.",
+"(Enero 2015) 3x+y-2+y'(x-2)=0. ✓ Ver solución paso a paso 1) y'=-(x^{2}+xy+y^{2})/(x^{2})…"
+]
 },
 {
 "t": "end",

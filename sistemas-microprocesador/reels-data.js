@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de el microcontrolador PIC16F84A. Objetivo: conocer la arquitectura del PIC, su mapa de memoria, los registros de función especial y el ciclo de instrucción."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,22 @@ window.REELS = [
 "say": "Vamos con qué es un microcontrolador y cómo trabaja. Un microcontrolador es un computador completo en un solo chip: CPU, memoria de programa (Flash), memoria de datos (RAM), memoria EEPROM, temporizadores y puertas de entrada/salida. El PIC16F84A tiene arquitectura Harvard : programa y datos están en memorias y buses separados, por eso una instrucción (14 bits) se lee a la vez que se trabaja con un dato (8 bits)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es un microcontrolador y…",
 "items": [
-"Un microcontrolador es un computador completo en un solo chip: CPU, memoria de programa…",
-"El PIC16F84A tiene arquitectura Harvard : programa y datos están en memorias y buses…",
-"Un ciclo de instrucción (CI) son 4 ciclos de reloj: T_{CI}=4/F_{osc}, con F_{osc}=4 MHz da 1…"
+"Un microcontrolador es un computador completo en un solo chip: CPU, memoria de…",
+"El PIC16F84A tiene arquitectura Harvard : programa y datos están en memorias y…",
+"Un ciclo de instrucción (CI) son 4 ciclos de reloj: T_{CI}=4/F_{osc}, con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un microcontrolador es un computador completo en un solo chip: CPU, memoria de programa (Flash), memoria de datos (RAM), memoria EEPROM, temporizadores y puertas de entrada/salida. La segunda: el PIC16F84A tiene arquitectura Harvard : programa y datos están en memorias y buses separados, por eso una instrucción (14 bits) se lee a la vez que se trabaja con un dato (8 bits). Y la tercera: un ciclo de instrucción (CI) son 4 ciclos de reloj: T_{CI}=4/F_{osc}, con F_{osc}=4 MHz da 1 µs por instrucción."
+"say": "La primera idea es esta: un microcontrolador es un computador completo en un solo chip: CPU, memoria de programa (Flash), memoria de datos (RAM), memoria EEPROM, temporizadores y puertas de entrada/salida. La segunda: el PIC16F84A tiene arquitectura Harvard : programa y datos están en memorias y buses separados, por eso una instrucción (14 bits) se lee a la vez que se trabaja con un dato (8 bits). Y la tercera: un ciclo de instrucción (CI) son 4 ciclos de reloj: T_{CI}=4/F_{osc}, con F_{osc}=4 MHz da 1 µs por instrucción.",
+"_head": "En pocas ideas",
+"_items": [
+"Un microcontrolador es un computador completo en un solo chip: CPU, memoria de programa…",
+"El PIC16F84A tiene arquitectura Harvard : programa y datos están en memorias y buses…",
+"Un ciclo de instrucción (CI) son 4 ciclos de reloj: T_{CI}=4/F_{osc}, con F_{osc}=4 MHz da 1…"
+]
 },
 {
 "t": "end",
@@ -95,16 +109,22 @@ window.REELS = [
 "say": "Vamos con los dos bancos y el registro STATUS. Los registros de control (como TRISA/TRISB u OPTION) viven en el banco 1, y los de uso diario (PORTA, PORTB, TMR0, STATUS) en el banco 0. Se elige banco con el bit RP0 del registro STATUS: bsf STATUS,RP0 pasa al banco 1 y bcf STATUS,RP0 vuelve al 0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Los dos bancos y el registro…",
 "items": [
-"Los registros de control (como TRISA/TRISB u OPTION) viven en el banco 1 , y los de uso diario…",
-"Se elige banco con el bit RP0 del registro STATUS: bsf STATUS,RP0 pasa al banco 1 y bcf…",
-"Olvidarlo es el error más común: escribes en el registro equivocado y el programa «no hace…"
+"Los registros de control (como TRISA/TRISB u OPTION) viven en el banco 1 , y…",
+"Se elige banco con el bit RP0 del registro STATUS: bsf STATUS,RP0 pasa al banco…",
+"Olvidarlo es el error más común: escribes en el registro equivocado y el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los registros de control (como TRISA/TRISB u OPTION) viven en el banco 1, y los de uso diario (PORTA, PORTB, TMR0, STATUS) en el banco 0. La segunda: se elige banco con el bit RP0 del registro STATUS: bsf STATUS,RP0 pasa al banco 1 y bcf STATUS,RP0 vuelve al 0. Y la tercera: olvidarlo es el error más común: escribes en el registro equivocado y el programa «no hace nada»."
+"say": "La primera idea es esta: los registros de control (como TRISA/TRISB u OPTION) viven en el banco 1, y los de uso diario (PORTA, PORTB, TMR0, STATUS) en el banco 0. La segunda: se elige banco con el bit RP0 del registro STATUS: bsf STATUS,RP0 pasa al banco 1 y bcf STATUS,RP0 vuelve al 0. Y la tercera: olvidarlo es el error más común: escribes en el registro equivocado y el programa «no hace nada».",
+"_head": "En pocas ideas",
+"_items": [
+"Los registros de control (como TRISA/TRISB u OPTION) viven en el banco 1 , y los de uso diario…",
+"Se elige banco con el bit RP0 del registro STATUS: bsf STATUS,RP0 pasa al banco 1 y bcf…",
+"Olvidarlo es el error más común: escribes en el registro equivocado y el programa «no hace…"
+]
 },
 {
 "t": "end",
@@ -173,15 +193,20 @@ window.REELS = [
 "say": "Vamos con arquitectura Harvard. El PIC16F84A usa arquitectura Harvard : memoria de programa y de datos separadas, con buses distintos. Así puede leer la siguiente instrucción mientras ejecuta la actual."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Arquitectura Harvard",
 "items": [
-"El PIC16F84A usa arquitectura Harvard : memoria de programa y de datos separadas, con buses…",
+"El PIC16F84A usa arquitectura Harvard : memoria de programa y de datos…",
 "Así puede leer la siguiente instrucción mientras ejecuta la actual."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el PIC16F84A usa arquitectura Harvard : memoria de programa y de datos separadas, con buses distintos. La segunda: así puede leer la siguiente instrucción mientras ejecuta la actual."
+"say": "La primera idea es esta: el PIC16F84A usa arquitectura Harvard : memoria de programa y de datos separadas, con buses distintos. La segunda: así puede leer la siguiente instrucción mientras ejecuta la actual.",
+"_head": "En pocas ideas",
+"_items": [
+"El PIC16F84A usa arquitectura Harvard : memoria de programa y de datos separadas, con buses…",
+"Así puede leer la siguiente instrucción mientras ejecuta la actual."
+]
 },
 {
 "t": "text",
@@ -344,16 +369,22 @@ window.REELS = [
 "say": "Vamos con cómo leer una instrucción. Cada instrucción del PIC16F84A tiene un nombre (mnemónico) y operandos. Dos ideas lo explican casi todo: W es el registro de trabajo (el «acumulador») y f es un registro de la memoria de datos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo leer una instrucción",
 "items": [
 "Cada instrucción del PIC16F84A tiene un nombre (mnemónico) y operandos.",
-"Dos ideas lo explican casi todo: W es el registro de trabajo (el «acumulador») y f es un…",
+"Dos ideas lo explican casi todo: W es el registro de trabajo (el «acumulador»)…",
 "En las instrucciones con destino, ,0 deja el resultado en W y ,1 lo deja en f."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada instrucción del PIC16F84A tiene un nombre (mnemónico) y operandos. La segunda: dos ideas lo explican casi todo: W es el registro de trabajo (el «acumulador») y f es un registro de la memoria de datos. Y la tercera: en las instrucciones con destino,,0 deja el resultado en W y,1 lo deja en f."
+"say": "La primera idea es esta: cada instrucción del PIC16F84A tiene un nombre (mnemónico) y operandos. La segunda: dos ideas lo explican casi todo: W es el registro de trabajo (el «acumulador») y f es un registro de la memoria de datos. Y la tercera: en las instrucciones con destino,,0 deja el resultado en W y,1 lo deja en f.",
+"_head": "En pocas ideas",
+"_items": [
+"Cada instrucción del PIC16F84A tiene un nombre (mnemónico) y operandos.",
+"Dos ideas lo explican casi todo: W es el registro de trabajo (el «acumulador») y f es un…",
+"En las instrucciones con destino, ,0 deja el resultado en W y ,1 lo deja en f."
+]
 },
 {
 "t": "end",
@@ -383,16 +414,22 @@ window.REELS = [
 "say": "Vamos con estructura de un programa y saltos condicionales. Un programa típico tiene: cabecera ( list, include, definición de variables con equ ), org 0x00 (vector de reinicio), la configuración (puertos), el programa principal en bucle y las subrutinas (que acaban en return ). La siguiente instrucción suele ser un goto."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estructura de un programa y…",
 "items": [
-"Un programa típico tiene: cabecera ( list , include , definición de variables con equ ), org…",
-"No hay instrucciones de «si»: el salto condicional se hace en dos pasos: una instrucción que…",
+"Un programa típico tiene: cabecera ( list , include , definición de variables…",
+"No hay instrucciones de «si»: el salto condicional se hace en dos pasos: una…",
 "La siguiente instrucción suele ser un goto ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un programa típico tiene: cabecera ( list, include, definición de variables con equ ), org 0x00 (vector de reinicio), la configuración (puertos), el programa principal en bucle y las subrutinas (que acaban en return ). La segunda: no hay instrucciones de «si»: el salto condicional se hace en dos pasos: una instrucción que modifica una bandera (o la comprobación de un bit) y luego una que salta la siguiente según el valor. btfsc f,b salta si el bit b está a 0 ( clear ) y btfss si está a 1 ( set ); decfsz decrementa y salta si el resultado es 0 (bucles). Y la tercera: la siguiente instrucción suele ser un goto."
+"say": "La primera idea es esta: un programa típico tiene: cabecera ( list, include, definición de variables con equ ), org 0x00 (vector de reinicio), la configuración (puertos), el programa principal en bucle y las subrutinas (que acaban en return ). La segunda: no hay instrucciones de «si»: el salto condicional se hace en dos pasos: una instrucción que modifica una bandera (o la comprobación de un bit) y luego una que salta la siguiente según el valor. btfsc f,b salta si el bit b está a 0 ( clear ) y btfss si está a 1 ( set ); decfsz decrementa y salta si el resultado es 0 (bucles). Y la tercera: la siguiente instrucción suele ser un goto.",
+"_head": "En pocas ideas",
+"_items": [
+"Un programa típico tiene: cabecera ( list , include , definición de variables con equ ), org…",
+"No hay instrucciones de «si»: el salto condicional se hace en dos pasos: una instrucción que…",
+"La siguiente instrucción suele ser un goto ."
+]
 },
 {
 "t": "end",
@@ -516,6 +553,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · El repertorio de instrucciones y…."
 },
 {
+"t": "img",
+"src": "reels-img/t2-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -564,6 +609,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de operaciones aritméticas y lógicas: comparaciones y máscaras. Objetivo: comparar valores con las banderas de STATUS y usar máscaras para aislar, forzar o invertir bits sin tocar los demás."
 },
 {
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -604,16 +657,22 @@ window.REELS = [
 "say": "Vamos con comparar sin instrucción de comparar. El PIC no tiene cmp. Para comparar VAR con una constante k: movlw k y subwf VAR,0, que calcula VAR-k en W (sin tocar VAR)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Comparar sin instrucción de…",
 "items": [
 "El PIC no tiene cmp .",
-"Para comparar VAR con una constante k: movlw k y subwf VAR,0 , que calcula VAR-k en W (sin…",
-"Después, las banderas responden a todas las preguntas: Z = 1 si VAR=k; C = 1 si VAR≥ k (no…"
+"Para comparar VAR con una constante k: movlw k y subwf VAR,0 , que calcula…",
+"Después, las banderas responden a todas las preguntas: Z = 1 si VAR=k; C = 1 si…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el PIC no tiene cmp. La segunda: para comparar VAR con una constante k: movlw k y subwf VAR,0, que calcula VAR-k en W (sin tocar VAR). Y la tercera: después, las banderas responden a todas las preguntas: Z = 1 si VAR=k; C = 1 si VAR≥ k (no hubo préstamo); C = 0 si VAR k es «C = 1 y Z = 0»; VAR≤ k es «C = 0 o Z = 1»."
+"say": "La primera idea es esta: el PIC no tiene cmp. La segunda: para comparar VAR con una constante k: movlw k y subwf VAR,0, que calcula VAR-k en W (sin tocar VAR). Y la tercera: después, las banderas responden a todas las preguntas: Z = 1 si VAR=k; C = 1 si VAR≥ k (no hubo préstamo); C = 0 si VAR k es «C = 1 y Z = 0»; VAR≤ k es «C = 0 o Z = 1».",
+"_head": "En pocas ideas",
+"_items": [
+"El PIC no tiene cmp .",
+"Para comparar VAR con una constante k: movlw k y subwf VAR,0 , que calcula VAR-k en W (sin…",
+"Después, las banderas responden a todas las preguntas: Z = 1 si VAR=k; C = 1 si VAR≥ k (no…"
+]
 },
 {
 "t": "end",
@@ -643,16 +702,22 @@ window.REELS = [
 "say": "Vamos con máscaras: AND, OR y XOR sobre bits concretos. Una máscara es una constante con la que operas un registro para tocar solo ciertos bits. AND con 1 conserva el bit y con 0 lo borra: sirve para aislar o borrar bits ( andlw b'00001111' deja el nibble bajo)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Máscaras: AND, OR y XOR sobre…",
 "items": [
-"Una máscara es una constante con la que operas un registro para tocar solo ciertos bits.",
-"AND con 1 conserva el bit y con 0 lo borra: sirve para aislar o borrar bits ( andlw…",
+"Una máscara es una constante con la que operas un registro para tocar solo…",
+"AND con 1 conserva el bit y con 0 lo borra: sirve para aislar o borrar bits (…",
 "OR con 1 fuerza el bit a 1 y con 0 lo deja como está: sirve para activar bits."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una máscara es una constante con la que operas un registro para tocar solo ciertos bits. La segunda: AND con 1 conserva el bit y con 0 lo borra: sirve para aislar o borrar bits ( andlw b'00001111' deja el nibble bajo). Y la tercera: OR con 1 fuerza el bit a 1 y con 0 lo deja como está: sirve para activar bits."
+"say": "La primera idea es esta: una máscara es una constante con la que operas un registro para tocar solo ciertos bits. La segunda: AND con 1 conserva el bit y con 0 lo borra: sirve para aislar o borrar bits ( andlw b'00001111' deja el nibble bajo). Y la tercera: OR con 1 fuerza el bit a 1 y con 0 lo deja como está: sirve para activar bits.",
+"_head": "En pocas ideas",
+"_items": [
+"Una máscara es una constante con la que operas un registro para tocar solo ciertos bits.",
+"AND con 1 conserva el bit y con 0 lo borra: sirve para aislar o borrar bits ( andlw…",
+"OR con 1 fuerza el bit a 1 y con 0 lo deja como está: sirve para activar bits."
+]
 },
 {
 "t": "end",
@@ -737,15 +802,20 @@ window.REELS = [
 "say": "Vamos con lógica. Las operaciones AND, OR y XOR trabajan bit a bit. Se usan para enmascarar bits y comprobar o cambiar un estado concreto de un puerto."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lógica",
 "items": [
 "Las operaciones AND, OR y XOR trabajan bit a bit.",
-"Se usan para enmascarar bits y comprobar o cambiar un estado concreto de un puerto."
+"Se usan para enmascarar bits y comprobar o cambiar un estado concreto de un…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: las operaciones AND, OR y XOR trabajan bit a bit. La segunda: se usan para enmascarar bits y comprobar o cambiar un estado concreto de un puerto."
+"say": "La primera idea es esta: las operaciones AND, OR y XOR trabajan bit a bit. La segunda: se usan para enmascarar bits y comprobar o cambiar un estado concreto de un puerto.",
+"_head": "En pocas ideas",
+"_items": [
+"Las operaciones AND, OR y XOR trabajan bit a bit.",
+"Se usan para enmascarar bits y comprobar o cambiar un estado concreto de un puerto."
+]
 },
 {
 "t": "end",
@@ -862,16 +932,30 @@ window.REELS = [
 "say": "Vamos con retardos contando ciclos. La forma más simple de esperar un tiempo es gastar ciclos : un bucle que no hace nada útil. Conociendo T_{CI}, el tiempo es t=N_{CI}· T_{CI} y todo se reduce a contar cuántos ciclos cuesta el código."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se suman los ciclos de cada instrucción y se despeja N.",
+"say": "Mira esta figura del tema. Sube el paso: se suman los ciclos de cada instrucción y se despeja N."
+},
+{
+"t": "mapa",
+"head": "Retardos contando ciclos",
 "items": [
-"La forma más simple de esperar un tiempo es gastar ciclos : un bucle que no hace nada útil.",
-"Conociendo T_{CI}, el tiempo es t=N_{CI}· T_{CI} y todo se reduce a contar cuántos ciclos…",
-"Reglas para no fallar: (1) una instrucción normal cuesta 1 CI; salto/llamada/retorno, 2 CI…"
+"La forma más simple de esperar un tiempo es gastar ciclos : un bucle que no…",
+"Conociendo T_{CI}, el tiempo es t=N_{CI}· T_{CI} y todo se reduce a contar…",
+"Reglas para no fallar: (1) una instrucción normal cuesta 1 CI…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la forma más simple de esperar un tiempo es gastar ciclos : un bucle que no hace nada útil. La segunda: conociendo T_{CI}, el tiempo es t=N_{CI}· T_{CI} y todo se reduce a contar cuántos ciclos cuesta el código. Y la tercera: reglas para no fallar: (1) una instrucción normal cuesta 1 CI; salto/llamada/retorno, 2 CI; (2) decfsz cuesta 1 CI cuando no salta y 2 cuando salta (en la última vuelta); (3) con la variable cargada a n, el bucle recorre completo n-1 veces (decfsz 1 + goto 2) y en la última vuelta el decfsz cuesta 2 y no hay goto."
+"say": "La primera idea es esta: la forma más simple de esperar un tiempo es gastar ciclos : un bucle que no hace nada útil. La segunda: conociendo T_{CI}, el tiempo es t=N_{CI}· T_{CI} y todo se reduce a contar cuántos ciclos cuesta el código. Y la tercera: reglas para no fallar: (1) una instrucción normal cuesta 1 CI; salto/llamada/retorno, 2 CI; (2) decfsz cuesta 1 CI cuando no salta y 2 cuando salta (en la última vuelta); (3) con la variable cargada a n, el bucle recorre completo n-1 veces (decfsz 1 + goto 2) y en la última vuelta el decfsz cuesta 2 y no hay goto.",
+"_head": "En pocas ideas",
+"_items": [
+"La forma más simple de esperar un tiempo es gastar ciclos : un bucle que no hace nada útil.",
+"Conociendo T_{CI}, el tiempo es t=N_{CI}· T_{CI} y todo se reduce a contar cuántos ciclos…",
+"Reglas para no fallar: (1) una instrucción normal cuesta 1 CI; salto/llamada/retorno, 2 CI…"
+]
 },
 {
 "t": "end",
@@ -901,16 +985,22 @@ window.REELS = [
 "say": "Vamos con diseñar un retardo con dos bucles. Con un bucle interior de n vueltas dentro de otro exterior de m vueltas, el coste es N=(3n+4)m+6 CI (el 6 son las cargas iniciales y el retorno). Para un tiempo objetivo t: N_{CI}=t/T_{CI}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Diseñar un retardo con dos…",
 "items": [
-"Con un bucle interior de n vueltas dentro de otro exterior de m vueltas, el coste es…",
+"Con un bucle interior de n vueltas dentro de otro exterior de m vueltas, el…",
 "Para un tiempo objetivo t: N_{CI}=t/T_{CI}.",
-"Elige un n cómodo, despeja m≈(N_{CI}-6)/(3n+4) y redondea ; el error es el que sale de…"
+"Elige un n cómodo, despeja m≈(N_{CI}-6)/(3n+4) y redondea ; el error es el que…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con un bucle interior de n vueltas dentro de otro exterior de m vueltas, el coste es N=(3n+4)m+6 CI (el 6 son las cargas iniciales y el retorno). La segunda: para un tiempo objetivo t: N_{CI}=t/T_{CI}. Y la tercera: elige un n cómodo, despeja m≈(N_{CI}-6)/(3n+4) y redondea; el error es el que sale de redondear."
+"say": "La primera idea es esta: con un bucle interior de n vueltas dentro de otro exterior de m vueltas, el coste es N=(3n+4)m+6 CI (el 6 son las cargas iniciales y el retorno). La segunda: para un tiempo objetivo t: N_{CI}=t/T_{CI}. Y la tercera: elige un n cómodo, despeja m≈(N_{CI}-6)/(3n+4) y redondea; el error es el que sale de redondear.",
+"_head": "En pocas ideas",
+"_items": [
+"Con un bucle interior de n vueltas dentro de otro exterior de m vueltas, el coste es…",
+"Para un tiempo objetivo t: N_{CI}=t/T_{CI}.",
+"Elige un n cómodo, despeja m≈(N_{CI}-6)/(3n+4) y redondea ; el error es el que sale de…"
+]
 },
 {
 "t": "end",
@@ -984,6 +1074,14 @@ window.REELS = [
 "d": 6,
 "cap": "Es la rutina Delay de referencia de la asignatura.",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Gestión del tiempo por cuenta de…. Base de todo: Bucle simple con una variable cargada a n: movlw d'n'; 1 CI movwf VAR; 1 CI Atras decfsz VAR,1; 1 CI (2 en la última vuelta) goto Atras; 2 CI (no se ejecuta la última) return; 2 CI Con n=82: N=3·82+3=249 CI, es decir 249 µs a 4 MHz. Es la rutina Delay de referencia de la asignatura."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1085,16 +1183,22 @@ window.REELS = [
 "say": "Vamos con retardo por bucle: de los microsegundos al valor del contador. Para generar un retardo exacto sin temporizador se cuentan ciclos de instrucción; este ejemplo calcula el valor del contador. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Retardo por bucle: de los…",
 "items": [
-"Para generar un retardo exacto sin temporizador se cuentan ciclos de instrucción; este ejemplo…",
+"Para generar un retardo exacto sin temporizador se cuentan ciclos de…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para generar un retardo exacto sin temporizador se cuentan ciclos de instrucción; este ejemplo calcula el valor del contador. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: para generar un retardo exacto sin temporizador se cuentan ciclos de instrucción; este ejemplo calcula el valor del contador. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Para generar un retardo exacto sin temporizador se cuentan ciclos de instrucción; este ejemplo…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1164,16 +1268,30 @@ window.REELS = [
 "say": "Vamos con el TMR0: un contador que se desborda. El TMR0 es un contador de 8 bits que se incrementa solo, sin que el programa tenga que hacer nada. Cuenta ciclos de instrucción (modo temporizador ) o pulsos externos por RA4 (modo contador )."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "El TMR0: un contador que se…",
 "items": [
-"El TMR0 es un contador de 8 bits que se incrementa solo, sin que el programa tenga que hacer…",
-"Cuenta ciclos de instrucción (modo temporizador ) o pulsos externos por RA4 (modo contador ).",
-"Cuando pasa de 255 a 0 se produce un desbordamiento y se activa la bandera T0IF ."
+"El TMR0 es un contador de 8 bits que se incrementa solo, sin que el programa…",
+"Cuenta ciclos de instrucción (modo temporizador ) o pulsos externos por RA4…",
+"Cuando pasa de 255 a 0 se produce un desbordamiento y se activa la bandera T0IF…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el TMR0 es un contador de 8 bits que se incrementa solo, sin que el programa tenga que hacer nada. La segunda: cuenta ciclos de instrucción (modo temporizador ) o pulsos externos por RA4 (modo contador ). Y la tercera: cuando pasa de 255 a 0 se produce un desbordamiento y se activa la bandera T0IF."
+"say": "La primera idea es esta: el TMR0 es un contador de 8 bits que se incrementa solo, sin que el programa tenga que hacer nada. La segunda: cuenta ciclos de instrucción (modo temporizador ) o pulsos externos por RA4 (modo contador ). Y la tercera: cuando pasa de 255 a 0 se produce un desbordamiento y se activa la bandera T0IF.",
+"_head": "En pocas ideas",
+"_items": [
+"El TMR0 es un contador de 8 bits que se incrementa solo, sin que el programa tenga que hacer…",
+"Cuenta ciclos de instrucción (modo temporizador ) o pulsos externos por RA4 (modo contador ).",
+"Cuando pasa de 255 a 0 se produce un desbordamiento y se activa la bandera T0IF ."
+]
 },
 {
 "t": "end",
@@ -1203,16 +1321,22 @@ window.REELS = [
 "say": "Vamos con configurar OPTION y calcular la precarga. Se configura con el registro OPTION (banco 1): T0CS = 0 (reloj interno), PSA = 0 (el divisor se asigna al TMR0) y PS2:PS0 eligen DF (000→2, 001→4, …. Para el tiempo t deseado: (1) elige DF para que t/(T_{CI}DF)≤256; (2) calcula n=256-t/(T_{CI}DF) y redondea al entero; (3) recalcula el tiempo real y el error."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Configurar OPTION y calcular la…",
 "items": [
-"Se configura con el registro OPTION (banco 1): T0CS = 0 (reloj interno), PSA = 0 (el divisor…",
+"Se configura con el registro OPTION (banco 1): T0CS = 0 (reloj interno), PSA =…",
 "Para el tiempo t deseado: (1) elige DF para que t/(T_{CI}DF)≤256; (2) calcula…",
-"Si el tiempo que necesitas supera el máximo (con DF=256 a 4 MHz, 65,5 ms), usa un tiempo base…"
+"Si el tiempo que necesitas supera el máximo (con DF=256 a 4 MHz, 65,5 ms), usa…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se configura con el registro OPTION (banco 1): T0CS = 0 (reloj interno), PSA = 0 (el divisor se asigna al TMR0) y PS2:PS0 eligen DF (000→2, 001→4, …. La segunda: para el tiempo t deseado: (1) elige DF para que t/(T_{CI}DF)≤256; (2) calcula n=256-t/(T_{CI}DF) y redondea al entero; (3) recalcula el tiempo real y el error. Y la tercera: si el tiempo que necesitas supera el máximo (con DF=256 a 4 MHz, 65,5 ms), usa un tiempo base (por ejemplo 50 ms) y cuenta desbordamientos con una variable."
+"say": "La primera idea es esta: se configura con el registro OPTION (banco 1): T0CS = 0 (reloj interno), PSA = 0 (el divisor se asigna al TMR0) y PS2:PS0 eligen DF (000→2, 001→4, …. La segunda: para el tiempo t deseado: (1) elige DF para que t/(T_{CI}DF)≤256; (2) calcula n=256-t/(T_{CI}DF) y redondea al entero; (3) recalcula el tiempo real y el error. Y la tercera: si el tiempo que necesitas supera el máximo (con DF=256 a 4 MHz, 65,5 ms), usa un tiempo base (por ejemplo 50 ms) y cuenta desbordamientos con una variable.",
+"_head": "En pocas ideas",
+"_items": [
+"Se configura con el registro OPTION (banco 1): T0CS = 0 (reloj interno), PSA = 0 (el divisor…",
+"Para el tiempo t deseado: (1) elige DF para que t/(T_{CI}DF)≤256; (2) calcula…",
+"Si el tiempo que necesitas supera el máximo (con DF=256 a 4 MHz, 65,5 ms), usa un tiempo base…"
+]
 },
 {
 "t": "end",
@@ -1387,15 +1511,20 @@ window.REELS = [
 "say": "Vamos con retardo de 1 ms con TMR0, paso a paso. TMR0 cuenta impulsos de reloj divididos por el prescaler. Con una precarga adecuada, el desbordamiento marca exactamente el tiempo que se quiere esperar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Retardo de 1 ms con TMR0, paso…",
 "items": [
 "TMR0 cuenta impulsos de reloj divididos por el prescaler.",
-"Con una precarga adecuada, el desbordamiento marca exactamente el tiempo que se quiere esperar."
+"Con una precarga adecuada, el desbordamiento marca exactamente el tiempo que se…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: TMR0 cuenta impulsos de reloj divididos por el prescaler. La segunda: con una precarga adecuada, el desbordamiento marca exactamente el tiempo que se quiere esperar."
+"say": "La primera idea es esta: TMR0 cuenta impulsos de reloj divididos por el prescaler. La segunda: con una precarga adecuada, el desbordamiento marca exactamente el tiempo que se quiere esperar.",
+"_head": "En pocas ideas",
+"_items": [
+"TMR0 cuenta impulsos de reloj divididos por el prescaler.",
+"Con una precarga adecuada, el desbordamiento marca exactamente el tiempo que se quiere esperar."
+]
 },
 {
 "t": "text",
@@ -1472,16 +1601,22 @@ window.REELS = [
 "say": "Vamos con entradas y salidas con TRIS. Cada patilla de PORTA y PORTB puede ser entrada o salida. La dirección se elige en los registros TRISA y TRISB (banco 1): un 1 es I nput (entrada) y un 0 es O utput (salida): «1 se parece a I, 0 se parece a O»."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Entradas y salidas con TRIS",
 "items": [
 "Cada patilla de PORTA y PORTB puede ser entrada o salida.",
-"La dirección se elige en los registros TRISA y TRISB (banco 1): un 1 es I nput (entrada) y un…",
-"Para escribir en una salida se usa PORTx; para leer una entrada también PORTx (no el TRIS)."
+"La dirección se elige en los registros TRISA y TRISB (banco 1): un 1 es I nput…",
+"Para escribir en una salida se usa PORTx; para leer una entrada también PORTx…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada patilla de PORTA y PORTB puede ser entrada o salida. La segunda: la dirección se elige en los registros TRISA y TRISB (banco 1): un 1 es I nput (entrada) y un 0 es O utput (salida): «1 se parece a I, 0 se parece a O». Y la tercera: para escribir en una salida se usa PORTx; para leer una entrada también PORTx (no el TRIS)."
+"say": "La primera idea es esta: cada patilla de PORTA y PORTB puede ser entrada o salida. La segunda: la dirección se elige en los registros TRISA y TRISB (banco 1): un 1 es I nput (entrada) y un 0 es O utput (salida): «1 se parece a I, 0 se parece a O». Y la tercera: para escribir en una salida se usa PORTx; para leer una entrada también PORTx (no el TRIS).",
+"_head": "En pocas ideas",
+"_items": [
+"Cada patilla de PORTA y PORTB puede ser entrada o salida.",
+"La dirección se elige en los registros TRISA y TRISB (banco 1): un 1 es I nput (entrada) y un…",
+"Para escribir en una salida se usa PORTx; para leer una entrada también PORTx (no el TRIS)."
+]
 },
 {
 "t": "end",
@@ -1511,16 +1646,22 @@ window.REELS = [
 "say": "Vamos con límites eléctricos: LEDs y corrientes. Un pin del PIC16F84A puede dar o absorber como máximo 25 mA, y hay un tope por puerta (PORTB: 100 mA como fuente, 150 mA como sumidero). Un LED siempre lleva una resistencia en serie: R=(V_{DD}-V_{LED})/(I_{LED}); se elige el valor normalizado superior para no pasarse de corriente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Límites eléctricos: LEDs y…",
 "items": [
-"Un pin del PIC16F84A puede dar o absorber como máximo 25 mA, y hay un tope por puerta (PORTB…",
-"Un LED siempre lleva una resistencia en serie: R=(V_{DD}-V_{LED})/(I_{LED}); se elige el valor…",
-"Si el LED se enciende «dando» corriente por el pin, el pin no llega a V_{DD} sino a V_{OH}≥…"
+"Un pin del PIC16F84A puede dar o absorber como máximo 25 mA, y hay un tope por…",
+"Un LED siempre lleva una resistencia en serie: R=(V_{DD}-V_{LED})/(I_{LED}); se…",
+"Si el LED se enciende «dando» corriente por el pin, el pin no llega a V_{DD}…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un pin del PIC16F84A puede dar o absorber como máximo 25 mA, y hay un tope por puerta (PORTB: 100 mA como fuente, 150 mA como sumidero). La segunda: un LED siempre lleva una resistencia en serie: R=(V_{DD}-V_{LED})/(I_{LED}); se elige el valor normalizado superior para no pasarse de corriente. Y la tercera: si el LED se enciende «dando» corriente por el pin, el pin no llega a V_{DD} sino a V_{OH}≥ V_{DD}-0,7 V en el peor caso; si se enciende «absorbiendo», el pin baja hasta V_{OL}≤0,6 V."
+"say": "La primera idea es esta: un pin del PIC16F84A puede dar o absorber como máximo 25 mA, y hay un tope por puerta (PORTB: 100 mA como fuente, 150 mA como sumidero). La segunda: un LED siempre lleva una resistencia en serie: R=(V_{DD}-V_{LED})/(I_{LED}); se elige el valor normalizado superior para no pasarse de corriente. Y la tercera: si el LED se enciende «dando» corriente por el pin, el pin no llega a V_{DD} sino a V_{OH}≥ V_{DD}-0,7 V en el peor caso; si se enciende «absorbiendo», el pin baja hasta V_{OL}≤0,6 V.",
+"_head": "En pocas ideas",
+"_items": [
+"Un pin del PIC16F84A puede dar o absorber como máximo 25 mA, y hay un tope por puerta (PORTB…",
+"Un LED siempre lleva una resistencia en serie: R=(V_{DD}-V_{LED})/(I_{LED}); se elige el valor…",
+"Si el LED se enciende «dando» corriente por el pin, el pin no llega a V_{DD} sino a V_{OH}≥…"
+]
 },
 {
 "t": "end",
@@ -1595,6 +1736,14 @@ window.REELS = [
 "d": 6,
 "cap": "Configuración de puertos: bsf STATUS,RP0 ; ---- banco 1 movlw b'00011111' movwf TRISA ; RA0-RA4 entradas movlw…",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Puertas de entrada y salida. Configuración de puertos: bsf STATUS,RP0; ---- banco 1 movlw b'00011111' movwf TRISA; RA0-RA4 entradas movlw b'11110000' movwf TRISB; RB0-RB3 salidas, RB4-RB7 entradas bcf OPTION_REG,RBPU; pull-up de PORTB activados bcf STATUS,RP0; ---- banco 0 clrf PORTB TRIS Patilla 1 I nput, entrada (alta impedancia) 0 O utput, salida Límites eléctricos del PIC16F84A: Parámetro Valor Corriente por patilla (fuente o sumidero) 25 mA Total de PORTA 50 mA fuente / 80 mA sumidero Total de PORTB 100 mA fuente / 150 mA sumidero Nivel alto de salida (VOH) ≥ VDD − 0,7 V Nivel bajo de salida (VOL) ≤ 0,6 V Resistencia para un LED: Montajes de pulsador: Montaje Sin pulsar Pulsado Resistencia Pull-up (el habitual) 1 0 a VDD (10 kΩ o interna) Pull-down 0 1 a masa (10 kΩ) Variable espejo (evita el problema de lectura-modificación-escritura): ESPEJO equ 0x0C bsf ESPEJO,3; modifica la copia en RAM movf ESPEJO,0 movwf PORTB; vuelca de una vez."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1723,16 +1872,22 @@ window.REELS = [
 "say": "Vamos con display de siete segmentos y tablas. Un display de 7 segmentos son 7 LEDs (a–g) y un punto. En cátodo común los cátodos van a masa y un segmento se enciende con un 1; en ánodo común con un 0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Display de siete segmentos y…",
 "items": [
 "Un display de 7 segmentos son 7 LEDs (a–g) y un punto.",
-"En cátodo común los cátodos van a masa y un segmento se enciende con un 1; en ánodo común con…",
-"El patrón de cada dígito en el puerto se obtiene poniendo un bit por segmento: con el orden…"
+"En cátodo común los cátodos van a masa y un segmento se enciende con un 1; en…",
+"El patrón de cada dígito en el puerto se obtiene poniendo un bit por segmento…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un display de 7 segmentos son 7 LEDs (a–g) y un punto. La segunda: en cátodo común los cátodos van a masa y un segmento se enciende con un 1; en ánodo común con un 0. Y la tercera: el patrón de cada dígito en el puerto se obtiene poniendo un bit por segmento: con el orden b_{6}… b_{0}=gfedcba, el 0 en cátodo común es 3Fh y el 1 es 06h."
+"say": "La primera idea es esta: un display de 7 segmentos son 7 LEDs (a–g) y un punto. La segunda: en cátodo común los cátodos van a masa y un segmento se enciende con un 1; en ánodo común con un 0. Y la tercera: el patrón de cada dígito en el puerto se obtiene poniendo un bit por segmento: con el orden b_{6}… b_{0}=gfedcba, el 0 en cátodo común es 3Fh y el 1 es 06h.",
+"_head": "En pocas ideas",
+"_items": [
+"Un display de 7 segmentos son 7 LEDs (a–g) y un punto.",
+"En cátodo común los cátodos van a masa y un segmento se enciende con un 1; en ánodo común con…",
+"El patrón de cada dígito en el puerto se obtiene poniendo un bit por segmento: con el orden…"
+]
 },
 {
 "t": "end",
@@ -1762,16 +1917,22 @@ window.REELS = [
 "say": "Vamos con multiplexación y teclado matricial. Para no gastar 7 pines por dígito, se multiplexa : los segmentos son comunes a todos los dígitos y se enciende un solo dígito cada vez, tan deprisa que el ojo los ve todos (f_{r}≥50 Hz). Con N dígitos, cada uno luce 1/(N f_{r}), así que luce 1/N del tiempo y hay que subir la corriente de pico N veces para mantener el brillo medio (sin pasar del límite del pin)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Multiplexación y teclado…",
 "items": [
-"Para no gastar 7 pines por dígito, se multiplexa : los segmentos son comunes a todos los…",
-"Con N dígitos, cada uno luce 1/(N f_{r}), así que luce 1/N del tiempo y hay que subir la…",
-"Un teclado matricial 4×4 usa 8 pines en vez de 16: se pone una fila a 0 (las demás a 1), y se…"
+"Para no gastar 7 pines por dígito, se multiplexa : los segmentos son comunes a…",
+"Con N dígitos, cada uno luce 1/(N f_{r}), así que luce 1/N del tiempo y hay que…",
+"Un teclado matricial 4×4 usa 8 pines en vez de 16: se pone una fila a 0 (las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para no gastar 7 pines por dígito, se multiplexa : los segmentos son comunes a todos los dígitos y se enciende un solo dígito cada vez, tan deprisa que el ojo los ve todos (f_{r}≥50 Hz). La segunda: con N dígitos, cada uno luce 1/(N f_{r}), así que luce 1/N del tiempo y hay que subir la corriente de pico N veces para mantener el brillo medio (sin pasar del límite del pin). Y la tercera: un teclado matricial 4×4 usa 8 pines en vez de 16: se pone una fila a 0 (las demás a 1), y se lee qué columna está a 0 (con pull-ups)."
+"say": "La primera idea es esta: para no gastar 7 pines por dígito, se multiplexa : los segmentos son comunes a todos los dígitos y se enciende un solo dígito cada vez, tan deprisa que el ojo los ve todos (f_{r}≥50 Hz). La segunda: con N dígitos, cada uno luce 1/(N f_{r}), así que luce 1/N del tiempo y hay que subir la corriente de pico N veces para mantener el brillo medio (sin pasar del límite del pin). Y la tercera: un teclado matricial 4×4 usa 8 pines en vez de 16: se pone una fila a 0 (las demás a 1), y se lee qué columna está a 0 (con pull-ups).",
+"_head": "En pocas ideas",
+"_items": [
+"Para no gastar 7 pines por dígito, se multiplexa : los segmentos son comunes a todos los…",
+"Con N dígitos, cada uno luce 1/(N f_{r}), así que luce 1/N del tiempo y hay que subir la…",
+"Un teclado matricial 4×4 usa 8 pines en vez de 16: se pone una fila a 0 (las demás a 1), y se…"
+]
 },
 {
 "t": "end",
@@ -1848,15 +2009,20 @@ window.REELS = [
 "say": "Vamos con teclados matriciales. Un teclado de filas y columnas usa menos pines que un teclado de pulsadores separados. Se explora cada fila poniéndola a 0 y se lee qué columna cae a 0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Teclados matriciales",
 "items": [
-"Un teclado de filas y columnas usa menos pines que un teclado de pulsadores separados.",
+"Un teclado de filas y columnas usa menos pines que un teclado de pulsadores…",
 "Se explora cada fila poniéndola a 0 y se lee qué columna cae a 0."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un teclado de filas y columnas usa menos pines que un teclado de pulsadores separados. La segunda: se explora cada fila poniéndola a 0 y se lee qué columna cae a 0."
+"say": "La primera idea es esta: un teclado de filas y columnas usa menos pines que un teclado de pulsadores separados. La segunda: se explora cada fila poniéndola a 0 y se lee qué columna cae a 0.",
+"_head": "En pocas ideas",
+"_items": [
+"Un teclado de filas y columnas usa menos pines que un teclado de pulsadores separados.",
+"Se explora cada fila poniéndola a 0 y se lee qué columna cae a 0."
+]
 },
 {
 "t": "end",
@@ -1883,6 +2049,14 @@ window.REELS = [
 "d": 6,
 "cap": "El brillo baja a 1/N, así que se compensa subiendo la corriente de pico.",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Periféricos: displays, teclados y…. Patrones de siete segmentos (cátodo común, orden b_{6}b_{5}b_{4}b_{3}b_{2}b_{1}b_{0}=gfedcba): Dígito 0 1 2 3 4 5 6 7 8 9 Cátodo 3F 06 5B 4F 66 6D 7D 07 7F 6F Ánodo C0 F9 A4 B0 99 92 82 F8 80 90 Multiplexación: con N displays y frecuencia de refresco f_{r}, Con 4 dígitos y f_{r}=100 Hz, cada uno se enciende 2,5 ms. El brillo baja a 1/N, así que se compensa subiendo la corriente de pico."
+},
+{
+"t": "img",
+"src": "reels-img/t7-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1971,6 +2145,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de interrupciones. Objetivo: habilitar y atender las interrupciones del PIC, escribir una rutina de servicio correcta y salvar el contexto."
 },
 {
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2011,16 +2193,22 @@ window.REELS = [
 "say": "Vamos con qué es una interrupción y qué pasa cuando llega. Una interrupción es un aviso de hardware que obliga al procesador a dejar lo que hace, ejecutar una rutina corta y volver exactamente donde estaba. Evita la espera activa (preguntar todo el rato «¿ya?»)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es una interrupción y qué…",
 "items": [
-"Una interrupción es un aviso de hardware que obliga al procesador a dejar lo que hace…",
+"Una interrupción es un aviso de hardware que obliga al procesador a dejar lo…",
 "Evita la espera activa (preguntar todo el rato «¿ya?»).",
-"En el PIC16F84A hay cuatro fuentes: TMR0 (desbordamiento), INT en RB0 (flanco), cambio en…"
+"En el PIC16F84A hay cuatro fuentes: TMR0 (desbordamiento), INT en RB0 (flanco)…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una interrupción es un aviso de hardware que obliga al procesador a dejar lo que hace, ejecutar una rutina corta y volver exactamente donde estaba. La segunda: evita la espera activa (preguntar todo el rato «¿ya?»). Y la tercera: en el PIC16F84A hay cuatro fuentes: TMR0 (desbordamiento), INT en RB0 (flanco), cambio en RB4–RB7 y fin de escritura en EEPROM."
+"say": "La primera idea es esta: una interrupción es un aviso de hardware que obliga al procesador a dejar lo que hace, ejecutar una rutina corta y volver exactamente donde estaba. La segunda: evita la espera activa (preguntar todo el rato «¿ya?»). Y la tercera: en el PIC16F84A hay cuatro fuentes: TMR0 (desbordamiento), INT en RB0 (flanco), cambio en RB4–RB7 y fin de escritura en EEPROM.",
+"_head": "En pocas ideas",
+"_items": [
+"Una interrupción es un aviso de hardware que obliga al procesador a dejar lo que hace…",
+"Evita la espera activa (preguntar todo el rato «¿ya?»).",
+"En el PIC16F84A hay cuatro fuentes: TMR0 (desbordamiento), INT en RB0 (flanco), cambio en…"
+]
 },
 {
 "t": "end",
@@ -2050,16 +2238,22 @@ window.REELS = [
 "say": "Vamos con guardar y restaurar contexto. La rutina de interrupción usa W y modifica STATUS, pero el programa principal no sabe que ha sido interrumpido: hay que salvar W y STATUS al entrar y restaurarlos al salir, o el programa se corrompe. Orden para habilitar : configurar la fuente, borrar su bandera, activar su habilitación (T0IE, INTE…) y, por último, GIE."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Guardar y restaurar contexto",
 "items": [
-"La rutina de interrupción usa W y modifica STATUS, pero el programa principal no sabe que ha…",
-"El PIC no puede copiar STATUS con movf (modifica Z); se usa swapf , que no toca ninguna…",
-"Orden para habilitar : configurar la fuente, borrar su bandera , activar su habilitación…"
+"La rutina de interrupción usa W y modifica STATUS, pero el programa principal…",
+"El PIC no puede copiar STATUS con movf (modifica Z); se usa swapf , que no toca…",
+"Orden para habilitar : configurar la fuente, borrar su bandera , activar su…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la rutina de interrupción usa W y modifica STATUS, pero el programa principal no sabe que ha sido interrumpido: hay que salvar W y STATUS al entrar y restaurarlos al salir, o el programa se corrompe. La segunda: el PIC no puede copiar STATUS con movf (modifica Z); se usa swapf, que no toca ninguna bandera: movwf W_TMP, swapf STATUS,0, movwf S_TMP al entrar; y al salir, swapf S_TMP,0, movwf STATUS, swapf W_TMP,1, swapf W_TMP,0 (dos swap dejan W intacto) y retfie. Y la tercera: orden para habilitar : configurar la fuente, borrar su bandera, activar su habilitación (T0IE, INTE…) y, por último, GIE."
+"say": "La primera idea es esta: la rutina de interrupción usa W y modifica STATUS, pero el programa principal no sabe que ha sido interrumpido: hay que salvar W y STATUS al entrar y restaurarlos al salir, o el programa se corrompe. La segunda: el PIC no puede copiar STATUS con movf (modifica Z); se usa swapf, que no toca ninguna bandera: movwf W_TMP, swapf STATUS,0, movwf S_TMP al entrar; y al salir, swapf S_TMP,0, movwf STATUS, swapf W_TMP,1, swapf W_TMP,0 (dos swap dejan W intacto) y retfie. Y la tercera: orden para habilitar : configurar la fuente, borrar su bandera, activar su habilitación (T0IE, INTE…) y, por último, GIE.",
+"_head": "En pocas ideas",
+"_items": [
+"La rutina de interrupción usa W y modifica STATUS, pero el programa principal no sabe que ha…",
+"El PIC no puede copiar STATUS con movf (modifica Z); se usa swapf , que no toca ninguna…",
+"Orden para habilitar : configurar la fuente, borrar su bandera , activar su habilitación…"
+]
 },
 {
 "t": "end",
@@ -2135,15 +2329,20 @@ window.REELS = [
 "say": "Vamos con prioridades y anidamiento. El PIC16F84A tiene una sola dirección de interrupción, así que el software debe distinguir la fuente leyendo las banderas. No hay prioridades por hardware entre fuentes."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Prioridades y anidamiento",
 "items": [
-"El PIC16F84A tiene una sola dirección de interrupción, así que el software debe distinguir la…",
+"El PIC16F84A tiene una sola dirección de interrupción, así que el software debe…",
 "No hay prioridades por hardware entre fuentes."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el PIC16F84A tiene una sola dirección de interrupción, así que el software debe distinguir la fuente leyendo las banderas. La segunda: no hay prioridades por hardware entre fuentes."
+"say": "La primera idea es esta: el PIC16F84A tiene una sola dirección de interrupción, así que el software debe distinguir la fuente leyendo las banderas. La segunda: no hay prioridades por hardware entre fuentes.",
+"_head": "En pocas ideas",
+"_items": [
+"El PIC16F84A tiene una sola dirección de interrupción, así que el software debe distinguir la…",
+"No hay prioridades por hardware entre fuentes."
+]
 },
 {
 "t": "end",
@@ -2220,6 +2419,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de la memoria EEPROM de datos. Objetivo: leer y escribir la EEPROM del PIC respetando la secuencia obligatoria y entender sus limitaciones."
 },
 {
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2260,16 +2467,22 @@ window.REELS = [
 "say": "Vamos con la EEPROM: memoria que no se borra al apagar. El PIC16F84A tiene 64 bytes de EEPROM de datos que conservan su contenido sin alimentación (configuración del usuario, contadores, calibraciones). No está en el mapa de la RAM: se accede de forma indirecta a través de cuatro registros: EEADR (dirección, 0 a 63), EEDATA (dato), EECON1 (control: bits RD, WR, WREN, EEIF, WRERR) y EECON2 (solo para la secuencia de seguridad)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La EEPROM: memoria que no se…",
 "items": [
-"El PIC16F84A tiene 64 bytes de EEPROM de datos que conservan su contenido sin alimentación…",
-"No está en el mapa de la RAM: se accede de forma indirecta a través de cuatro registros: EEADR…",
-"EEADR y EEDATA están en el banco 0; EECON1 y EECON2 en el banco 1, por eso hay que ir…"
+"El PIC16F84A tiene 64 bytes de EEPROM de datos que conservan su contenido sin…",
+"No está en el mapa de la RAM: se accede de forma indirecta a través de cuatro…",
+"EEADR y EEDATA están en el banco 0; EECON1 y EECON2 en el banco 1, por eso hay…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el PIC16F84A tiene 64 bytes de EEPROM de datos que conservan su contenido sin alimentación (configuración del usuario, contadores, calibraciones). La segunda: no está en el mapa de la RAM: se accede de forma indirecta a través de cuatro registros: EEADR (dirección, 0 a 63), EEDATA (dato), EECON1 (control: bits RD, WR, WREN, EEIF, WRERR) y EECON2 (solo para la secuencia de seguridad). Y la tercera: EEADR y EEDATA están en el banco 0; EECON1 y EECON2 en el banco 1, por eso hay que ir cambiando de banco."
+"say": "La primera idea es esta: el PIC16F84A tiene 64 bytes de EEPROM de datos que conservan su contenido sin alimentación (configuración del usuario, contadores, calibraciones). La segunda: no está en el mapa de la RAM: se accede de forma indirecta a través de cuatro registros: EEADR (dirección, 0 a 63), EEDATA (dato), EECON1 (control: bits RD, WR, WREN, EEIF, WRERR) y EECON2 (solo para la secuencia de seguridad). Y la tercera: EEADR y EEDATA están en el banco 0; EECON1 y EECON2 en el banco 1, por eso hay que ir cambiando de banco.",
+"_head": "En pocas ideas",
+"_items": [
+"El PIC16F84A tiene 64 bytes de EEPROM de datos que conservan su contenido sin alimentación…",
+"No está en el mapa de la RAM: se accede de forma indirecta a través de cuatro registros: EEADR…",
+"EEADR y EEDATA están en el banco 0; EECON1 y EECON2 en el banco 1, por eso hay que ir…"
+]
 },
 {
 "t": "end",
@@ -2299,16 +2512,22 @@ window.REELS = [
 "say": "Vamos con secuencias de lectura y escritura. Lectura: (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, bsf EECON1,RD; banco 0, movf EEDATA,0 : el dato está en W. Escritura : más delicada, porque una escritura accidental estropearía datos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Secuencias de lectura y…",
 "items": [
-"Lectura: (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, bsf EECON1,RD ; banco 0…",
+"Lectura: (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, bsf…",
 "Escritura : más delicada, porque una escritura accidental estropearía datos.",
-"Por eso exige una secuencia de seguridad obligatoria, sin interrupciones en medio: (1)…"
+"Por eso exige una secuencia de seguridad obligatoria, sin interrupciones en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: lectura: (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, bsf EECON1,RD; banco 0, movf EEDATA,0 : el dato está en W. La segunda: escritura : más delicada, porque una escritura accidental estropearía datos. Y la tercera: por eso exige una secuencia de seguridad obligatoria, sin interrupciones en medio: (1) dirección en EEADR y dato en EEDATA (banco 0); (2) en el banco 1, bsf EECON1,WREN (permiso); (3) con las interrupciones desactivadas (GIE = 0), movlw 0x55, movwf EECON2, movlw 0xAA, movwf EECON2; (4) bsf EECON1,WR; (5) esperar el fin (WR vuelve a 0, o EEIF = 1), borrar EEIF y poner WREN a 0."
+"say": "La primera idea es esta: lectura: (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, bsf EECON1,RD; banco 0, movf EEDATA,0 : el dato está en W. La segunda: escritura : más delicada, porque una escritura accidental estropearía datos. Y la tercera: por eso exige una secuencia de seguridad obligatoria, sin interrupciones en medio: (1) dirección en EEADR y dato en EEDATA (banco 0); (2) en el banco 1, bsf EECON1,WREN (permiso); (3) con las interrupciones desactivadas (GIE = 0), movlw 0x55, movwf EECON2, movlw 0xAA, movwf EECON2; (4) bsf EECON1,WR; (5) esperar el fin (WR vuelve a 0, o EEIF = 1), borrar EEIF y poner WREN a 0.",
+"_head": "En pocas ideas",
+"_items": [
+"Lectura: (5 pasos): banco 0, escribir la dirección en EEADR; banco 1, bsf EECON1,RD ; banco 0…",
+"Escritura : más delicada, porque una escritura accidental estropearía datos.",
+"Por eso exige una secuencia de seguridad obligatoria, sin interrupciones en medio: (1)…"
+]
 },
 {
 "t": "end",

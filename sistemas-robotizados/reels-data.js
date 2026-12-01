@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de el robot industrial. Objetivo: saber qué es un robot industrial, contar sus grados de libertad, reconocer las configuraciones clásicas y distinguir precisión, repetibilidad y resolución."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,22 @@ window.REELS = [
 "say": "Vamos con grados de libertad y tipos de robot. Un robot industrial es una cadena de eslabones rígidos unidos por articulaciones; cada articulación (de giro R o deslizante P ) aporta 1 grado de libertad (gdl) y el robot tiene tantos gdl como articulaciones. Para colocar una herramienta en cualquier posición y orientación del espacio hacen falta 6 (3 de posición + 3 de orientación)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Grados de libertad y tipos de…",
 "items": [
-"Un robot industrial es una cadena de eslabones rígidos unidos por articulaciones; cada…",
-"Para colocar una herramienta en cualquier posición y orientación del espacio hacen falta 6 (3…",
-"Las configuraciones se nombran con las articulaciones desde la base: RRR (antropomórfico), RRP…"
+"Un robot industrial es una cadena de eslabones rígidos unidos por…",
+"Para colocar una herramienta en cualquier posición y orientación del espacio…",
+"Las configuraciones se nombran con las articulaciones desde la base: RRR…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un robot industrial es una cadena de eslabones rígidos unidos por articulaciones; cada articulación (de giro R o deslizante P ) aporta 1 grado de libertad (gdl) y el robot tiene tantos gdl como articulaciones. La segunda: para colocar una herramienta en cualquier posición y orientación del espacio hacen falta 6 (3 de posición + 3 de orientación). Y la tercera: las configuraciones se nombran con las articulaciones desde la base: RRR (antropomórfico), RRP (SCARA con eje vertical), PPP (cartesiano)… y la forma de la zona que el robot puede alcanzar, el volumen de trabajo, depende de ellas: esfera hueca para el antropomórfico, cilindro para el de coordenadas cilíndricas, caja para el cartesiano."
+"say": "La primera idea es esta: un robot industrial es una cadena de eslabones rígidos unidos por articulaciones; cada articulación (de giro R o deslizante P ) aporta 1 grado de libertad (gdl) y el robot tiene tantos gdl como articulaciones. La segunda: para colocar una herramienta en cualquier posición y orientación del espacio hacen falta 6 (3 de posición + 3 de orientación). Y la tercera: las configuraciones se nombran con las articulaciones desde la base: RRR (antropomórfico), RRP (SCARA con eje vertical), PPP (cartesiano)… y la forma de la zona que el robot puede alcanzar, el volumen de trabajo, depende de ellas: esfera hueca para el antropomórfico, cilindro para el de coordenadas cilíndricas, caja para el cartesiano.",
+"_head": "En pocas ideas",
+"_items": [
+"Un robot industrial es una cadena de eslabones rígidos unidos por articulaciones; cada…",
+"Para colocar una herramienta en cualquier posición y orientación del espacio hacen falta 6 (3…",
+"Las configuraciones se nombran con las articulaciones desde la base: RRR (antropomórfico), RRP…"
+]
 },
 {
 "t": "end",
@@ -95,16 +109,22 @@ window.REELS = [
 "say": "Vamos con mecanismos, alcance y especificaciones. Para mecanismos con lazos cerrados (como un cuadrilátero articulado) se usa la fórmula de Grübler: M=6(N-1-J)+Σ f_{i} en el espacio, y con 3 en lugar de 6 en el plano; N cuenta los eslabones incluida la base y J las articulaciones. El alcance de un brazo plano de dos eslabones es una corona circular: |l_{1}-l_{2}|≤ r≤ l_{1}+l_{2} (no llega al centro si los eslabones son distintos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Mecanismos, alcance y…",
 "items": [
-"Para mecanismos con lazos cerrados (como un cuadrilátero articulado) se usa la fórmula de…",
-"El alcance de un brazo plano de dos eslabones es una corona circular: |l_{1}-l_{2}|≤ r≤…",
-"Entre las especificaciones de un robot, la resolución es el menor movimiento que puede…"
+"Para mecanismos con lazos cerrados (como un cuadrilátero articulado) se usa la…",
+"El alcance de un brazo plano de dos eslabones es una corona circular…",
+"Entre las especificaciones de un robot, la resolución es el menor movimiento…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para mecanismos con lazos cerrados (como un cuadrilátero articulado) se usa la fórmula de Grübler: M=6(N-1-J)+Σ f_{i} en el espacio, y con 3 en lugar de 6 en el plano; N cuenta los eslabones incluida la base y J las articulaciones. La segunda: el alcance de un brazo plano de dos eslabones es una corona circular: |l_{1}-l_{2}|≤ r≤ l_{1}+l_{2} (no llega al centro si los eslabones son distintos). Y la tercera: entre las especificaciones de un robot, la resolución es el menor movimiento que puede mandarse: con un encoder de n bits y una reductora k:1 vale 360^{°}/(2^{n}· k); la precisión es cuánto se aproxima a un punto pedido, y la repetibilidad, cuánto se repite al volver al mismo punto (casi siempre mejor que la precisión)."
+"say": "La primera idea es esta: para mecanismos con lazos cerrados (como un cuadrilátero articulado) se usa la fórmula de Grübler: M=6(N-1-J)+Σ f_{i} en el espacio, y con 3 en lugar de 6 en el plano; N cuenta los eslabones incluida la base y J las articulaciones. La segunda: el alcance de un brazo plano de dos eslabones es una corona circular: |l_{1}-l_{2}|≤ r≤ l_{1}+l_{2} (no llega al centro si los eslabones son distintos). Y la tercera: entre las especificaciones de un robot, la resolución es el menor movimiento que puede mandarse: con un encoder de n bits y una reductora k:1 vale 360^{°}/(2^{n}· k); la precisión es cuánto se aproxima a un punto pedido, y la repetibilidad, cuánto se repite al volver al mismo punto (casi siempre mejor que la precisión).",
+"_head": "En pocas ideas",
+"_items": [
+"Para mecanismos con lazos cerrados (como un cuadrilátero articulado) se usa la fórmula de…",
+"El alcance de un brazo plano de dos eslabones es una corona circular: |l_{1}-l_{2}|≤ r≤…",
+"Entre las especificaciones de un robot, la resolución es el menor movimiento que puede…"
+]
 },
 {
 "t": "end",
@@ -269,16 +289,22 @@ window.REELS = [
 "say": "Vamos con qué es una matriz de rotación. Una matriz de rotación 3×3 dice cómo está girado un sistema de ejes respecto a otro; también sirve para girar un vector. Sus columnas son los ejes del sistema nuevo escritos en el viejo, y por eso son perpendiculares y de módulo 1."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es una matriz de rotación",
 "items": [
-"Una matriz de rotación 3×3 dice cómo está girado un sistema de ejes respecto a otro; también…",
+"Una matriz de rotación 3×3 dice cómo está girado un sistema de ejes respecto a…",
 "Sus columnas son los ejes del sistema nuevo escritos en el viejo, y por eso son…",
 "Tiene propiedades muy cómodas: R^{-1}=R^{T} (invertir es trasponer), det R=+1 y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una matriz de rotación 3×3 dice cómo está girado un sistema de ejes respecto a otro; también sirve para girar un vector. La segunda: sus columnas son los ejes del sistema nuevo escritos en el viejo, y por eso son perpendiculares y de módulo 1. Y la tercera: tiene propiedades muy cómodas: R^{-1}=R^{T} (invertir es trasponer), det R=+1 y ^{A}R_{C}=^{A}R_{B}^{B}R_{C} (las rotaciones consecutivas se multiplican en ese orden cuando cada giro se hace respecto a los ejes móviles )."
+"say": "La primera idea es esta: una matriz de rotación 3×3 dice cómo está girado un sistema de ejes respecto a otro; también sirve para girar un vector. La segunda: sus columnas son los ejes del sistema nuevo escritos en el viejo, y por eso son perpendiculares y de módulo 1. Y la tercera: tiene propiedades muy cómodas: R^{-1}=R^{T} (invertir es trasponer), det R=+1 y ^{A}R_{C}=^{A}R_{B}^{B}R_{C} (las rotaciones consecutivas se multiplican en ese orden cuando cada giro se hace respecto a los ejes móviles ).",
+"_head": "En pocas ideas",
+"_items": [
+"Una matriz de rotación 3×3 dice cómo está girado un sistema de ejes respecto a otro; también…",
+"Sus columnas son los ejes del sistema nuevo escritos en el viejo, y por eso son…",
+"Tiene propiedades muy cómodas: R^{-1}=R^{T} (invertir es trasponer), det R=+1 y…"
+]
 },
 {
 "t": "end",
@@ -308,16 +334,22 @@ window.REELS = [
 "say": "Vamos con orden de las rotaciones y eje-ángulo. Las rotaciones no conmutan : girar 90° alrededor de x y luego 90° alrededor de z no da lo mismo que al revés. Por eso hay que fijarse en si cada giro es respecto a ejes fijos (se premultiplica: R=R_{n}R_{n-1}⋯ R_{1}) o móviles (se postmultiplica: R=R_{1}R_{2}⋯ R_{n})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Orden de las rotaciones y…",
 "items": [
-"Las rotaciones no conmutan : girar 90° alrededor de x y luego 90° alrededor de z no da lo…",
-"Por eso hay que fijarse en si cada giro es respecto a ejes fijos (se premultiplica…",
-"Toda composición de giros equivale a un único giro θ alrededor de un eje k ( eje-ángulo ): el…"
+"Las rotaciones no conmutan : girar 90° alrededor de x y luego 90° alrededor de…",
+"Por eso hay que fijarse en si cada giro es respecto a ejes fijos (se…",
+"Toda composición de giros equivale a un único giro θ alrededor de un eje k (…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: las rotaciones no conmutan : girar 90° alrededor de x y luego 90° alrededor de z no da lo mismo que al revés. La segunda: por eso hay que fijarse en si cada giro es respecto a ejes fijos (se premultiplica: R=R_{n}R_{n-1}⋯ R_{1}) o móviles (se postmultiplica: R=R_{1}R_{2}⋯ R_{n}). Y la tercera: toda composición de giros equivale a un único giro θ alrededor de un eje k ( eje-ángulo ): el ángulo sale de la traza, cosθ=(trR-1)/2, y el eje, de la parte antisimétrica: k∝(r_{32}-r_{23},r_{13}-r_{31},r_{21}-r_{12})."
+"say": "La primera idea es esta: las rotaciones no conmutan : girar 90° alrededor de x y luego 90° alrededor de z no da lo mismo que al revés. La segunda: por eso hay que fijarse en si cada giro es respecto a ejes fijos (se premultiplica: R=R_{n}R_{n-1}⋯ R_{1}) o móviles (se postmultiplica: R=R_{1}R_{2}⋯ R_{n}). Y la tercera: toda composición de giros equivale a un único giro θ alrededor de un eje k ( eje-ángulo ): el ángulo sale de la traza, cosθ=(trR-1)/2, y el eje, de la parte antisimétrica: k∝(r_{32}-r_{23},r_{13}-r_{31},r_{21}-r_{12}).",
+"_head": "En pocas ideas",
+"_items": [
+"Las rotaciones no conmutan : girar 90° alrededor de x y luego 90° alrededor de z no da lo…",
+"Por eso hay que fijarse en si cada giro es respecto a ejes fijos (se premultiplica…",
+"Toda composición de giros equivale a un único giro θ alrededor de un eje k ( eje-ángulo ): el…"
+]
 },
 {
 "t": "end",
@@ -403,6 +435,14 @@ window.REELS = [
 "d": 6,
 "cap": "Cambio de base de un vector: ^{A}v=^{A}R_{B}^{B}v.",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Sistemas de referencia y matrices…. Rotaciones básicas (ángulo θ, sentido antihorario mirando el eje de frente): Propiedades: R^{-1}=R^{T} · det R=+1 · ^{A}R_{B}=(^{B}R_{A})^{T} · ^{A}R_{C}=^{A}R_{B}^{B}R_{C}. Cambio de base de un vector: ^{A}v=^{A}R_{B}^{B}v."
+},
+{
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -543,16 +583,22 @@ window.REELS = [
 "say": "Vamos con la matriz homogénea: giro y posición en una sola. Una matriz de rotación solo describe la orientación; para describir también la posición se amplía a una matriz 4×4: arriba a la izquierda la rotación R, arriba a la derecha el vector de posición p, y abajo (0 0 0 1). Sus columnas son los ejes n,o,a de la herramienta (a, «aproximación», es hacia donde apunta la pinza)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La matriz homogénea: giro y…",
 "items": [
-"Una matriz de rotación solo describe la orientación; para describir también la posición se…",
-"Sus columnas son los ejes n,o,a de la herramienta (a, «aproximación», es hacia donde apunta la…",
+"Una matriz de rotación solo describe la orientación; para describir también la…",
+"Sus columnas son los ejes n,o,a de la herramienta (a, «aproximación», es hacia…",
 "Aplicarla a un punto (x,y,z,1)^{T} lo gira y lo traslada."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una matriz de rotación solo describe la orientación; para describir también la posición se amplía a una matriz 4×4: arriba a la izquierda la rotación R, arriba a la derecha el vector de posición p, y abajo (0 0 0 1). La segunda: sus columnas son los ejes n,o,a de la herramienta (a, «aproximación», es hacia donde apunta la pinza). Y la tercera: aplicarla a un punto (x,y,z,1)^{T} lo gira y lo traslada."
+"say": "La primera idea es esta: una matriz de rotación solo describe la orientación; para describir también la posición se amplía a una matriz 4×4: arriba a la izquierda la rotación R, arriba a la derecha el vector de posición p, y abajo (0 0 0 1). La segunda: sus columnas son los ejes n,o,a de la herramienta (a, «aproximación», es hacia donde apunta la pinza). Y la tercera: aplicarla a un punto (x,y,z,1)^{T} lo gira y lo traslada.",
+"_head": "En pocas ideas",
+"_items": [
+"Una matriz de rotación solo describe la orientación; para describir también la posición se…",
+"Sus columnas son los ejes n,o,a de la herramienta (a, «aproximación», es hacia donde apunta la…",
+"Aplicarla a un punto (x,y,z,1)^{T} lo gira y lo traslada."
+]
 },
 {
 "t": "end",
@@ -582,16 +628,30 @@ window.REELS = [
 "say": "Vamos con componer transformaciones y la inversa. Como las rotaciones, las transformaciones no conmutan : «trasladar y luego girar» no es lo mismo que «girar y luego trasladar», porque al girar se gira también el desplazamiento. Regla: si cada transformación se expresa respecto al sistema móvil (el resultado de las anteriores), se multiplican de izquierda a derecha en el orden en que se hacen; respecto al sistema fijo, de derecha a izquierda."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Componer transformaciones y la…",
 "items": [
-"Como las rotaciones, las transformaciones no conmutan : «trasladar y luego girar» no es lo…",
-"Regla: si cada transformación se expresa respecto al sistema móvil (el resultado de las…",
-"La inversa no es la traspuesta, sino T^{-1}=R^{T} -R^{T}p 0 1: se trasponen las rotaciones y…"
+"Como las rotaciones, las transformaciones no conmutan : «trasladar y luego…",
+"Regla: si cada transformación se expresa respecto al sistema móvil (el…",
+"La inversa no es la traspuesta, sino T^{-1}=R^{T} -R^{T}p 0 1: se trasponen las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: como las rotaciones, las transformaciones no conmutan : «trasladar y luego girar» no es lo mismo que «girar y luego trasladar», porque al girar se gira también el desplazamiento. La segunda: regla: si cada transformación se expresa respecto al sistema móvil (el resultado de las anteriores), se multiplican de izquierda a derecha en el orden en que se hacen; respecto al sistema fijo, de derecha a izquierda. Y la tercera: la inversa no es la traspuesta, sino T^{-1}=R^{T} -R^{T}p 0 1: se trasponen las rotaciones y se recalcula la posición."
+"say": "La primera idea es esta: como las rotaciones, las transformaciones no conmutan : «trasladar y luego girar» no es lo mismo que «girar y luego trasladar», porque al girar se gira también el desplazamiento. La segunda: regla: si cada transformación se expresa respecto al sistema móvil (el resultado de las anteriores), se multiplican de izquierda a derecha en el orden en que se hacen; respecto al sistema fijo, de derecha a izquierda. Y la tercera: la inversa no es la traspuesta, sino T^{-1}=R^{T} -R^{T}p 0 1: se trasponen las rotaciones y se recalcula la posición.",
+"_head": "En pocas ideas",
+"_items": [
+"Como las rotaciones, las transformaciones no conmutan : «trasladar y luego girar» no es lo…",
+"Regla: si cada transformación se expresa respecto al sistema móvil (el resultado de las…",
+"La inversa no es la traspuesta, sino T^{-1}=R^{T} -R^{T}p 0 1: se trasponen las rotaciones y…"
+]
 },
 {
 "t": "end",
@@ -818,16 +878,22 @@ window.REELS = [
 "say": "Vamos con cuaternios: giro con cuatro números. Un cuaternio unitario representa un giro de ángulo θ alrededor de un eje k con cuatro números: Q=(cosθ/2, ksinθ/2). Ventajas respecto a las matrices: usa 4 números en vez de 9, es más fácil de componer y de interpolar (sin los problemas del «bloqueo de cardán»)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cuaternios: giro con cuatro…",
 "items": [
-"Un cuaternio unitario representa un giro de ángulo θ alrededor de un eje k con cuatro números…",
-"Ventajas respecto a las matrices: usa 4 números en vez de 9, es más fácil de componer y de…",
-"Para girar un vector v se escribe como cuaternio puro V=(0,v) y se calcula V'=Q* V* Q^{*}, con…"
+"Un cuaternio unitario representa un giro de ángulo θ alrededor de un eje k con…",
+"Ventajas respecto a las matrices: usa 4 números en vez de 9, es más fácil de…",
+"Para girar un vector v se escribe como cuaternio puro V=(0,v) y se calcula…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un cuaternio unitario representa un giro de ángulo θ alrededor de un eje k con cuatro números: Q=(cosθ/2, ksinθ/2). La segunda: ventajas respecto a las matrices: usa 4 números en vez de 9, es más fácil de componer y de interpolar (sin los problemas del «bloqueo de cardán»). Y la tercera: para girar un vector v se escribe como cuaternio puro V=(0,v) y se calcula V'=Q* V* Q^{*}, con el conjugado Q^{*}=(q_{0},-q) (para uno unitario, el conjugado es el inverso)."
+"say": "La primera idea es esta: un cuaternio unitario representa un giro de ángulo θ alrededor de un eje k con cuatro números: Q=(cosθ/2, ksinθ/2). La segunda: ventajas respecto a las matrices: usa 4 números en vez de 9, es más fácil de componer y de interpolar (sin los problemas del «bloqueo de cardán»). Y la tercera: para girar un vector v se escribe como cuaternio puro V=(0,v) y se calcula V'=Q* V* Q^{*}, con el conjugado Q^{*}=(q_{0},-q) (para uno unitario, el conjugado es el inverso).",
+"_head": "En pocas ideas",
+"_items": [
+"Un cuaternio unitario representa un giro de ángulo θ alrededor de un eje k con cuatro números…",
+"Ventajas respecto a las matrices: usa 4 números en vez de 9, es más fácil de componer y de…",
+"Para girar un vector v se escribe como cuaternio puro V=(0,v) y se calcula V'=Q* V* Q^{*}, con…"
+]
 },
 {
 "t": "end",
@@ -857,16 +923,22 @@ window.REELS = [
 "say": "Vamos con producto y composición de cuaternios. El producto es Q* P=(q_{0}p_{0}-q·p, q_{0}p+p_{0}q+q×p). Como las matrices, no conmuta, por el término vectorial q×p."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Producto y composición de…",
 "items": [
 "El producto es Q* P=(q_{0}p_{0}-q·p, q_{0}p+p_{0}q+q×p).",
 "Como las matrices, no conmuta, por el término vectorial q×p.",
-"Para componer giros se multiplica Q_{total}=Q_{1}* Q_{2}, en el mismo orden que las matrices…"
+"Para componer giros se multiplica Q_{total}=Q_{1}* Q_{2}, en el mismo orden que…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el producto es Q* P=(q_{0}p_{0}-q·p, q_{0}p+p_{0}q+q×p). La segunda: como las matrices, no conmuta, por el término vectorial q×p. Y la tercera: para componer giros se multiplica Q_{total}=Q_{1}* Q_{2}, en el mismo orden que las matrices equivalentes."
+"say": "La primera idea es esta: el producto es Q* P=(q_{0}p_{0}-q·p, q_{0}p+p_{0}q+q×p). La segunda: como las matrices, no conmuta, por el término vectorial q×p. Y la tercera: para componer giros se multiplica Q_{total}=Q_{1}* Q_{2}, en el mismo orden que las matrices equivalentes.",
+"_head": "En pocas ideas",
+"_items": [
+"El producto es Q* P=(q_{0}p_{0}-q·p, q_{0}p+p_{0}q+q×p).",
+"Como las matrices, no conmuta, por el término vectorial q×p.",
+"Para componer giros se multiplica Q_{total}=Q_{1}* Q_{2}, en el mismo orden que las matrices…"
+]
 },
 {
 "t": "end",
@@ -994,6 +1066,14 @@ window.REELS = [
 "say": "Vamos con método paso a paso · Cuaternios."
 },
 {
+"t": "img",
+"src": "reels-img/t4-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1082,15 +1162,20 @@ window.REELS = [
 "say": "Vamos con denavit-Hartenberg: cuatro parámetros por eslabón. Escribir la matriz de cada eslabón a mano es un lío; Denavit-Hartenberg (D-H) lo estandariza: colocando un sistema de ejes en cada articulación con unas reglas fijas (z_{i-1} sobre el eje de la articulación i, x_{i} en la perpendicular común), la relación entre dos eslabones consecutivos se describe con solo cuatro parámetros : θ_{i} (giro alrededor de z_{i-1}), d_{i} (desplazamiento a lo largo de z_{i-1}), a_{i} (longitud del eslabón, a lo largo de x_{i}) y α_{i} (giro de torsión alrededor de x_{i}). En una articulación de giro la variable es θ_{i}; en una prismática, d_{i}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Denavit-Hartenberg: cuatro…",
 "items": [
-"Escribir la matriz de cada eslabón a mano es un lío; Denavit-Hartenberg (D-H) lo estandariza…",
+"Escribir la matriz de cada eslabón a mano es un lío; Denavit-Hartenberg (D-H)…",
 "En una articulación de giro la variable es θ_{i}; en una prismática, d_{i}."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: escribir la matriz de cada eslabón a mano es un lío; Denavit-Hartenberg (D-H) lo estandariza: colocando un sistema de ejes en cada articulación con unas reglas fijas (z_{i-1} sobre el eje de la articulación i, x_{i} en la perpendicular común), la relación entre dos eslabones consecutivos se describe con solo cuatro parámetros : θ_{i} (giro alrededor de z_{i-1}), d_{i} (desplazamiento a lo largo de z_{i-1}), a_{i} (longitud del eslabón, a lo largo de x_{i}) y α_{i} (giro de torsión alrededor de x_{i}). La segunda: en una articulación de giro la variable es θ_{i}; en una prismática, d_{i}."
+"say": "La primera idea es esta: escribir la matriz de cada eslabón a mano es un lío; Denavit-Hartenberg (D-H) lo estandariza: colocando un sistema de ejes en cada articulación con unas reglas fijas (z_{i-1} sobre el eje de la articulación i, x_{i} en la perpendicular común), la relación entre dos eslabones consecutivos se describe con solo cuatro parámetros : θ_{i} (giro alrededor de z_{i-1}), d_{i} (desplazamiento a lo largo de z_{i-1}), a_{i} (longitud del eslabón, a lo largo de x_{i}) y α_{i} (giro de torsión alrededor de x_{i}). La segunda: en una articulación de giro la variable es θ_{i}; en una prismática, d_{i}.",
+"_head": "En pocas ideas",
+"_items": [
+"Escribir la matriz de cada eslabón a mano es un lío; Denavit-Hartenberg (D-H) lo estandariza…",
+"En una articulación de giro la variable es θ_{i}; en una prismática, d_{i}."
+]
 },
 {
 "t": "end",
@@ -1119,16 +1204,22 @@ window.REELS = [
 "say": "Vamos con la matriz de cada eslabón y la cinemática directa. Con los cuatro parámetros, cada eslabón tiene la misma matriz ^{i-1}A_{i}=Rot(z,θ_{i})Tras(z,d_{i})Tras(x,a_{i})Rot(x,α_{i}). La cinemática directa consiste en multiplicarlas todas: ^{0}T_{n}=^{0}A_{1}^{1}A_{2}⋯^{n-1}A_{n}; la última columna da la posición del extremo y el resto, su orientación."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La matriz de cada eslabón y la…",
 "items": [
 "Con los cuatro parámetros, cada eslabón tiene la misma matriz…",
 "La cinemática directa consiste en multiplicarlas todas…",
-"Para un brazo plano de dos giros (α=0, d=0) sale lo conocido: x=l_{1}c_{1}+l_{2}c_{12}…"
+"Para un brazo plano de dos giros (α=0, d=0) sale lo conocido…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con los cuatro parámetros, cada eslabón tiene la misma matriz ^{i-1}A_{i}=Rot(z,θ_{i})Tras(z,d_{i})Tras(x,a_{i})Rot(x,α_{i}). La segunda: la cinemática directa consiste en multiplicarlas todas: ^{0}T_{n}=^{0}A_{1}^{1}A_{2}⋯^{n-1}A_{n}; la última columna da la posición del extremo y el resto, su orientación. Y la tercera: para un brazo plano de dos giros (α=0, d=0) sale lo conocido: x=l_{1}c_{1}+l_{2}c_{12}, y=l_{1}s_{1}+l_{2}s_{12}, con c_{12}=cos(q_{1}+q_{2})."
+"say": "La primera idea es esta: con los cuatro parámetros, cada eslabón tiene la misma matriz ^{i-1}A_{i}=Rot(z,θ_{i})Tras(z,d_{i})Tras(x,a_{i})Rot(x,α_{i}). La segunda: la cinemática directa consiste en multiplicarlas todas: ^{0}T_{n}=^{0}A_{1}^{1}A_{2}⋯^{n-1}A_{n}; la última columna da la posición del extremo y el resto, su orientación. Y la tercera: para un brazo plano de dos giros (α=0, d=0) sale lo conocido: x=l_{1}c_{1}+l_{2}c_{12}, y=l_{1}s_{1}+l_{2}s_{12}, con c_{12}=cos(q_{1}+q_{2}).",
+"_head": "En pocas ideas",
+"_items": [
+"Con los cuatro parámetros, cada eslabón tiene la misma matriz…",
+"La cinemática directa consiste en multiplicarlas todas…",
+"Para un brazo plano de dos giros (α=0, d=0) sale lo conocido: x=l_{1}c_{1}+l_{2}c_{12}…"
+]
 },
 {
 "t": "end",
@@ -1214,6 +1305,14 @@ window.REELS = [
 "d": 6,
 "cap": "Brazo planar 2R (a_{1}=l_{1}, a_{2}=l_{2}, resto nulo): x=l_{1}c_{1}+l_{2}c_{12}, y=l_{1}s_{1}+l_{2}s_{12}, con c_{12}=cos(q_{1}+q_{2}).",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Cinemática directa…. Matriz de un eslabón (la fórmula que hay que saber de memoria): Cinemática directa completa: ^{0}T_{n}=^{0}A_{1}^{1}A_{2}⋯^{n-1}A_{n}. Brazo planar 2R (a_{1}=l_{1}, a_{2}=l_{2}, resto nulo): x=l_{1}c_{1}+l_{2}c_{12}, y=l_{1}s_{1}+l_{2}s_{12}, con c_{12}=cos(q_{1}+q_{2})."
+},
+{
+"t": "img",
+"src": "reels-img/t5-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1303,15 +1402,20 @@ window.REELS = [
 "say": "Vamos con cinemática directa de un 2R, paso a paso. Con la tabla de Denavit-Hartenberg, cada eslabón aporta una matriz de transformación. Multiplicándolas se obtiene la posición del extremo en función de los ángulos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cinemática directa de un 2R…",
 "items": [
-"Con la tabla de Denavit-Hartenberg, cada eslabón aporta una matriz de transformación.",
+"Con la tabla de Denavit-Hartenberg, cada eslabón aporta una matriz de…",
 "Multiplicándolas se obtiene la posición del extremo en función de los ángulos."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con la tabla de Denavit-Hartenberg, cada eslabón aporta una matriz de transformación. La segunda: multiplicándolas se obtiene la posición del extremo en función de los ángulos."
+"say": "La primera idea es esta: con la tabla de Denavit-Hartenberg, cada eslabón aporta una matriz de transformación. La segunda: multiplicándolas se obtiene la posición del extremo en función de los ángulos.",
+"_head": "En pocas ideas",
+"_items": [
+"Con la tabla de Denavit-Hartenberg, cada eslabón aporta una matriz de transformación.",
+"Multiplicándolas se obtiene la posición del extremo en función de los ángulos."
+]
 },
 {
 "t": "text",
@@ -1388,16 +1492,22 @@ window.REELS = [
 "say": "Vamos con cinemática inversa: de la posición a los ángulos. La cinemática directa responde «dados los ángulos, ¿dónde está el extremo?»; la inversa, «dado el punto, ¿qué ángulos pongo?», y es lo que hace falta para mandar el robot a un punto. Es más difícil: puede haber varias soluciones (dos para un brazo 2R: «codo arriba» y «codo abajo»), una o ninguna (si el punto está fuera del alcance)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cinemática inversa: de la…",
 "items": [
-"La cinemática directa responde «dados los ángulos, ¿dónde está el extremo?»; la inversa …",
-"Es más difícil: puede haber varias soluciones (dos para un brazo 2R: «codo arriba» y «codo…",
+"La cinemática directa responde «dados los ángulos, ¿dónde está el extremo?»; la…",
+"Es más difícil: puede haber varias soluciones (dos para un brazo 2R: «codo…",
 "Para el 2R plano, con el teorema del coseno: cos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la cinemática directa responde «dados los ángulos, ¿dónde está el extremo?»; la inversa, «dado el punto, ¿qué ángulos pongo?», y es lo que hace falta para mandar el robot a un punto. La segunda: es más difícil: puede haber varias soluciones (dos para un brazo 2R: «codo arriba» y «codo abajo»), una o ninguna (si el punto está fuera del alcance). Y la tercera: para el 2R plano, con el teorema del coseno: cos q_{2}=(x^{2}+y^{2}-l_{1}^{2}-l_{2}^{2})/(2l_{1}l_{2}), y q_{2}=±arccos(·) da las dos soluciones; después q_{1}=atan2(y,x)-atan2(l_{2}sin q_{2}, l_{1}+l_{2}cos q_{2})."
+"say": "La primera idea es esta: la cinemática directa responde «dados los ángulos, ¿dónde está el extremo?»; la inversa, «dado el punto, ¿qué ángulos pongo?», y es lo que hace falta para mandar el robot a un punto. La segunda: es más difícil: puede haber varias soluciones (dos para un brazo 2R: «codo arriba» y «codo abajo»), una o ninguna (si el punto está fuera del alcance). Y la tercera: para el 2R plano, con el teorema del coseno: cos q_{2}=(x^{2}+y^{2}-l_{1}^{2}-l_{2}^{2})/(2l_{1}l_{2}), y q_{2}=±arccos(·) da las dos soluciones; después q_{1}=atan2(y,x)-atan2(l_{2}sin q_{2}, l_{1}+l_{2}cos q_{2}).",
+"_head": "En pocas ideas",
+"_items": [
+"La cinemática directa responde «dados los ángulos, ¿dónde está el extremo?»; la inversa …",
+"Es más difícil: puede haber varias soluciones (dos para un brazo 2R: «codo arriba» y «codo…",
+"Para el 2R plano, con el teorema del coseno: cos…"
+]
 },
 {
 "t": "end",
@@ -1427,16 +1537,22 @@ window.REELS = [
 "say": "Vamos con alcanzabilidad y brazos de 6 gdl. Un punto es alcanzable solo si |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}, equivalente a |cos q_{2}|≤1: si sale un coseno fuera de [-1,1], no hay solución real. Usa atan2(y,x) y no atan(y/x) : la primera distingue el cuadrante."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Alcanzabilidad y brazos de 6 gdl",
 "items": [
-"Un punto es alcanzable solo si |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}, equivalente a |cos…",
+"Un punto es alcanzable solo si |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}…",
 "Usa atan2(y,x) y no atan(y/x) : la primera distingue el cuadrante.",
-"Para robots de 6 gdl con la muñeca esférica (los tres últimos ejes se cortan en un punto) se…"
+"Para robots de 6 gdl con la muñeca esférica (los tres últimos ejes se cortan en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un punto es alcanzable solo si |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}, equivalente a |cos q_{2}|≤1: si sale un coseno fuera de [-1,1], no hay solución real. La segunda: usa atan2(y,x) y no atan(y/x) : la primera distingue el cuadrante. Y la tercera: para robots de 6 gdl con la muñeca esférica (los tres últimos ejes se cortan en un punto) se desacopla : los tres primeros ejes colocan el centro de la muñeca (posición, un problema como el del 2R/3R) y los tres últimos dan la orientación."
+"say": "La primera idea es esta: un punto es alcanzable solo si |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}, equivalente a |cos q_{2}|≤1: si sale un coseno fuera de [-1,1], no hay solución real. La segunda: usa atan2(y,x) y no atan(y/x) : la primera distingue el cuadrante. Y la tercera: para robots de 6 gdl con la muñeca esférica (los tres últimos ejes se cortan en un punto) se desacopla : los tres primeros ejes colocan el centro de la muñeca (posición, un problema como el del 2R/3R) y los tres últimos dan la orientación.",
+"_head": "En pocas ideas",
+"_items": [
+"Un punto es alcanzable solo si |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}, equivalente a |cos…",
+"Usa atan2(y,x) y no atan(y/x) : la primera distingue el cuadrante.",
+"Para robots de 6 gdl con la muñeca esférica (los tres últimos ejes se cortan en un punto) se…"
+]
 },
 {
 "t": "end",
@@ -1524,15 +1640,20 @@ window.REELS = [
 "say": "Vamos con métodos numéricos. Cuando no hay solución cerrada, se usa iteración: el método de Newton con la jacobiana, o la pseudoinversa. Converge desde una estimación inicial, que debe elegirse con cuidado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Métodos numéricos",
 "items": [
-"Cuando no hay solución cerrada, se usa iteración: el método de Newton con la jacobiana, o la…",
+"Cuando no hay solución cerrada, se usa iteración: el método de Newton con la…",
 "Converge desde una estimación inicial, que debe elegirse con cuidado."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando no hay solución cerrada, se usa iteración: el método de Newton con la jacobiana, o la pseudoinversa. La segunda: converge desde una estimación inicial, que debe elegirse con cuidado."
+"say": "La primera idea es esta: cuando no hay solución cerrada, se usa iteración: el método de Newton con la jacobiana, o la pseudoinversa. La segunda: converge desde una estimación inicial, que debe elegirse con cuidado.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando no hay solución cerrada, se usa iteración: el método de Newton con la jacobiana, o la…",
+"Converge desde una estimación inicial, que debe elegirse con cuidado."
+]
 },
 {
 "t": "end",
@@ -1559,6 +1680,14 @@ window.REELS = [
 "d": 6,
 "cap": "Condición de alcanzabilidad: |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}, equivalente a |cos q_{2}|≤1.",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Cinemática inversa. Brazo planar 2R (l_{1}, l_{2}, extremo en (x,y)): El signo + da codo abajo y el -, codo arriba (con el criterio habitual de q_{2} medido desde el eslabón 1). Condición de alcanzabilidad: |l_{1}-l_{2}|≤√(x^{2}+y^{2})≤ l_{1}+l_{2}, equivalente a |cos q_{2}|≤1."
+},
+{
+"t": "img",
+"src": "reels-img/t6-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1700,16 +1829,22 @@ window.REELS = [
 "say": "Vamos con la jacobiana: relaciona velocidades. La jacobiana J(q) es la matriz que convierte las velocidades de las articulaciones ′q en la velocidad del extremo: v ω=J(q)q′. Cada columna i dice cuánto se mueve el extremo si solo gira la articulación i a 1 rad/s: para un giro, z_{i-1}×(p_{n}-p_{i-1}) en velocidad lineal y z_{i-1} en velocidad angular; para una prismática, z_{i-1} y 0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La jacobiana: relaciona…",
 "items": [
-"La jacobiana J(q) es la matriz que convierte las velocidades de las articulaciones ′q en la…",
-"Cada columna i dice cuánto se mueve el extremo si solo gira la articulación i a 1 rad/s: para…",
-"Para el 2R plano, J_{v}=-l_{1}s_{1}-l_{2}s_{12} -l_{2}s_{12} l_{1}c_{1}+l_{2}c_{12}…"
+"La jacobiana J(q) es la matriz que convierte las velocidades de las…",
+"Cada columna i dice cuánto se mueve el extremo si solo gira la articulación i a…",
+"Para el 2R plano, J_{v}=-l_{1}s_{1}-l_{2}s_{12} -l_{2}s_{12}…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la jacobiana J(q) es la matriz que convierte las velocidades de las articulaciones ′q en la velocidad del extremo: v ω=J(q)q′. La segunda: cada columna i dice cuánto se mueve el extremo si solo gira la articulación i a 1 rad/s: para un giro, z_{i-1}×(p_{n}-p_{i-1}) en velocidad lineal y z_{i-1} en velocidad angular; para una prismática, z_{i-1} y 0. Y la tercera: para el 2R plano, J_{v}=-l_{1}s_{1}-l_{2}s_{12} -l_{2}s_{12} l_{1}c_{1}+l_{2}c_{12} l_{2}c_{12} y det J_{v}=l_{1}l_{2}sin q_{2}."
+"say": "La primera idea es esta: la jacobiana J(q) es la matriz que convierte las velocidades de las articulaciones ′q en la velocidad del extremo: v ω=J(q)q′. La segunda: cada columna i dice cuánto se mueve el extremo si solo gira la articulación i a 1 rad/s: para un giro, z_{i-1}×(p_{n}-p_{i-1}) en velocidad lineal y z_{i-1} en velocidad angular; para una prismática, z_{i-1} y 0. Y la tercera: para el 2R plano, J_{v}=-l_{1}s_{1}-l_{2}s_{12} -l_{2}s_{12} l_{1}c_{1}+l_{2}c_{12} l_{2}c_{12} y det J_{v}=l_{1}l_{2}sin q_{2}.",
+"_head": "En pocas ideas",
+"_items": [
+"La jacobiana J(q) es la matriz que convierte las velocidades de las articulaciones ′q en la…",
+"Cada columna i dice cuánto se mueve el extremo si solo gira la articulación i a 1 rad/s: para…",
+"Para el 2R plano, J_{v}=-l_{1}s_{1}-l_{2}s_{12} -l_{2}s_{12} l_{1}c_{1}+l_{2}c_{12}…"
+]
 },
 {
 "t": "end",
@@ -1739,16 +1874,22 @@ window.REELS = [
 "say": "Vamos con singularidades y la dualidad fuerza-par. Una singularidad es una postura en la que la jacobiana pierde rango (det J=0): el robot pierde la capacidad de moverse en alguna dirección (y las velocidades articulares necesarias para moverse hacia ella tienden a infinito). Para el 2R, ocurre cuando sin q_{2}=0, es decir, brazo extendido (q_{2}=0) o plegado (q_{2}=180^{°}), justo en los límites del alcance."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Singularidades y la dualidad…",
 "items": [
-"Una singularidad es una postura en la que la jacobiana pierde rango (det J=0): el robot pierde…",
-"Para el 2R, ocurre cuando sin q_{2}=0, es decir, brazo extendido (q_{2}=0) o plegado…",
-"La misma matriz sirve para la estática: dualidad fuerza-par , τ=J^{T}F: los pares que hacen…"
+"Una singularidad es una postura en la que la jacobiana pierde rango (det J=0)…",
+"Para el 2R, ocurre cuando sin q_{2}=0, es decir, brazo extendido (q_{2}=0) o…",
+"La misma matriz sirve para la estática: dualidad fuerza-par , τ=J^{T}F: los…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una singularidad es una postura en la que la jacobiana pierde rango (det J=0): el robot pierde la capacidad de moverse en alguna dirección (y las velocidades articulares necesarias para moverse hacia ella tienden a infinito). La segunda: para el 2R, ocurre cuando sin q_{2}=0, es decir, brazo extendido (q_{2}=0) o plegado (q_{2}=180^{°}), justo en los límites del alcance. Y la tercera: la misma matriz sirve para la estática: dualidad fuerza-par, τ=J^{T}F: los pares que hacen falta en los motores para que el extremo ejerza o aguante una fuerza F."
+"say": "La primera idea es esta: una singularidad es una postura en la que la jacobiana pierde rango (det J=0): el robot pierde la capacidad de moverse en alguna dirección (y las velocidades articulares necesarias para moverse hacia ella tienden a infinito). La segunda: para el 2R, ocurre cuando sin q_{2}=0, es decir, brazo extendido (q_{2}=0) o plegado (q_{2}=180^{°}), justo en los límites del alcance. Y la tercera: la misma matriz sirve para la estática: dualidad fuerza-par, τ=J^{T}F: los pares que hacen falta en los motores para que el extremo ejerza o aguante una fuerza F.",
+"_head": "En pocas ideas",
+"_items": [
+"Una singularidad es una postura en la que la jacobiana pierde rango (det J=0): el robot pierde…",
+"Para el 2R, ocurre cuando sin q_{2}=0, es decir, brazo extendido (q_{2}=0) o plegado…",
+"La misma matriz sirve para la estática: dualidad fuerza-par , τ=J^{T}F: los pares que hacen…"
+]
 },
 {
 "t": "end",
@@ -1834,6 +1975,14 @@ window.REELS = [
 "d": 6,
 "cap": "Problema inverso: q′=J^{-1}x′; si J no es cuadrada, pseudoinversa J^{+}=J^{T}(JJ^{T})^{-1}.",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Matriz jacobiana y singularidades. Relación de velocidades: Construcción geométrica, columna i: Jacobiana del 2R planar: Singularidades del 2R: sin q_{2}=0⇒ q_{2}=0^{°} (estirado) o q_{2}=180^{°} (plegado). Problema inverso: q′=J^{-1}x′; si J no es cuadrada, pseudoinversa J^{+}=J^{T}(JJ^{T})^{-1}."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1934,6 +2083,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de estática y dinámica del robot. Objetivo: calcular los pares que deben dar los motores para sostener una carga, aplicar la dualidad fuerza-par y entender de qué depende el modelo dinámico."
 },
 {
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1974,16 +2131,22 @@ window.REELS = [
 "say": "Vamos con par estático: equilibrar el peso. Aunque el robot esté parado, los motores tienen que hacer par: cada eslabón pesa y la carga también, y ese peso tiende a girar el brazo. El par que necesita cada articulación se calcula por momentos : se suma, para todo lo que cuelga después de la articulación, el peso por su distancia horizontal a su eje."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Par estático: equilibrar el peso",
 "items": [
-"Aunque el robot esté parado, los motores tienen que hacer par: cada eslabón pesa y la carga…",
-"El par que necesita cada articulación se calcula por momentos : se suma, para todo lo que…",
-"Para un brazo vertical con gravedad hacia abajo, un eslabón j con centro de gravedad en x_{cg}…"
+"Aunque el robot esté parado, los motores tienen que hacer par: cada eslabón…",
+"El par que necesita cada articulación se calcula por momentos : se suma, para…",
+"Para un brazo vertical con gravedad hacia abajo, un eslabón j con centro de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: aunque el robot esté parado, los motores tienen que hacer par: cada eslabón pesa y la carga también, y ese peso tiende a girar el brazo. La segunda: el par que necesita cada articulación se calcula por momentos : se suma, para todo lo que cuelga después de la articulación, el peso por su distancia horizontal a su eje. Y la tercera: para un brazo vertical con gravedad hacia abajo, un eslabón j con centro de gravedad en x_{cg} aporta m_{j}g(x_{cg,j}-x_{i})."
+"say": "La primera idea es esta: aunque el robot esté parado, los motores tienen que hacer par: cada eslabón pesa y la carga también, y ese peso tiende a girar el brazo. La segunda: el par que necesita cada articulación se calcula por momentos : se suma, para todo lo que cuelga después de la articulación, el peso por su distancia horizontal a su eje. Y la tercera: para un brazo vertical con gravedad hacia abajo, un eslabón j con centro de gravedad en x_{cg} aporta m_{j}g(x_{cg,j}-x_{i}).",
+"_head": "En pocas ideas",
+"_items": [
+"Aunque el robot esté parado, los motores tienen que hacer par: cada eslabón pesa y la carga…",
+"El par que necesita cada articulación se calcula por momentos : se suma, para todo lo que…",
+"Para un brazo vertical con gravedad hacia abajo, un eslabón j con centro de gravedad en x_{cg}…"
+]
 },
 {
 "t": "end",
@@ -2013,16 +2176,22 @@ window.REELS = [
 "say": "Vamos con dualidad fuerza-par y tamaño del motor. Si el extremo ejerce una fuerza F, los pares que hacen falta son τ=J^{T}F (se suman a los de los pesos propios). Esta fórmula permite elegir el motor: el par de la articulación dimensiona el motor, y con la reductora se pasa del par del eje al del motor, τ_{motor}=τ/(kη)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Dualidad fuerza-par y tamaño…",
 "items": [
-"Si el extremo ejerce una fuerza F, los pares que hacen falta son τ=J^{T}F (se suman a los de…",
-"Esta fórmula permite elegir el motor: el par de la articulación dimensiona el motor, y con la…",
+"Si el extremo ejerce una fuerza F, los pares que hacen falta son τ=J^{T}F (se…",
+"Esta fórmula permite elegir el motor: el par de la articulación dimensiona el…",
 "La potencia mecánica en cada instante es P=τω."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si el extremo ejerce una fuerza F, los pares que hacen falta son τ=J^{T}F (se suman a los de los pesos propios). La segunda: esta fórmula permite elegir el motor: el par de la articulación dimensiona el motor, y con la reductora se pasa del par del eje al del motor, τ_{motor}=τ/(kη). Y la tercera: la potencia mecánica en cada instante es P=τω."
+"say": "La primera idea es esta: si el extremo ejerce una fuerza F, los pares que hacen falta son τ=J^{T}F (se suman a los de los pesos propios). La segunda: esta fórmula permite elegir el motor: el par de la articulación dimensiona el motor, y con la reductora se pasa del par del eje al del motor, τ_{motor}=τ/(kη). Y la tercera: la potencia mecánica en cada instante es P=τω.",
+"_head": "En pocas ideas",
+"_items": [
+"Si el extremo ejerce una fuerza F, los pares que hacen falta son τ=J^{T}F (se suman a los de…",
+"Esta fórmula permite elegir el motor: el par de la articulación dimensiona el motor, y con la…",
+"La potencia mecánica en cada instante es P=τω."
+]
 },
 {
 "t": "end",
@@ -2197,6 +2366,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de generación de trayectorias. Objetivo: planificar el movimiento entre puntos con interpoladores lineales, trapezoidales, cúbicos y splines, y saber cuándo conviene cada uno."
 },
 {
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2237,16 +2414,22 @@ window.REELS = [
 "say": "Vamos con planificar un movimiento entre dos puntos. Mover una articulación de q_{0} a q_{f} en un tiempo T se puede hacer de muchas formas, y la elegida determina cómo de suave es el movimiento. Lineal : velocidad constante Δ q/T; sencillo, pero la velocidad pasa de 0 a su valor al instante (aceleración infinita: golpes)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Planificar un movimiento entre…",
 "items": [
-"Mover una articulación de q_{0} a q_{f} en un tiempo T se puede hacer de muchas formas, y la…",
-"Lineal : velocidad constante Δ q/T; sencillo, pero la velocidad pasa de 0 a su valor al…",
-"Trapezoidal : acelera durante t_{b}, va a v_{max} y frena; con t_{b}≤ T/2 vale v_{max}=(Δ…"
+"Mover una articulación de q_{0} a q_{f} en un tiempo T se puede hacer de muchas…",
+"Lineal : velocidad constante Δ q/T; sencillo, pero la velocidad pasa de 0 a su…",
+"Trapezoidal : acelera durante t_{b}, va a v_{max} y frena; con t_{b}≤ T/2 vale…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: mover una articulación de q_{0} a q_{f} en un tiempo T se puede hacer de muchas formas, y la elegida determina cómo de suave es el movimiento. La segunda: lineal : velocidad constante Δ q/T; sencillo, pero la velocidad pasa de 0 a su valor al instante (aceleración infinita: golpes). Y la tercera: trapezoidal : acelera durante t_{b}, va a v_{max} y frena; con t_{b}≤ T/2 vale v_{max}=(Δ q)/(T-t_{b}), a=v_{max}/t_{b}; si t_{b}=T/2 el perfil es triangular."
+"say": "La primera idea es esta: mover una articulación de q_{0} a q_{f} en un tiempo T se puede hacer de muchas formas, y la elegida determina cómo de suave es el movimiento. La segunda: lineal : velocidad constante Δ q/T; sencillo, pero la velocidad pasa de 0 a su valor al instante (aceleración infinita: golpes). Y la tercera: trapezoidal : acelera durante t_{b}, va a v_{max} y frena; con t_{b}≤ T/2 vale v_{max}=(Δ q)/(T-t_{b}), a=v_{max}/t_{b}; si t_{b}=T/2 el perfil es triangular.",
+"_head": "En pocas ideas",
+"_items": [
+"Mover una articulación de q_{0} a q_{f} en un tiempo T se puede hacer de muchas formas, y la…",
+"Lineal : velocidad constante Δ q/T; sencillo, pero la velocidad pasa de 0 a su valor al…",
+"Trapezoidal : acelera durante t_{b}, va a v_{max} y frena; con t_{b}≤ T/2 vale v_{max}=(Δ…"
+]
 },
 {
 "t": "end",
@@ -2276,16 +2459,22 @@ window.REELS = [
 "say": "Vamos con elegir interpolador y puntos de paso. Reglas de uso: si el movimiento tiene que ser rápido y simple, el trapezoidal (es el que usa casi cualquier controlador); si hay que pasar por un punto intermedio sin parar, se usan splines o cúbicos encadenados que igualan velocidades en los puntos de paso. En movimientos articulares ( MoveJ ) cada articulación se interpola por separado y el extremo describe una curva; en movimientos cartesianos ( MoveL ) se interpola la trayectoria del extremo (recta) y se calcula la cinemática inversa en cada instante."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Elegir interpolador y puntos de…",
 "items": [
-"Reglas de uso: si el movimiento tiene que ser rápido y simple, el trapezoidal (es el que usa…",
-"En movimientos articulares ( MoveJ ) cada articulación se interpola por separado y el extremo…",
-"Cuidado: la recta cartesiana puede pasar por una singularidad o fuera del alcance, aunque los…"
+"Reglas de uso: si el movimiento tiene que ser rápido y simple, el trapezoidal…",
+"En movimientos articulares ( MoveJ ) cada articulación se interpola por…",
+"Cuidado: la recta cartesiana puede pasar por una singularidad o fuera del…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: reglas de uso: si el movimiento tiene que ser rápido y simple, el trapezoidal (es el que usa casi cualquier controlador); si hay que pasar por un punto intermedio sin parar, se usan splines o cúbicos encadenados que igualan velocidades en los puntos de paso. La segunda: en movimientos articulares ( MoveJ ) cada articulación se interpola por separado y el extremo describe una curva; en movimientos cartesianos ( MoveL ) se interpola la trayectoria del extremo (recta) y se calcula la cinemática inversa en cada instante. Y la tercera: cuidado: la recta cartesiana puede pasar por una singularidad o fuera del alcance, aunque los extremos sean válidos."
+"say": "La primera idea es esta: reglas de uso: si el movimiento tiene que ser rápido y simple, el trapezoidal (es el que usa casi cualquier controlador); si hay que pasar por un punto intermedio sin parar, se usan splines o cúbicos encadenados que igualan velocidades en los puntos de paso. La segunda: en movimientos articulares ( MoveJ ) cada articulación se interpola por separado y el extremo describe una curva; en movimientos cartesianos ( MoveL ) se interpola la trayectoria del extremo (recta) y se calcula la cinemática inversa en cada instante. Y la tercera: cuidado: la recta cartesiana puede pasar por una singularidad o fuera del alcance, aunque los extremos sean válidos.",
+"_head": "En pocas ideas",
+"_items": [
+"Reglas de uso: si el movimiento tiene que ser rápido y simple, el trapezoidal (es el que usa…",
+"En movimientos articulares ( MoveJ ) cada articulación se interpola por separado y el extremo…",
+"Cuidado: la recta cartesiana puede pasar por una singularidad o fuera del alcance, aunque los…"
+]
 },
 {
 "t": "end",
@@ -2313,6 +2502,14 @@ window.REELS = [
 "d": 6,
 "cap": "Se genera a partir de puntos inicial y final y de restricciones.",
 "say": "Vamos con trayectorias. Una trayectoria es la secuencia de posiciones, velocidades y aceleraciones que sigue el extremo en el tiempo. Se genera a partir de puntos inicial y final y de restricciones."
+},
+{
+"t": "img",
+"src": "reels-img/t9-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se calculan los coeficientes y se dibuja la posición; la velocidad máxima sale en t = 1 s.",
+"say": "Mira esta figura del tema. Sube el paso: se calculan los coeficientes y se dibuja la posición; la velocidad máxima sale en t = 1 s."
 },
 {
 "t": "tex",
@@ -2373,15 +2570,20 @@ window.REELS = [
 "say": "Vamos con perfil trapezoidal. La velocidad sube con aceleración constante, se mantiene a velocidad constante y baja con desaceleración constante. Es muy usado por su sencillez y por los límites de velocidad y aceleración que respeta."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Perfil trapezoidal",
 "items": [
-"La velocidad sube con aceleración constante, se mantiene a velocidad constante y baja con…",
-"Es muy usado por su sencillez y por los límites de velocidad y aceleración que respeta."
+"La velocidad sube con aceleración constante, se mantiene a velocidad constante…",
+"Es muy usado por su sencillez y por los límites de velocidad y aceleración que…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la velocidad sube con aceleración constante, se mantiene a velocidad constante y baja con desaceleración constante. La segunda: es muy usado por su sencillez y por los límites de velocidad y aceleración que respeta."
+"say": "La primera idea es esta: la velocidad sube con aceleración constante, se mantiene a velocidad constante y baja con desaceleración constante. La segunda: es muy usado por su sencillez y por los límites de velocidad y aceleración que respeta.",
+"_head": "En pocas ideas",
+"_items": [
+"La velocidad sube con aceleración constante, se mantiene a velocidad constante y baja con…",
+"Es muy usado por su sencillez y por los límites de velocidad y aceleración que respeta."
+]
 },
 {
 "t": "end",
@@ -2497,16 +2699,22 @@ window.REELS = [
 "say": "Vamos con trayectoria cúbica paso a paso. Planificar una trayectoria articular es escoger una función q(t) que cumpla las condiciones inicial y final; el polinomio cúbico es la más simple. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Trayectoria cúbica paso a paso",
 "items": [
-"Planificar una trayectoria articular es escoger una función q(t) que cumpla las condiciones…",
+"Planificar una trayectoria articular es escoger una función q(t) que cumpla las…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: planificar una trayectoria articular es escoger una función q(t) que cumpla las condiciones inicial y final; el polinomio cúbico es la más simple. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: planificar una trayectoria articular es escoger una función q(t) que cumpla las condiciones inicial y final; el polinomio cúbico es la más simple. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Planificar una trayectoria articular es escoger una función q(t) que cumpla las condiciones…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -2534,6 +2742,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: conocer los sistemas de coordenadas de un robot industrial, definir la herramienta y el objeto de trabajo, programar en RAPID y relacionar…",
 "say": "En un minuto, lo esencial de programación de robots y visión artificial. Objetivo: conocer los sistemas de coordenadas de un robot industrial, definir la herramienta y el objeto de trabajo, programar en RAPID y relacionar el sistema de la cámara con el del robot."
+},
+{
+"t": "img",
+"src": "reels-img/t10-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -2576,16 +2792,22 @@ window.REELS = [
 "say": "Vamos con la cadena de la célula y los sistemas de referencia. Una célula robotizada tiene muchos sistemas de referencia: mundo W, base del robot B, herramienta (TCP) y objeto o pieza. La posición de la herramienta en el mundo es una cadena: ^{W}T_{TCP}=^{W}T_{B} ^{B}T_{6}(q) ^{6}T_{TCP}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La cadena de la célula y los…",
 "items": [
-"Una célula robotizada tiene muchos sistemas de referencia: mundo W, base del robot B…",
-"La posición de la herramienta en el mundo es una cadena: ^{W}T_{TCP}=^{W}T_{B} ^{B}T_{6}(q)…",
-"Los puntos se programan respecto al objeto (wobj) para que, si la pieza se mueve, basta…"
+"Una célula robotizada tiene muchos sistemas de referencia: mundo W, base del…",
+"La posición de la herramienta en el mundo es una cadena: ^{W}T_{TCP}=^{W}T_{B}…",
+"Los puntos se programan respecto al objeto (wobj) para que, si la pieza se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una célula robotizada tiene muchos sistemas de referencia: mundo W, base del robot B, herramienta (TCP) y objeto o pieza. La segunda: la posición de la herramienta en el mundo es una cadena: ^{W}T_{TCP}=^{W}T_{B} ^{B}T_{6}(q) ^{6}T_{TCP}. Y la tercera: los puntos se programan respecto al objeto (wobj) para que, si la pieza se mueve, basta re-medir el objeto y no reprogramar: ^{obj}T_{TCP}=(^{W}T_{obj})^{-1}^{W}T_{TCP}."
+"say": "La primera idea es esta: una célula robotizada tiene muchos sistemas de referencia: mundo W, base del robot B, herramienta (TCP) y objeto o pieza. La segunda: la posición de la herramienta en el mundo es una cadena: ^{W}T_{TCP}=^{W}T_{B} ^{B}T_{6}(q) ^{6}T_{TCP}. Y la tercera: los puntos se programan respecto al objeto (wobj) para que, si la pieza se mueve, basta re-medir el objeto y no reprogramar: ^{obj}T_{TCP}=(^{W}T_{obj})^{-1}^{W}T_{TCP}.",
+"_head": "En pocas ideas",
+"_items": [
+"Una célula robotizada tiene muchos sistemas de referencia: mundo W, base del robot B…",
+"La posición de la herramienta en el mundo es una cadena: ^{W}T_{TCP}=^{W}T_{B} ^{B}T_{6}(q)…",
+"Los puntos se programan respecto al objeto (wobj) para que, si la pieza se mueve, basta…"
+]
 },
 {
 "t": "end",
@@ -2615,16 +2837,22 @@ window.REELS = [
 "say": "Vamos con visión artificial: de píxeles a milímetros. Una cámara convierte un punto 3D en un píxel con el modelo estenopeico : ()/uf=()/XZ, ()/vf=()/YZ (f = distancia focal, Z = distancia al objeto). La escala, en mm por píxel, es s=Zp/f (con p el tamaño del píxel): a más distancia, cada píxel abarca más milímetros y menos precisión."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Visión artificial: de píxeles a…",
 "items": [
-"Una cámara convierte un punto 3D en un píxel con el modelo estenopeico : ()/uf=()/XZ…",
-"La escala , en mm por píxel, es s=Zp/f (con p el tamaño del píxel): a más distancia, cada…",
-"Para que el robot agarre lo que ve la cámara, hay que conocer la matriz de calibración…"
+"Una cámara convierte un punto 3D en un píxel con el modelo estenopeico …",
+"La escala , en mm por píxel, es s=Zp/f (con p el tamaño del píxel): a más…",
+"Para que el robot agarre lo que ve la cámara, hay que conocer la matriz de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una cámara convierte un punto 3D en un píxel con el modelo estenopeico : ()/uf=()/XZ, ()/vf=()/YZ (f = distancia focal, Z = distancia al objeto). La segunda: la escala, en mm por píxel, es s=Zp/f (con p el tamaño del píxel): a más distancia, cada píxel abarca más milímetros y menos precisión. Y la tercera: para que el robot agarre lo que ve la cámara, hay que conocer la matriz de calibración cámara-robot: ^{B}p_{pieza}=^{B}T_{C}^{C}p_{pieza}."
+"say": "La primera idea es esta: una cámara convierte un punto 3D en un píxel con el modelo estenopeico : ()/uf=()/XZ, ()/vf=()/YZ (f = distancia focal, Z = distancia al objeto). La segunda: la escala, en mm por píxel, es s=Zp/f (con p el tamaño del píxel): a más distancia, cada píxel abarca más milímetros y menos precisión. Y la tercera: para que el robot agarre lo que ve la cámara, hay que conocer la matriz de calibración cámara-robot: ^{B}p_{pieza}=^{B}T_{C}^{C}p_{pieza}.",
+"_head": "En pocas ideas",
+"_items": [
+"Una cámara convierte un punto 3D en un píxel con el modelo estenopeico : ()/uf=()/XZ…",
+"La escala , en mm por píxel, es s=Zp/f (con p el tamaño del píxel): a más distancia, cada…",
+"Para que el robot agarre lo que ve la cámara, hay que conocer la matriz de calibración…"
+]
 },
 {
 "t": "end",

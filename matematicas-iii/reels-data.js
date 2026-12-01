@@ -16,16 +16,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de números complejos: operaciones y forma polar. Objetivo: Operar con complejos en forma binómica, polar y exponencial, aplicar De Moivre y Euler, y calcular raíces n-ésimas y logaritmos. C={x+yi: x,y∈R, i^{2}=-1}, con x=Rez e y=Imz."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Números complejos: operaciones…",
 "items": [
-"Objetivo: Operar con complejos en forma binómica, polar y exponencial, aplicar De Moivre y…",
+"Objetivo: Operar con complejos en forma binómica, polar y exponencial, aplicar…",
 "C={x+yi: x,y∈R, i^{2}=-1}, con x=Rez e y=Imz.",
 "Dos complejos son iguales si coinciden parte real e imaginaria."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Operar con complejos en forma binómica, polar y exponencial, aplicar De Moivre y Euler, y calcular raíces n-ésimas y logaritmos. La segunda: C={x+yi: x,y∈R, i^{2}=-1}, con x=Rez e y=Imz. Y la tercera: dos complejos son iguales si coinciden parte real e imaginaria."
+"say": "La primera idea es esta: objetivo: Operar con complejos en forma binómica, polar y exponencial, aplicar De Moivre y Euler, y calcular raíces n-ésimas y logaritmos. La segunda: C={x+yi: x,y∈R, i^{2}=-1}, con x=Rez e y=Imz. Y la tercera: dos complejos son iguales si coinciden parte real e imaginaria.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Operar con complejos en forma binómica, polar y exponencial, aplicar De Moivre y…",
+"C={x+yi: x,y∈R, i^{2}=-1}, con x=Rez e y=Imz.",
+"Dos complejos son iguales si coinciden parte real e imaginaria."
+]
 },
 {
 "t": "end",
@@ -55,16 +61,22 @@ window.REELS = [
 "say": "Vamos con un número complejo es un punto (o una flecha) del plano. z=x+iy se dibuja como el punto (x,y). Con forma polar z=re^{iθ} (módulo r=|z|, argumento θ) se ve lo esencial: multiplicar es multiplicar módulos y sumar ángulos (un giro y un estiramiento); dividir, lo contrario."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Un número complejo es un punto…",
 "items": [
 "z=x+iy se dibuja como el punto (x,y).",
-"Con forma polar z=re^{iθ} (módulo r=|z|, argumento θ) se ve lo esencial: multiplicar es…",
+"Con forma polar z=re^{iθ} (módulo r=|z|, argumento θ) se ve lo esencial…",
 "Sumar y restar se hace mejor en forma rectangular (como vectores)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: z=x+iy se dibuja como el punto (x,y). La segunda: con forma polar z=re^{iθ} (módulo r=|z|, argumento θ) se ve lo esencial: multiplicar es multiplicar módulos y sumar ángulos (un giro y un estiramiento); dividir, lo contrario. Y la tercera: sumar y restar se hace mejor en forma rectangular (como vectores)."
+"say": "La primera idea es esta: z=x+iy se dibuja como el punto (x,y). La segunda: con forma polar z=re^{iθ} (módulo r=|z|, argumento θ) se ve lo esencial: multiplicar es multiplicar módulos y sumar ángulos (un giro y un estiramiento); dividir, lo contrario. Y la tercera: sumar y restar se hace mejor en forma rectangular (como vectores).",
+"_head": "En pocas ideas",
+"_items": [
+"z=x+iy se dibuja como el punto (x,y).",
+"Con forma polar z=re^{iθ} (módulo r=|z|, argumento θ) se ve lo esencial: multiplicar es…",
+"Sumar y restar se hace mejor en forma rectangular (como vectores)."
+]
 },
 {
 "t": "end",
@@ -94,16 +106,30 @@ window.REELS = [
 "say": "Vamos con raíces, potencias y logaritmo: todo con exponenciales. Para z^{n}: eleva el módulo y multiplica el ángulo ( De Moivre ). Para √z hay n raíces, repartidas en un polígono regular de n lados sobre una circunferencia de radio √r: w_{k}=√re^{i(θ+2kπ)/n}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Todas tienen el mismo módulo y sus argumentos están separados 2π/n; por eso se reparten uniformemente sobre una circunferencia.",
+"say": "Mira esta figura del tema. Todas tienen el mismo módulo y sus argumentos están separados 2π/n; por eso se reparten uniformemente sobre una circunferencia."
+},
+{
+"t": "mapa",
+"head": "Raíces, potencias y logaritmo…",
 "items": [
 "Para z^{n}: eleva el módulo y multiplica el ángulo ( De Moivre ).",
-"Para √z hay n raíces , repartidas en un polígono regular de n lados sobre una circunferencia…",
-"El logaritmo es multivaluado : log z=ln|z|+i(Argz+2kπ); el valor con k=0 es el principal, Logz."
+"Para √z hay n raíces , repartidas en un polígono regular de n lados sobre una…",
+"El logaritmo es multivaluado : log z=ln|z|+i(Argz+2kπ); el valor con k=0 es el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para z^{n}: eleva el módulo y multiplica el ángulo ( De Moivre ). La segunda: para √z hay n raíces, repartidas en un polígono regular de n lados sobre una circunferencia de radio √r: w_{k}=√re^{i(θ+2kπ)/n}. Y la tercera: el logaritmo es multivaluado : log z=ln|z|+i(Argz+2kπ); el valor con k=0 es el principal, Logz."
+"say": "La primera idea es esta: para z^{n}: eleva el módulo y multiplica el ángulo ( De Moivre ). La segunda: para √z hay n raíces, repartidas en un polígono regular de n lados sobre una circunferencia de radio √r: w_{k}=√re^{i(θ+2kπ)/n}. Y la tercera: el logaritmo es multivaluado : log z=ln|z|+i(Argz+2kπ); el valor con k=0 es el principal, Logz.",
+"_head": "En pocas ideas",
+"_items": [
+"Para z^{n}: eleva el módulo y multiplica el ángulo ( De Moivre ).",
+"Para √z hay n raíces , repartidas en un polígono regular de n lados sobre una circunferencia…",
+"El logaritmo es multivaluado : log z=ln|z|+i(Argz+2kπ); el valor con k=0 es el principal, Logz."
+]
 },
 {
 "t": "end",
@@ -131,6 +157,14 @@ window.REELS = [
 "d": 6,
 "cap": "Con i^{2}=-1 se operan igual que los reales, pero la forma polar hace más cómodos la multiplicación y la potencia.",
 "say": "Vamos con forma binómica y forma polar. Un número complejo z=a+bi tiene una parte real y una parte imaginaria. Con i^{2}=-1 se operan igual que los reales, pero la forma polar hace más cómodos la multiplicación y la potencia."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La forma binómica da las coordenadas; la polar, la distancia al origen y el ángulo. Pasar de una a otra es trigonometría de un triángulo rectángulo.",
+"say": "Mira esta figura del tema. La forma binómica da las coordenadas; la polar, la distancia al origen y el ángulo. Pasar de una a otra es trigonometría de un triángulo rectángulo."
 },
 {
 "t": "tex",
@@ -201,6 +235,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t1-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -249,16 +291,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo ejercicio puntuable del tema 1) a) Calcular todas las raíces de z^{4}=-16 y representarlas. b) Hallar Log(-1+i) y el valor principal de (1+i)^{i}. c) Resolver tan z=2π i (problema 1 del control 2 de 2021). ✓ Ver solución paso a paso a) -16=16e^{iπ} ⇒ w_{k}=√16e^{i(π+2kπ)/4}=2e^{i(π/4+kπ/2)}, k = 0,1,2,3: w_{0}=2e^{iπ/4}=√2(1+i), w_{1}=√2(-1+i), w_{2}=√2(-1-i), w_{3}=√2(1-i): un cuadrado de radio 2 girado 45°. b) -1+i=√2e^{i3π/4} ⇒ Log(-1+i)=ln√2+i3π/4=0,3466+2,3562i. (1+i)^{i}=e^{iLog(1+i)}=e^{i(ln√2+iπ/4)}=e^{-π/4}e^{iln√2}=0,4559e^{0,3466i}=0,4288+0,1549i. c) tan z=senz/(cos z)=1/i(e^{iz}-e^{-iz})/(e^{iz}+e^{-iz})=2π i."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo ejercicio puntuable del tema 1) a) Calcular todas las raíces de z^{4}=-16 y…",
-"(1+i)^{i}=e^{iLog(1+i)}=e^{i(ln√2+iπ/4)}=e^{-π/4}e^{iln√2}=0,4559e^{0,3466i}=0,4288+0,1549i.…",
-"Llamando u=e^{2iz}: (u-1)/(i(u+1))=2π i⇒ u-1=-2π(u+1)⇒ u(1+2π)=1-2π⇒ u=(1-2π)/(1+2π)."
+"Enunciado (Tipo ejercicio puntuable del tema 1) a) Calcular todas las raíces de…",
+"(1+i)^{i}=e^{iLog(1+i)}=e^{i(ln√2+iπ/4)}=e^{-π/4}e^{iln√2}=0,4559e^{0,3466i}=0,4…",
+"Llamando u=e^{2iz}: (u-1)/(i(u+1))=2π i⇒ u-1=-2π(u+1)⇒ u(1+2π)=1-2π⇒…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo ejercicio puntuable del tema 1) a) Calcular todas las raíces de z^{4}=-16 y representarlas. b) Hallar Log(-1+i) y el valor principal de (1+i)^{i}. c) Resolver tan z=2π i (problema 1 del control 2 de 2021). ✓ Ver solución paso a paso a) -16=16e^{iπ} ⇒ w_{k}=√16e^{i(π+2kπ)/4}=2e^{i(π/4+kπ/2)}, k = 0,1,2,3: w_{0}=2e^{iπ/4}=√2(1+i), w_{1}=√2(-1+i), w_{2}=√2(-1-i), w_{3}=√2(1-i): un cuadrado de radio 2 girado 45°. b) -1+i=√2e^{i3π/4} ⇒ Log(-1+i)=ln√2+i3π/4=0,3466+2,3562i. La segunda: (1+i)^{i}=e^{iLog(1+i)}=e^{i(ln√2+iπ/4)}=e^{-π/4}e^{iln√2}=0,4559e^{0,3466i}=0,4288+0,1549i. c) tan z=senz/(cos z)=1/i(e^{iz}-e^{-iz})/(e^{iz}+e^{-iz})=2π i. Y la tercera: llamando u=e^{2iz}: (u-1)/(i(u+1))=2π i⇒ u-1=-2π(u+1)⇒ u(1+2π)=1-2π⇒ u=(1-2π)/(1+2π)."
+"say": "La primera idea es esta: enunciado (Tipo ejercicio puntuable del tema 1) a) Calcular todas las raíces de z^{4}=-16 y representarlas. b) Hallar Log(-1+i) y el valor principal de (1+i)^{i}. c) Resolver tan z=2π i (problema 1 del control 2 de 2021). ✓ Ver solución paso a paso a) -16=16e^{iπ} ⇒ w_{k}=√16e^{i(π+2kπ)/4}=2e^{i(π/4+kπ/2)}, k = 0,1,2,3: w_{0}=2e^{iπ/4}=√2(1+i), w_{1}=√2(-1+i), w_{2}=√2(-1-i), w_{3}=√2(1-i): un cuadrado de radio 2 girado 45°. b) -1+i=√2e^{i3π/4} ⇒ Log(-1+i)=ln√2+i3π/4=0,3466+2,3562i. La segunda: (1+i)^{i}=e^{iLog(1+i)}=e^{i(ln√2+iπ/4)}=e^{-π/4}e^{iln√2}=0,4559e^{0,3466i}=0,4288+0,1549i. c) tan z=senz/(cos z)=1/i(e^{iz}-e^{-iz})/(e^{iz}+e^{-iz})=2π i. Y la tercera: llamando u=e^{2iz}: (u-1)/(i(u+1))=2π i⇒ u-1=-2π(u+1)⇒ u(1+2π)=1-2π⇒ u=(1-2π)/(1+2π).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo ejercicio puntuable del tema 1) a) Calcular todas las raíces de z^{4}=-16 y…",
+"(1+i)^{i}=e^{iLog(1+i)}=e^{i(ln√2+iπ/4)}=e^{-π/4}e^{iln√2}=0,4559e^{0,3466i}=0,4288+0,1549i.…",
+"Llamando u=e^{2iz}: (u-1)/(i(u+1))=2π i⇒ u-1=-2π(u+1)⇒ u(1+2π)=1-2π⇒ u=(1-2π)/(1+2π)."
+]
 },
 {
 "t": "end",
@@ -328,16 +376,22 @@ window.REELS = [
 "say": "Vamos con holomorfa = derivable «en todas las direcciones». Una función compleja f=u+iv tiene derivada f'(z_{0}) si el cociente incremental converge sea cual sea la dirección de aproximación. Esto es mucho más exigente que en reales y obliga a las ecuaciones de Cauchy–Riemann : u_{x}=v_{y} y u_{y}=-v_{x}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Holomorfa = derivable «en todas…",
 "items": [
-"Una función compleja f=u+iv tiene derivada f'(z_{0}) si el cociente incremental converge sea…",
-"Esto es mucho más exigente que en reales y obliga a las ecuaciones de Cauchy–Riemann …",
+"Una función compleja f=u+iv tiene derivada f'(z_{0}) si el cociente incremental…",
+"Esto es mucho más exigente que en reales y obliga a las ecuaciones de…",
 "Si se cumplen (y las derivadas son continuas), f es holomorfa y f'=u_{x}+iv_{x}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una función compleja f=u+iv tiene derivada f'(z_{0}) si el cociente incremental converge sea cual sea la dirección de aproximación. La segunda: esto es mucho más exigente que en reales y obliga a las ecuaciones de Cauchy–Riemann : u_{x}=v_{y} y u_{y}=-v_{x}. Y la tercera: si se cumplen (y las derivadas son continuas), f es holomorfa y f'=u_{x}+iv_{x}."
+"say": "La primera idea es esta: una función compleja f=u+iv tiene derivada f'(z_{0}) si el cociente incremental converge sea cual sea la dirección de aproximación. La segunda: esto es mucho más exigente que en reales y obliga a las ecuaciones de Cauchy–Riemann : u_{x}=v_{y} y u_{y}=-v_{x}. Y la tercera: si se cumplen (y las derivadas son continuas), f es holomorfa y f'=u_{x}+iv_{x}.",
+"_head": "En pocas ideas",
+"_items": [
+"Una función compleja f=u+iv tiene derivada f'(z_{0}) si el cociente incremental converge sea…",
+"Esto es mucho más exigente que en reales y obliga a las ecuaciones de Cauchy–Riemann …",
+"Si se cumplen (y las derivadas son continuas), f es holomorfa y f'=u_{x}+iv_{x}."
+]
 },
 {
 "t": "end",
@@ -367,16 +421,30 @@ window.REELS = [
 "say": "Vamos con armónicas conjugadas y transformaciones conformes. Las partes real e imaginaria de una holomorfa son armónicas (u_{xx}+u_{yy}=0), y cada una determina a la otra (conjugada) salvo constante, integrando C–R. Una función holomorfa con f'≠0 es conforme : conserva los ángulos entre curvas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Donde f′(z) ≠ 0 una función holomorfa conserva los ángulos entre curvas: las rejillas ortogonales siguen siendo ortogonales tras la transformación.",
+"say": "Mira esta figura del tema. Donde f′(z) ≠ 0 una función holomorfa conserva los ángulos entre curvas: las rejillas ortogonales siguen siendo ortogonales tras la transformación."
+},
+{
+"t": "mapa",
+"head": "Armónicas conjugadas y…",
 "items": [
-"Las partes real e imaginaria de una holomorfa son armónicas (u_{xx}+u_{yy}=0), y cada una…",
+"Las partes real e imaginaria de una holomorfa son armónicas (u_{xx}+u_{yy}=0)…",
 "Una función holomorfa con f'≠0 es conforme : conserva los ángulos entre curvas.",
-"Las transformaciones de Möbius w=(az+b)/(cz+d) llevan rectas y circunferencias en rectas y…"
+"Las transformaciones de Möbius w=(az+b)/(cz+d) llevan rectas y circunferencias…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: las partes real e imaginaria de una holomorfa son armónicas (u_{xx}+u_{yy}=0), y cada una determina a la otra (conjugada) salvo constante, integrando C–R. La segunda: una función holomorfa con f'≠0 es conforme : conserva los ángulos entre curvas. Y la tercera: las transformaciones de Möbius w=(az+b)/(cz+d) llevan rectas y circunferencias en rectas y circunferencias, y se determinan por tres puntos: ideal para convertir un dominio complicado en uno sencillo (semiplano → disco)."
+"say": "La primera idea es esta: las partes real e imaginaria de una holomorfa son armónicas (u_{xx}+u_{yy}=0), y cada una determina a la otra (conjugada) salvo constante, integrando C–R. La segunda: una función holomorfa con f'≠0 es conforme : conserva los ángulos entre curvas. Y la tercera: las transformaciones de Möbius w=(az+b)/(cz+d) llevan rectas y circunferencias en rectas y circunferencias, y se determinan por tres puntos: ideal para convertir un dominio complicado en uno sencillo (semiplano → disco).",
+"_head": "En pocas ideas",
+"_items": [
+"Las partes real e imaginaria de una holomorfa son armónicas (u_{xx}+u_{yy}=0), y cada una…",
+"Una función holomorfa con f'≠0 es conforme : conserva los ángulos entre curvas.",
+"Las transformaciones de Möbius w=(az+b)/(cz+d) llevan rectas y circunferencias en rectas y…"
+]
 },
 {
 "t": "end",
@@ -404,6 +472,14 @@ window.REELS = [
 "d": 6,
 "cap": "Una función f(z)=u(x,y)+jv(x,y) asigna a cada punto del plano complejo otro punto.",
 "say": "Vamos con funciones de variable compleja. Una función f(z)=u(x,y)+jv(x,y) asigna a cada punto del plano complejo otro punto. Para que sea derivable en el sentido complejo, deben cumplirse las ecuaciones de Cauchy-Riemann."
+},
+{
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En ℝ hay solo dos caminos hacia un punto; en ℂ, infinitos. Las ecuaciones de Cauchy–Riemann resumen esa coherencia.",
+"say": "Mira esta figura del tema. En ℝ hay solo dos caminos hacia un punto; en ℂ, infinitos. Las ecuaciones de Cauchy–Riemann resumen esa coherencia."
 },
 {
 "t": "tex",
@@ -546,16 +622,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) a) Estudiar dónde es derivable f(z)=zz y dónde es holomorfa. b) Comprobar que u(x,y)=x^{3}-3xy^{2} es armónica y hallar su armónica conjugada v y la función holomorfa f=u+iv. ✓ Ver solución paso a paso a) f(z)=zz=x^{2}+y^{2} ⇒ u=x^{2}+y^{2}, v=0. C-R: u_{x}=2x y v_{y}=0 ⇒ 2x=0; u_{y}=2y y -v_{x}=0 ⇒ 2y=0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) a) Estudiar dónde es derivable f(z)=zz y dónde es holomorfa. b)…",
+"Enunciado (Tipo examen) a) Estudiar dónde es derivable f(z)=zz y dónde es…",
 "C-R: u_{x}=2x y v_{y}=0 ⇒ 2x=0; u_{y}=2y y -v_{x}=0 ⇒ 2y=0.",
 "Sólo se cumplen en z=0."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) a) Estudiar dónde es derivable f(z)=zz y dónde es holomorfa. b) Comprobar que u(x,y)=x^{3}-3xy^{2} es armónica y hallar su armónica conjugada v y la función holomorfa f=u+iv. ✓ Ver solución paso a paso a) f(z)=zz=x^{2}+y^{2} ⇒ u=x^{2}+y^{2}, v=0. La segunda: C-R: u_{x}=2x y v_{y}=0 ⇒ 2x=0; u_{y}=2y y -v_{x}=0 ⇒ 2y=0. Y la tercera: sólo se cumplen en z=0."
+"say": "La primera idea es esta: enunciado (Tipo examen) a) Estudiar dónde es derivable f(z)=zz y dónde es holomorfa. b) Comprobar que u(x,y)=x^{3}-3xy^{2} es armónica y hallar su armónica conjugada v y la función holomorfa f=u+iv. ✓ Ver solución paso a paso a) f(z)=zz=x^{2}+y^{2} ⇒ u=x^{2}+y^{2}, v=0. La segunda: C-R: u_{x}=2x y v_{y}=0 ⇒ 2x=0; u_{y}=2y y -v_{x}=0 ⇒ 2y=0. Y la tercera: sólo se cumplen en z=0.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) a) Estudiar dónde es derivable f(z)=zz y dónde es holomorfa. b)…",
+"C-R: u_{x}=2x y v_{y}=0 ⇒ 2x=0; u_{y}=2y y -v_{x}=0 ⇒ 2y=0.",
+"Sólo se cumplen en z=0."
+]
 },
 {
 "t": "end",
@@ -583,6 +673,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Calcular integrales sobre curvas, aplicar el teorema y las fórmulas integrales de Cauchy, el teorema del residuo, y usarlo para integrales…",
 "say": "En un minuto, lo esencial de integración compleja: Cauchy y residuos. Objetivo: Calcular integrales sobre curvas, aplicar el teorema y las fórmulas integrales de Cauchy, el teorema del residuo, y usarlo para integrales reales. ∫_{γ} f(z)dz=∫_{a}^{b}f(γ(t))γ'(t)dt."
+},
+{
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se cierra el camino, se identifica el polo doble z = i, se calcula su residuo y se llega a π/2.",
+"say": "Mira esta figura del tema. Sube el paso: se cierra el camino, se identifica el polo doble z = i, se calcula su residuo y se llega a π/2."
 },
 {
 "t": "steps",
@@ -625,16 +723,22 @@ window.REELS = [
 "say": "Vamos con la integral compleja y el teorema de Cauchy. ∮_{γ} fdz suma f a lo largo de un camino cerrado del plano complejo. El teorema de Cauchy–Goursat dice algo sorprendente: si f es holomorfa en todo el interior de γ, la integral vale cero."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La integral compleja y el…",
 "items": [
 "∮_{γ} fdz suma f a lo largo de un camino cerrado del plano complejo.",
-"El teorema de Cauchy–Goursat dice algo sorprendente: si f es holomorfa en todo el interior de…",
-"Lo interesante ocurre cuando hay puntos «malos» dentro (singularidades), por ejemplo…"
+"El teorema de Cauchy–Goursat dice algo sorprendente: si f es holomorfa en todo…",
+"Lo interesante ocurre cuando hay puntos «malos» dentro (singularidades), por…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: ∮_{γ} fdz suma f a lo largo de un camino cerrado del plano complejo. La segunda: el teorema de Cauchy–Goursat dice algo sorprendente: si f es holomorfa en todo el interior de γ, la integral vale cero. Y la tercera: lo interesante ocurre cuando hay puntos «malos» dentro (singularidades), por ejemplo ∮_{|z-a|=r}dz/(z-a)=2π i."
+"say": "La primera idea es esta: ∮_{γ} fdz suma f a lo largo de un camino cerrado del plano complejo. La segunda: el teorema de Cauchy–Goursat dice algo sorprendente: si f es holomorfa en todo el interior de γ, la integral vale cero. Y la tercera: lo interesante ocurre cuando hay puntos «malos» dentro (singularidades), por ejemplo ∮_{|z-a|=r}dz/(z-a)=2π i.",
+"_head": "En pocas ideas",
+"_items": [
+"∮_{γ} fdz suma f a lo largo de un camino cerrado del plano complejo.",
+"El teorema de Cauchy–Goursat dice algo sorprendente: si f es holomorfa en todo el interior de…",
+"Lo interesante ocurre cuando hay puntos «malos» dentro (singularidades), por ejemplo…"
+]
 },
 {
 "t": "end",
@@ -664,16 +768,22 @@ window.REELS = [
 "say": "Vamos con teorema de los residuos: cómo se usa. Si f es holomorfa salvo en un número finito de singularidades aisladas dentro de γ, entonces ∮_{γ} fdz=2π iΣRes(f,z_{k}). El residuo es el coeficiente a_{-1} del desarrollo de Laurent."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Teorema de los residuos: cómo…",
 "items": [
-"Si f es holomorfa salvo en un número finito de singularidades aisladas dentro de γ, entonces…",
+"Si f es holomorfa salvo en un número finito de singularidades aisladas dentro…",
 "El residuo es el coeficiente a_{-1} del desarrollo de Laurent.",
-"En un polo simple , Res=lím(z-z_{0})f (o P(z_{0})/Q'(z_{0}) si f=P/Q); en uno de orden m, se…"
+"En un polo simple , Res=lím(z-z_{0})f (o P(z_{0})/Q'(z_{0}) si f=P/Q); en uno…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si f es holomorfa salvo en un número finito de singularidades aisladas dentro de γ, entonces ∮_{γ} fdz=2π iΣRes(f,z_{k}). La segunda: el residuo es el coeficiente a_{-1} del desarrollo de Laurent. Y la tercera: en un polo simple, Res=lím(z-z_{0})f (o P(z_{0})/Q'(z_{0}) si f=P/Q); en uno de orden m, se deriva m-1 veces."
+"say": "La primera idea es esta: si f es holomorfa salvo en un número finito de singularidades aisladas dentro de γ, entonces ∮_{γ} fdz=2π iΣRes(f,z_{k}). La segunda: el residuo es el coeficiente a_{-1} del desarrollo de Laurent. Y la tercera: en un polo simple, Res=lím(z-z_{0})f (o P(z_{0})/Q'(z_{0}) si f=P/Q); en uno de orden m, se deriva m-1 veces.",
+"_head": "En pocas ideas",
+"_items": [
+"Si f es holomorfa salvo en un número finito de singularidades aisladas dentro de γ, entonces…",
+"El residuo es el coeficiente a_{-1} del desarrollo de Laurent.",
+"En un polo simple , Res=lím(z-z_{0})f (o P(z_{0})/Q'(z_{0}) si f=P/Q); en uno de orden m, se…"
+]
 },
 {
 "t": "end",
@@ -758,6 +868,14 @@ window.REELS = [
 "say": "Vamos con residuos. El residuo de una función en un punto singular aislado es el coeficiente a_{-1} de su desarrollo de Laurent. Con él, cualquier integral cerrada se calcula sumando residuos."
 },
 {
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -816,6 +934,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En lugar de parametrizar el contorno, basta localizar las singularidades interiores y calcular el residuo de cada una.",
+"say": "Mira esta figura del tema. En lugar de parametrizar el contorno, basta localizar las singularidades interiores y calcular el residuo de cada una."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -864,15 +990,28 @@ window.REELS = [
 "say": "Vamos con una integral real con residuos, paso a paso. Cuando una integral real se puede cerrar con una semicircunferencia, el teorema de los residuos la calcula sin primitivas. El método tiene cuatro pasos: cerrar el contorno, elegir los polos de dentro, calcular residuos y multiplicar por 2πi."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Solo el polo del semiplano superior está dentro del contorno; el residuo en i, multiplicado por 2πi, da el valor de la integral real.",
+"say": "Mira esta figura del tema. Solo el polo del semiplano superior está dentro del contorno; el residuo en i, multiplicado por 2πi, da el valor de la integral real."
+},
+{
+"t": "mapa",
+"head": "Una integral real con residuos…",
 "items": [
-"Cuando una integral real se puede cerrar con una semicircunferencia, el teorema de los…",
-"El método tiene cuatro pasos: cerrar el contorno, elegir los polos de dentro, calcular…"
+"Cuando una integral real se puede cerrar con una semicircunferencia, el teorema…",
+"El método tiene cuatro pasos: cerrar el contorno, elegir los polos de dentro…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando una integral real se puede cerrar con una semicircunferencia, el teorema de los residuos la calcula sin primitivas. La segunda: el método tiene cuatro pasos: cerrar el contorno, elegir los polos de dentro, calcular residuos y multiplicar por 2πi."
+"say": "La primera idea es esta: cuando una integral real se puede cerrar con una semicircunferencia, el teorema de los residuos la calcula sin primitivas. La segunda: el método tiene cuatro pasos: cerrar el contorno, elegir los polos de dentro, calcular residuos y multiplicar por 2πi.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando una integral real se puede cerrar con una semicircunferencia, el teorema de los…",
+"El método tiene cuatro pasos: cerrar el contorno, elegir los polos de dentro, calcular…"
+]
 },
 {
 "t": "text",
@@ -909,16 +1048,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 4 y 5 del control 2, diciembre 2021) a) Demostrar con el teorema de los residuos que 1/(2π i)∮_{γ}((z-2)cos((z-2)μ))/(z^{2}-4z+5)dz=coshμ, con γ(t)=2+re^{it}, r > 1. b) Deducir ∫_{-∞}^{+∞}(cos(at))/((1+t^{2})^{2})dt para a > 0. ✓ Ver solución paso a paso a) z^{2}-4z+5=(z-2)^{2}+1=(z-2-i)(z-2+i) ⇒ polos simples en z=2± i, ambos dentro de |z-2|=r si r > 1. Residuo en z_{0}=2+i: con P=(z-2)cos((z-2)μ) y Q'=2z-4: Res=(icos(iμ))/2i=(cos(iμ))/2=coshμ/2 (usando cos(iμ)=coshμ)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 4 y 5 del control 2, diciembre 2021) a) Demostrar con el teorema de los…",
-"Residuo en z_{0}=2+i: con P=(z-2)cos((z-2)μ) y Q'=2z-4: Res=(icos(iμ))/2i=(cos(iμ))/2=coshμ/2…",
+"Enunciado (Problemas 4 y 5 del control 2, diciembre 2021) a) Demostrar con el…",
+"Residuo en z_{0}=2+i: con P=(z-2)cos((z-2)μ) y Q'=2z-4…",
 "En z_{0}=2-i: Res=(-icos(-iμ))/(-2i)=coshμ/2."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 4 y 5 del control 2, diciembre 2021) a) Demostrar con el teorema de los residuos que 1/(2π i)∮_{γ}((z-2)cos((z-2)μ))/(z^{2}-4z+5)dz=coshμ, con γ(t)=2+re^{it}, r > 1. b) Deducir ∫_{-∞}^{+∞}(cos(at))/((1+t^{2})^{2})dt para a > 0. ✓ Ver solución paso a paso a) z^{2}-4z+5=(z-2)^{2}+1=(z-2-i)(z-2+i) ⇒ polos simples en z=2± i, ambos dentro de |z-2|=r si r > 1. La segunda: residuo en z_{0}=2+i: con P=(z-2)cos((z-2)μ) y Q'=2z-4: Res=(icos(iμ))/2i=(cos(iμ))/2=coshμ/2 (usando cos(iμ)=coshμ). Y la tercera: en z_{0}=2-i: Res=(-icos(-iμ))/(-2i)=coshμ/2."
+"say": "La primera idea es esta: enunciado (Problemas 4 y 5 del control 2, diciembre 2021) a) Demostrar con el teorema de los residuos que 1/(2π i)∮_{γ}((z-2)cos((z-2)μ))/(z^{2}-4z+5)dz=coshμ, con γ(t)=2+re^{it}, r > 1. b) Deducir ∫_{-∞}^{+∞}(cos(at))/((1+t^{2})^{2})dt para a > 0. ✓ Ver solución paso a paso a) z^{2}-4z+5=(z-2)^{2}+1=(z-2-i)(z-2+i) ⇒ polos simples en z=2± i, ambos dentro de |z-2|=r si r > 1. La segunda: residuo en z_{0}=2+i: con P=(z-2)cos((z-2)μ) y Q'=2z-4: Res=(icos(iμ))/2i=(cos(iμ))/2=coshμ/2 (usando cos(iμ)=coshμ). Y la tercera: en z_{0}=2-i: Res=(-icos(-iμ))/(-2i)=coshμ/2.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 4 y 5 del control 2, diciembre 2021) a) Demostrar con el teorema de los…",
+"Residuo en z_{0}=2+i: con P=(z-2)cos((z-2)μ) y Q'=2z-4: Res=(icos(iμ))/2i=(cos(iμ))/2=coshμ/2…",
+"En z_{0}=2-i: Res=(-icos(-iμ))/(-2i)=coshμ/2."
+]
 },
 {
 "t": "end",
@@ -946,6 +1091,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Calcular transformadas directas e inversas, aplicar sus propiedades y resolver ecuaciones diferenciales e integrales con Laplace; conocer…",
 "say": "En un minuto, lo esencial de transformadas de Laplace y de Fourier. Objetivo: Calcular transformadas directas e inversas, aplicar sus propiedades y resolver ecuaciones diferenciales e integrales con Laplace; conocer la transformada de Fourier y su interpretación en frecuencia. Una transformada integral convierte una función en otra mediante un núcleo: T[f](z)=∫ K(z,t)f(t)dt."
+},
+{
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con 1, 3 y 9 armónicos la suma se acerca cada vez más a la onda cuadrada; cada armónico es una frecuencia que Fourier separa.",
+"say": "Mira esta figura del tema. Con 1, 3 y 9 armónicos la suma se acerca cada vez más a la onda cuadrada; cada armónico es una frecuencia que Fourier separa."
 },
 {
 "t": "steps",
@@ -988,16 +1141,30 @@ window.REELS = [
 "say": "Vamos con laplace: convertir ecuaciones diferenciales en álgebra. La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt cambia derivar por multiplicar por s (restando las condiciones iniciales): L[f']=sF-f(0) y L[f'']=s^{2}F-sf(0)-f'(0). Un problema de valores iniciales se vuelve una ecuación algebraica en F(s)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se hallan A y B, se invierte y se comprueba con el teorema del valor inicial.",
+"say": "Mira esta figura del tema. Sube el paso: se hallan A y B, se invierte y se comprueba con el teorema del valor inicial."
+},
+{
+"t": "mapa",
+"head": "Laplace: convertir ecuaciones…",
 "items": [
-"La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt cambia derivar por multiplicar por s…",
+"La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt cambia derivar por…",
 "Un problema de valores iniciales se vuelve una ecuación algebraica en F(s).",
-"Receta: (1) transforma ambos miembros, (2) despeja F(s), (3) descompón en fracciones simples …"
+"Receta: (1) transforma ambos miembros, (2) despeja F(s), (3) descompón en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt cambia derivar por multiplicar por s (restando las condiciones iniciales): L[f']=sF-f(0) y L[f'']=s^{2}F-sf(0)-f'(0). La segunda: un problema de valores iniciales se vuelve una ecuación algebraica en F(s). Y la tercera: receta: (1) transforma ambos miembros, (2) despeja F(s), (3) descompón en fracciones simples, (4) invierte con la tabla (1/(s-a)→ e^{at}, ω/(s^{2}+ω^{2})→sinω t…)."
+"say": "La primera idea es esta: la transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt cambia derivar por multiplicar por s (restando las condiciones iniciales): L[f']=sF-f(0) y L[f'']=s^{2}F-sf(0)-f'(0). La segunda: un problema de valores iniciales se vuelve una ecuación algebraica en F(s). Y la tercera: receta: (1) transforma ambos miembros, (2) despeja F(s), (3) descompón en fracciones simples, (4) invierte con la tabla (1/(s-a)→ e^{at}, ω/(s^{2}+ω^{2})→sinω t…).",
+"_head": "En pocas ideas",
+"_items": [
+"La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt cambia derivar por multiplicar por s…",
+"Un problema de valores iniciales se vuelve una ecuación algebraica en F(s).",
+"Receta: (1) transforma ambos miembros, (2) despeja F(s), (3) descompón en fracciones simples …"
+]
 },
 {
 "t": "end",
@@ -1027,16 +1194,22 @@ window.REELS = [
 "say": "Vamos con desplazamientos, convolución y Fourier. Dos propiedades ahorran muchos cálculos: el desplazamiento en s, L[e^{at}f]=F(s-a) (útil para completar cuadrados: s^{2}+4s+13=(s+2)^{2}+9), y el desplazamiento en t, L[f(t-a)u(t-a)]=e^{-as}F(s). La convolución f*g se transforma en el producto FG."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Desplazamientos, convolución y…",
 "items": [
-"Dos propiedades ahorran muchos cálculos: el desplazamiento en s , L[e^{at}f]=F(s-a) (útil para…",
+"Dos propiedades ahorran muchos cálculos: el desplazamiento en s …",
 "La convolución f*g se transforma en el producto FG.",
-"La transformada de Fourier F[f](ω)=∫ f(t)e^{-iω t}dt es la «Laplace con s=iω» para señales…"
+"La transformada de Fourier F[f](ω)=∫ f(t)e^{-iω t}dt es la «Laplace con s=iω»…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dos propiedades ahorran muchos cálculos: el desplazamiento en s, L[e^{at}f]=F(s-a) (útil para completar cuadrados: s^{2}+4s+13=(s+2)^{2}+9), y el desplazamiento en t, L[f(t-a)u(t-a)]=e^{-as}F(s). La segunda: la convolución f*g se transforma en el producto FG. Y la tercera: la transformada de Fourier F[f](ω)=∫ f(t)e^{-iω t}dt es la «Laplace con s=iω» para señales definidas en toda la recta: descompone una señal en frecuencias."
+"say": "La primera idea es esta: dos propiedades ahorran muchos cálculos: el desplazamiento en s, L[e^{at}f]=F(s-a) (útil para completar cuadrados: s^{2}+4s+13=(s+2)^{2}+9), y el desplazamiento en t, L[f(t-a)u(t-a)]=e^{-as}F(s). La segunda: la convolución f*g se transforma en el producto FG. Y la tercera: la transformada de Fourier F[f](ω)=∫ f(t)e^{-iω t}dt es la «Laplace con s=iω» para señales definidas en toda la recta: descompone una señal en frecuencias.",
+"_head": "En pocas ideas",
+"_items": [
+"Dos propiedades ahorran muchos cálculos: el desplazamiento en s , L[e^{at}f]=F(s-a) (útil para…",
+"La convolución f*g se transforma en el producto FG.",
+"La transformada de Fourier F[f](ω)=∫ f(t)e^{-iω t}dt es la «Laplace con s=iω» para señales…"
+]
 },
 {
 "t": "end",
@@ -1064,6 +1237,14 @@ window.REELS = [
 "d": 6,
 "cap": "Transforma derivadas en multiplicaciones, por eso resuelve ecuaciones diferenciales lineales como si fueran algebraicas.",
 "say": "Vamos con transformada de Laplace. La transformada de Laplace convierte una función del tiempo f(t) en una función de la variable s. Transforma derivadas en multiplicaciones, por eso resuelve ecuaciones diferenciales lineales como si fueran algebraicas."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La transformada de Laplace lleva la ecuación diferencial a un problema algebraico; se resuelve y se deshace la transformación.",
+"say": "Mira esta figura del tema. La transformada de Laplace lleva la ecuación diferencial a un problema algebraico; se resuelve y se deshace la transformación."
 },
 {
 "t": "tex",
@@ -1212,16 +1393,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 1 del control 1, diciembre 2021) a) Demostrar con la fórmula integral de Cauchy que 1/(2π i)∮_{γ}(e^{zt}g(z))/((z-a)^{3})dz=(e^{at})/2(g(a)t^{2}+2g'(a)t+g''(a)). b) Deducir que L^{-1}[(2z^{2})/((z-a)^{3})]=e^{at}(a^{2}t^{2}+4at+2). c) Resolver y''+y=e^{t}(t^{2}+4t+2) con y(0)=y'(0)=0. ✓ Ver solución paso a paso a) Con h(z)=e^{zt}g(z), la fórmula integral de Cauchy para la segunda derivada da 1/(2π i)∮(h(z))/((z-a)^{3})dz=(h''(a))/(2!). Derivando dos veces el producto: h''=t^{2}e^{zt}g+2te^{zt}g'+e^{zt}g'' ⇒ en z=a, h''(a)=e^{at}(t^{2}g(a)+2tg'(a)+g''(a)) ⇒ resultado ✓. b) Tomando g(z)=2z^{2}: g(a)=2a^{2}, g'(a)=4a, g''=4."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 1 del control 1, diciembre 2021) a) Demostrar con la fórmula integral de…",
+"Enunciado (Problema 1 del control 1, diciembre 2021) a) Demostrar con la…",
 "Derivando dos veces el producto: h''=t^{2}e^{zt}g+2te^{zt}g'+e^{zt}g'' ⇒ en z=a…",
-"La inversa de Laplace por Bromwich es la suma de residuos de e^{zt}F(z), y aquí hay un único…"
+"La inversa de Laplace por Bromwich es la suma de residuos de e^{zt}F(z), y aquí…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 1 del control 1, diciembre 2021) a) Demostrar con la fórmula integral de Cauchy que 1/(2π i)∮_{γ}(e^{zt}g(z))/((z-a)^{3})dz=(e^{at})/2(g(a)t^{2}+2g'(a)t+g''(a)). b) Deducir que L^{-1}[(2z^{2})/((z-a)^{3})]=e^{at}(a^{2}t^{2}+4at+2). c) Resolver y''+y=e^{t}(t^{2}+4t+2) con y(0)=y'(0)=0. ✓ Ver solución paso a paso a) Con h(z)=e^{zt}g(z), la fórmula integral de Cauchy para la segunda derivada da 1/(2π i)∮(h(z))/((z-a)^{3})dz=(h''(a))/(2!). La segunda: derivando dos veces el producto: h''=t^{2}e^{zt}g+2te^{zt}g'+e^{zt}g'' ⇒ en z=a, h''(a)=e^{at}(t^{2}g(a)+2tg'(a)+g''(a)) ⇒ resultado ✓. b) Tomando g(z)=2z^{2}: g(a)=2a^{2}, g'(a)=4a, g''=4. Y la tercera: la inversa de Laplace por Bromwich es la suma de residuos de e^{zt}F(z), y aquí hay un único polo triple en z=a: L^{-1}[(2z^{2})/((z-a)^{3})]=(e^{at})/2(2a^{2}t^{2}+8at+4)=e^{at}(a^{2}t^{2}+4at+2) ✓. c) Transformando con y(0)=y'(0)=0: (s^{2}+1)Y(s)=L[e^{t}(t^{2}+4t+2)]."
+"say": "La primera idea es esta: enunciado (Problema 1 del control 1, diciembre 2021) a) Demostrar con la fórmula integral de Cauchy que 1/(2π i)∮_{γ}(e^{zt}g(z))/((z-a)^{3})dz=(e^{at})/2(g(a)t^{2}+2g'(a)t+g''(a)). b) Deducir que L^{-1}[(2z^{2})/((z-a)^{3})]=e^{at}(a^{2}t^{2}+4at+2). c) Resolver y''+y=e^{t}(t^{2}+4t+2) con y(0)=y'(0)=0. ✓ Ver solución paso a paso a) Con h(z)=e^{zt}g(z), la fórmula integral de Cauchy para la segunda derivada da 1/(2π i)∮(h(z))/((z-a)^{3})dz=(h''(a))/(2!). La segunda: derivando dos veces el producto: h''=t^{2}e^{zt}g+2te^{zt}g'+e^{zt}g'' ⇒ en z=a, h''(a)=e^{at}(t^{2}g(a)+2tg'(a)+g''(a)) ⇒ resultado ✓. b) Tomando g(z)=2z^{2}: g(a)=2a^{2}, g'(a)=4a, g''=4. Y la tercera: la inversa de Laplace por Bromwich es la suma de residuos de e^{zt}F(z), y aquí hay un único polo triple en z=a: L^{-1}[(2z^{2})/((z-a)^{3})]=(e^{at})/2(2a^{2}t^{2}+8at+4)=e^{at}(a^{2}t^{2}+4at+2) ✓. c) Transformando con y(0)=y'(0)=0: (s^{2}+1)Y(s)=L[e^{t}(t^{2}+4t+2)].",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 1 del control 1, diciembre 2021) a) Demostrar con la fórmula integral de…",
+"Derivando dos veces el producto: h''=t^{2}e^{zt}g+2te^{zt}g'+e^{zt}g'' ⇒ en z=a…",
+"La inversa de Laplace por Bromwich es la suma de residuos de e^{zt}F(z), y aquí hay un único…"
+]
 },
 {
 "t": "end",
@@ -1251,16 +1438,30 @@ window.REELS = [
 "say": "Vamos con transformada inversa de Laplace por fracciones simples. La inversa se obtiene descomponiendo F(s) en términos cuya inversa se conoce; el método «de tapar» da los coeficientes en un paso. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Transformada inversa de Laplace…",
 "items": [
-"La inversa se obtiene descomponiendo F(s) en términos cuya inversa se conoce; el método «de…",
+"La inversa se obtiene descomponiendo F(s) en términos cuya inversa se conoce…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la inversa se obtiene descomponiendo F(s) en términos cuya inversa se conoce; el método «de tapar» da los coeficientes en un paso. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: la inversa se obtiene descomponiendo F(s) en términos cuya inversa se conoce; el método «de tapar» da los coeficientes en un paso. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"La inversa se obtiene descomponiendo F(s) en términos cuya inversa se conoce; el método «de…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1290,16 +1491,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de series de Laurent, singularidades y transformada Z. Objetivo: Desarrollar funciones en serie de Taylor y de Laurent, clasificar singularidades, calcular residuos a partir del desarrollo y aplicar la transformada Z a ecuaciones en diferencias. La parte regular son los términos con n≥0 y la parte singular (o principal) los de n<0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un polo fuera del círculo hace crecer la respuesta sin límite; los que están dentro dan términos que se apagan.",
+"say": "Mira esta figura del tema. Un polo fuera del círculo hace crecer la respuesta sin límite; los que están dentro dan términos que se apagan."
+},
+{
+"t": "mapa",
+"head": "Series de Laurent…",
 "items": [
-"Objetivo: Desarrollar funciones en serie de Taylor y de Laurent, clasificar singularidades…",
-"Series de potencias: Σ a_{n}(z-z_{0})^{n}: convergen en un disco |z-z_{0}| Teorema de Taylor…",
-"La parte regular son los términos con n≥0 y la parte singular (o principal) los de n<0."
+"Objetivo: Desarrollar funciones en serie de Taylor y de Laurent, clasificar…",
+"Series de potencias: Σ a_{n}(z-z_{0})^{n}: convergen en un disco |z-z_{0}|…",
+"La parte regular son los términos con n≥0 y la parte singular (o principal) los…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Desarrollar funciones en serie de Taylor y de Laurent, clasificar singularidades, calcular residuos a partir del desarrollo y aplicar la transformada Z a ecuaciones en diferencias. La segunda: series de potencias: Σ a_{n}(z-z_{0})^{n}: convergen en un disco |z-z_{0}| Teorema de Taylor: si f es holomorfa en (|z-z_{0}| Serie de Laurent: en una corona (A(z_{0};r,R)={r<|z-z_{0}| (f(z)=Σ_{n=-∞}^{+∞}a_{n}(z-z_{0})^{n}, con a_{n}=1/(2π i)∮(f(z))/((z-z_{0})^{n+1})dz. Y la tercera: la parte regular son los términos con n≥0 y la parte singular (o principal) los de n<0."
+"say": "La primera idea es esta: objetivo: Desarrollar funciones en serie de Taylor y de Laurent, clasificar singularidades, calcular residuos a partir del desarrollo y aplicar la transformada Z a ecuaciones en diferencias. La segunda: series de potencias: Σ a_{n}(z-z_{0})^{n}: convergen en un disco |z-z_{0}| Teorema de Taylor: si f es holomorfa en (|z-z_{0}| Serie de Laurent: en una corona (A(z_{0};r,R)={r<|z-z_{0}| (f(z)=Σ_{n=-∞}^{+∞}a_{n}(z-z_{0})^{n}, con a_{n}=1/(2π i)∮(f(z))/((z-z_{0})^{n+1})dz. Y la tercera: la parte regular son los términos con n≥0 y la parte singular (o principal) los de n<0.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Desarrollar funciones en serie de Taylor y de Laurent, clasificar singularidades…",
+"Series de potencias: Σ a_{n}(z-z_{0})^{n}: convergen en un disco |z-z_{0}| Teorema de Taylor…",
+"La parte regular son los términos con n≥0 y la parte singular (o principal) los de n<0."
+]
 },
 {
 "t": "end",
@@ -1329,16 +1544,30 @@ window.REELS = [
 "say": "Vamos con series de Laurent y tipos de singularidad. Alrededor de un punto z_{0}, una función se desarrolla como f=Σ_{n=-∞}^{∞}a_{n}(z-z_{0})^{n} en una corona. La parte con potencias negativas es la parte principal y determina el tipo de singularidad: evitable (no hay parte principal), polo de orden m (hasta (z-z_{0})^{-m}) o esencial (infinitos términos negativos, como e^{1/z})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Series de Laurent y tipos de…",
 "items": [
-"Alrededor de un punto z_{0}, una función se desarrolla como f=Σ_{n=-∞}^{∞}a_{n}(z-z_{0})^{n}…",
-"La parte con potencias negativas es la parte principal y determina el tipo de singularidad…",
+"Alrededor de un punto z_{0}, una función se desarrolla como…",
+"La parte con potencias negativas es la parte principal y determina el tipo de…",
 "El residuo es a_{-1}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: alrededor de un punto z_{0}, una función se desarrolla como f=Σ_{n=-∞}^{∞}a_{n}(z-z_{0})^{n} en una corona. La segunda: la parte con potencias negativas es la parte principal y determina el tipo de singularidad: evitable (no hay parte principal), polo de orden m (hasta (z-z_{0})^{-m}) o esencial (infinitos términos negativos, como e^{1/z}). Y la tercera: el residuo es a_{-1}."
+"say": "La primera idea es esta: alrededor de un punto z_{0}, una función se desarrolla como f=Σ_{n=-∞}^{∞}a_{n}(z-z_{0})^{n} en una corona. La segunda: la parte con potencias negativas es la parte principal y determina el tipo de singularidad: evitable (no hay parte principal), polo de orden m (hasta (z-z_{0})^{-m}) o esencial (infinitos términos negativos, como e^{1/z}). Y la tercera: el residuo es a_{-1}.",
+"_head": "En pocas ideas",
+"_items": [
+"Alrededor de un punto z_{0}, una función se desarrolla como f=Σ_{n=-∞}^{∞}a_{n}(z-z_{0})^{n}…",
+"La parte con potencias negativas es la parte principal y determina el tipo de singularidad…",
+"El residuo es a_{-1}."
+]
 },
 {
 "t": "end",
@@ -1368,16 +1597,22 @@ window.REELS = [
 "say": "Vamos con la transformada Z: Laplace para sucesiones. Si Laplace resuelve ecuaciones diferenciales, la transformada Z resuelve ecuaciones en diferencias (sistemas discretos): Y(z)=Σ_{n≥0}y_{n}z^{-n}. El desplazamiento y_{n+1} se convierte en z(Y-y_{0}), y a^{n}→()/zz-a."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La transformada Z: Laplace para…",
 "items": [
-"Si Laplace resuelve ecuaciones diferenciales, la transformada Z resuelve ecuaciones en…",
+"Si Laplace resuelve ecuaciones diferenciales, la transformada Z resuelve…",
 "El desplazamiento y_{n+1} se convierte en z(Y-y_{0}), y a^{n}→()/zz-a.",
-"La región de convergencia (ROC) es |z|>R: para señales causales, R es el módulo del polo más…"
+"La región de convergencia (ROC) es |z|>R: para señales causales, R es el módulo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si Laplace resuelve ecuaciones diferenciales, la transformada Z resuelve ecuaciones en diferencias (sistemas discretos): Y(z)=Σ_{n≥0}y_{n}z^{-n}. La segunda: el desplazamiento y_{n+1} se convierte en z(Y-y_{0}), y a^{n}→()/zz-a. Y la tercera: la región de convergencia (ROC) es |z|>R: para señales causales, R es el módulo del polo más grande."
+"say": "La primera idea es esta: si Laplace resuelve ecuaciones diferenciales, la transformada Z resuelve ecuaciones en diferencias (sistemas discretos): Y(z)=Σ_{n≥0}y_{n}z^{-n}. La segunda: el desplazamiento y_{n+1} se convierte en z(Y-y_{0}), y a^{n}→()/zz-a. Y la tercera: la región de convergencia (ROC) es |z|>R: para señales causales, R es el módulo del polo más grande.",
+"_head": "En pocas ideas",
+"_items": [
+"Si Laplace resuelve ecuaciones diferenciales, la transformada Z resuelve ecuaciones en…",
+"El desplazamiento y_{n+1} se convierte en z(Y-y_{0}), y a^{n}→()/zz-a.",
+"La región de convergencia (ROC) es |z|>R: para señales causales, R es el módulo del polo más…"
+]
 },
 {
 "t": "end",
@@ -1516,6 +1751,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t5-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cuando f tiene una singularidad en z₀, la serie de potencias falla pero la de Laurent funciona en la corona hasta la siguiente singularidad.",
+"say": "Mira esta figura del tema. Cuando f tiene una singularidad en z₀, la serie de potencias falla pero la de Laurent funciona en la corona hasta la siguiente singularidad."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1564,16 +1807,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 2 del control 2 y 2 del control 1, 2021) a) Desarrollar f(z)=z^{12}sen1/z en serie de Laurent alrededor de z_{0}=0 en 0<|z|, indicar parte regular y singular, clasificar la singularidad y dar el residuo. b) Resolver con la transformada Z: y_{n+2}=2y_{n+1}+2y_{n}, y_{0}=0, y_{1}=1. ✓ Ver solución paso a paso a) Partiendo de senw=Σ_{k≥0}((-1)^{k}w^{2k+1})/((2k+1)!) con w=1/z: f(z)=z^{12}Σ_{k≥0}((-1)^{k})/((2k+1)!)z^{-(2k+1)}=Σ_{k≥0}((-1)^{k})/((2k+1)!)z^{11-2k}, válido en 0<|z|<∞. Parte regular (exponentes ≥ 0): k=0,…,5 ⇒ z^{11}-(z^{9})/(3!)+(z^{7})/(5!)-(z^{5})/(7!)+(z^{3})/(9!)-z/(11!)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 2 del control 2 y 2 del control 1, 2021) a) Desarrollar f(z)=z^{12}sen1/z…",
+"Enunciado (Problemas 2 del control 2 y 2 del control 1, 2021) a) Desarrollar…",
 "Parte regular (exponentes ≥ 0): k=0,…,5 ⇒…",
-"Parte singular : k≥6 ⇒ (z^{-1})/(13!)-(z^{-3})/(15!)+⋯: tiene infinitos términos negativos ⇒…"
+"Parte singular : k≥6 ⇒ (z^{-1})/(13!)-(z^{-3})/(15!)+⋯: tiene infinitos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 2 del control 2 y 2 del control 1, 2021) a) Desarrollar f(z)=z^{12}sen1/z en serie de Laurent alrededor de z_{0}=0 en 0<|z|, indicar parte regular y singular, clasificar la singularidad y dar el residuo. b) Resolver con la transformada Z: y_{n+2}=2y_{n+1}+2y_{n}, y_{0}=0, y_{1}=1. ✓ Ver solución paso a paso a) Partiendo de senw=Σ_{k≥0}((-1)^{k}w^{2k+1})/((2k+1)!) con w=1/z: f(z)=z^{12}Σ_{k≥0}((-1)^{k})/((2k+1)!)z^{-(2k+1)}=Σ_{k≥0}((-1)^{k})/((2k+1)!)z^{11-2k}, válido en 0<|z|<∞. La segunda: parte regular (exponentes ≥ 0): k=0,…,5 ⇒ z^{11}-(z^{9})/(3!)+(z^{7})/(5!)-(z^{5})/(7!)+(z^{3})/(9!)-z/(11!). Y la tercera: parte singular : k≥6 ⇒ (z^{-1})/(13!)-(z^{-3})/(15!)+⋯: tiene infinitos términos negativos ⇒ la singularidad en 0 es esencial."
+"say": "La primera idea es esta: enunciado (Problemas 2 del control 2 y 2 del control 1, 2021) a) Desarrollar f(z)=z^{12}sen1/z en serie de Laurent alrededor de z_{0}=0 en 0<|z|, indicar parte regular y singular, clasificar la singularidad y dar el residuo. b) Resolver con la transformada Z: y_{n+2}=2y_{n+1}+2y_{n}, y_{0}=0, y_{1}=1. ✓ Ver solución paso a paso a) Partiendo de senw=Σ_{k≥0}((-1)^{k}w^{2k+1})/((2k+1)!) con w=1/z: f(z)=z^{12}Σ_{k≥0}((-1)^{k})/((2k+1)!)z^{-(2k+1)}=Σ_{k≥0}((-1)^{k})/((2k+1)!)z^{11-2k}, válido en 0<|z|<∞. La segunda: parte regular (exponentes ≥ 0): k=0,…,5 ⇒ z^{11}-(z^{9})/(3!)+(z^{7})/(5!)-(z^{5})/(7!)+(z^{3})/(9!)-z/(11!). Y la tercera: parte singular : k≥6 ⇒ (z^{-1})/(13!)-(z^{-3})/(15!)+⋯: tiene infinitos términos negativos ⇒ la singularidad en 0 es esencial.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 2 del control 2 y 2 del control 1, 2021) a) Desarrollar f(z)=z^{12}sen1/z…",
+"Parte regular (exponentes ≥ 0): k=0,…,5 ⇒…",
+"Parte singular : k≥6 ⇒ (z^{-1})/(13!)-(z^{-3})/(15!)+⋯: tiene infinitos términos negativos ⇒…"
+]
 },
 {
 "t": "end",
@@ -1642,16 +1891,22 @@ window.REELS = [
 "say": "Vamos con clasificar y modelar. Una ecuación en derivadas parciales de segundo orden au_{xx}+bu_{xy}+cu_{yy}+…=0 se clasifica con el signo de b^{2}-4ac: elíptica (< 0, p. ej. Laplace: equilibrio, potencial), parabólica (= 0, calor: difusión) o hiperbólica (> 0, ondas: propagación)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Clasificar y modelar",
 "items": [
-"Una ecuación en derivadas parciales de segundo orden au_{xx}+bu_{xy}+cu_{yy}+…=0 se clasifica…",
-"Laplace: equilibrio, potencial), parabólica (= 0, calor: difusión) o hiperbólica (> 0, ondas…",
+"Una ecuación en derivadas parciales de segundo orden…",
+"Laplace: equilibrio, potencial), parabólica (= 0, calor: difusión) o…",
 "El tipo decide qué datos hacen falta y cómo se comporta la solución."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una ecuación en derivadas parciales de segundo orden au_{xx}+bu_{xy}+cu_{yy}+…=0 se clasifica con el signo de b^{2}-4ac: elíptica (< 0, p. ej. La segunda: laplace: equilibrio, potencial), parabólica (= 0, calor: difusión) o hiperbólica (> 0, ondas: propagación). Y la tercera: el tipo decide qué datos hacen falta y cómo se comporta la solución."
+"say": "La primera idea es esta: una ecuación en derivadas parciales de segundo orden au_{xx}+bu_{xy}+cu_{yy}+…=0 se clasifica con el signo de b^{2}-4ac: elíptica (< 0, p. ej. La segunda: laplace: equilibrio, potencial), parabólica (= 0, calor: difusión) o hiperbólica (> 0, ondas: propagación). Y la tercera: el tipo decide qué datos hacen falta y cómo se comporta la solución.",
+"_head": "En pocas ideas",
+"_items": [
+"Una ecuación en derivadas parciales de segundo orden au_{xx}+bu_{xy}+cu_{yy}+…=0 se clasifica…",
+"Laplace: equilibrio, potencial), parabólica (= 0, calor: difusión) o hiperbólica (> 0, ondas…",
+"El tipo decide qué datos hacen falta y cómo se comporta la solución."
+]
 },
 {
 "t": "end",
@@ -1681,16 +1936,30 @@ window.REELS = [
 "say": "Vamos con diferencias finitas y estabilidad. Se sustituye la derivada por un cociente en una malla: u_{xx}≈(u_{i+1}-2u_{i}+u_{i-1})/(h^{2}), u_{t}≈(u^{j+1}-u^{j})/k. En el esquema explícito del calor, u_{i}^{j+1}=λ u_{i+1}^{j}+(1-2λ)u_{i}^{j}+λ u_{i-1}^{j} con λ=α k/h^{2}: cada valor nuevo es una media ponderada de los vecinos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada nodo de la malla toma el valor medio de sus cuatro vecinos; resolver todos a la vez da la solución aproximada de la EDP.",
+"say": "Mira esta figura del tema. Cada nodo de la malla toma el valor medio de sus cuatro vecinos; resolver todos a la vez da la solución aproximada de la EDP."
+},
+{
+"t": "mapa",
+"head": "Diferencias finitas y…",
 "items": [
 "Se sustituye la derivada por un cociente en una malla…",
-"En el esquema explícito del calor, u_{i}^{j+1}=λ u_{i+1}^{j}+(1-2λ)u_{i}^{j}+λ u_{i-1}^{j} con…",
-"Es estable solo si λ≤1/2 (si no, los errores se amplifican: la solución explota)."
+"En el esquema explícito del calor, u_{i}^{j+1}=λ u_{i+1}^{j}+(1-2λ)u_{i}^{j}+λ…",
+"Es estable solo si λ≤1/2 (si no, los errores se amplifican: la solución…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se sustituye la derivada por un cociente en una malla: u_{xx}≈(u_{i+1}-2u_{i}+u_{i-1})/(h^{2}), u_{t}≈(u^{j+1}-u^{j})/k. La segunda: en el esquema explícito del calor, u_{i}^{j+1}=λ u_{i+1}^{j}+(1-2λ)u_{i}^{j}+λ u_{i-1}^{j} con λ=α k/h^{2}: cada valor nuevo es una media ponderada de los vecinos. Y la tercera: es estable solo si λ≤1/2 (si no, los errores se amplifican: la solución explota)."
+"say": "La primera idea es esta: se sustituye la derivada por un cociente en una malla: u_{xx}≈(u_{i+1}-2u_{i}+u_{i-1})/(h^{2}), u_{t}≈(u^{j+1}-u^{j})/k. La segunda: en el esquema explícito del calor, u_{i}^{j+1}=λ u_{i+1}^{j}+(1-2λ)u_{i}^{j}+λ u_{i-1}^{j} con λ=α k/h^{2}: cada valor nuevo es una media ponderada de los vecinos. Y la tercera: es estable solo si λ≤1/2 (si no, los errores se amplifican: la solución explota).",
+"_head": "En pocas ideas",
+"_items": [
+"Se sustituye la derivada por un cociente en una malla…",
+"En el esquema explícito del calor, u_{i}^{j+1}=λ u_{i+1}^{j}+(1-2λ)u_{i}^{j}+λ u_{i-1}^{j} con…",
+"Es estable solo si λ≤1/2 (si no, los errores se amplifican: la solución explota)."
+]
 },
 {
 "t": "end",
@@ -1767,16 +2036,22 @@ window.REELS = [
 "say": "Vamos con ecuaciones en diferencias finitas. Las ecuaciones en diferencias son el equivalente discreto de las diferenciales. Cada término depende de valores en instantes anteriores."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ecuaciones en diferencias…",
 "items": [
 "Las ecuaciones en diferencias son el equivalente discreto de las diferenciales.",
 "Cada término depende de valores en instantes anteriores.",
-"Su solución se busca con la transformada Z o con una solución de la forma x[n]=λ^{n}."
+"Su solución se busca con la transformada Z o con una solución de la forma…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: las ecuaciones en diferencias son el equivalente discreto de las diferenciales. La segunda: cada término depende de valores en instantes anteriores. Y la tercera: su solución se busca con la transformada Z o con una solución de la forma x[n]=λ^{n}."
+"say": "La primera idea es esta: las ecuaciones en diferencias son el equivalente discreto de las diferenciales. La segunda: cada término depende de valores en instantes anteriores. Y la tercera: su solución se busca con la transformada Z o con una solución de la forma x[n]=λ^{n}.",
+"_head": "En pocas ideas",
+"_items": [
+"Las ecuaciones en diferencias son el equivalente discreto de las diferenciales.",
+"Cada término depende de valores en instantes anteriores.",
+"Su solución se busca con la transformada Z o con una solución de la forma x[n]=λ^{n}."
+]
 },
 {
 "t": "end",
@@ -1804,6 +2079,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t6-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El método explícito es sencillo, pero si el paso en el tiempo es demasiado grande respecto al espacial, los errores crecen sin control.",
+"say": "Mira esta figura del tema. El método explícito es sencillo, pero si el paso en el tiempo es demasiado grande respecto al espacial, los errores crecen sin control."
 },
 {
 "t": "steps",
@@ -1854,16 +2137,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) Resolver numéricamente u_{t}=u_{xx} en 0≤ x≤1, t≥0, con u(x,0)=sen(π x), u(0,t)=u(1,t)=0. Usar h = 0,25 y el mayor paso k que garantice estabilidad; calcular dos filas y comparar con la solución exacta u=e^{-π^{2}t}sen(π x). ✓ Ver solución paso a paso Con α=1 y h=0,25, la condición λ=k/(h^{2})≤1/2 da k≤0,0625/2=0,03125."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) Resolver numéricamente u_{t}=u_{xx} en 0≤ x≤1, t≥0, con u(x,0)=sen(π…",
-"Usar h = 0,25 y el mayor paso k que garantice estabilidad; calcular dos filas y comparar con…",
+"Enunciado (Tipo examen) Resolver numéricamente u_{t}=u_{xx} en 0≤ x≤1, t≥0, con…",
+"Usar h = 0,25 y el mayor paso k que garantice estabilidad; calcular dos filas y…",
 "Tomamos k = 0,03125 y λ=1/2, con lo que el esquema se simplifica…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) Resolver numéricamente u_{t}=u_{xx} en 0≤ x≤1, t≥0, con u(x,0)=sen(π x), u(0,t)=u(1,t)=0. La segunda: usar h = 0,25 y el mayor paso k que garantice estabilidad; calcular dos filas y comparar con la solución exacta u=e^{-π^{2}t}sen(π x). ✓ Ver solución paso a paso Con α=1 y h=0,25, la condición λ=k/(h^{2})≤1/2 da k≤0,0625/2=0,03125. Y la tercera: tomamos k = 0,03125 y λ=1/2, con lo que el esquema se simplifica: u_{i}^{j+1}=1/2(u_{i+1}^{j}+u_{i-1}^{j}) (el término central desaparece)."
+"say": "La primera idea es esta: enunciado (Tipo examen) Resolver numéricamente u_{t}=u_{xx} en 0≤ x≤1, t≥0, con u(x,0)=sen(π x), u(0,t)=u(1,t)=0. La segunda: usar h = 0,25 y el mayor paso k que garantice estabilidad; calcular dos filas y comparar con la solución exacta u=e^{-π^{2}t}sen(π x). ✓ Ver solución paso a paso Con α=1 y h=0,25, la condición λ=k/(h^{2})≤1/2 da k≤0,0625/2=0,03125. Y la tercera: tomamos k = 0,03125 y λ=1/2, con lo que el esquema se simplifica: u_{i}^{j+1}=1/2(u_{i+1}^{j}+u_{i-1}^{j}) (el término central desaparece).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) Resolver numéricamente u_{t}=u_{xx} en 0≤ x≤1, t≥0, con u(x,0)=sen(π…",
+"Usar h = 0,25 y el mayor paso k que garantice estabilidad; calcular dos filas y comparar con…",
+"Tomamos k = 0,03125 y λ=1/2, con lo que el esquema se simplifica…"
+]
 },
 {
 "t": "end",

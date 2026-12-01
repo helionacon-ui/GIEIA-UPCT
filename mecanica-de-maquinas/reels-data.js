@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de teoría de mecanismos y grados de libertad. Objetivo: Manejar el vocabulario de la asignatura (eslabón, par cinemático, cadena, mecanismo), dibujar el esquema cinemático de un mecanismo plano y calcular sus grados de libertad con la ecuación de Grübler. La Teoría de Mecanismos y Máquinas estudia la relación entre la geometría de las piezas, los movimientos que resultan y las fuerzas que los producen."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los pares inferiores tienen contacto en superficie y 1 grado de libertad; los superiores, contacto en línea o punto y 2 grados.",
+"say": "Mira esta figura del tema. Los pares inferiores tienen contacto en superficie y 1 grado de libertad; los superiores, contacto en línea o punto y 2 grados."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,30 @@ window.REELS = [
 "say": "Vamos con GDL: cuántos movimientos independientes tiene un mecanismo. Los grados de libertad (GDL) son los movimientos que hay que «mandar» (con un motor) para que el mecanismo quede completamente definido. Un eslabón suelto en el plano tiene 3 (dos traslaciones y un giro)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada barra móvil aporta 3 grados y cada par de revolución quita 2; el resultado es cuántos accionamientos independientes hacen falta.",
+"say": "Mira esta figura del tema. Cada barra móvil aporta 3 grados y cada par de revolución quita 2; el resultado es cuántos accionamientos independientes hacen falta."
+},
+{
+"t": "mapa",
+"head": "GDL: cuántos movimientos…",
 "items": [
-"Los grados de libertad (GDL) son los movimientos que hay que «mandar» (con un motor) para que…",
+"Los grados de libertad (GDL) son los movimientos que hay que «mandar» (con un…",
 "Un eslabón suelto en el plano tiene 3 (dos traslaciones y un giro).",
-"Cada pareja que se añade quita libertad: un par inferior (articulación o corredera) quita 2…"
+"Cada pareja que se añade quita libertad: un par inferior (articulación o…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los grados de libertad (GDL) son los movimientos que hay que «mandar» (con un motor) para que el mecanismo quede completamente definido. La segunda: un eslabón suelto en el plano tiene 3 (dos traslaciones y un giro). Y la tercera: cada pareja que se añade quita libertad: un par inferior (articulación o corredera) quita 2; un par superior (contacto con rodadura-deslizamiento, como una leva) quita 1."
+"say": "La primera idea es esta: los grados de libertad (GDL) son los movimientos que hay que «mandar» (con un motor) para que el mecanismo quede completamente definido. La segunda: un eslabón suelto en el plano tiene 3 (dos traslaciones y un giro). Y la tercera: cada pareja que se añade quita libertad: un par inferior (articulación o corredera) quita 2; un par superior (contacto con rodadura-deslizamiento, como una leva) quita 1.",
+"_head": "En pocas ideas",
+"_items": [
+"Los grados de libertad (GDL) son los movimientos que hay que «mandar» (con un motor) para que…",
+"Un eslabón suelto en el plano tiene 3 (dos traslaciones y un giro).",
+"Cada pareja que se añade quita libertad: un par inferior (articulación o corredera) quita 2…"
+]
 },
 {
 "t": "end",
@@ -95,16 +117,22 @@ window.REELS = [
 "say": "Vamos con grashof: ¿hay una manivela que pueda dar vueltas completas?. En un cuadrilátero articulado de eslabones a es posible que algún eslabón dé vueltas completas. Entonces todo depende de quién sea el bastidor: eslabón más corto adyacente al fijo → manivela-balancín (una manivela y un balancín); más corto = el fijo → doble manivela; más corto opuesto al fijo → doble balancín (aunque cumpla Grashof, ninguno da vueltas)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Grashof: ¿hay una manivela que…",
 "items": [
-"En un cuadrilátero articulado de eslabones a es posible que algún eslabón dé vueltas completas.",
-"Entonces todo depende de quién sea el bastidor: eslabón más corto adyacente al fijo →…",
+"En un cuadrilátero articulado de eslabones a es posible que algún eslabón dé…",
+"Entonces todo depende de quién sea el bastidor: eslabón más corto adyacente al…",
 "Si (a+d>b+c, ningún eslabón da vuelta completa: todo son balancines."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un cuadrilátero articulado de eslabones a es posible que algún eslabón dé vueltas completas. La segunda: entonces todo depende de quién sea el bastidor: eslabón más corto adyacente al fijo → manivela-balancín (una manivela y un balancín); más corto = el fijo → doble manivela; más corto opuesto al fijo → doble balancín (aunque cumpla Grashof, ninguno da vueltas). Y la tercera: si (a+d>b+c, ningún eslabón da vuelta completa: todo son balancines."
+"say": "La primera idea es esta: en un cuadrilátero articulado de eslabones a es posible que algún eslabón dé vueltas completas. La segunda: entonces todo depende de quién sea el bastidor: eslabón más corto adyacente al fijo → manivela-balancín (una manivela y un balancín); más corto = el fijo → doble manivela; más corto opuesto al fijo → doble balancín (aunque cumpla Grashof, ninguno da vueltas). Y la tercera: si (a+d>b+c, ningún eslabón da vuelta completa: todo son balancines.",
+"_head": "En pocas ideas",
+"_items": [
+"En un cuadrilátero articulado de eslabones a es posible que algún eslabón dé vueltas completas.",
+"Entonces todo depende de quién sea el bastidor: eslabón más corto adyacente al fijo →…",
+"Si (a+d>b+c, ningún eslabón da vuelta completa: todo son balancines."
+]
 },
 {
 "t": "end",
@@ -171,6 +199,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con grados de libertad: criterio de Grübler."
+},
+{
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "tex",
@@ -341,16 +377,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado El mecanismo manivela-biela-corredera de un motor tiene bastidor (1), cigüeñal (2), biela (3) y pistón (4), con pares de rotación 1-2, 2-3 y 3-4 y uno de traslación 4-1. a) Calcula sus GDL. b) Un cuadrilátero articulado tiene barras de 40, 120, 100 y 90 mm, siendo el bastidor la de 120 mm. Grashof: a+d=40+120=160 y b+c=90+100=190 ⇒ 160≤190 ✓ se cumple, hay al menos una manivela."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado El mecanismo manivela-biela-corredera de un motor tiene bastidor (1), cigüeñal (2)…",
+"Enunciado El mecanismo manivela-biela-corredera de un motor tiene bastidor (1)…",
 "¿Cumple Grashof?",
-"¿Qué tipo de cuadrilátero es? ✓ Ver solución paso a paso a) n=4 eslabones, p_{i}=4 pares…"
+"¿Qué tipo de cuadrilátero es? ✓ Ver solución paso a paso a) n=4 eslabones…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado El mecanismo manivela-biela-corredera de un motor tiene bastidor (1), cigüeñal (2), biela (3) y pistón (4), con pares de rotación 1-2, 2-3 y 3-4 y uno de traslación 4-1. a) Calcula sus GDL. b) Un cuadrilátero articulado tiene barras de 40, 120, 100 y 90 mm, siendo el bastidor la de 120 mm. La segunda: ¿Cumple Grashof? Y la tercera: ¿Qué tipo de cuadrilátero es? ✓ Ver solución paso a paso a) n=4 eslabones, p_{i}=4 pares inferiores, p_{s}=0: GDL=3(4-1)-2·4-0=9-8=1 Un solo grado de libertad ⇒ mecanismo desmodrómico : basta con imponer el giro del cigüeñal para que el movimiento de biela y pistón quede determinado. b) Ordenando: a=40 (la más corta), b=90, c=100, d=120 (la más larga)."
+"say": "La primera idea es esta: enunciado El mecanismo manivela-biela-corredera de un motor tiene bastidor (1), cigüeñal (2), biela (3) y pistón (4), con pares de rotación 1-2, 2-3 y 3-4 y uno de traslación 4-1. a) Calcula sus GDL. b) Un cuadrilátero articulado tiene barras de 40, 120, 100 y 90 mm, siendo el bastidor la de 120 mm. La segunda: ¿Cumple Grashof? Y la tercera: ¿Qué tipo de cuadrilátero es? ✓ Ver solución paso a paso a) n=4 eslabones, p_{i}=4 pares inferiores, p_{s}=0: GDL=3(4-1)-2·4-0=9-8=1 Un solo grado de libertad ⇒ mecanismo desmodrómico : basta con imponer el giro del cigüeñal para que el movimiento de biela y pistón quede determinado. b) Ordenando: a=40 (la más corta), b=90, c=100, d=120 (la más larga).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado El mecanismo manivela-biela-corredera de un motor tiene bastidor (1), cigüeñal (2)…",
+"¿Cumple Grashof?",
+"¿Qué tipo de cuadrilátero es? ✓ Ver solución paso a paso a) n=4 eslabones, p_{i}=4 pares…"
+]
 },
 {
 "t": "end",
@@ -380,16 +422,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de análisis cinemático de mecanismos planos. Objetivo: Calcular velocidades y aceleraciones de los eslabones de un mecanismo plano por el método vectorial y por centros instantáneos de rotación, incluida la aceleración de Coriolis. Conocida la entrada (normalmente ω_{2} de la manivela), se trata de obtener velocidades y aceleraciones del resto de eslabones."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Análisis cinemático de…",
 "items": [
-"Objetivo: Calcular velocidades y aceleraciones de los eslabones de un mecanismo plano por el…",
-"Conocida la entrada (normalmente ω_{2} de la manivela), se trata de obtener velocidades y…",
+"Objetivo: Calcular velocidades y aceleraciones de los eslabones de un mecanismo…",
+"Conocida la entrada (normalmente ω_{2} de la manivela), se trata de obtener…",
 "v_{B}=v_{A}+ω×r_{BA} y a_{B}=a_{A}+α×r_{BA}-ω^{2}r_{BA}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular velocidades y aceleraciones de los eslabones de un mecanismo plano por el método vectorial y por centros instantáneos de rotación, incluida la aceleración de Coriolis. La segunda: conocida la entrada (normalmente ω_{2} de la manivela), se trata de obtener velocidades y aceleraciones del resto de eslabones. Y la tercera: v_{B}=v_{A}+ω×r_{BA} y a_{B}=a_{A}+α×r_{BA}-ω^{2}r_{BA}."
+"say": "La primera idea es esta: objetivo: Calcular velocidades y aceleraciones de los eslabones de un mecanismo plano por el método vectorial y por centros instantáneos de rotación, incluida la aceleración de Coriolis. La segunda: conocida la entrada (normalmente ω_{2} de la manivela), se trata de obtener velocidades y aceleraciones del resto de eslabones. Y la tercera: v_{B}=v_{A}+ω×r_{BA} y a_{B}=a_{A}+α×r_{BA}-ω^{2}r_{BA}.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular velocidades y aceleraciones de los eslabones de un mecanismo plano por el…",
+"Conocida la entrada (normalmente ω_{2} de la manivela), se trata de obtener velocidades y…",
+"v_{B}=v_{A}+ω×r_{BA} y a_{B}=a_{A}+α×r_{BA}-ω^{2}r_{BA}."
+]
 },
 {
 "t": "end",
@@ -419,16 +467,30 @@ window.REELS = [
 "say": "Vamos con dos formas de hallar velocidades: vectores y CIR. Vectorial: en un mismo eslabón rígido, v_{B}=v_{A}+ω×r_{BA}: la velocidad de B es la de A más un giro alrededor de A, perpendicular a AB. Se escribe como ecuación vectorial (2 ecuaciones) y se resuelve con las dos incógnitas (dos módulos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Dos formas de hallar…",
 "items": [
-"Vectorial: en un mismo eslabón rígido, v_{B}=v_{A}+ω×r_{BA}: la velocidad de B es la de A más…",
-"Se escribe como ecuación vectorial (2 ecuaciones) y se resuelve con las dos incógnitas (dos…",
-"CIR (centro instantáneo de rotación): en cada instante el eslabón gira alrededor de un punto…"
+"Vectorial: en un mismo eslabón rígido, v_{B}=v_{A}+ω×r_{BA}: la velocidad de B…",
+"Se escribe como ecuación vectorial (2 ecuaciones) y se resuelve con las dos…",
+"CIR (centro instantáneo de rotación): en cada instante el eslabón gira…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: vectorial: en un mismo eslabón rígido, v_{B}=v_{A}+ω×r_{BA}: la velocidad de B es la de A más un giro alrededor de A, perpendicular a AB. La segunda: se escribe como ecuación vectorial (2 ecuaciones) y se resuelve con las dos incógnitas (dos módulos). Y la tercera: CIR (centro instantáneo de rotación): en cada instante el eslabón gira alrededor de un punto fijo (el CIR); la velocidad de cualquier punto es ω· d (distancia al CIR), perpendicular al radio."
+"say": "La primera idea es esta: vectorial: en un mismo eslabón rígido, v_{B}=v_{A}+ω×r_{BA}: la velocidad de B es la de A más un giro alrededor de A, perpendicular a AB. La segunda: se escribe como ecuación vectorial (2 ecuaciones) y se resuelve con las dos incógnitas (dos módulos). Y la tercera: CIR (centro instantáneo de rotación): en cada instante el eslabón gira alrededor de un punto fijo (el CIR); la velocidad de cualquier punto es ω· d (distancia al CIR), perpendicular al radio.",
+"_head": "En pocas ideas",
+"_items": [
+"Vectorial: en un mismo eslabón rígido, v_{B}=v_{A}+ω×r_{BA}: la velocidad de B es la de A más…",
+"Se escribe como ecuación vectorial (2 ecuaciones) y se resuelve con las dos incógnitas (dos…",
+"CIR (centro instantáneo de rotación): en cada instante el eslabón gira alrededor de un punto…"
+]
 },
 {
 "t": "end",
@@ -458,16 +520,30 @@ window.REELS = [
 "say": "Vamos con aceleraciones: normal, tangencial y Coriolis. La aceleración relativa de B respecto a A (en el mismo eslabón) tiene dos componentes: una normal ω^{2}AB dirigida hacia A (siempre se conoce si ya tienes ω) y una tangencial αAB, perpendicular, con α desconocida. Estrategia: calcula primero todas las normales y deja las tangenciales como incógnitas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La velocidad de un punto es la de otro punto del mismo sólido más la velocidad relativa de giro, perpendicular a la barra que los une.",
+"say": "Mira esta figura del tema. La velocidad de un punto es la de otro punto del mismo sólido más la velocidad relativa de giro, perpendicular a la barra que los une."
+},
+{
+"t": "mapa",
+"head": "Aceleraciones: normal…",
 "items": [
-"La aceleración relativa de B respecto a A (en el mismo eslabón) tiene dos componentes: una…",
-"Estrategia: calcula primero todas las normales y deja las tangenciales como incógnitas.",
-"Si un punto desliza sobre un eslabón que gira , aparece la aceleración de Coriolis 2ω×v_{rel}…"
+"La aceleración relativa de B respecto a A (en el mismo eslabón) tiene dos…",
+"Estrategia: calcula primero todas las normales y deja las tangenciales como…",
+"Si un punto desliza sobre un eslabón que gira , aparece la aceleración de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la aceleración relativa de B respecto a A (en el mismo eslabón) tiene dos componentes: una normal ω^{2}AB dirigida hacia A (siempre se conoce si ya tienes ω) y una tangencial αAB, perpendicular, con α desconocida. La segunda: estrategia: calcula primero todas las normales y deja las tangenciales como incógnitas. Y la tercera: si un punto desliza sobre un eslabón que gira, aparece la aceleración de Coriolis 2ω×v_{rel}, perpendicular a la velocidad relativa; olvidarla es el error más habitual del examen."
+"say": "La primera idea es esta: la aceleración relativa de B respecto a A (en el mismo eslabón) tiene dos componentes: una normal ω^{2}AB dirigida hacia A (siempre se conoce si ya tienes ω) y una tangencial αAB, perpendicular, con α desconocida. La segunda: estrategia: calcula primero todas las normales y deja las tangenciales como incógnitas. Y la tercera: si un punto desliza sobre un eslabón que gira, aparece la aceleración de Coriolis 2ω×v_{rel}, perpendicular a la velocidad relativa; olvidarla es el error más habitual del examen.",
+"_head": "En pocas ideas",
+"_items": [
+"La aceleración relativa de B respecto a A (en el mismo eslabón) tiene dos componentes: una…",
+"Estrategia: calcula primero todas las normales y deja las tangenciales como incógnitas.",
+"Si un punto desliza sobre un eslabón que gira , aparece la aceleración de Coriolis 2ω×v_{rel}…"
+]
 },
 {
 "t": "end",
@@ -495,6 +571,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con velocidades: movimiento relativo."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si se conocen las direcciones de dos velocidades, el CIR está en el cruce de las perpendiculares y las velocidades salen de v = ω·d.",
+"say": "Mira esta figura del tema. Si se conocen las direcciones de dos velocidades, el CIR está en el cruce de las perpendiculares y las velocidades salen de v = ω·d."
 },
 {
 "t": "tex",
@@ -664,16 +748,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado En un cuadrilátero articulado O_{2}ABO_{4} con O_{2}A=100 mm, AB=300 mm, O_{4}B=250 mm y O_{2}O_{4}=350 mm, la manivela 2 gira a ω_{2}=5 rad/s en sentido antihorario y constante (α_{2}=0). En la posición en que O_{2}A es perpendicular a O_{2}O_{4}, calcular ω_{3}, ω_{4} y la aceleración angular α_{4}. ✓ Ver solución paso a paso Posición."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado En un cuadrilátero articulado O_{2}ABO_{4} con O_{2}A=100 mm, AB=300 mm, O_{4}B=250…",
-"En la posición en que O_{2}A es perpendicular a O_{2}O_{4}, calcular ω_{3}, ω_{4} y la…",
-"Con O_{2}=(0,0), O_{4}=(350,0) y A=(0,100) mm, el punto B es la intersección de la…"
+"Enunciado En un cuadrilátero articulado O_{2}ABO_{4} con O_{2}A=100 mm, AB=300…",
+"En la posición en que O_{2}A es perpendicular a O_{2}O_{4}, calcular ω_{3}…",
+"Con O_{2}=(0,0), O_{4}=(350,0) y A=(0,100) mm, el punto B es la intersección de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado En un cuadrilátero articulado O_{2}ABO_{4} con O_{2}A=100 mm, AB=300 mm, O_{4}B=250 mm y O_{2}O_{4}=350 mm, la manivela 2 gira a ω_{2}=5 rad/s en sentido antihorario y constante (α_{2}=0). La segunda: en la posición en que O_{2}A es perpendicular a O_{2}O_{4}, calcular ω_{3}, ω_{4} y la aceleración angular α_{4}. ✓ Ver solución paso a paso Posición. Y la tercera: con O_{2}=(0,0), O_{4}=(350,0) y A=(0,100) mm, el punto B es la intersección de la circunferencia de radio 300 centrada en A con la de radio 250 centrada en O_{4}: tomando la configuración abierta, B=(267,4; 236,0) mm."
+"say": "La primera idea es esta: enunciado En un cuadrilátero articulado O_{2}ABO_{4} con O_{2}A=100 mm, AB=300 mm, O_{4}B=250 mm y O_{2}O_{4}=350 mm, la manivela 2 gira a ω_{2}=5 rad/s en sentido antihorario y constante (α_{2}=0). La segunda: en la posición en que O_{2}A es perpendicular a O_{2}O_{4}, calcular ω_{3}, ω_{4} y la aceleración angular α_{4}. ✓ Ver solución paso a paso Posición. Y la tercera: con O_{2}=(0,0), O_{4}=(350,0) y A=(0,100) mm, el punto B es la intersección de la circunferencia de radio 300 centrada en A con la de radio 250 centrada en O_{4}: tomando la configuración abierta, B=(267,4; 236,0) mm.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado En un cuadrilátero articulado O_{2}ABO_{4} con O_{2}A=100 mm, AB=300 mm, O_{4}B=250…",
+"En la posición en que O_{2}A es perpendicular a O_{2}O_{4}, calcular ω_{3}, ω_{4} y la…",
+"Con O_{2}=(0,0), O_{4}=(350,0) y A=(0,100) mm, el punto B es la intersección de la…"
+]
 },
 {
 "t": "end",
@@ -701,6 +791,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Plantear el equilibrio dinámico de los eslabones con el principio de D'Alembert, aplicar el teorema de las fuerzas vivas a los períodos de…",
 "say": "En un minuto, lo esencial de análisis dinámico, fuerzas vivas y volante de inercia. Objetivo: Plantear el equilibrio dinámico de los eslabones con el principio de D'Alembert, aplicar el teorema de las fuerzas vivas a los períodos de marcha y dimensionar un volante de inercia. Conocido el movimiento (tema 2), el problema dinámico inverso consiste en hallar las fuerzas que hacen falta para producirlo: fuerzas en los pares y par motor necesario."
+},
+{
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Dado el δ admisible y la energía a absorber, la inercia necesaria sale de ΔE = I·ω_m²·δ.",
+"say": "Mira esta figura del tema. Dado el δ admisible y la energía a absorber, la inercia necesaria sale de ΔE = I·ω_m²·δ."
 },
 {
 "t": "steps",
@@ -742,16 +840,22 @@ window.REELS = [
 "say": "Vamos con fuerzas de inercia: D'Alembert convierte la dinámica en estática. Un eslabón con aceleración a_{G} y aceleración angular α se comporta como si estuviera en equilibrio bajo las fuerzas reales más una fuerza ficticia -ma_{G} aplicada en el centro de masas y un par ficticio -J_{G}α. Después se plantean las ecuaciones de equilibrio de siempre (Σ F=0, Σ M=0) eslabón a eslabón."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fuerzas de inercia: D'Alembert…",
 "items": [
-"Un eslabón con aceleración a_{G} y aceleración angular α se comporta como si estuviera en…",
-"Después se plantean las ecuaciones de equilibrio de siempre (Σ F=0, Σ M=0) eslabón a eslabón.",
+"Un eslabón con aceleración a_{G} y aceleración angular α se comporta como si…",
+"Después se plantean las ecuaciones de equilibrio de siempre (Σ F=0, Σ M=0)…",
 "Requiere tener resuelta antes la cinemática (las aceleraciones)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un eslabón con aceleración a_{G} y aceleración angular α se comporta como si estuviera en equilibrio bajo las fuerzas reales más una fuerza ficticia -ma_{G} aplicada en el centro de masas y un par ficticio -J_{G}α. La segunda: después se plantean las ecuaciones de equilibrio de siempre (Σ F=0, Σ M=0) eslabón a eslabón. Y la tercera: requiere tener resuelta antes la cinemática (las aceleraciones)."
+"say": "La primera idea es esta: un eslabón con aceleración a_{G} y aceleración angular α se comporta como si estuviera en equilibrio bajo las fuerzas reales más una fuerza ficticia -ma_{G} aplicada en el centro de masas y un par ficticio -J_{G}α. La segunda: después se plantean las ecuaciones de equilibrio de siempre (Σ F=0, Σ M=0) eslabón a eslabón. Y la tercera: requiere tener resuelta antes la cinemática (las aceleraciones).",
+"_head": "En pocas ideas",
+"_items": [
+"Un eslabón con aceleración a_{G} y aceleración angular α se comporta como si estuviera en…",
+"Después se plantean las ecuaciones de equilibrio de siempre (Σ F=0, Σ M=0) eslabón a eslabón.",
+"Requiere tener resuelta antes la cinemática (las aceleraciones)."
+]
 },
 {
 "t": "end",
@@ -781,16 +885,30 @@ window.REELS = [
 "say": "Vamos con el volante: un depósito de energía. En una máquina, el par motor y el par resistente cambian durante el ciclo, así que la velocidad oscila. Un volante (gran inercia) almacena energía cuando sobra par motor y la devuelve cuando falta, suavizando la velocidad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cuando el par motor supera al resistente la máquina acelera; cuando es menor, frena. El área de cada ciclo es la energía que el volante debe absorber.",
+"say": "Mira esta figura del tema. Cuando el par motor supera al resistente la máquina acelera; cuando es menor, frena. El área de cada ciclo es la energía que el volante debe absorber."
+},
+{
+"t": "mapa",
+"head": "El volante: un depósito de…",
 "items": [
-"En una máquina, el par motor y el par resistente cambian durante el ciclo, así que la…",
-"Un volante (gran inercia) almacena energía cuando sobra par motor y la devuelve cuando falta…",
-"Receta: (1) dibuja M_{m}-M_{r} frente a θ; (2) el área entre cortes es la energía ganada o…"
+"En una máquina, el par motor y el par resistente cambian durante el ciclo, así…",
+"Un volante (gran inercia) almacena energía cuando sobra par motor y la devuelve…",
+"Receta: (1) dibuja M_{m}-M_{r} frente a θ; (2) el área entre cortes es la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en una máquina, el par motor y el par resistente cambian durante el ciclo, así que la velocidad oscila. La segunda: un volante (gran inercia) almacena energía cuando sobra par motor y la devuelve cuando falta, suavizando la velocidad. Y la tercera: receta: (1) dibuja M_{m}-M_{r} frente a θ; (2) el área entre cortes es la energía ganada o perdida; (3) acumula las áreas y quédate con la máxima variación Δ E_{max} (no la del ciclo, que vale 0); (4) J=Δ E_{max}/(δω_{m}^{2}), con δ el coeficiente de fluctuación admisible; (5) descuenta la inercia del propio mecanismo y dimensiona el disco."
+"say": "La primera idea es esta: en una máquina, el par motor y el par resistente cambian durante el ciclo, así que la velocidad oscila. La segunda: un volante (gran inercia) almacena energía cuando sobra par motor y la devuelve cuando falta, suavizando la velocidad. Y la tercera: receta: (1) dibuja M_{m}-M_{r} frente a θ; (2) el área entre cortes es la energía ganada o perdida; (3) acumula las áreas y quédate con la máxima variación Δ E_{max} (no la del ciclo, que vale 0); (4) J=Δ E_{max}/(δω_{m}^{2}), con δ el coeficiente de fluctuación admisible; (5) descuenta la inercia del propio mecanismo y dimensiona el disco.",
+"_head": "En pocas ideas",
+"_items": [
+"En una máquina, el par motor y el par resistente cambian durante el ciclo, así que la…",
+"Un volante (gran inercia) almacena energía cuando sobra par motor y la devuelve cuando falta…",
+"Receta: (1) dibuja M_{m}-M_{r} frente a θ; (2) el área entre cortes es la energía ganada o…"
+]
 },
 {
 "t": "end",
@@ -879,6 +997,14 @@ window.REELS = [
 "say": "Vamos con volante de inercia. El par motor y el par resistente varían en cada vuelta. El volante almacena energía y suaviza las fluctuaciones de velocidad."
 },
 {
+"t": "img",
+"src": "reels-img/t3-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: de la variación de energía a la inercia y a la masa del volante.",
+"say": "Mira esta figura del tema. Sube el paso: de la variación de energía a la inercia y a la masa del volante."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -938,6 +1064,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t3-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -986,16 +1120,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Una máquina de régimen gira a ω_{m}=300 rpm. Del diagrama (M_{m}+M_{r})-θ_{2} se obtiene que la máxima variación de energía cinética dentro del ciclo es Δ E_{c,max}=1250 J."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado Una máquina de régimen gira a ω_{m}=300 rpm.",
-"Del diagrama (M_{m}+M_{r})-θ_{2} se obtiene que la máxima variación de energía cinética dentro…",
-"Se quiere un coeficiente de fluctuación δ=0,02 y el mecanismo aporta ya J_{mec}=0,8 kg·m². a)…"
+"Del diagrama (M_{m}+M_{r})-θ_{2} se obtiene que la máxima variación de energía…",
+"Se quiere un coeficiente de fluctuación δ=0,02 y el mecanismo aporta ya…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Una máquina de régimen gira a ω_{m}=300 rpm. La segunda: del diagrama (M_{m}+M_{r})-θ_{2} se obtiene que la máxima variación de energía cinética dentro del ciclo es Δ E_{c,max}=1250 J. Y la tercera: se quiere un coeficiente de fluctuación δ=0,02 y el mecanismo aporta ya J_{mec}=0,8 kg·m². a) Momento de inercia del volante. b) Si es un disco de acero (ρ=7850 kg/m³) de 30 mm de espesor, ¿qué radio tendrá? c) ¿Qué pasaría si se exigiera δ=0,01? ✓ Ver solución paso a paso a) ω_{m}=(2π·300)/60=31,42 rad/s."
+"say": "La primera idea es esta: enunciado Una máquina de régimen gira a ω_{m}=300 rpm. La segunda: del diagrama (M_{m}+M_{r})-θ_{2} se obtiene que la máxima variación de energía cinética dentro del ciclo es Δ E_{c,max}=1250 J. Y la tercera: se quiere un coeficiente de fluctuación δ=0,02 y el mecanismo aporta ya J_{mec}=0,8 kg·m². a) Momento de inercia del volante. b) Si es un disco de acero (ρ=7850 kg/m³) de 30 mm de espesor, ¿qué radio tendrá? c) ¿Qué pasaría si se exigiera δ=0,01? ✓ Ver solución paso a paso a) ω_{m}=(2π·300)/60=31,42 rad/s.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Una máquina de régimen gira a ω_{m}=300 rpm.",
+"Del diagrama (M_{m}+M_{r})-θ_{2} se obtiene que la máxima variación de energía cinética dentro…",
+"Se quiere un coeficiente de fluctuación δ=0,02 y el mecanismo aporta ya J_{mec}=0,8 kg·m². a)…"
+]
 },
 {
 "t": "end",
@@ -1025,16 +1165,22 @@ window.REELS = [
 "say": "Vamos con dimensionado de un volante de inercia. El volante almacena energía en cada ciclo y limita la fluctuación de velocidad; su inercia se dimensiona con el coeficiente de fluctuación. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Dimensionado de un volante de…",
 "items": [
-"El volante almacena energía en cada ciclo y limita la fluctuación de velocidad; su inercia se…",
+"El volante almacena energía en cada ciclo y limita la fluctuación de velocidad…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el volante almacena energía en cada ciclo y limita la fluctuación de velocidad; su inercia se dimensiona con el coeficiente de fluctuación. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: el volante almacena energía en cada ciclo y limita la fluctuación de velocidad; su inercia se dimensiona con el coeficiente de fluctuación. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"El volante almacena energía en cada ciclo y limita la fluctuación de velocidad; su inercia se…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1064,16 +1210,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de vibraciones en sistemas mecánicos. Objetivo: Modelar un sistema de un grado de libertad, resolver vibraciones libres y forzadas con y sin amortiguamiento, calcular la transmisibilidad y equilibrar rotores. Un sistema mecánico que vibra se modela con parámetros concentrados : masa m, rigidez k y amortiguamiento viscoso c."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Vibraciones en sistemas…",
 "items": [
-"Objetivo: Modelar un sistema de un grado de libertad, resolver vibraciones libres y forzadas…",
-"Un sistema mecánico que vibra se modela con parámetros concentrados : masa m, rigidez k y…",
+"Objetivo: Modelar un sistema de un grado de libertad, resolver vibraciones…",
+"Un sistema mecánico que vibra se modela con parámetros concentrados : masa m…",
 "m″x+c′x+kx=F_{o}sen(ω_{e}t)"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Modelar un sistema de un grado de libertad, resolver vibraciones libres y forzadas con y sin amortiguamiento, calcular la transmisibilidad y equilibrar rotores. La segunda: un sistema mecánico que vibra se modela con parámetros concentrados : masa m, rigidez k y amortiguamiento viscoso c. Y la tercera: m″x+c′x+kx=F_{o}sen(ω_{e}t)."
+"say": "La primera idea es esta: objetivo: Modelar un sistema de un grado de libertad, resolver vibraciones libres y forzadas con y sin amortiguamiento, calcular la transmisibilidad y equilibrar rotores. La segunda: un sistema mecánico que vibra se modela con parámetros concentrados : masa m, rigidez k y amortiguamiento viscoso c. Y la tercera: m″x+c′x+kx=F_{o}sen(ω_{e}t).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Modelar un sistema de un grado de libertad, resolver vibraciones libres y forzadas…",
+"Un sistema mecánico que vibra se modela con parámetros concentrados : masa m, rigidez k y…",
+"m″x+c′x+kx=F_{o}sen(ω_{e}t)"
+]
 },
 {
 "t": "end",
@@ -1103,16 +1255,30 @@ window.REELS = [
 "say": "Vamos con una masa y un muelle: la frecuencia natural. Una masa m unida a un muelle k oscila libremente a su frecuencia natural ω_{n}=√(k/m) (rad/s). Piénsalo así: más rígido (k grande) o más ligero (m pequeña) ⇒ oscila más rápido."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La respuesta forzada crece enormemente cerca de la frecuencia natural; solo un amortiguamiento alto la mantiene controlada.",
+"say": "Mira esta figura del tema. La respuesta forzada crece enormemente cerca de la frecuencia natural; solo un amortiguamiento alto la mantiene controlada."
+},
+{
+"t": "mapa",
+"head": "Una masa y un muelle: la…",
 "items": [
-"Una masa m unida a un muelle k oscila libremente a su frecuencia natural ω_{n}=√(k/m) (rad/s).",
-"Piénsalo así: más rígido (k grande) o más ligero (m pequeña) ⇒ oscila más rápido.",
-"Si la gravedad deforma el muelle una cantidad estática δ_{est}, se tiene ω_{n}=√(g/δ_{est})…"
+"Una masa m unida a un muelle k oscila libremente a su frecuencia natural…",
+"Piénsalo así: más rígido (k grande) o más ligero (m pequeña) ⇒ oscila más…",
+"Si la gravedad deforma el muelle una cantidad estática δ_{est}, se tiene…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una masa m unida a un muelle k oscila libremente a su frecuencia natural ω_{n}=√(k/m) (rad/s). La segunda: piénsalo así: más rígido (k grande) o más ligero (m pequeña) ⇒ oscila más rápido. Y la tercera: si la gravedad deforma el muelle una cantidad estática δ_{est}, se tiene ω_{n}=√(g/δ_{est}): ¡se puede estimar sin conocer k ni m!"
+"say": "La primera idea es esta: una masa m unida a un muelle k oscila libremente a su frecuencia natural ω_{n}=√(k/m) (rad/s). La segunda: piénsalo así: más rígido (k grande) o más ligero (m pequeña) ⇒ oscila más rápido. Y la tercera: si la gravedad deforma el muelle una cantidad estática δ_{est}, se tiene ω_{n}=√(g/δ_{est}): ¡se puede estimar sin conocer k ni m!",
+"_head": "En pocas ideas",
+"_items": [
+"Una masa m unida a un muelle k oscila libremente a su frecuencia natural ω_{n}=√(k/m) (rad/s).",
+"Piénsalo así: más rígido (k grande) o más ligero (m pequeña) ⇒ oscila más rápido.",
+"Si la gravedad deforma el muelle una cantidad estática δ_{est}, se tiene ω_{n}=√(g/δ_{est})…"
+]
 },
 {
 "t": "end",
@@ -1142,16 +1308,30 @@ window.REELS = [
 "say": "Vamos con resonancia y aislamiento. Con una fuerza armónica de frecuencia ω_{e}, todo depende de la relación de frecuencias r=ω_{e}/ω_{n}. Si r≈1: resonancia, la amplitud se dispara (limitada solo por ξ)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Resonancia y aislamiento",
 "items": [
-"Con una fuerza armónica de frecuencia ω_{e}, todo depende de la relación de frecuencias…",
+"Con una fuerza armónica de frecuencia ω_{e}, todo depende de la relación de…",
 "Si r≈1: resonancia , la amplitud se dispara (limitada solo por ξ).",
 "Si r≫1: la masa casi no se mueve."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con una fuerza armónica de frecuencia ω_{e}, todo depende de la relación de frecuencias r=ω_{e}/ω_{n}. La segunda: si r≈1: resonancia, la amplitud se dispara (limitada solo por ξ). Y la tercera: si r≫1: la masa casi no se mueve."
+"say": "La primera idea es esta: con una fuerza armónica de frecuencia ω_{e}, todo depende de la relación de frecuencias r=ω_{e}/ω_{n}. La segunda: si r≈1: resonancia, la amplitud se dispara (limitada solo por ξ). Y la tercera: si r≫1: la masa casi no se mueve.",
+"_head": "En pocas ideas",
+"_items": [
+"Con una fuerza armónica de frecuencia ω_{e}, todo depende de la relación de frecuencias…",
+"Si r≈1: resonancia , la amplitud se dispara (limitada solo por ξ).",
+"Si r≫1: la masa casi no se mueve."
+]
 },
 {
 "t": "end",
@@ -1179,6 +1359,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con sistema masa-resorte-amortiguador."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Masa, rigidez y amortiguamiento determinan la frecuencia natural y cuánto tarda en extinguirse la oscilación.",
+"say": "Mira esta figura del tema. Masa, rigidez y amortiguamiento determinan la frecuencia natural y cuánto tarda en extinguirse la oscilación."
 },
 {
 "t": "tex",
@@ -1349,16 +1537,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Examen de enero de 2023, problema 4) Un telescopio sobre una mesa sufre las vibraciones del vecino. Se decide apoyar el conjunto sobre elementos elásticos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Examen de enero de 2023, problema 4) Un telescopio sobre una mesa sufre las…",
+"Enunciado (Examen de enero de 2023, problema 4) Un telescopio sobre una mesa…",
 "Se decide apoyar el conjunto sobre elementos elásticos.",
-"Si se desea atenuar un 95 % las vibraciones que se producen a más de 50 Hz , calcular la…"
+"Si se desea atenuar un 95 % las vibraciones que se producen a más de 50 Hz …"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Examen de enero de 2023, problema 4) Un telescopio sobre una mesa sufre las vibraciones del vecino. La segunda: se decide apoyar el conjunto sobre elementos elásticos. Y la tercera: si se desea atenuar un 95 % las vibraciones que se producen a más de 50 Hz, calcular la frecuencia natural y la rigidez necesarias."
+"say": "La primera idea es esta: enunciado (Examen de enero de 2023, problema 4) Un telescopio sobre una mesa sufre las vibraciones del vecino. La segunda: se decide apoyar el conjunto sobre elementos elásticos. Y la tercera: si se desea atenuar un 95 % las vibraciones que se producen a más de 50 Hz, calcular la frecuencia natural y la rigidez necesarias.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Examen de enero de 2023, problema 4) Un telescopio sobre una mesa sufre las…",
+"Se decide apoyar el conjunto sobre elementos elásticos.",
+"Si se desea atenuar un 95 % las vibraciones que se producen a más de 50 Hz , calcular la…"
+]
 },
 {
 "t": "end",
@@ -1388,16 +1582,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de transmisiones por engranajes y trenes. Objetivo: Calcular la geometría normalizada de una rueda dentada, el coeficiente de engrane y las fuerzas sobre los dientes, y resolver trenes ordinarios y epicicloidales con la fórmula de Willis. Una transmisión por engranajes adapta la velocidad y, con ella, el par: H_{m}=H_{r}⇒ M_{m}ω_{m}=M_{r}ω_{r}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Transmisiones por engranajes y…",
 "items": [
-"Objetivo: Calcular la geometría normalizada de una rueda dentada, el coeficiente de engrane y…",
-"Una transmisión por engranajes adapta la velocidad y, con ella, el par: H_{m}=H_{r}⇒…",
+"Objetivo: Calcular la geometría normalizada de una rueda dentada, el…",
+"Una transmisión por engranajes adapta la velocidad y, con ella, el par…",
 "Cuanto más se reduce la velocidad, menor es el par que debe dar el motor."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular la geometría normalizada de una rueda dentada, el coeficiente de engrane y las fuerzas sobre los dientes, y resolver trenes ordinarios y epicicloidales con la fórmula de Willis. La segunda: una transmisión por engranajes adapta la velocidad y, con ella, el par: H_{m}=H_{r}⇒ M_{m}ω_{m}=M_{r}ω_{r}. Y la tercera: cuanto más se reduce la velocidad, menor es el par que debe dar el motor."
+"say": "La primera idea es esta: objetivo: Calcular la geometría normalizada de una rueda dentada, el coeficiente de engrane y las fuerzas sobre los dientes, y resolver trenes ordinarios y epicicloidales con la fórmula de Willis. La segunda: una transmisión por engranajes adapta la velocidad y, con ella, el par: H_{m}=H_{r}⇒ M_{m}ω_{m}=M_{r}ω_{r}. Y la tercera: cuanto más se reduce la velocidad, menor es el par que debe dar el motor.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular la geometría normalizada de una rueda dentada, el coeficiente de engrane y…",
+"Una transmisión por engranajes adapta la velocidad y, con ella, el par: H_{m}=H_{r}⇒…",
+"Cuanto más se reduce la velocidad, menor es el par que debe dar el motor."
+]
 },
 {
 "t": "end",
@@ -1427,8 +1627,16 @@ window.REELS = [
 "say": "Vamos con engranajes: del módulo a las dimensiones. Un engranaje se define por su módulo m (en mm) y su nº de dientes z. El radio primitivo es r_{p}=mz/2 y el paso, p=π m."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Engranajes: del módulo a las…",
 "items": [
 "Un engranaje se define por su módulo m (en mm) y su nº de dientes z.",
 "El radio primitivo es r_{p}=mz/2 y el paso, p=π m.",
@@ -1436,7 +1644,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un engranaje se define por su módulo m (en mm) y su nº de dientes z. La segunda: el radio primitivo es r_{p}=mz/2 y el paso, p=π m. Y la tercera: dos ruedas engranan bien si tienen el mismo módulo."
+"say": "La primera idea es esta: un engranaje se define por su módulo m (en mm) y su nº de dientes z. La segunda: el radio primitivo es r_{p}=mz/2 y el paso, p=π m. Y la tercera: dos ruedas engranan bien si tienen el mismo módulo.",
+"_head": "En pocas ideas",
+"_items": [
+"Un engranaje se define por su módulo m (en mm) y su nº de dientes z.",
+"El radio primitivo es r_{p}=mz/2 y el paso, p=π m.",
+"Dos ruedas engranan bien si tienen el mismo módulo ."
+]
 },
 {
 "t": "end",
@@ -1466,16 +1680,22 @@ window.REELS = [
 "say": "Vamos con fuerzas en los dientes y trenes epicicloidales. Los dientes se empujan en la línea de acción (inclinada α = 20°). Esa fuerza se descompone en tangencial F_{t}=M/r_{p} (la que transmite el par) y radial F_{r}=F_{t}tanα (solo carga los apoyos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fuerzas en los dientes y trenes…",
 "items": [
 "Los dientes se empujan en la línea de acción (inclinada α = 20°).",
-"Esa fuerza se descompone en tangencial F_{t}=M/r_{p} (la que transmite el par) y radial…",
+"Esa fuerza se descompone en tangencial F_{t}=M/r_{p} (la que transmite el par)…",
 "En helicoidales, aparece además la axial F_{a}=F_{t}tanβ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los dientes se empujan en la línea de acción (inclinada α = 20°). La segunda: esa fuerza se descompone en tangencial F_{t}=M/r_{p} (la que transmite el par) y radial F_{r}=F_{t}tanα (solo carga los apoyos). Y la tercera: en helicoidales, aparece además la axial F_{a}=F_{t}tanβ."
+"say": "La primera idea es esta: los dientes se empujan en la línea de acción (inclinada α = 20°). La segunda: esa fuerza se descompone en tangencial F_{t}=M/r_{p} (la que transmite el par) y radial F_{r}=F_{t}tanα (solo carga los apoyos). Y la tercera: en helicoidales, aparece además la axial F_{a}=F_{t}tanβ.",
+"_head": "En pocas ideas",
+"_items": [
+"Los dientes se empujan en la línea de acción (inclinada α = 20°).",
+"Esa fuerza se descompone en tangencial F_{t}=M/r_{p} (la que transmite el par) y radial…",
+"En helicoidales, aparece además la axial F_{a}=F_{t}tanβ."
+]
 },
 {
 "t": "end",
@@ -1503,6 +1723,14 @@ window.REELS = [
 "d": 6,
 "cap": "El perfil de evolvente lo cumple.",
 "say": "Vamos con ley fundamental del engrane. Para que la relación de velocidades sea constante, la normal común a los perfiles en contacto debe pasar siempre por el mismo punto: el punto primitivo. El perfil de evolvente lo cumple."
+},
+{
+"t": "img",
+"src": "reels-img/t5-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Dos ruedas que engranan comparten la velocidad en el punto de contacto; el cociente de dientes fija la relación de velocidades y de pares.",
+"say": "Mira esta figura del tema. Dos ruedas que engranan comparten la velocidad en el punto de contacto; el cociente de dientes fija la relación de velocidades y de pares."
 },
 {
 "t": "tex",
@@ -1541,6 +1769,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con geometría del engranaje cilíndrico recto."
+},
+{
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con el mismo módulo, los dientes de dos ruedas tienen el mismo paso y pueden engranar; el diámetro primitivo es módulo por número de dientes.",
+"say": "Mira esta figura del tema. Con el mismo módulo, los dientes de dos ruedas tienen el mismo paso y pueden engranar; el diámetro primitivo es módulo por número de dientes."
 },
 {
 "t": "steps",
@@ -1657,6 +1893,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se calcula la relación de cada etapa, la velocidad de cada eje, el par de salida y se comprueba la potencia.",
+"say": "Mira esta figura del tema. Sube el paso: se calcula la relación de cada etapa, la velocidad de cada eje, el par de salida y se comprueba la potencia."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1705,15 +1949,20 @@ window.REELS = [
 "say": "Vamos con tren de engranajes, paso a paso. En un tren de varias etapas, cada par da su relación de transmisión y las relaciones se multiplican. La velocidad se divide entre la relación total y el par se multiplica por ella, si no hay pérdidas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tren de engranajes, paso a paso",
 "items": [
-"En un tren de varias etapas, cada par da su relación de transmisión y las relaciones se…",
-"La velocidad se divide entre la relación total y el par se multiplica por ella, si no hay…"
+"En un tren de varias etapas, cada par da su relación de transmisión y las…",
+"La velocidad se divide entre la relación total y el par se multiplica por ella…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un tren de varias etapas, cada par da su relación de transmisión y las relaciones se multiplican. La segunda: la velocidad se divide entre la relación total y el par se multiplica por ella, si no hay pérdidas."
+"say": "La primera idea es esta: en un tren de varias etapas, cada par da su relación de transmisión y las relaciones se multiplican. La segunda: la velocidad se divide entre la relación total y el par se multiplica por ella, si no hay pérdidas.",
+"_head": "En pocas ideas",
+"_items": [
+"En un tren de varias etapas, cada par da su relación de transmisión y las relaciones se…",
+"La velocidad se divide entre la relación total y el par se multiplica por ella, si no hay…"
+]
 },
 {
 "t": "text",
@@ -1750,16 +1999,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (2.º parcial, 13/12/2021, apartado 4-5) Un engranaje cilíndrico recto 2 de z_{2}=35 dientes y módulo m=2,5 mm (ángulo de presión 20°) engrana con otro de z_{3}=60 dientes. El eje que lo lleva transmite un par T=28,09 N·m."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (2.º parcial, 13/12/2021, apartado 4-5) Un engranaje cilíndrico recto 2 de z_{2}=35…",
+"Enunciado (2.º parcial, 13/12/2021, apartado 4-5) Un engranaje cilíndrico recto…",
 "El eje que lo lleva transmite un par T=28,09 N·m.",
-"Calcular r_{p2}, el paso p, r_{b2}, r_{a2}, r_{d2}, la distancia entre centros y las fuerzas…"
+"Calcular r_{p2}, el paso p, r_{b2}, r_{a2}, r_{d2}, la distancia entre centros…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (2.º parcial, 13/12/2021, apartado 4-5) Un engranaje cilíndrico recto 2 de z_{2}=35 dientes y módulo m=2,5 mm (ángulo de presión 20°) engrana con otro de z_{3}=60 dientes. La segunda: el eje que lo lleva transmite un par T=28,09 N·m. Y la tercera: calcular r_{p2}, el paso p, r_{b2}, r_{a2}, r_{d2}, la distancia entre centros y las fuerzas en el punto de engrane. ✓ Ver solución paso a paso Geometría de la rueda 2 (todo sale de m y z): r_{p2}=(mz_{2})/2=(2,5·35)/2=43,75 mm p=π m=π·2,5=7,854 mm r_{b2}=r_{p2}cos20^{°}=43,75·0,9397=41,11 mm r_{a2}=r_{p2}+h_{a}=43,75+2,5=46,25 mm r_{d2}=r_{p2}-1,25m=43,75-3,125=40,625 mm Distancia entre centros: C_{nom}=(m(z_{2}+z_{3}))/2=(2,5·95)/2=118,75 mm; relación (ω_{2})/(ω_{3})=60/35=1,714 (reduce)."
+"say": "La primera idea es esta: enunciado (2.º parcial, 13/12/2021, apartado 4-5) Un engranaje cilíndrico recto 2 de z_{2}=35 dientes y módulo m=2,5 mm (ángulo de presión 20°) engrana con otro de z_{3}=60 dientes. La segunda: el eje que lo lleva transmite un par T=28,09 N·m. Y la tercera: calcular r_{p2}, el paso p, r_{b2}, r_{a2}, r_{d2}, la distancia entre centros y las fuerzas en el punto de engrane. ✓ Ver solución paso a paso Geometría de la rueda 2 (todo sale de m y z): r_{p2}=(mz_{2})/2=(2,5·35)/2=43,75 mm p=π m=π·2,5=7,854 mm r_{b2}=r_{p2}cos20^{°}=43,75·0,9397=41,11 mm r_{a2}=r_{p2}+h_{a}=43,75+2,5=46,25 mm r_{d2}=r_{p2}-1,25m=43,75-3,125=40,625 mm Distancia entre centros: C_{nom}=(m(z_{2}+z_{3}))/2=(2,5·95)/2=118,75 mm; relación (ω_{2})/(ω_{3})=60/35=1,714 (reduce).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (2.º parcial, 13/12/2021, apartado 4-5) Un engranaje cilíndrico recto 2 de z_{2}=35…",
+"El eje que lo lleva transmite un par T=28,09 N·m.",
+"Calcular r_{p2}, el paso p, r_{b2}, r_{a2}, r_{d2}, la distancia entre centros y las fuerzas…"
+]
 },
 {
 "t": "end",
@@ -1789,16 +2044,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de transmisiones por correa y cadena. Objetivo: Calcular longitudes y ángulos de abrazamiento, la relación de transmisión y las fuerzas en los ramales de una correa o una cadena, incluidos los efectos centrífugos y la tensión inicial. Las transmisiones flexibles permiten distancias entre ejes grandes, absorben choques y son baratas, a cambio de menor vida útil."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: diferencia de tensiones, relación de Euler, T2 y T1.",
+"say": "Mira esta figura del tema. Sube el paso: diferencia de tensiones, relación de Euler, T2 y T1."
+},
+{
+"t": "mapa",
+"head": "Transmisiones por correa y…",
 "items": [
-"Objetivo: Calcular longitudes y ángulos de abrazamiento, la relación de transmisión y las…",
-"Las transmisiones flexibles permiten distancias entre ejes grandes, absorben choques y son…",
-"Las correas necesitan tensión inicial y pueden deslizar; las cadenas no deslizan, admiten más…"
+"Objetivo: Calcular longitudes y ángulos de abrazamiento, la relación de…",
+"Las transmisiones flexibles permiten distancias entre ejes grandes, absorben…",
+"Las correas necesitan tensión inicial y pueden deslizar; las cadenas no…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular longitudes y ángulos de abrazamiento, la relación de transmisión y las fuerzas en los ramales de una correa o una cadena, incluidos los efectos centrífugos y la tensión inicial. La segunda: las transmisiones flexibles permiten distancias entre ejes grandes, absorben choques y son baratas, a cambio de menor vida útil. Y la tercera: las correas necesitan tensión inicial y pueden deslizar; las cadenas no deslizan, admiten más carga y no requieren tensión inicial, pero exigen lubricación y mantenimiento."
+"say": "La primera idea es esta: objetivo: Calcular longitudes y ángulos de abrazamiento, la relación de transmisión y las fuerzas en los ramales de una correa o una cadena, incluidos los efectos centrífugos y la tensión inicial. La segunda: las transmisiones flexibles permiten distancias entre ejes grandes, absorben choques y son baratas, a cambio de menor vida útil. Y la tercera: las correas necesitan tensión inicial y pueden deslizar; las cadenas no deslizan, admiten más carga y no requieren tensión inicial, pero exigen lubricación y mantenimiento.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular longitudes y ángulos de abrazamiento, la relación de transmisión y las…",
+"Las transmisiones flexibles permiten distancias entre ejes grandes, absorben choques y son…",
+"Las correas necesitan tensión inicial y pueden deslizar; las cadenas no deslizan, admiten más…"
+]
 },
 {
 "t": "end",
@@ -1828,16 +2097,30 @@ window.REELS = [
 "say": "Vamos con correas: transmitir par por rozamiento. Una correa pasa por dos poleas y tiene dos ramales: el tenso (F_{A}) y el flojo (F_{B}). El par que se transmite sale de su diferencia, M=(F_{A}-F_{B})d/2, y la potencia es H=(F_{A}-F_{B})v."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La diferencia de tensiones entre los dos ramales multiplicada por la velocidad de la correa es la potencia que pasa de una polea a otra.",
+"say": "Mira esta figura del tema. La diferencia de tensiones entre los dos ramales multiplicada por la velocidad de la correa es la potencia que pasa de una polea a otra."
+},
+{
+"t": "mapa",
+"head": "Correas: transmitir par por…",
 "items": [
-"Una correa pasa por dos poleas y tiene dos ramales: el tenso (F_{A}) y el flojo (F_{B}).",
-"El par que se transmite sale de su diferencia, M=(F_{A}-F_{B})d/2, y la potencia es…",
-"Pero la relación entre las dos tensiones no es libre: por rozamiento, en el límite del…"
+"Una correa pasa por dos poleas y tiene dos ramales: el tenso (F_{A}) y el flojo…",
+"El par que se transmite sale de su diferencia, M=(F_{A}-F_{B})d/2, y la…",
+"Pero la relación entre las dos tensiones no es libre: por rozamiento, en el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una correa pasa por dos poleas y tiene dos ramales: el tenso (F_{A}) y el flojo (F_{B}). La segunda: el par que se transmite sale de su diferencia, M=(F_{A}-F_{B})d/2, y la potencia es H=(F_{A}-F_{B})v. Y la tercera: pero la relación entre las dos tensiones no es libre: por rozamiento, en el límite del deslizamiento, F_{A}/F_{B}=e^{μφ} ( Eytelwein ), con φ el ángulo abrazado por la polea pequeña (donde antes se desliza), en radianes."
+"say": "La primera idea es esta: una correa pasa por dos poleas y tiene dos ramales: el tenso (F_{A}) y el flojo (F_{B}). La segunda: el par que se transmite sale de su diferencia, M=(F_{A}-F_{B})d/2, y la potencia es H=(F_{A}-F_{B})v. Y la tercera: pero la relación entre las dos tensiones no es libre: por rozamiento, en el límite del deslizamiento, F_{A}/F_{B}=e^{μφ} ( Eytelwein ), con φ el ángulo abrazado por la polea pequeña (donde antes se desliza), en radianes.",
+"_head": "En pocas ideas",
+"_items": [
+"Una correa pasa por dos poleas y tiene dos ramales: el tenso (F_{A}) y el flojo (F_{B}).",
+"El par que se transmite sale de su diferencia, M=(F_{A}-F_{B})d/2, y la potencia es…",
+"Pero la relación entre las dos tensiones no es libre: por rozamiento, en el límite del…"
+]
 },
 {
 "t": "end",
@@ -1867,16 +2150,22 @@ window.REELS = [
 "say": "Vamos con geometría y cadenas. La longitud de una correa abierta se obtiene sumando los arcos abrazados y los dos tramos rectos: L=()/d2φ_{d}+()/D2φ_{D}+2√(C^{2}-((D-d)/2)^{2}), con φ_{d}=π-2arcsin(D-d)/2C y φ_{D}=π+2arcsin(D-d)/2C. Las cadenas no deslizan: engranan, así que el ramal flojo no tiene tensión (F_{B}≈0) y F_{A}=2M/d+F_{c}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Geometría y cadenas",
 "items": [
-"La longitud de una correa abierta se obtiene sumando los arcos abrazados y los dos tramos…",
-"Las cadenas no deslizan: engranan, así que el ramal flojo no tiene tensión (F_{B}≈0) y…",
+"La longitud de una correa abierta se obtiene sumando los arcos abrazados y los…",
+"Las cadenas no deslizan: engranan, así que el ramal flojo no tiene tensión…",
 "Pero al engranar sobre un polígono, la velocidad oscila: efecto poligonal Δ…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la longitud de una correa abierta se obtiene sumando los arcos abrazados y los dos tramos rectos: L=()/d2φ_{d}+()/D2φ_{D}+2√(C^{2}-((D-d)/2)^{2}), con φ_{d}=π-2arcsin(D-d)/2C y φ_{D}=π+2arcsin(D-d)/2C. La segunda: las cadenas no deslizan: engranan, así que el ramal flojo no tiene tensión (F_{B}≈0) y F_{A}=2M/d+F_{c}. Y la tercera: pero al engranar sobre un polígono, la velocidad oscila: efecto poligonal Δ v/v=1-cos(180^{°}/z), mayor cuantos menos dientes tenga el piñón."
+"say": "La primera idea es esta: la longitud de una correa abierta se obtiene sumando los arcos abrazados y los dos tramos rectos: L=()/d2φ_{d}+()/D2φ_{D}+2√(C^{2}-((D-d)/2)^{2}), con φ_{d}=π-2arcsin(D-d)/2C y φ_{D}=π+2arcsin(D-d)/2C. La segunda: las cadenas no deslizan: engranan, así que el ramal flojo no tiene tensión (F_{B}≈0) y F_{A}=2M/d+F_{c}. Y la tercera: pero al engranar sobre un polígono, la velocidad oscila: efecto poligonal Δ v/v=1-cos(180^{°}/z), mayor cuantos menos dientes tenga el piñón.",
+"_head": "En pocas ideas",
+"_items": [
+"La longitud de una correa abierta se obtiene sumando los arcos abrazados y los dos tramos…",
+"Las cadenas no deslizan: engranan, así que el ramal flojo no tiene tensión (F_{B}≈0) y…",
+"Pero al engranar sobre un polígono, la velocidad oscila: efecto poligonal Δ…"
+]
 },
 {
 "t": "end",
@@ -1904,6 +2193,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con correas: transmisión por rozamiento."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La relación entre tensiones crece exponencialmente con el coeficiente de rozamiento y con el ángulo abrazado; por eso se tensa la correa o se usan…",
+"say": "Mira esta figura del tema. La relación entre tensiones crece exponencialmente con el coeficiente de rozamiento y con el ángulo abrazado; por eso se tensa la correa o se usan poleas tensoras."
 },
 {
 "t": "tex",
@@ -2054,6 +2351,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2102,16 +2407,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (2.º parcial, 13/12/2021, apartados 1-3) Un motor eléctrico síncrono de H_{m}=4 CV y 3 pares de polos (red de 50 Hz) acciona la polea 1, de d=100 mm, mediante una correa plana con ángulo de abrazamiento φ_{1}=120^{°}. Potencia: H_{m}=4·735,5=2942 W."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (2.º parcial, 13/12/2021, apartados 1-3) Un motor eléctrico síncrono de H_{m}=4 CV y…",
-"Se conoce la fuerza en el ramal tirante, F_{A}=1643 N, y la relación i=ω_{1}/ω_{2}=4. a) Par…",
+"Enunciado (2.º parcial, 13/12/2021, apartados 1-3) Un motor eléctrico síncrono…",
+"Se conoce la fuerza en el ramal tirante, F_{A}=1643 N, y la relación…",
 "Potencia: H_{m}=4·735,5=2942 W."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (2.º parcial, 13/12/2021, apartados 1-3) Un motor eléctrico síncrono de H_{m}=4 CV y 3 pares de polos (red de 50 Hz) acciona la polea 1, de d=100 mm, mediante una correa plana con ángulo de abrazamiento φ_{1}=120^{°}. La segunda: se conoce la fuerza en el ramal tirante, F_{A}=1643 N, y la relación i=ω_{1}/ω_{2}=4. a) Par T_{1} en la polea 1. b) Coeficiente de rozamiento μ y fuerza en el ramal flojo F_{B} (despreciando efectos centrífugos), y fuerza tangencial neta. c) Si la polea 2 recibe H_{2}=3,87 CV, rendimiento de la transmisión y par T_{2}. ✓ Ver solución paso a paso a) Velocidad de sincronismo: n=60f/p=(60·50)/3=1000 rpm ⇒ ω_{1}=(2π·1000)/60=104,72 rad/s. Y la tercera: potencia: H_{m}=4·735,5=2942 W."
+"say": "La primera idea es esta: enunciado (2.º parcial, 13/12/2021, apartados 1-3) Un motor eléctrico síncrono de H_{m}=4 CV y 3 pares de polos (red de 50 Hz) acciona la polea 1, de d=100 mm, mediante una correa plana con ángulo de abrazamiento φ_{1}=120^{°}. La segunda: se conoce la fuerza en el ramal tirante, F_{A}=1643 N, y la relación i=ω_{1}/ω_{2}=4. a) Par T_{1} en la polea 1. b) Coeficiente de rozamiento μ y fuerza en el ramal flojo F_{B} (despreciando efectos centrífugos), y fuerza tangencial neta. c) Si la polea 2 recibe H_{2}=3,87 CV, rendimiento de la transmisión y par T_{2}. ✓ Ver solución paso a paso a) Velocidad de sincronismo: n=60f/p=(60·50)/3=1000 rpm ⇒ ω_{1}=(2π·1000)/60=104,72 rad/s. Y la tercera: potencia: H_{m}=4·735,5=2942 W.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (2.º parcial, 13/12/2021, apartados 1-3) Un motor eléctrico síncrono de H_{m}=4 CV y…",
+"Se conoce la fuerza en el ramal tirante, F_{A}=1643 N, y la relación i=ω_{1}/ω_{2}=4. a) Par…",
+"Potencia: H_{m}=4·735,5=2942 W."
+]
 },
 {
 "t": "end",
@@ -2180,16 +2491,22 @@ window.REELS = [
 "say": "Vamos con un eje es una viga con cargas en dos planos. Para calcular las reacciones en los rodamientos, trata el eje como una viga biapoyada. Cada elemento montado (engranaje, polea) le transmite fuerzas: el engranaje recto, F_{t} y F_{r} (perpendiculares entre sí, en dos planos distintos); la polea, una fuerza igual a la suma de ramales (F_{A}+F_{B}) en la dirección de la correa."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Un eje es una viga con cargas…",
 "items": [
-"Para calcular las reacciones en los rodamientos, trata el eje como una viga biapoyada .",
-"Cada elemento montado (engranaje, polea) le transmite fuerzas: el engranaje recto, F_{t} y…",
-"Se descompone todo en el plano vertical y el horizontal , se plantean Σ F=0 y Σ M=0 en cada…"
+"Para calcular las reacciones en los rodamientos, trata el eje como una viga…",
+"Cada elemento montado (engranaje, polea) le transmite fuerzas: el engranaje…",
+"Se descompone todo en el plano vertical y el horizontal , se plantean Σ F=0 y Σ…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para calcular las reacciones en los rodamientos, trata el eje como una viga biapoyada. La segunda: cada elemento montado (engranaje, polea) le transmite fuerzas: el engranaje recto, F_{t} y F_{r} (perpendiculares entre sí, en dos planos distintos); la polea, una fuerza igual a la suma de ramales (F_{A}+F_{B}) en la dirección de la correa. Y la tercera: se descompone todo en el plano vertical y el horizontal, se plantean Σ F=0 y Σ M=0 en cada plano por separado y se compone al final R=√(R_{V}^{2}+R_{H}^{2})."
+"say": "La primera idea es esta: para calcular las reacciones en los rodamientos, trata el eje como una viga biapoyada. La segunda: cada elemento montado (engranaje, polea) le transmite fuerzas: el engranaje recto, F_{t} y F_{r} (perpendiculares entre sí, en dos planos distintos); la polea, una fuerza igual a la suma de ramales (F_{A}+F_{B}) en la dirección de la correa. Y la tercera: se descompone todo en el plano vertical y el horizontal, se plantean Σ F=0 y Σ M=0 en cada plano por separado y se compone al final R=√(R_{V}^{2}+R_{H}^{2}).",
+"_head": "En pocas ideas",
+"_items": [
+"Para calcular las reacciones en los rodamientos, trata el eje como una viga biapoyada .",
+"Cada elemento montado (engranaje, polea) le transmite fuerzas: el engranaje recto, F_{t} y…",
+"Se descompone todo en el plano vertical y el horizontal , se plantean Σ F=0 y Σ M=0 en cada…"
+]
 },
 {
 "t": "end",
@@ -2219,16 +2536,22 @@ window.REELS = [
 "say": "Vamos con apoyos y rodamientos. Los apoyos son rodamientos. Solo uno debe fijar el eje axialmente (el otro debe dejar dilatar el eje al calentarse)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Apoyos y rodamientos",
 "items": [
 "Los apoyos son rodamientos .",
-"Solo uno debe fijar el eje axialmente (el otro debe dejar dilatar el eje al calentarse).",
-"Si hay fuerza axial (engranaje helicoidal), el rodamiento «fijo» debe absorberla."
+"Solo uno debe fijar el eje axialmente (el otro debe dejar dilatar el eje al…",
+"Si hay fuerza axial (engranaje helicoidal), el rodamiento «fijo» debe…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los apoyos son rodamientos. La segunda: solo uno debe fijar el eje axialmente (el otro debe dejar dilatar el eje al calentarse). Y la tercera: si hay fuerza axial (engranaje helicoidal), el rodamiento «fijo» debe absorberla."
+"say": "La primera idea es esta: los apoyos son rodamientos. La segunda: solo uno debe fijar el eje axialmente (el otro debe dejar dilatar el eje al calentarse). Y la tercera: si hay fuerza axial (engranaje helicoidal), el rodamiento «fijo» debe absorberla.",
+"_head": "En pocas ideas",
+"_items": [
+"Los apoyos son rodamientos .",
+"Solo uno debe fijar el eje axialmente (el otro debe dejar dilatar el eje al calentarse).",
+"Si hay fuerza axial (engranaje helicoidal), el rodamiento «fijo» debe absorberla."
+]
 },
 {
 "t": "end",
@@ -2256,6 +2579,14 @@ window.REELS = [
 "d": 6,
 "cap": "Se dimensiona con una tensión equivalente .",
 "say": "Vamos con ejes: qué esfuerzos soportan. Un eje soporta a la vez flexión (por los engranajes y poleas) y torsión (por el par transmitido). Se dimensiona con una tensión equivalente."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El diagrama de momentos flectores muestra la sección crítica; con el momento ahí y la tensión admisible se calcula el diámetro.",
+"say": "Mira esta figura del tema. El diagrama de momentos flectores muestra la sección crítica; con el momento ahí y la tensión admisible se calcula el diámetro."
 },
 {
 "t": "tex",
@@ -2302,6 +2633,14 @@ window.REELS = [
 "d": 6,
 "cap": "Si gira a esa velocidad, entra en resonancia .",
 "say": "Vamos con velocidades críticas. Un eje que gira tiene una frecuencia natural de flexión. Si gira a esa velocidad, entra en resonancia."
+},
+{
+"t": "img",
+"src": "reels-img/t7-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los ejes giratorios sufren flexión alternante: cada vuelta es un ciclo de carga, y la fatiga manda sobre la resistencia estática.",
+"say": "Mira esta figura del tema. Los ejes giratorios sufren flexión alternante: cada vuelta es un ciclo de carga, y la fatiga manda sobre la resistencia estática."
 },
 {
 "t": "tex",
@@ -2403,6 +2742,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t7-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2451,16 +2798,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Un eje gira a 1 000 rpm y transmite 2,94 kW. Lleva calado un engranaje recto de z=35 y m=2,5 mm (α = 20°) en el extremo derecho, a 100 mm del apoyo B, y una polea en el centro, a 150 mm de cada apoyo, con F_{A}=1643 N y F_{B}=1081 N en dirección vertical."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado Un eje gira a 1 000 rpm y transmite 2,94 kW.",
-"Lleva calado un engranaje recto de z=35 y m=2,5 mm (α = 20°) en el extremo derecho, a 100 mm…",
-"Calcular las fuerzas del engranaje y las reacciones en los apoyos en el plano de la polea. ✓…"
+"Lleva calado un engranaje recto de z=35 y m=2,5 mm (α = 20°) en el extremo…",
+"Calcular las fuerzas del engranaje y las reacciones en los apoyos en el plano…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Un eje gira a 1 000 rpm y transmite 2,94 kW. La segunda: lleva calado un engranaje recto de z=35 y m=2,5 mm (α = 20°) en el extremo derecho, a 100 mm del apoyo B, y una polea en el centro, a 150 mm de cada apoyo, con F_{A}=1643 N y F_{B}=1081 N en dirección vertical. Y la tercera: calcular las fuerzas del engranaje y las reacciones en los apoyos en el plano de la polea. ✓ Ver solución paso a paso Par en el eje : ω=(2π·1000)/60=104,72 rad/s ⇒ T=2940/104,72=28,1 N·m."
+"say": "La primera idea es esta: enunciado Un eje gira a 1 000 rpm y transmite 2,94 kW. La segunda: lleva calado un engranaje recto de z=35 y m=2,5 mm (α = 20°) en el extremo derecho, a 100 mm del apoyo B, y una polea en el centro, a 150 mm de cada apoyo, con F_{A}=1643 N y F_{B}=1081 N en dirección vertical. Y la tercera: calcular las fuerzas del engranaje y las reacciones en los apoyos en el plano de la polea. ✓ Ver solución paso a paso Par en el eje : ω=(2π·1000)/60=104,72 rad/s ⇒ T=2940/104,72=28,1 N·m.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Un eje gira a 1 000 rpm y transmite 2,94 kW.",
+"Lleva calado un engranaje recto de z=35 y m=2,5 mm (α = 20°) en el extremo derecho, a 100 mm…",
+"Calcular las fuerzas del engranaje y las reacciones en los apoyos en el plano de la polea. ✓…"
+]
 },
 {
 "t": "end",
@@ -2488,6 +2841,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Clasificar levas y seguidores, construir el diagrama de desplazamiento y elegir la curva de enlace adecuada atendiendo a velocidad…",
 "say": "En un minuto, lo esencial de sistemas leva-seguidor. Objetivo: Clasificar levas y seguidores, construir el diagrama de desplazamiento y elegir la curva de enlace adecuada atendiendo a velocidad, aceleración y sobreaceleración. Una leva transmite al seguidor (o palpador) una ley de movimiento cualquiera mediante contacto directo."
+},
+{
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un buen programa de movimiento evita cambios bruscos de aceleración, que serían impactos y vibración en el seguidor.",
+"say": "Mira esta figura del tema. Un buen programa de movimiento evita cambios bruscos de aceleración, que serían impactos y vibración en el seguidor."
 },
 {
 "t": "steps",
@@ -2530,16 +2891,30 @@ window.REELS = [
 "say": "Vamos con la leva convierte un giro en un movimiento a medida. Una leva de disco empuja a un seguidor y el perfil de la leva fija exactamente cuánto sube ( elevación L ), cuándo y con qué suavidad. Cuanto más rápida es la leva, más importa que la aceleración no tenga saltos (fuerza de inercia con impactos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El seguidor reproduce exactamente el desplazamiento que se haya dibujado como perfil; basta cambiar la forma de la leva para cambiar el movimiento.",
+"say": "Mira esta figura del tema. El seguidor reproduce exactamente el desplazamiento que se haya dibujado como perfil; basta cambiar la forma de la leva para cambiar el movimiento."
+},
+{
+"t": "mapa",
+"head": "La leva convierte un giro en un…",
 "items": [
-"Una leva de disco empuja a un seguidor y el perfil de la leva fija exactamente cuánto sube (…",
-"Se diseña en tramos (subida, detención, bajada, detención) y en cada tramo se elige la curva…",
-"Cuanto más rápida es la leva, más importa que la aceleración no tenga saltos (fuerza de…"
+"Una leva de disco empuja a un seguidor y el perfil de la leva fija exactamente…",
+"Se diseña en tramos (subida, detención, bajada, detención) y en cada tramo se…",
+"Cuanto más rápida es la leva, más importa que la aceleración no tenga saltos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una leva de disco empuja a un seguidor y el perfil de la leva fija exactamente cuánto sube ( elevación L ), cuándo y con qué suavidad. La segunda: se diseña en tramos (subida, detención, bajada, detención) y en cada tramo se elige la curva de enlace s(θ) con x=θ/β: parabólica (aceleración constante, pero con saltos de aceleración), armónica (simple, pero con aceleración discontinua en los extremos si hay detenciones) y cicloidal (la más suave: aceleración continua, sin saltos). Y la tercera: cuanto más rápida es la leva, más importa que la aceleración no tenga saltos (fuerza de inercia con impactos)."
+"say": "La primera idea es esta: una leva de disco empuja a un seguidor y el perfil de la leva fija exactamente cuánto sube ( elevación L ), cuándo y con qué suavidad. La segunda: se diseña en tramos (subida, detención, bajada, detención) y en cada tramo se elige la curva de enlace s(θ) con x=θ/β: parabólica (aceleración constante, pero con saltos de aceleración), armónica (simple, pero con aceleración discontinua en los extremos si hay detenciones) y cicloidal (la más suave: aceleración continua, sin saltos). Y la tercera: cuanto más rápida es la leva, más importa que la aceleración no tenga saltos (fuerza de inercia con impactos).",
+"_head": "En pocas ideas",
+"_items": [
+"Una leva de disco empuja a un seguidor y el perfil de la leva fija exactamente cuánto sube (…",
+"Se diseña en tramos (subida, detención, bajada, detención) y en cada tramo se elige la curva…",
+"Cuanto más rápida es la leva, más importa que la aceleración no tenga saltos (fuerza de…"
+]
 },
 {
 "t": "end",
@@ -2569,16 +2944,22 @@ window.REELS = [
 "say": "Vamos con velocidad, aceleración y ángulo de presión. Si la leva gira a ω constante: v=ds/dθω y a=(d^{2}s)/(dθ^{2})ω^{2}. El ángulo de presión φ es el que forma la fuerza de contacto con la dirección del movimiento del seguidor: tanφ=(ds/dθ)/(R_{base}+s)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Velocidad, aceleración y ángulo…",
 "items": [
 "Si la leva gira a ω constante: v=ds/dθω y a=(d^{2}s)/(dθ^{2})ω^{2}.",
-"El ángulo de presión φ es el que forma la fuerza de contacto con la dirección del movimiento…",
+"El ángulo de presión φ es el que forma la fuerza de contacto con la dirección…",
 "Conviene mantenerlo <30^{°}: si crece, el seguidor se atasca."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si la leva gira a ω constante: v=ds/dθω y a=(d^{2}s)/(dθ^{2})ω^{2}. La segunda: el ángulo de presión φ es el que forma la fuerza de contacto con la dirección del movimiento del seguidor: tanφ=(ds/dθ)/(R_{base}+s). Y la tercera: conviene mantenerlo <30^{°}: si crece, el seguidor se atasca."
+"say": "La primera idea es esta: si la leva gira a ω constante: v=ds/dθω y a=(d^{2}s)/(dθ^{2})ω^{2}. La segunda: el ángulo de presión φ es el que forma la fuerza de contacto con la dirección del movimiento del seguidor: tanφ=(ds/dθ)/(R_{base}+s). Y la tercera: conviene mantenerlo <30^{°}: si crece, el seguidor se atasca.",
+"_head": "En pocas ideas",
+"_items": [
+"Si la leva gira a ω constante: v=ds/dθω y a=(d^{2}s)/(dθ^{2})ω^{2}.",
+"El ángulo de presión φ es el que forma la fuerza de contacto con la dirección del movimiento…",
+"Conviene mantenerlo <30^{°}: si crece, el seguidor se atasca."
+]
 },
 {
 "t": "end",
@@ -2765,6 +3146,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t8-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2813,16 +3202,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Una leva de disco con seguidor de traslación debe elevar 25 mm durante 120° de giro, mantener la detención 60°, bajar los 25 mm en 90° y detenerse el resto. La curva cicloidal es la adecuada porque empieza y acaba con aceleración nula, de modo que enlaza con la detención sin saltos de aceleración; es la recomendada para alta velocidad. b) Datos: L=0,025 m, β=120^{°}=2,094 rad, ω=(2π·300)/60=31,42 rad/s."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Una leva de disco con seguidor de traslación debe elevar 25 mm durante 120° de giro…",
-"La leva gira a 300 rpm. a) ¿Qué curva de enlace conviene en la subida y por qué? b) Calcular…",
-"La curva cicloidal es la adecuada porque empieza y acaba con aceleración nula , de modo que…"
+"Enunciado Una leva de disco con seguidor de traslación debe elevar 25 mm…",
+"La leva gira a 300 rpm. a) ¿Qué curva de enlace conviene en la subida y por…",
+"La curva cicloidal es la adecuada porque empieza y acaba con aceleración nula …"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Una leva de disco con seguidor de traslación debe elevar 25 mm durante 120° de giro, mantener la detención 60°, bajar los 25 mm en 90° y detenerse el resto. La segunda: la leva gira a 300 rpm. a) ¿Qué curva de enlace conviene en la subida y por qué? b) Calcular la velocidad y la aceleración máximas del seguidor en la subida con curva cicloidal y con curva armónica. c) ¿Qué pasaría con una curva parabólica? ✓ Ver solución paso a paso a) La subida está entre dos detenciones (el reposo final del ciclo y la detención de 60°). Y la tercera: la curva cicloidal es la adecuada porque empieza y acaba con aceleración nula, de modo que enlaza con la detención sin saltos de aceleración; es la recomendada para alta velocidad. b) Datos: L=0,025 m, β=120^{°}=2,094 rad, ω=(2π·300)/60=31,42 rad/s."
+"say": "La primera idea es esta: enunciado Una leva de disco con seguidor de traslación debe elevar 25 mm durante 120° de giro, mantener la detención 60°, bajar los 25 mm en 90° y detenerse el resto. La segunda: la leva gira a 300 rpm. a) ¿Qué curva de enlace conviene en la subida y por qué? b) Calcular la velocidad y la aceleración máximas del seguidor en la subida con curva cicloidal y con curva armónica. c) ¿Qué pasaría con una curva parabólica? ✓ Ver solución paso a paso a) La subida está entre dos detenciones (el reposo final del ciclo y la detención de 60°). Y la tercera: la curva cicloidal es la adecuada porque empieza y acaba con aceleración nula, de modo que enlaza con la detención sin saltos de aceleración; es la recomendada para alta velocidad. b) Datos: L=0,025 m, β=120^{°}=2,094 rad, ω=(2π·300)/60=31,42 rad/s.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Una leva de disco con seguidor de traslación debe elevar 25 mm durante 120° de giro…",
+"La leva gira a 300 rpm. a) ¿Qué curva de enlace conviene en la subida y por qué? b) Calcular…",
+"La curva cicloidal es la adecuada porque empieza y acaba con aceleración nula , de modo que…"
+]
 },
 {
 "t": "end",

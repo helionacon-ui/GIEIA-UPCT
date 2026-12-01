@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de qué es controlar un sistema. Objetivo: distinguir lazo abierto y lazo cerrado, identificar los elementos de un sistema de control y entender qué aporta realimentar."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La realimentación permite que el sistema se corrija solo frente a perturbaciones e incertidumbre del modelo.",
+"say": "Mira esta figura del tema. La realimentación permite que el sistema se corrija solo frente a perturbaciones e incertidumbre del modelo."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,30 @@ window.REELS = [
 "say": "Vamos con lazo abierto y lazo cerrado. Controlar: un sistema es conseguir que su salida haga lo que queremos aunque haya perturbaciones y aunque no conozcamos bien la planta. En lazo abierto se manda una orden y se confía: Y=GU; cualquier error en G o cualquier perturbación pasa directamente a la salida."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un buen control lleva la salida a la referencia de forma rápida y sin oscilar demasiado, incluso con perturbaciones.",
+"say": "Mira esta figura del tema. Un buen control lleva la salida a la referencia de forma rápida y sin oscilar demasiado, incluso con perturbaciones."
+},
+{
+"t": "mapa",
+"head": "Lazo abierto y lazo cerrado",
 "items": [
-"Controlar: un sistema es conseguir que su salida haga lo que queremos aunque haya…",
-"En lazo abierto se manda una orden y se confía: Y=GU; cualquier error en G o cualquier…",
-"En lazo cerrado se mide la salida, se compara con la referencia y se corrige: ()/YU=G/(1+GH)."
+"Controlar: un sistema es conseguir que su salida haga lo que queremos aunque…",
+"En lazo abierto se manda una orden y se confía: Y=GU; cualquier error en G o…",
+"En lazo cerrado se mide la salida, se compara con la referencia y se corrige…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: controlar: un sistema es conseguir que su salida haga lo que queremos aunque haya perturbaciones y aunque no conozcamos bien la planta. La segunda: en lazo abierto se manda una orden y se confía: Y=GU; cualquier error en G o cualquier perturbación pasa directamente a la salida. Y la tercera: en lazo cerrado se mide la salida, se compara con la referencia y se corrige: ()/YU=G/(1+GH)."
+"say": "La primera idea es esta: controlar: un sistema es conseguir que su salida haga lo que queremos aunque haya perturbaciones y aunque no conozcamos bien la planta. La segunda: en lazo abierto se manda una orden y se confía: Y=GU; cualquier error en G o cualquier perturbación pasa directamente a la salida. Y la tercera: en lazo cerrado se mide la salida, se compara con la referencia y se corrige: ()/YU=G/(1+GH).",
+"_head": "En pocas ideas",
+"_items": [
+"Controlar: un sistema es conseguir que su salida haga lo que queremos aunque haya…",
+"En lazo abierto se manda una orden y se confía: Y=GU; cualquier error en G o cualquier…",
+"En lazo cerrado se mide la salida, se compara con la referencia y se corrige: ()/YU=G/(1+GH)."
+]
 },
 {
 "t": "end",
@@ -95,16 +117,22 @@ window.REELS = [
 "say": "Vamos con sensibilidad y polos en lazo cerrado. La sensibilidad S=1/(1+GH) dice qué fracción de un cambio de la planta se transmite a la salida. Con GH=99, un cambio del 10 % en G se convierte en solo un 0,1 % en la salida."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Sensibilidad y polos en lazo…",
 "items": [
-"La sensibilidad S=1/(1+GH) dice qué fracción de un cambio de la planta se transmite a la…",
+"La sensibilidad S=1/(1+GH) dice qué fracción de un cambio de la planta se…",
 "Con GH=99, un cambio del 10 % en G se convierte en solo un 0,1 % en la salida.",
-"Por eso se pone un amplificador de ganancia alta y un sensor muy preciso: la precisión del…"
+"Por eso se pone un amplificador de ganancia alta y un sensor muy preciso: la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la sensibilidad S=1/(1+GH) dice qué fracción de un cambio de la planta se transmite a la salida. La segunda: con GH=99, un cambio del 10 % en G se convierte en solo un 0,1 % en la salida. Y la tercera: por eso se pone un amplificador de ganancia alta y un sensor muy preciso: la precisión del conjunto la fija H, no G."
+"say": "La primera idea es esta: la sensibilidad S=1/(1+GH) dice qué fracción de un cambio de la planta se transmite a la salida. La segunda: con GH=99, un cambio del 10 % en G se convierte en solo un 0,1 % en la salida. Y la tercera: por eso se pone un amplificador de ganancia alta y un sensor muy preciso: la precisión del conjunto la fija H, no G.",
+"_head": "En pocas ideas",
+"_items": [
+"La sensibilidad S=1/(1+GH) dice qué fracción de un cambio de la planta se transmite a la…",
+"Con GH=99, un cambio del 10 % en G se convierte en solo un 0,1 % en la salida.",
+"Por eso se pone un amplificador de ganancia alta y un sensor muy preciso: la precisión del…"
+]
 },
 {
 "t": "end",
@@ -132,6 +160,14 @@ window.REELS = [
 "d": 6,
 "cap": "Para ello se mide la salida y se actúa sobre la entrada.",
 "say": "Vamos con qué es controlar. Controlar un sistema es hacer que una variable de salida siga una referencia pese a las perturbaciones. Para ello se mide la salida y se actúa sobre la entrada."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -267,6 +303,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de señales y transformada de Laplace. Objetivo: pasar del dominio del tiempo al de s y volver, manejar las propiedades que realmente se usan y aplicar los teoremas del valor inicial y final."
 },
 {
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con unas pocas parejas de transformadas y sus propiedades se resuelven ecuaciones diferenciales como si fueran algebraicas.",
+"say": "Mira esta figura del tema. Con unas pocas parejas de transformadas y sus propiedades se resuelven ecuaciones diferenciales como si fueran algebraicas."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -307,16 +351,30 @@ window.REELS = [
 "say": "Vamos con laplace convierte cálculo en álgebra. La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt tiene una propiedad que lo cambia todo: derivar en el tiempo es multiplicar por s (con condiciones iniciales) e integrar es dividir por s. Así, una ecuación diferencial se convierte en una ecuación algebraica en s: se resuelve despejando y después se vuelve al tiempo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Laplace convierte cálculo en…",
 "items": [
-"La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt tiene una propiedad que lo cambia…",
-"Así, una ecuación diferencial se convierte en una ecuación algebraica en s: se resuelve…",
-"La receta es siempre: (1) transformar la ecuación con las condiciones iniciales, (2) despejar…"
+"La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt tiene una propiedad que…",
+"Así, una ecuación diferencial se convierte en una ecuación algebraica en s: se…",
+"La receta es siempre: (1) transformar la ecuación con las condiciones…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt tiene una propiedad que lo cambia todo: derivar en el tiempo es multiplicar por s (con condiciones iniciales) e integrar es dividir por s. La segunda: así, una ecuación diferencial se convierte en una ecuación algebraica en s: se resuelve despejando y después se vuelve al tiempo. Y la tercera: la receta es siempre: (1) transformar la ecuación con las condiciones iniciales, (2) despejar Y(s), (3) descomponer en fracciones simples, (4) antitransformar con la tabla de pares."
+"say": "La primera idea es esta: la transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt tiene una propiedad que lo cambia todo: derivar en el tiempo es multiplicar por s (con condiciones iniciales) e integrar es dividir por s. La segunda: así, una ecuación diferencial se convierte en una ecuación algebraica en s: se resuelve despejando y después se vuelve al tiempo. Y la tercera: la receta es siempre: (1) transformar la ecuación con las condiciones iniciales, (2) despejar Y(s), (3) descomponer en fracciones simples, (4) antitransformar con la tabla de pares.",
+"_head": "En pocas ideas",
+"_items": [
+"La transformada de Laplace F(s)=∫_{0}^{∞} f(t)e^{-st}dt tiene una propiedad que lo cambia…",
+"Así, una ecuación diferencial se convierte en una ecuación algebraica en s: se resuelve…",
+"La receta es siempre: (1) transformar la ecuación con las condiciones iniciales, (2) despejar…"
+]
 },
 {
 "t": "end",
@@ -346,8 +404,8 @@ window.REELS = [
 "say": "Vamos con fracciones simples y teoremas del valor final e inicial. Cada polo de Y(s) aporta un término a la respuesta: un polo en s=p da e^{pt}. Si p<0 el término muere; si p>0, crece."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fracciones simples y teoremas…",
 "items": [
 "Cada polo de Y(s) aporta un término a la respuesta: un polo en s=p da e^{pt}.",
 "Si p<0 el término muere ; si p>0, crece.",
@@ -355,7 +413,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada polo de Y(s) aporta un término a la respuesta: un polo en s=p da e^{pt}. La segunda: si p<0 el término muere; si p>0, crece. Y la tercera: los residuos se calculan con A_{i}=[(s-p_{i})Y(s)]_{s=p_{i}}."
+"say": "La primera idea es esta: cada polo de Y(s) aporta un término a la respuesta: un polo en s=p da e^{pt}. La segunda: si p<0 el término muere; si p>0, crece. Y la tercera: los residuos se calculan con A_{i}=[(s-p_{i})Y(s)]_{s=p_{i}}.",
+"_head": "En pocas ideas",
+"_items": [
+"Cada polo de Y(s) aporta un término a la respuesta: un polo en s=p da e^{pt}.",
+"Si p<0 el término muere ; si p>0, crece.",
+"Los residuos se calculan con A_{i}=[(s-p_{i})Y(s)]_{s=p_{i}}."
+]
 },
 {
 "t": "end",
@@ -420,6 +484,14 @@ window.REELS = [
 "d": 6,
 "cap": "Con condiciones iniciales nulas, la derivada se convierte en s.",
 "say": "Vamos con transformada de Laplace en control. Con condiciones iniciales nulas, la derivada se convierte en s. Así una ecuación diferencial lineal se transforma en una relación algebraica entre Y(s) y U(s)."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los polos con parte real negativa dan términos que se extinguen; con parte real positiva, términos que crecen sin límite.",
+"say": "Mira esta figura del tema. Los polos con parte real negativa dan términos que se extinguen; con parte real positiva, términos que crecen sin límite."
 },
 {
 "t": "tex",
@@ -557,16 +629,30 @@ window.REELS = [
 "say": "Vamos con cada sistema físico se parece a otro. El modelado consiste en escribir las leyes físicas y reducirlas a una ecuación diferencial. Hay una analogía muy útil: masa ↔ inductancia ↔ inercia (almacenan «energía cinética»), muelle ↔ condensador (almacenan «energía potencial») y amortiguador ↔ resistencia (disipan)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Cada sistema físico se parece a…",
 "items": [
-"El modelado consiste en escribir las leyes físicas y reducirlas a una ecuación diferencial.",
-"Hay una analogía muy útil: masa ↔ inductancia ↔ inercia (almacenan «energía cinética»), muelle…",
-"Por eso un circuito RLC, un sistema masa-muelle-amortiguador y un motor con carga acaban…"
+"El modelado consiste en escribir las leyes físicas y reducirlas a una ecuación…",
+"Hay una analogía muy útil: masa ↔ inductancia ↔ inercia (almacenan «energía…",
+"Por eso un circuito RLC, un sistema masa-muelle-amortiguador y un motor con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el modelado consiste en escribir las leyes físicas y reducirlas a una ecuación diferencial. La segunda: hay una analogía muy útil: masa ↔ inductancia ↔ inercia (almacenan «energía cinética»), muelle ↔ condensador (almacenan «energía potencial») y amortiguador ↔ resistencia (disipan). Y la tercera: por eso un circuito RLC, un sistema masa-muelle-amortiguador y un motor con carga acaban siendo el mismo segundo orden (ω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2})."
+"say": "La primera idea es esta: el modelado consiste en escribir las leyes físicas y reducirlas a una ecuación diferencial. La segunda: hay una analogía muy útil: masa ↔ inductancia ↔ inercia (almacenan «energía cinética»), muelle ↔ condensador (almacenan «energía potencial») y amortiguador ↔ resistencia (disipan). Y la tercera: por eso un circuito RLC, un sistema masa-muelle-amortiguador y un motor con carga acaban siendo el mismo segundo orden (ω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2}).",
+"_head": "En pocas ideas",
+"_items": [
+"El modelado consiste en escribir las leyes físicas y reducirlas a una ecuación diferencial.",
+"Hay una analogía muy útil: masa ↔ inductancia ↔ inercia (almacenan «energía cinética»), muelle…",
+"Por eso un circuito RLC, un sistema masa-muelle-amortiguador y un motor con carga acaban…"
+]
 },
 {
 "t": "end",
@@ -596,16 +682,30 @@ window.REELS = [
 "say": "Vamos con linealizar: la tangente alrededor del punto de trabajo. Casi todos los sistemas reales son no lineales (un depósito que se vacía por gravedad: q_{s}=K√h). Para aplicar Laplace hay que linealizarlos alrededor de un punto de funcionamiento: se sustituye la curva por su tangente, f(u)≈ f(u_{0})+f'(u_{0})Δ u, y se trabaja con las variaciones respecto al punto de trabajo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si la planta no es lineal, se aproxima por la recta tangente en el punto de operación y se analiza con las desviaciones respecto a él.",
+"say": "Mira esta figura del tema. Si la planta no es lineal, se aproxima por la recta tangente en el punto de operación y se analiza con las desviaciones respecto a él."
+},
+{
+"t": "mapa",
+"head": "Linealizar: la tangente…",
 "items": [
-"Casi todos los sistemas reales son no lineales (un depósito que se vacía por gravedad…",
-"Para aplicar Laplace hay que linealizarlos alrededor de un punto de funcionamiento: se…",
+"Casi todos los sistemas reales son no lineales (un depósito que se vacía por…",
+"Para aplicar Laplace hay que linealizarlos alrededor de un punto de…",
 "Resultado: un modelo lineal válido solo para pequeñas desviaciones."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: casi todos los sistemas reales son no lineales (un depósito que se vacía por gravedad: q_{s}=K√h). La segunda: para aplicar Laplace hay que linealizarlos alrededor de un punto de funcionamiento: se sustituye la curva por su tangente, f(u)≈ f(u_{0})+f'(u_{0})Δ u, y se trabaja con las variaciones respecto al punto de trabajo. Y la tercera: resultado: un modelo lineal válido solo para pequeñas desviaciones."
+"say": "La primera idea es esta: casi todos los sistemas reales son no lineales (un depósito que se vacía por gravedad: q_{s}=K√h). La segunda: para aplicar Laplace hay que linealizarlos alrededor de un punto de funcionamiento: se sustituye la curva por su tangente, f(u)≈ f(u_{0})+f'(u_{0})Δ u, y se trabaja con las variaciones respecto al punto de trabajo. Y la tercera: resultado: un modelo lineal válido solo para pequeñas desviaciones.",
+"_head": "En pocas ideas",
+"_items": [
+"Casi todos los sistemas reales son no lineales (un depósito que se vacía por gravedad…",
+"Para aplicar Laplace hay que linealizarlos alrededor de un punto de funcionamiento: se…",
+"Resultado: un modelo lineal válido solo para pequeñas desviaciones."
+]
 },
 {
 "t": "end",
@@ -633,6 +733,14 @@ window.REELS = [
 "d": 6,
 "cap": "Para modelar un sistema se aplican leyes físicas (Newton, Kirchhoff, balances de energía) y se obtiene una ecuación diferencial.",
 "say": "Vamos con modelado de sistemas físicos. Para modelar un sistema se aplican leyes físicas (Newton, Kirchhoff, balances de energía) y se obtiene una ecuación diferencial. Después se transforma con Laplace."
+},
+{
+"t": "img",
+"src": "reels-img/t3-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se plantea la ecuación diferencial del sistema físico y, con condiciones iniciales nulas, la transformada de Laplace da su función de transferencia.",
+"say": "Mira esta figura del tema. Se plantea la ecuación diferencial del sistema físico y, con condiciones iniciales nulas, la transformada de Laplace da su función de transferencia."
 },
 {
 "t": "tex",
@@ -782,6 +890,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de diagramas de bloques y función de transferencia. Objetivo: construir el diagrama de bloques a partir de las ecuaciones, simplificarlo con las reglas del álgebra de bloques y aplicar superposición con varias entradas."
 },
 {
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Serie multiplica, paralelo suma y el lazo con realimentación negativa da G dividido entre uno más el producto del lazo.",
+"say": "Mira esta figura del tema. Serie multiplica, paralelo suma y el lazo con realimentación negativa da G dividido entre uno más el producto del lazo."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -822,16 +938,30 @@ window.REELS = [
 "say": "Vamos con cuatro reglas del álgebra de bloques. Un diagrama de bloques es una forma gráfica de escribir ecuaciones. Para mover un sumador «hacia delante» de un bloque G, la señal que se suma debe multiplicarse por G; hacia atrás, dividirse."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Cuatro reglas del álgebra de…",
 "items": [
 "Un diagrama de bloques es una forma gráfica de escribir ecuaciones.",
-"Todo se reduce a cuatro reglas: serie (los bloques se multiplican: G_{1}G_{2}); paralelo (se…",
-"Para mover un sumador «hacia delante» de un bloque G, la señal que se suma debe multiplicarse…"
+"Todo se reduce a cuatro reglas: serie (los bloques se multiplican: G_{1}G_{2})…",
+"Para mover un sumador «hacia delante» de un bloque G, la señal que se suma debe…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un diagrama de bloques es una forma gráfica de escribir ecuaciones. La segunda: todo se reduce a cuatro reglas: serie (los bloques se multiplican: G_{1}G_{2}); paralelo (se suman o restan: G_{1}± G_{2}); realimentación G/(1± GH) (el signo del denominador es el contrario al del comparador: negativa ⇒ +); y las de reubicación de sumadores y bifurcaciones. Y la tercera: para mover un sumador «hacia delante» de un bloque G, la señal que se suma debe multiplicarse por G; hacia atrás, dividirse."
+"say": "La primera idea es esta: un diagrama de bloques es una forma gráfica de escribir ecuaciones. La segunda: todo se reduce a cuatro reglas: serie (los bloques se multiplican: G_{1}G_{2}); paralelo (se suman o restan: G_{1}± G_{2}); realimentación G/(1± GH) (el signo del denominador es el contrario al del comparador: negativa ⇒ +); y las de reubicación de sumadores y bifurcaciones. Y la tercera: para mover un sumador «hacia delante» de un bloque G, la señal que se suma debe multiplicarse por G; hacia atrás, dividirse.",
+"_head": "En pocas ideas",
+"_items": [
+"Un diagrama de bloques es una forma gráfica de escribir ecuaciones.",
+"Todo se reduce a cuatro reglas: serie (los bloques se multiplican: G_{1}G_{2}); paralelo (se…",
+"Para mover un sumador «hacia delante» de un bloque G, la señal que se suma debe multiplicarse…"
+]
 },
 {
 "t": "end",
@@ -861,16 +991,22 @@ window.REELS = [
 "say": "Vamos con varias entradas: superposición; grafos: Mason. Con varias entradas (referencia U y perturbación D), el sistema es lineal y se usa superposición : Y=T_{u}U+T_{d}D, calculando cada T anulando la otra entrada. Por ejemplo, con regulador C, planta G y perturbación a la salida: ()/YU=CG/(1+CG) y ()/YD=1/(1+CG)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Varias entradas: superposición…",
 "items": [
-"Con varias entradas (referencia U y perturbación D), el sistema es lineal y se usa…",
-"Por ejemplo, con regulador C, planta G y perturbación a la salida: ()/YU=CG/(1+CG) y…",
-"Si el diagrama está muy enredado, la fórmula de Mason da la función de transferencia…"
+"Con varias entradas (referencia U y perturbación D), el sistema es lineal y se…",
+"Por ejemplo, con regulador C, planta G y perturbación a la salida…",
+"Si el diagrama está muy enredado, la fórmula de Mason da la función de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con varias entradas (referencia U y perturbación D), el sistema es lineal y se usa superposición : Y=T_{u}U+T_{d}D, calculando cada T anulando la otra entrada. La segunda: por ejemplo, con regulador C, planta G y perturbación a la salida: ()/YU=CG/(1+CG) y ()/YD=1/(1+CG). Y la tercera: si el diagrama está muy enredado, la fórmula de Mason da la función de transferencia directamente: T=1/ΔΣ_{k}P_{k}Δ_{k}, con Δ=1-Σ L_{i}+Σ L_{i}L_{j}-…."
+"say": "La primera idea es esta: con varias entradas (referencia U y perturbación D), el sistema es lineal y se usa superposición : Y=T_{u}U+T_{d}D, calculando cada T anulando la otra entrada. La segunda: por ejemplo, con regulador C, planta G y perturbación a la salida: ()/YU=CG/(1+CG) y ()/YD=1/(1+CG). Y la tercera: si el diagrama está muy enredado, la fórmula de Mason da la función de transferencia directamente: T=1/ΔΣ_{k}P_{k}Δ_{k}, con Δ=1-Σ L_{i}+Σ L_{i}L_{j}-….",
+"_head": "En pocas ideas",
+"_items": [
+"Con varias entradas (referencia U y perturbación D), el sistema es lineal y se usa…",
+"Por ejemplo, con regulador C, planta G y perturbación a la salida: ()/YU=CG/(1+CG) y…",
+"Si el diagrama está muy enredado, la fórmula de Mason da la función de transferencia…"
+]
 },
 {
 "t": "end",
@@ -898,6 +1034,14 @@ window.REELS = [
 "d": 6,
 "cap": "Describe completamente su comportamiento entrada-salida.",
 "say": "Vamos con función de transferencia. La función de transferencia G(s) es el cociente entre la salida y la entrada de un sistema lineal con condiciones iniciales nulas. Describe completamente su comportamiento entrada-salida."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La función de transferencia queda determinada por sus polos, sus ceros y su ganancia; los polos fijan la estabilidad y la forma de la respuesta.",
+"say": "Mira esta figura del tema. La función de transferencia queda determinada por sus polos, sus ceros y su ganancia; los polos fijan la estabilidad y la forma de la respuesta."
 },
 {
 "t": "tex",
@@ -958,15 +1102,20 @@ window.REELS = [
 "say": "Vamos con reducción de diagramas. Se reduce el diagrama paso a paso: primero los bloques en serie y en paralelo, después las realimentaciones internas. Al final queda un solo bloque G_{total}(s)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Reducción de diagramas",
 "items": [
-"Se reduce el diagrama paso a paso: primero los bloques en serie y en paralelo, después las…",
+"Se reduce el diagrama paso a paso: primero los bloques en serie y en paralelo…",
 "Al final queda un solo bloque G_{total}(s)."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se reduce el diagrama paso a paso: primero los bloques en serie y en paralelo, después las realimentaciones internas. La segunda: al final queda un solo bloque G_{total}(s)."
+"say": "La primera idea es esta: se reduce el diagrama paso a paso: primero los bloques en serie y en paralelo, después las realimentaciones internas. La segunda: al final queda un solo bloque G_{total}(s).",
+"_head": "En pocas ideas",
+"_items": [
+"Se reduce el diagrama paso a paso: primero los bloques en serie y en paralelo, después las…",
+"Al final queda un solo bloque G_{total}(s)."
+]
 },
 {
 "t": "end",
@@ -1043,6 +1192,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de análisis temporal: primer y segundo orden. Objetivo: relacionar la posición de los polos con la forma de la respuesta y calcular sobreimpulso, tiempo de pico y tiempo de establecimiento."
 },
 {
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El coeficiente de amortiguamiento determina la sobreoscilación; la frecuencia natural y el amortiguamiento fijan el tiempo de asentamiento.",
+"say": "Mira esta figura del tema. El coeficiente de amortiguamiento determina la sobreoscilación; la frecuencia natural y el amortiguamiento fijan el tiempo de asentamiento."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1083,16 +1240,30 @@ window.REELS = [
 "say": "Vamos con primer orden: una sola constante de tiempo. El primer orden G=K/(1+Ts) es el modelo de «algo que se carga o se enfría»: ante un escalón de valor u_{0}, la salida sube exponencialmente hasta Ku_{0}: y=Ku_{0}(1-e^{-t/T}). Tres números para recordar: en t=T alcanza el 63,2 %; el tiempo de establecimiento es 3T (95 %) o 4T (98 %); y la pendiente inicial es K/T (si siguiera con esa pendiente llegaría al final justo en t=T)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un sistema de primer orden alcanza el 63 % de su valor final en una constante de tiempo y casi todo en cuatro.",
+"say": "Mira esta figura del tema. Un sistema de primer orden alcanza el 63 % de su valor final en una constante de tiempo y casi todo en cuatro."
+},
+{
+"t": "mapa",
+"head": "Primer orden: una sola…",
 "items": [
-"El primer orden G=K/(1+Ts) es el modelo de «algo que se carga o se enfría»: ante un escalón de…",
-"Tres números para recordar: en t=T alcanza el 63,2 % ; el tiempo de establecimiento es 3T (95…",
+"El primer orden G=K/(1+Ts) es el modelo de «algo que se carga o se enfría»…",
+"Tres números para recordar: en t=T alcanza el 63,2 % ; el tiempo de…",
 "El polo está en s=-1/T: cuanto más lejos del origen, más rápido."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el primer orden G=K/(1+Ts) es el modelo de «algo que se carga o se enfría»: ante un escalón de valor u_{0}, la salida sube exponencialmente hasta Ku_{0}: y=Ku_{0}(1-e^{-t/T}). La segunda: tres números para recordar: en t=T alcanza el 63,2 %; el tiempo de establecimiento es 3T (95 %) o 4T (98 %); y la pendiente inicial es K/T (si siguiera con esa pendiente llegaría al final justo en t=T). Y la tercera: el polo está en s=-1/T: cuanto más lejos del origen, más rápido."
+"say": "La primera idea es esta: el primer orden G=K/(1+Ts) es el modelo de «algo que se carga o se enfría»: ante un escalón de valor u_{0}, la salida sube exponencialmente hasta Ku_{0}: y=Ku_{0}(1-e^{-t/T}). La segunda: tres números para recordar: en t=T alcanza el 63,2 %; el tiempo de establecimiento es 3T (95 %) o 4T (98 %); y la pendiente inicial es K/T (si siguiera con esa pendiente llegaría al final justo en t=T). Y la tercera: el polo está en s=-1/T: cuanto más lejos del origen, más rápido.",
+"_head": "En pocas ideas",
+"_items": [
+"El primer orden G=K/(1+Ts) es el modelo de «algo que se carga o se enfría»: ante un escalón de…",
+"Tres números para recordar: en t=T alcanza el 63,2 % ; el tiempo de establecimiento es 3T (95…",
+"El polo está en s=-1/T: cuanto más lejos del origen, más rápido."
+]
 },
 {
 "t": "end",
@@ -1122,16 +1293,30 @@ window.REELS = [
 "say": "Vamos con segundo orden: lo que significa cada parámetro. El segundo orden G=(Kω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2}) tiene dos parámetros con significado claro: ω_{n} (frecuencia natural: rapidez) y ζ (amortiguamiento: oscilación). Los polos están en -σ± jω_{d} con σ=ζω_{n} y ω_{d}=ω_{n}√(1-ζ^{2}), y ζ=cosθ con θ el ángulo respecto al eje real negativo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se calculan ω_d, t_p, M_p y t_s y se ve cómo encajan en la curva.",
+"say": "Mira esta figura del tema. Sube el paso: se calculan ω_d, t_p, M_p y t_s y se ve cómo encajan en la curva."
+},
+{
+"t": "mapa",
+"head": "Segundo orden: lo que significa…",
 "items": [
-"El segundo orden G=(Kω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2}) tiene dos parámetros con…",
-"Los polos están en -σ± jω_{d} con σ=ζω_{n} y ω_{d}=ω_{n}√(1-ζ^{2}), y ζ=cosθ con θ el ángulo…",
-"Las especificaciones se leen directamente en el plano s: sobreimpulso M_{p}=e^{-πζ/√(1-ζ^{2})}…"
+"El segundo orden G=(Kω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2}) tiene dos parámetros…",
+"Los polos están en -σ± jω_{d} con σ=ζω_{n} y ω_{d}=ω_{n}√(1-ζ^{2}), y ζ=cosθ…",
+"Las especificaciones se leen directamente en el plano s: sobreimpulso…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el segundo orden G=(Kω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2}) tiene dos parámetros con significado claro: ω_{n} (frecuencia natural: rapidez) y ζ (amortiguamiento: oscilación). La segunda: los polos están en -σ± jω_{d} con σ=ζω_{n} y ω_{d}=ω_{n}√(1-ζ^{2}), y ζ=cosθ con θ el ángulo respecto al eje real negativo. Y la tercera: las especificaciones se leen directamente en el plano s: sobreimpulso M_{p}=e^{-πζ/√(1-ζ^{2})} ( solo depende de ζ, es decir, del ángulo), tiempo de pico t_{p}=π/ω_{d}, establecimiento t_{s}≈3/σ ( solo de la parte real ) y subida t_{r}=(π-θ)/ω_{d}."
+"say": "La primera idea es esta: el segundo orden G=(Kω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2}) tiene dos parámetros con significado claro: ω_{n} (frecuencia natural: rapidez) y ζ (amortiguamiento: oscilación). La segunda: los polos están en -σ± jω_{d} con σ=ζω_{n} y ω_{d}=ω_{n}√(1-ζ^{2}), y ζ=cosθ con θ el ángulo respecto al eje real negativo. Y la tercera: las especificaciones se leen directamente en el plano s: sobreimpulso M_{p}=e^{-πζ/√(1-ζ^{2})} ( solo depende de ζ, es decir, del ángulo), tiempo de pico t_{p}=π/ω_{d}, establecimiento t_{s}≈3/σ ( solo de la parte real ) y subida t_{r}=(π-θ)/ω_{d}.",
+"_head": "En pocas ideas",
+"_items": [
+"El segundo orden G=(Kω_{n}^{2})/(s^{2}+2ζω_{n}s+ω_{n}^{2}) tiene dos parámetros con…",
+"Los polos están en -σ± jω_{d} con σ=ζω_{n} y ω_{d}=ω_{n}√(1-ζ^{2}), y ζ=cosθ con θ el ángulo…",
+"Las especificaciones se leen directamente en el plano s: sobreimpulso M_{p}=e^{-πζ/√(1-ζ^{2})}…"
+]
 },
 {
 "t": "end",
@@ -1210,6 +1395,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con sistema de segundo orden."
+},
+{
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1339,6 +1532,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de sistemas realimentados: errores y sensibilidad. Objetivo: calcular el error en régimen permanente según el tipo del sistema y la entrada, y entender qué significa la sensibilidad del lazo."
 },
 {
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El número de integradores del lazo determina qué entradas se siguen sin error; con ellos, el error a una rampa o una parábola se anula.",
+"say": "Mira esta figura del tema. El número de integradores del lazo determina qué entradas se siguen sin error; con ellos, el error a una rampa o una parábola se anula."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1379,16 +1580,22 @@ window.REELS = [
 "say": "Vamos con el error en régimen permanente depende del «tipo». El error en régimen permanente es lo que queda después del transitorio: e_{rp}=lím_{s→0}sE(s). Depende de dos cosas: qué señal entra (escalón, rampa, parábola) y cuántos integradores hay en el lazo abierto (el «tipo» del sistema, el número de polos en el origen de GH)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El error en régimen permanente…",
 "items": [
-"El error en régimen permanente es lo que queda después del transitorio: e_{rp}=lím_{s→0}sE(s).",
-"Depende de dos cosas: qué señal entra (escalón, rampa, parábola) y cuántos integradores hay en…",
-"Regla: cada integrador sube un nivel : un tipo 0 sigue un escalón con error finito; un tipo 1…"
+"El error en régimen permanente es lo que queda después del transitorio…",
+"Depende de dos cosas: qué señal entra (escalón, rampa, parábola) y cuántos…",
+"Regla: cada integrador sube un nivel : un tipo 0 sigue un escalón con error…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el error en régimen permanente es lo que queda después del transitorio: e_{rp}=lím_{s→0}sE(s). La segunda: depende de dos cosas: qué señal entra (escalón, rampa, parábola) y cuántos integradores hay en el lazo abierto (el «tipo» del sistema, el número de polos en el origen de GH). Y la tercera: regla: cada integrador sube un nivel : un tipo 0 sigue un escalón con error finito; un tipo 1 lo sigue sin error y a una rampa con error finito; un tipo 2 sigue rampas sin error y tiene error finito con una parábola."
+"say": "La primera idea es esta: el error en régimen permanente es lo que queda después del transitorio: e_{rp}=lím_{s→0}sE(s). La segunda: depende de dos cosas: qué señal entra (escalón, rampa, parábola) y cuántos integradores hay en el lazo abierto (el «tipo» del sistema, el número de polos en el origen de GH). Y la tercera: regla: cada integrador sube un nivel : un tipo 0 sigue un escalón con error finito; un tipo 1 lo sigue sin error y a una rampa con error finito; un tipo 2 sigue rampas sin error y tiene error finito con una parábola.",
+"_head": "En pocas ideas",
+"_items": [
+"El error en régimen permanente es lo que queda después del transitorio: e_{rp}=lím_{s→0}sE(s).",
+"Depende de dos cosas: qué señal entra (escalón, rampa, parábola) y cuántos integradores hay en…",
+"Regla: cada integrador sube un nivel : un tipo 0 sigue un escalón con error finito; un tipo 1…"
+]
 },
 {
 "t": "end",
@@ -1418,16 +1625,30 @@ window.REELS = [
 "say": "Vamos con coeficientes de error y perturbaciones. Los coeficientes estáticos K_{p}=lím_{s→0}GH, K_{v}=lím_{s→0}sGH, K_{a}=lím_{s→0}s^{2}GH dan los errores: escalón 1/(1+K_{p}), rampa 1/K_{v}, parábola 1/K_{a}. Si el error es demasiado grande, se sube la ganancia (con límite de estabilidad) o se añade un integrador (por ejemplo, con un PI)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con una ganancia de lazo alta, la salida es poco sensible tanto a perturbaciones externas como a cambios en los parámetros de la planta.",
+"say": "Mira esta figura del tema. Con una ganancia de lazo alta, la salida es poco sensible tanto a perturbaciones externas como a cambios en los parámetros de la planta."
+},
+{
+"t": "mapa",
+"head": "Coeficientes de error y…",
 "items": [
-"Los coeficientes estáticos K_{p}=lím_{s→0}GH, K_{v}=lím_{s→0}sGH, K_{a}=lím_{s→0}s^{2}GH dan…",
-"Si el error es demasiado grande, se sube la ganancia (con límite de estabilidad) o se añade un…",
-"Para una perturbación el error depende de dónde entra: un integrador antes del punto de…"
+"Los coeficientes estáticos K_{p}=lím_{s→0}GH, K_{v}=lím_{s→0}sGH…",
+"Si el error es demasiado grande, se sube la ganancia (con límite de…",
+"Para una perturbación el error depende de dónde entra: un integrador antes del…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los coeficientes estáticos K_{p}=lím_{s→0}GH, K_{v}=lím_{s→0}sGH, K_{a}=lím_{s→0}s^{2}GH dan los errores: escalón 1/(1+K_{p}), rampa 1/K_{v}, parábola 1/K_{a}. La segunda: si el error es demasiado grande, se sube la ganancia (con límite de estabilidad) o se añade un integrador (por ejemplo, con un PI). Y la tercera: para una perturbación el error depende de dónde entra: un integrador antes del punto de entrada de la perturbación la anula en régimen permanente; uno después, no."
+"say": "La primera idea es esta: los coeficientes estáticos K_{p}=lím_{s→0}GH, K_{v}=lím_{s→0}sGH, K_{a}=lím_{s→0}s^{2}GH dan los errores: escalón 1/(1+K_{p}), rampa 1/K_{v}, parábola 1/K_{a}. La segunda: si el error es demasiado grande, se sube la ganancia (con límite de estabilidad) o se añade un integrador (por ejemplo, con un PI). Y la tercera: para una perturbación el error depende de dónde entra: un integrador antes del punto de entrada de la perturbación la anula en régimen permanente; uno después, no.",
+"_head": "En pocas ideas",
+"_items": [
+"Los coeficientes estáticos K_{p}=lím_{s→0}GH, K_{v}=lím_{s→0}sGH, K_{a}=lím_{s→0}s^{2}GH dan…",
+"Si el error es demasiado grande, se sube la ganancia (con límite de estabilidad) o se añade un…",
+"Para una perturbación el error depende de dónde entra: un integrador antes del punto de…"
+]
 },
 {
 "t": "end",
@@ -1501,6 +1722,14 @@ window.REELS = [
 "d": 6,
 "cap": "La sensibilidad mide cuánto cambia la función de transferencia del lazo cuando cambia un parámetro.",
 "say": "Vamos con sensibilidad. La sensibilidad mide cuánto cambia la función de transferencia del lazo cuando cambia un parámetro. Un lazo cerrado tiene menos sensibilidad que uno abierto: esa es una de las razones para usar realimentación."
+},
+{
+"t": "img",
+"src": "reels-img/t6-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -1590,6 +1819,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de estabilidad y criterio de Routh-Hurwitz. Objetivo: determinar si un sistema es estable sin resolver la ecuación característica y hallar el rango de ganancia que mantiene la estabilidad."
 },
 {
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Imponiendo que la primera columna no cambie de signo se obtiene el rango de ganancias admisible y la ganancia crítica.",
+"say": "Mira esta figura del tema. Imponiendo que la primera columna no cambie de signo se obtiene el rango de ganancias admisible y la ganancia crítica."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1630,16 +1867,22 @@ window.REELS = [
 "say": "Vamos con estable significa: ningún polo en el semiplano derecho. Un sistema lineal es estable si todos los polos de lazo cerrado tienen parte real negativa (la respuesta transitoria muere). Un solo polo con parte real positiva hace crecer la respuesta sin límite."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estable significa: ningún polo…",
 "items": [
-"Un sistema lineal es estable si todos los polos de lazo cerrado tienen parte real negativa (la…",
+"Un sistema lineal es estable si todos los polos de lazo cerrado tienen parte…",
 "Un solo polo con parte real positiva hace crecer la respuesta sin límite.",
-"Resolver el polinomio característico de orden alto es incómodo, así que el criterio de…"
+"Resolver el polinomio característico de orden alto es incómodo, así que el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un sistema lineal es estable si todos los polos de lazo cerrado tienen parte real negativa (la respuesta transitoria muere). La segunda: un solo polo con parte real positiva hace crecer la respuesta sin límite. Y la tercera: resolver el polinomio característico de orden alto es incómodo, así que el criterio de Routh–Hurwitz cuenta cuántas raíces tienen Re>0 sin calcularlas."
+"say": "La primera idea es esta: un sistema lineal es estable si todos los polos de lazo cerrado tienen parte real negativa (la respuesta transitoria muere). La segunda: un solo polo con parte real positiva hace crecer la respuesta sin límite. Y la tercera: resolver el polinomio característico de orden alto es incómodo, así que el criterio de Routh–Hurwitz cuenta cuántas raíces tienen Re>0 sin calcularlas.",
+"_head": "En pocas ideas",
+"_items": [
+"Un sistema lineal es estable si todos los polos de lazo cerrado tienen parte real negativa (la…",
+"Un solo polo con parte real positiva hace crecer la respuesta sin límite.",
+"Resolver el polinomio característico de orden alto es incómodo, así que el criterio de…"
+]
 },
 {
 "t": "end",
@@ -1669,16 +1912,30 @@ window.REELS = [
 "say": "Vamos con cómo se construye la tabla y los casos especiales. Se colocan los coeficientes en dos filas alternas (el 1.º, 3.º,… arriba; el 2.º, 4.º,… debajo) y cada fila siguiente se calcula con un determinante: b_{1}=(a_{n-1}a_{n-2}-a_{n}a_{n-3})/(a_{n-1}), etc. El número de cambios de signo en la primera columna es el número de raíces en el semiplano derecho."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se completan las filas, se cuentan los cambios de signo en la primera columna y se concluye la estabilidad.",
+"say": "Mira esta figura del tema. Sube el paso: se completan las filas, se cuentan los cambios de signo en la primera columna y se concluye la estabilidad."
+},
+{
+"t": "mapa",
+"head": "Cómo se construye la tabla y…",
 "items": [
-"Se colocan los coeficientes en dos filas alternas (el 1.º, 3.º,… arriba; el 2.º, 4.º,… debajo)…",
-"El número de cambios de signo en la primera columna es el número de raíces en el semiplano…",
-"Casos especiales: (1) un cero aislado en la primera columna: se sustituye por un ε>0 pequeño y…"
+"Se colocan los coeficientes en dos filas alternas (el 1.º, 3.º,… arriba; el…",
+"El número de cambios de signo en la primera columna es el número de raíces en…",
+"Casos especiales: (1) un cero aislado en la primera columna: se sustituye por…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se colocan los coeficientes en dos filas alternas (el 1.º, 3.º,… arriba; el 2.º, 4.º,… debajo) y cada fila siguiente se calcula con un determinante: b_{1}=(a_{n-1}a_{n-2}-a_{n}a_{n-3})/(a_{n-1}), etc. La segunda: el número de cambios de signo en la primera columna es el número de raíces en el semiplano derecho. Y la tercera: casos especiales: (1) un cero aislado en la primera columna: se sustituye por un ε>0 pequeño y se continúa; (2) una fila entera de ceros: hay raíces simétricas respecto al origen; con la fila anterior se forma el polinomio auxiliar, cuyas raíces son parte de las del sistema (en el eje imaginario: oscilación sostenida), se deriva y se continúa."
+"say": "La primera idea es esta: se colocan los coeficientes en dos filas alternas (el 1.º, 3.º,… arriba; el 2.º, 4.º,… debajo) y cada fila siguiente se calcula con un determinante: b_{1}=(a_{n-1}a_{n-2}-a_{n}a_{n-3})/(a_{n-1}), etc. La segunda: el número de cambios de signo en la primera columna es el número de raíces en el semiplano derecho. Y la tercera: casos especiales: (1) un cero aislado en la primera columna: se sustituye por un ε>0 pequeño y se continúa; (2) una fila entera de ceros: hay raíces simétricas respecto al origen; con la fila anterior se forma el polinomio auxiliar, cuyas raíces son parte de las del sistema (en el eje imaginario: oscilación sostenida), se deriva y se continúa.",
+"_head": "En pocas ideas",
+"_items": [
+"Se colocan los coeficientes en dos filas alternas (el 1.º, 3.º,… arriba; el 2.º, 4.º,… debajo)…",
+"El número de cambios de signo en la primera columna es el número de raíces en el semiplano…",
+"Casos especiales: (1) un cero aislado en la primera columna: se sustituye por un ε>0 pequeño y…"
+]
 },
 {
 "t": "end",
@@ -1706,6 +1963,14 @@ window.REELS = [
 "d": 6,
 "cap": "Esto ocurre si todos los polos de lazo cerrado están en el semiplano izquierdo del plano s.",
 "say": "Vamos con estabilidad. Un sistema lineal es estable si su respuesta libre tiende a cero. Esto ocurre si todos los polos de lazo cerrado están en el semiplano izquierdo del plano s."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -1755,15 +2020,20 @@ window.REELS = [
 "say": "Vamos con margen de estabilidad. El margen de fase y el de ganancia dicen cuánto falta para la inestabilidad. Se leen en el diagrama de Bode del lazo abierto."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Margen de estabilidad",
 "items": [
 "El margen de fase y el de ganancia dicen cuánto falta para la inestabilidad.",
 "Se leen en el diagrama de Bode del lazo abierto."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el margen de fase y el de ganancia dicen cuánto falta para la inestabilidad. La segunda: se leen en el diagrama de Bode del lazo abierto."
+"say": "La primera idea es esta: el margen de fase y el de ganancia dicen cuánto falta para la inestabilidad. La segunda: se leen en el diagrama de Bode del lazo abierto.",
+"_head": "En pocas ideas",
+"_items": [
+"El margen de fase y el de ganancia dicen cuánto falta para la inestabilidad.",
+"Se leen en el diagrama de Bode del lazo abierto."
+]
 },
 {
 "t": "end",
@@ -1790,6 +2060,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Estabilidad y criterio de…."
+},
+{
+"t": "img",
+"src": "reels-img/t7-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El criterio de Routh–Hurwitz cuenta los polos inestables a partir de los cambios de signo de la primera columna de la tabla.",
+"say": "Mira esta figura del tema. El criterio de Routh–Hurwitz cuenta los polos inestables a partir de los cambios de signo de la primera columna de la tabla."
 },
 {
 "t": "steps",
@@ -1840,15 +2118,20 @@ window.REELS = [
 "say": "Vamos con la tabla de Routh, paso a paso. La tabla de Routh permite decir cuántas raíces tiene un polinomio en el semiplano derecho sin calcularlas. Cada fila se construye con los dos anteriores, y el número de cambios de signo en la primera columna da la respuesta."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La tabla de Routh, paso a paso",
 "items": [
-"La tabla de Routh permite decir cuántas raíces tiene un polinomio en el semiplano derecho sin…",
-"Cada fila se construye con los dos anteriores, y el número de cambios de signo en la primera…"
+"La tabla de Routh permite decir cuántas raíces tiene un polinomio en el…",
+"Cada fila se construye con los dos anteriores, y el número de cambios de signo…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la tabla de Routh permite decir cuántas raíces tiene un polinomio en el semiplano derecho sin calcularlas. La segunda: cada fila se construye con los dos anteriores, y el número de cambios de signo en la primera columna da la respuesta."
+"say": "La primera idea es esta: la tabla de Routh permite decir cuántas raíces tiene un polinomio en el semiplano derecho sin calcularlas. La segunda: cada fila se construye con los dos anteriores, y el número de cambios de signo en la primera columna da la respuesta.",
+"_head": "En pocas ideas",
+"_items": [
+"La tabla de Routh permite decir cuántas raíces tiene un polinomio en el semiplano derecho sin…",
+"Cada fila se construye con los dos anteriores, y el número de cambios de signo en la primera…"
+]
 },
 {
 "t": "text",
@@ -1883,6 +2166,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: trazar el lugar de las raíces de un sistema y usarlo para analizar cómo se mueven los polos del lazo cerrado al variar la ganancia.",
 "say": "En un minuto, lo esencial de el lugar de las raíces. Objetivo: trazar el lugar de las raíces de un sistema y usarlo para analizar cómo se mueven los polos del lazo cerrado al variar la ganancia."
+},
+{
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -1925,16 +2216,22 @@ window.REELS = [
 "say": "Vamos con qué es el lugar de las raíces. El lugar de las raíces (LDR) es el dibujo de cómo se mueven los polos de lazo cerrado cuando la ganancia K va de 0 a ∞. Parten de los polos de lazo abierto (K=0) y terminan en los ceros (o en el infinito)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es el lugar de las raíces",
 "items": [
-"El lugar de las raíces (LDR) es el dibujo de cómo se mueven los polos de lazo cerrado cuando…",
-"Parten de los polos de lazo abierto (K=0) y terminan en los ceros (o en el infinito).",
-"Es una herramienta de diseño : si sabes dónde quieres los polos (por M_{p} y t_{s}), el LDR te…"
+"El lugar de las raíces (LDR) es el dibujo de cómo se mueven los polos de lazo…",
+"Parten de los polos de lazo abierto (K=0) y terminan en los ceros (o en el…",
+"Es una herramienta de diseño : si sabes dónde quieres los polos (por M_{p} y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el lugar de las raíces (LDR) es el dibujo de cómo se mueven los polos de lazo cerrado cuando la ganancia K va de 0 a ∞. La segunda: parten de los polos de lazo abierto (K=0) y terminan en los ceros (o en el infinito). Y la tercera: es una herramienta de diseño : si sabes dónde quieres los polos (por M_{p} y t_{s}), el LDR te dice si basta con ajustar K o hay que cambiar la estructura (añadir un compensador)."
+"say": "La primera idea es esta: el lugar de las raíces (LDR) es el dibujo de cómo se mueven los polos de lazo cerrado cuando la ganancia K va de 0 a ∞. La segunda: parten de los polos de lazo abierto (K=0) y terminan en los ceros (o en el infinito). Y la tercera: es una herramienta de diseño : si sabes dónde quieres los polos (por M_{p} y t_{s}), el LDR te dice si basta con ajustar K o hay que cambiar la estructura (añadir un compensador).",
+"_head": "En pocas ideas",
+"_items": [
+"El lugar de las raíces (LDR) es el dibujo de cómo se mueven los polos de lazo cerrado cuando…",
+"Parten de los polos de lazo abierto (K=0) y terminan en los ceros (o en el infinito).",
+"Es una herramienta de diseño : si sabes dónde quieres los polos (por M_{p} y t_{s}), el LDR te…"
+]
 },
 {
 "t": "end",
@@ -1964,15 +2261,28 @@ window.REELS = [
 "say": "Vamos con reglas para dibujarlo a mano. Receta: (1) marca polos (×) y ceros (○) de lazo abierto; (2) el eje real pertenece al LDR donde a la derecha hay un número impar de polos y ceros; (3) las asíntotas (hay n-m) salen con ángulos (180^{°}(2k+1))/(n-m) desde el centroide σ_{a}=(Σ p-Σ z)/(n-m); (4) los puntos de ruptura son las raíces de dK/ds=0 que caen en el LDR; (5) el cruce con el eje imaginario se obtiene con Routh (fila de ceros); (6) los ángulos de salida de polos complejos se calculan con la condición de ángulo. Cuando n-m≥2, la suma de los polos de lazo cerrado es constante: si dos se alejan hacia la izquierda, el otro va a la derecha."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con el número de ramas, los puntos de partida y llegada, el eje real y las asíntotas se obtiene un trazado fiable.",
+"say": "Mira esta figura del tema. Con el número de ramas, los puntos de partida y llegada, el eje real y las asíntotas se obtiene un trazado fiable."
+},
+{
+"t": "mapa",
+"head": "Reglas para dibujarlo a mano",
 "items": [
-"Receta: (1) marca polos (×) y ceros (○) de lazo abierto; (2) el eje real pertenece al LDR…",
-"Cuando n-m≥2, la suma de los polos de lazo cerrado es constante: si dos se alejan hacia la…"
+"Receta: (1) marca polos (×) y ceros (○) de lazo abierto; (2) el eje real…",
+"Cuando n-m≥2, la suma de los polos de lazo cerrado es constante: si dos se…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta: (1) marca polos (×) y ceros (○) de lazo abierto; (2) el eje real pertenece al LDR donde a la derecha hay un número impar de polos y ceros; (3) las asíntotas (hay n-m) salen con ángulos (180^{°}(2k+1))/(n-m) desde el centroide σ_{a}=(Σ p-Σ z)/(n-m); (4) los puntos de ruptura son las raíces de dK/ds=0 que caen en el LDR; (5) el cruce con el eje imaginario se obtiene con Routh (fila de ceros); (6) los ángulos de salida de polos complejos se calculan con la condición de ángulo. La segunda: cuando n-m≥2, la suma de los polos de lazo cerrado es constante: si dos se alejan hacia la izquierda, el otro va a la derecha."
+"say": "La primera idea es esta: receta: (1) marca polos (×) y ceros (○) de lazo abierto; (2) el eje real pertenece al LDR donde a la derecha hay un número impar de polos y ceros; (3) las asíntotas (hay n-m) salen con ángulos (180^{°}(2k+1))/(n-m) desde el centroide σ_{a}=(Σ p-Σ z)/(n-m); (4) los puntos de ruptura son las raíces de dK/ds=0 que caen en el LDR; (5) el cruce con el eje imaginario se obtiene con Routh (fila de ceros); (6) los ángulos de salida de polos complejos se calculan con la condición de ángulo. La segunda: cuando n-m≥2, la suma de los polos de lazo cerrado es constante: si dos se alejan hacia la izquierda, el otro va a la derecha.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta: (1) marca polos (×) y ceros (○) de lazo abierto; (2) el eje real pertenece al LDR…",
+"Cuando n-m≥2, la suma de los polos de lazo cerrado es constante: si dos se alejan hacia la…"
+]
 },
 {
 "t": "end",
@@ -1999,6 +2309,14 @@ window.REELS = [
 "d": 6,
 "cap": "Permite ver la estabilidad y la respuesta en función de K.",
 "say": "Vamos con qué es el lugar de las raíces. El lugar de las raíces muestra cómo se mueven los polos de lazo cerrado cuando varía la ganancia K. Permite ver la estabilidad y la respuesta en función de K."
+},
+{
+"t": "img",
+"src": "reels-img/t8-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada rama muestra el recorrido de un polo del lazo cerrado cuando la ganancia crece desde cero.",
+"say": "Mira esta figura del tema. Cada rama muestra el recorrido de un polo del lazo cerrado cuando la ganancia crece desde cero."
 },
 {
 "t": "tex",
@@ -2047,15 +2365,20 @@ window.REELS = [
 "say": "Vamos con uso práctico. Para fijar K con una especificación de sobreimpulso, se traza la línea de ζ constante sobre el lugar y se busca el punto de corte. Ese punto da K con la condición de módulo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Uso práctico",
 "items": [
-"Para fijar K con una especificación de sobreimpulso, se traza la línea de ζ constante sobre el…",
+"Para fijar K con una especificación de sobreimpulso, se traza la línea de ζ…",
 "Ese punto da K con la condición de módulo."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para fijar K con una especificación de sobreimpulso, se traza la línea de ζ constante sobre el lugar y se busca el punto de corte. La segunda: ese punto da K con la condición de módulo."
+"say": "La primera idea es esta: para fijar K con una especificación de sobreimpulso, se traza la línea de ζ constante sobre el lugar y se busca el punto de corte. La segunda: ese punto da K con la condición de módulo.",
+"_head": "En pocas ideas",
+"_items": [
+"Para fijar K con una especificación de sobreimpulso, se traza la línea de ζ constante sobre el…",
+"Ese punto da K con la condición de módulo."
+]
 },
 {
 "t": "text",
@@ -2140,6 +2463,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de diseño de compensadores de adelanto y atraso. Objetivo: diseñar redes de adelanto, atraso y adelanto-atraso mediante la reforma del lugar de las raíces para cumplir especificaciones de transitorio y de error."
 },
 {
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El compensador de adelanto aporta fase positiva en torno a su frecuencia central, mejorando el margen de fase.",
+"say": "Mira esta figura del tema. El compensador de adelanto aporta fase positiva en torno a su frecuencia central, mejorando el margen de fase."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2180,16 +2511,30 @@ window.REELS = [
 "say": "Vamos con cuándo hace falta un compensador. Si con solo ajustar la ganancia el LDR no pasa por los polos deseados (los que cumplen M_{p} y t_{s}), hay que modificar el LDR añadiendo un compensador C(s)=K_{c}(s+z)/(s+p). La red de adelanto (z red de atraso ((z>p, ambos cerca del origen) apenas cambia el LDR pero multiplica el error estático por β=z/p: mejora la precisión."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El adelanto mejora la dinámica y la estabilidad; el atraso mejora la precisión estática sin tocar apenas la dinámica.",
+"say": "Mira esta figura del tema. El adelanto mejora la dinámica y la estabilidad; el atraso mejora la precisión estática sin tocar apenas la dinámica."
+},
+{
+"t": "mapa",
+"head": "Cuándo hace falta un compensador",
 "items": [
-"Si con solo ajustar la ganancia el LDR no pasa por los polos deseados (los que cumplen M_{p} y…",
-"La red de adelanto (z red de atraso ((z>p, ambos cerca del origen) apenas cambia el LDR pero…",
-"Un PID es la combinación de ambas ideas (la parte integral actúa como atraso; la derivada…"
+"Si con solo ajustar la ganancia el LDR no pasa por los polos deseados (los que…",
+"La red de adelanto (z red de atraso ((z>p, ambos cerca del origen) apenas…",
+"Un PID es la combinación de ambas ideas (la parte integral actúa como atraso…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si con solo ajustar la ganancia el LDR no pasa por los polos deseados (los que cumplen M_{p} y t_{s}), hay que modificar el LDR añadiendo un compensador C(s)=K_{c}(s+z)/(s+p). La segunda: la red de adelanto (z red de atraso ((z>p, ambos cerca del origen) apenas cambia el LDR pero multiplica el error estático por β=z/p: mejora la precisión. Y la tercera: un PID es la combinación de ambas ideas (la parte integral actúa como atraso; la derivada, como adelanto)."
+"say": "La primera idea es esta: si con solo ajustar la ganancia el LDR no pasa por los polos deseados (los que cumplen M_{p} y t_{s}), hay que modificar el LDR añadiendo un compensador C(s)=K_{c}(s+z)/(s+p). La segunda: la red de adelanto (z red de atraso ((z>p, ambos cerca del origen) apenas cambia el LDR pero multiplica el error estático por β=z/p: mejora la precisión. Y la tercera: un PID es la combinación de ambas ideas (la parte integral actúa como atraso; la derivada, como adelanto).",
+"_head": "En pocas ideas",
+"_items": [
+"Si con solo ajustar la ganancia el LDR no pasa por los polos deseados (los que cumplen M_{p} y…",
+"La red de adelanto (z red de atraso ((z>p, ambos cerca del origen) apenas cambia el LDR pero…",
+"Un PID es la combinación de ambas ideas (la parte integral actúa como atraso; la derivada…"
+]
 },
 {
 "t": "end",
@@ -2219,16 +2564,22 @@ window.REELS = [
 "say": "Vamos con método de cancelación para un adelanto. Receta del adelanto en cuatro pasos: (1) de M_{p} y t_{s} sale el polo deseado s_{d}=-σ+jω_{d}; (2) mide la fase que falta : φ=180^{°}-[Σ∠ceros-Σ∠polos]_{s_{d}} de la planta; (3) con el método de cancelación pon el cero del compensador sobre un polo de la planta y calcula el polo del compensador para que aporte φ (condición de ángulo); (4) halla K_{c} con la condición de módulo en s_{d}. Comprueba al final los demás polos y el error estático (si no basta, añade un atraso)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Método de cancelación para un…",
 "items": [
 "Receta del adelanto en cuatro pasos: (1) de M_{p} y t_{s} sale el polo deseado…",
-"Comprueba al final los demás polos y el error estático (si no basta, añade un atraso).",
+"Comprueba al final los demás polos y el error estático (si no basta, añade un…",
 "La alternativa, el método de la bisectriz , da el mayor cociente β."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta del adelanto en cuatro pasos: (1) de M_{p} y t_{s} sale el polo deseado s_{d}=-σ+jω_{d}; (2) mide la fase que falta : φ=180^{°}-[Σ∠ceros-Σ∠polos]_{s_{d}} de la planta; (3) con el método de cancelación pon el cero del compensador sobre un polo de la planta y calcula el polo del compensador para que aporte φ (condición de ángulo); (4) halla K_{c} con la condición de módulo en s_{d}. La segunda: comprueba al final los demás polos y el error estático (si no basta, añade un atraso). Y la tercera: la alternativa, el método de la bisectriz, da el mayor cociente β."
+"say": "La primera idea es esta: receta del adelanto en cuatro pasos: (1) de M_{p} y t_{s} sale el polo deseado s_{d}=-σ+jω_{d}; (2) mide la fase que falta : φ=180^{°}-[Σ∠ceros-Σ∠polos]_{s_{d}} de la planta; (3) con el método de cancelación pon el cero del compensador sobre un polo de la planta y calcula el polo del compensador para que aporte φ (condición de ángulo); (4) halla K_{c} con la condición de módulo en s_{d}. La segunda: comprueba al final los demás polos y el error estático (si no basta, añade un atraso). Y la tercera: la alternativa, el método de la bisectriz, da el mayor cociente β.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta del adelanto en cuatro pasos: (1) de M_{p} y t_{s} sale el polo deseado…",
+"Comprueba al final los demás polos y el error estático (si no basta, añade un atraso).",
+"La alternativa, el método de la bisectriz , da el mayor cociente β."
+]
 },
 {
 "t": "end",
@@ -2343,6 +2694,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con método paso a paso · Diseño de compensadores de…."
+},
+{
+"t": "img",
+"src": "reels-img/t9-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",

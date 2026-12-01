@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de accionamientos y requerimientos mecánicos. Objetivo: entender qué es un accionamiento eléctrico, saber traducir lo que pide la carga (par y velocidad) a lo que debe dar el motor, y tener a punto el repaso de circuitos de alterna y trifásica que se usa en toda la asignatura."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El signo del producto par por velocidad dice si la máquina entrega potencia (motor) o la absorbe (freno).",
+"say": "Mira esta figura del tema. El signo del producto par por velocidad dice si la máquina entrega potencia (motor) o la absorbe (freno)."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,30 @@ window.REELS = [
 "say": "Vamos con todo el accionamiento es una sola ecuación de movimiento. Un accionamiento eléctrico (motor + transmisión + carga) se resuelve con la segunda ley de Newton para el giro: Jdω/dt=T_{em}-T_{carga}-Bω. Si el motor da más par que la carga pide, el conjunto acelera; si da menos, frena; si son iguales, gira a velocidad constante."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve el par y la velocidad y mira el signo de la potencia: es lo único que separa motor de freno.",
+"say": "Mira esta figura del tema. Mueve el par y la velocidad y mira el signo de la potencia: es lo único que separa motor de freno."
+},
+{
+"t": "mapa",
+"head": "Todo el accionamiento es una…",
 "items": [
-"Un accionamiento eléctrico (motor + transmisión + carga) se resuelve con la segunda ley de…",
-"Si el motor da más par que la carga pide, el conjunto acelera ; si da menos, frena ; si son…",
+"Un accionamiento eléctrico (motor + transmisión + carga) se resuelve con la…",
+"Si el motor da más par que la carga pide, el conjunto acelera ; si da menos…",
 "La potencia es siempre P=Tω."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un accionamiento eléctrico (motor + transmisión + carga) se resuelve con la segunda ley de Newton para el giro: Jdω/dt=T_{em}-T_{carga}-Bω. La segunda: si el motor da más par que la carga pide, el conjunto acelera; si da menos, frena; si son iguales, gira a velocidad constante. Y la tercera: la potencia es siempre P=Tω."
+"say": "La primera idea es esta: un accionamiento eléctrico (motor + transmisión + carga) se resuelve con la segunda ley de Newton para el giro: Jdω/dt=T_{em}-T_{carga}-Bω. La segunda: si el motor da más par que la carga pide, el conjunto acelera; si da menos, frena; si son iguales, gira a velocidad constante. Y la tercera: la potencia es siempre P=Tω.",
+"_head": "En pocas ideas",
+"_items": [
+"Un accionamiento eléctrico (motor + transmisión + carga) se resuelve con la segunda ley de…",
+"Si el motor da más par que la carga pide, el conjunto acelera ; si da menos, frena ; si son…",
+"La potencia es siempre P=Tω."
+]
 },
 {
 "t": "end",
@@ -95,16 +117,22 @@ window.REELS = [
 "say": "Vamos con tipos de carga y cómo reconocerlos. Según cómo depende el par de la carga de la velocidad se agrupan las cargas: par constante (grúas, cintas, ascensores: T= cte, P∝ω); par cuadrático (ventiladores, bombas centrífugas: T∝ω^{2}, P∝ω^{3}); potencia constante (bobinadoras, tracción por encima de la velocidad base: T∝1/ω). Esto decide el dimensionado: un ventilador a media velocidad consume solo un octavo de la potencia, razón por la que se usan variadores en bombas y ventiladores."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tipos de carga y cómo…",
 "items": [
-"Según cómo depende el par de la carga de la velocidad se agrupan las cargas: par constante…",
-"Esto decide el dimensionado: un ventilador a media velocidad consume solo un octavo de la…",
-"Para pasar masas que se trasladan a un eje que gira se usa la equivalencia de energía…"
+"Según cómo depende el par de la carga de la velocidad se agrupan las cargas…",
+"Esto decide el dimensionado: un ventilador a media velocidad consume solo un…",
+"Para pasar masas que se trasladan a un eje que gira se usa la equivalencia de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: según cómo depende el par de la carga de la velocidad se agrupan las cargas: par constante (grúas, cintas, ascensores: T= cte, P∝ω); par cuadrático (ventiladores, bombas centrífugas: T∝ω^{2}, P∝ω^{3}); potencia constante (bobinadoras, tracción por encima de la velocidad base: T∝1/ω). La segunda: esto decide el dimensionado: un ventilador a media velocidad consume solo un octavo de la potencia, razón por la que se usan variadores en bombas y ventiladores. Y la tercera: para pasar masas que se trasladan a un eje que gira se usa la equivalencia de energía cinética: 1/2mv^{2}=1/2J_{eq}ω^{2} con v=ω R ⇒ J_{eq}=mR^{2}."
+"say": "La primera idea es esta: según cómo depende el par de la carga de la velocidad se agrupan las cargas: par constante (grúas, cintas, ascensores: T= cte, P∝ω); par cuadrático (ventiladores, bombas centrífugas: T∝ω^{2}, P∝ω^{3}); potencia constante (bobinadoras, tracción por encima de la velocidad base: T∝1/ω). La segunda: esto decide el dimensionado: un ventilador a media velocidad consume solo un octavo de la potencia, razón por la que se usan variadores en bombas y ventiladores. Y la tercera: para pasar masas que se trasladan a un eje que gira se usa la equivalencia de energía cinética: 1/2mv^{2}=1/2J_{eq}ω^{2} con v=ω R ⇒ J_{eq}=mR^{2}.",
+"_head": "En pocas ideas",
+"_items": [
+"Según cómo depende el par de la carga de la velocidad se agrupan las cargas: par constante…",
+"Esto decide el dimensionado: un ventilador a media velocidad consume solo un octavo de la…",
+"Para pasar masas que se trasladan a un eje que gira se usa la equivalencia de energía…"
+]
 },
 {
 "t": "end",
@@ -132,6 +160,14 @@ window.REELS = [
 "d": 6,
 "cap": "Un accionamiento eléctrico es el conjunto motor, convertidor y control que transforma energía eléctrica en movimiento…",
 "say": "Vamos con qué es un accionamiento. Un accionamiento eléctrico es el conjunto motor, convertidor y control que transforma energía eléctrica en movimiento mecánico con la velocidad y el par que pide la carga."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada tipo de carga tiene su curva par–velocidad; el motor debe elegirse para cubrirla en todo el rango de trabajo.",
+"say": "Mira esta figura del tema. Cada tipo de carga tiene su curva par–velocidad; el motor debe elegirse para cubrirla en todo el rango de trabajo."
 },
 {
 "t": "steps",
@@ -180,16 +216,22 @@ window.REELS = [
 "say": "Vamos con cuatro cuadrantes. Un accionamiento puede mover la carga hacia delante o hacia atrás, y también frenar o generar. Por eso se habla de cuatro cuadrantes en el plano par-velocidad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cuatro cuadrantes",
 "items": [
-"Un accionamiento puede mover la carga hacia delante o hacia atrás, y también frenar o generar.",
+"Un accionamiento puede mover la carga hacia delante o hacia atrás, y también…",
 "Por eso se habla de cuatro cuadrantes en el plano par-velocidad.",
 "En frenado regenerativo, el motor devuelve energía a la red."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un accionamiento puede mover la carga hacia delante o hacia atrás, y también frenar o generar. La segunda: por eso se habla de cuatro cuadrantes en el plano par-velocidad. Y la tercera: en frenado regenerativo, el motor devuelve energía a la red."
+"say": "La primera idea es esta: un accionamiento puede mover la carga hacia delante o hacia atrás, y también frenar o generar. La segunda: por eso se habla de cuatro cuadrantes en el plano par-velocidad. Y la tercera: en frenado regenerativo, el motor devuelve energía a la red.",
+"_head": "En pocas ideas",
+"_items": [
+"Un accionamiento puede mover la carga hacia delante o hacia atrás, y también frenar o generar.",
+"Por eso se habla de cuatro cuadrantes en el plano par-velocidad.",
+"En frenado regenerativo, el motor devuelve energía a la red."
+]
 },
 {
 "t": "end",
@@ -217,6 +259,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t1-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -267,16 +317,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Un montacargas sube una carga de 200 kg a 0,5 m/s mediante un tambor de radio 0,1 m acoplado al motor a través de un reductor de relación 1:10 con rendimiento 0,9. La inercia del motor es 0,01 kg·m² y se desprecia la del tambor."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Un montacargas sube una carga de 200 kg a 0,5 m/s mediante un tambor de radio 0,1 m…",
+"Enunciado Un montacargas sube una carga de 200 kg a 0,5 m/s mediante un tambor…",
 "La inercia del motor es 0,01 kg·m² y se desprecia la del tambor.",
 "Se quiere alcanzar la velocidad de régimen en 0,5 s ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Un montacargas sube una carga de 200 kg a 0,5 m/s mediante un tambor de radio 0,1 m acoplado al motor a través de un reductor de relación 1:10 con rendimiento 0,9. La segunda: la inercia del motor es 0,01 kg·m² y se desprecia la del tambor. Y la tercera: se quiere alcanzar la velocidad de régimen en 0,5 s."
+"say": "La primera idea es esta: enunciado Un montacargas sube una carga de 200 kg a 0,5 m/s mediante un tambor de radio 0,1 m acoplado al motor a través de un reductor de relación 1:10 con rendimiento 0,9. La segunda: la inercia del motor es 0,01 kg·m² y se desprecia la del tambor. Y la tercera: se quiere alcanzar la velocidad de régimen en 0,5 s.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Un montacargas sube una carga de 200 kg a 0,5 m/s mediante un tambor de radio 0,1 m…",
+"La inercia del motor es 0,01 kg·m² y se desprecia la del tambor.",
+"Se quiere alcanzar la velocidad de régimen en 0,5 s ."
+]
 },
 {
 "t": "end",
@@ -304,6 +360,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: resolver un circuito magnético con entrehierro por analogía con los circuitos eléctricos, obtener inductancias, y manejar el circuito…",
 "say": "En un minuto, lo esencial de circuitos magnéticos y transformadores. Objetivo: resolver un circuito magnético con entrehierro por analogía con los circuitos eléctricos, obtener inductancias, y manejar el circuito equivalente del transformador: sus parámetros a partir de los ensayos de vacío y cortocircuito, y su comportamiento en carga."
+},
+{
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La relación de espiras fija la de tensiones y, a la inversa, la de corrientes; con ello se transporta energía con pocas pérdidas.",
+"say": "Mira esta figura del tema. La relación de espiras fija la de tensiones y, a la inversa, la de corrientes; con ello se transporta energía con pocas pérdidas."
 },
 {
 "t": "steps",
@@ -346,16 +410,30 @@ window.REELS = [
 "say": "Vamos con el circuito magnético es un circuito eléctrico con otros nombres. Los problemas de circuitos magnéticos se resuelven igual que los eléctricos con esta traducción: fuerza magnetomotriz F=Ni (equivale a la tensión), flujo φ (equivale a la corriente) y reluctancia Re=l/(μ A) (equivale a la resistencia). La ley de Ohm magnética es φ=F/Re."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La fuerza magnetomotriz juega el papel de la tensión, el flujo el de la corriente y la reluctancia el de la resistencia.",
+"say": "Mira esta figura del tema. La fuerza magnetomotriz juega el papel de la tensión, el flujo el de la corriente y la reluctancia el de la resistencia."
+},
+{
+"t": "mapa",
+"head": "El circuito magnético es un…",
 "items": [
-"Los problemas de circuitos magnéticos se resuelven igual que los eléctricos con esta…",
+"Los problemas de circuitos magnéticos se resuelven igual que los eléctricos con…",
 "La ley de Ohm magnética es φ=F/Re.",
 "Las reluctancias en serie se suman; en paralelo se combinan como resistencias."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los problemas de circuitos magnéticos se resuelven igual que los eléctricos con esta traducción: fuerza magnetomotriz F=Ni (equivale a la tensión), flujo φ (equivale a la corriente) y reluctancia Re=l/(μ A) (equivale a la resistencia). La segunda: la ley de Ohm magnética es φ=F/Re. Y la tercera: las reluctancias en serie se suman; en paralelo se combinan como resistencias."
+"say": "La primera idea es esta: los problemas de circuitos magnéticos se resuelven igual que los eléctricos con esta traducción: fuerza magnetomotriz F=Ni (equivale a la tensión), flujo φ (equivale a la corriente) y reluctancia Re=l/(μ A) (equivale a la resistencia). La segunda: la ley de Ohm magnética es φ=F/Re. Y la tercera: las reluctancias en serie se suman; en paralelo se combinan como resistencias.",
+"_head": "En pocas ideas",
+"_items": [
+"Los problemas de circuitos magnéticos se resuelven igual que los eléctricos con esta…",
+"La ley de Ohm magnética es φ=F/Re.",
+"Las reluctancias en serie se suman; en paralelo se combinan como resistencias."
+]
 },
 {
 "t": "end",
@@ -385,16 +463,30 @@ window.REELS = [
 "say": "Vamos con el transformador: ideal, real y los dos ensayos. El transformador ideal solo cambia niveles: V_{1}/V_{2}=N_{1}/N_{2}=a, I_{1}/I_{2}=1/a y las impedancias se pasan de un lado a otro multiplicando por a^{2}. El real añade una rama de magnetización en paralelo (R_{c}, X_{m}: pérdidas en el hierro y corriente de vacío) y una impedancia serie (R_{eq}, X_{eq}: pérdidas en el cobre y flujo de dispersión)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La tensión fija el flujo. Baja la frecuencia sin bajar la tensión y mira lo que le pasa al núcleo.",
+"say": "Mira esta figura del tema. La tensión fija el flujo. Baja la frecuencia sin bajar la tensión y mira lo que le pasa al núcleo."
+},
+{
+"t": "mapa",
+"head": "El transformador: ideal, real y…",
 "items": [
-"El transformador ideal solo cambia niveles: V_{1}/V_{2}=N_{1}/N_{2}=a, I_{1}/I_{2}=1/a y las…",
-"El real añade una rama de magnetización en paralelo (R_{c}, X_{m}: pérdidas en el hierro y…",
-"Esos cuatro parámetros se miden con dos ensayos: vacío (se alimenta un lado a tensión nominal…"
+"El transformador ideal solo cambia niveles: V_{1}/V_{2}=N_{1}/N_{2}=a…",
+"El real añade una rama de magnetización en paralelo (R_{c}, X_{m}: pérdidas en…",
+"Esos cuatro parámetros se miden con dos ensayos: vacío (se alimenta un lado a…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el transformador ideal solo cambia niveles: V_{1}/V_{2}=N_{1}/N_{2}=a, I_{1}/I_{2}=1/a y las impedancias se pasan de un lado a otro multiplicando por a^{2}. La segunda: el real añade una rama de magnetización en paralelo (R_{c}, X_{m}: pérdidas en el hierro y corriente de vacío) y una impedancia serie (R_{eq}, X_{eq}: pérdidas en el cobre y flujo de dispersión). Y la tercera: esos cuatro parámetros se miden con dos ensayos: vacío (se alimenta un lado a tensión nominal, con el otro abierto; casi toda la potencia son pérdidas en el hierro) y cortocircuito (a corriente nominal con tensión reducida, ~5 %; casi toda la potencia son pérdidas en el cobre)."
+"say": "La primera idea es esta: el transformador ideal solo cambia niveles: V_{1}/V_{2}=N_{1}/N_{2}=a, I_{1}/I_{2}=1/a y las impedancias se pasan de un lado a otro multiplicando por a^{2}. La segunda: el real añade una rama de magnetización en paralelo (R_{c}, X_{m}: pérdidas en el hierro y corriente de vacío) y una impedancia serie (R_{eq}, X_{eq}: pérdidas en el cobre y flujo de dispersión). Y la tercera: esos cuatro parámetros se miden con dos ensayos: vacío (se alimenta un lado a tensión nominal, con el otro abierto; casi toda la potencia son pérdidas en el hierro) y cortocircuito (a corriente nominal con tensión reducida, ~5 %; casi toda la potencia son pérdidas en el cobre).",
+"_head": "En pocas ideas",
+"_items": [
+"El transformador ideal solo cambia niveles: V_{1}/V_{2}=N_{1}/N_{2}=a, I_{1}/I_{2}=1/a y las…",
+"El real añade una rama de magnetización en paralelo (R_{c}, X_{m}: pérdidas en el hierro y…",
+"Esos cuatro parámetros se miden con dos ensayos: vacío (se alimenta un lado a tensión nominal…"
+]
 },
 {
 "t": "end",
@@ -422,6 +514,14 @@ window.REELS = [
 "d": 6,
 "cap": "Su comportamiento es análogo al de un circuito eléctrico: la fuerza magnetomotriz (F=NI) impulsa un flujo a través de una reluctancia.",
 "say": "Vamos con circuito magnético. Un campo magnético se canaliza por un núcleo de material ferromagnético. Su comportamiento es análogo al de un circuito eléctrico: la fuerza magnetomotriz (F=NI) impulsa un flujo a través de una reluctancia."
+},
+{
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El hierro deja de ser lineal al llegar al codo. Cambia el entrehierro y mira cómo se reparte la fuerza magnetomotriz.",
+"say": "Mira esta figura del tema. El hierro deja de ser lineal al llegar al codo. Cambia el entrehierro y mira cómo se reparte la fuerza magnetomotriz."
 },
 {
 "t": "tex",
@@ -472,6 +572,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con transformador ideal y real."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada paso ilumina la rama que se calcula y rellena el panel de resultados. El cortocircuito se hace con corriente nominal, así que P_cc es casi todo…",
+"say": "Mira esta figura del tema. Cada paso ilumina la rama que se calcula y rellena el panel de resultados. El cortocircuito se hace con corriente nominal, así que P_cc es casi todo cobre."
 },
 {
 "t": "tex",
@@ -590,6 +698,14 @@ window.REELS = [
 "say": "Vamos con el truco de los dos ensayos: sacar el circuito equivalente. El circuito equivalente del transformador tiene cuatro parámetros: R_{c} y X_{m} (rama en paralelo, hierro y magnetización) y R_{eq} y X_{eq} (serie, cobre y dispersión). No hace falta adivinarlos: se miden en dos ensayos y cada uno da dos de ellos."
 },
 {
+"t": "img",
+"src": "reels-img/t2-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La tensión va con las espiras y la intensidad al revés; los amperivueltas y la potencia se conservan.",
+"say": "Mira esta figura del tema. La tensión va con las espiras y la intensidad al revés; los amperivueltas y la potencia se conservan."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -636,6 +752,14 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Examen de junio de 2012.) Calcula los parámetros del circuito equivalente de un transformador de 50 Hz, 100 kVA, 2400:240 V con los siguientes resultados de ensayo: Ensayo de circuito abierto con el lado de alta abierto: V_{oc}=240 V, I_{oc}=6 A, P_{oc}=500 W. Ensayo de cortocircuito con el lado de baja cortocircuitado: V_{sc}=100 V, I_{sc}=40 A, P_{sc}=800 W. ✓ Ver solución paso a paso Paso 0."
 },
 {
+"t": "img",
+"src": "reels-img/t2-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -649,16 +773,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. ¿En qué lado está cada ensayo? No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Examen de junio de 2012.) Calcula los parámetros del circuito equivalente de un…",
-"Ensayo de cortocircuito con el lado de baja cortocircuitado: V_{sc}=100 V, I_{sc}=40 A…",
-"El de vacío se hace por baja (la alta está abierta) ⇒ la rama paralelo saldrá referida a 240 V…"
+"Enunciado (Examen de junio de 2012.) Calcula los parámetros del circuito…",
+"Ensayo de cortocircuito con el lado de baja cortocircuitado: V_{sc}=100 V…",
+"El de vacío se hace por baja (la alta está abierta) ⇒ la rama paralelo saldrá…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Examen de junio de 2012.) Calcula los parámetros del circuito equivalente de un transformador de 50 Hz, 100 kVA, 2400:240 V con los siguientes resultados de ensayo: Ensayo de circuito abierto con el lado de alta abierto: V_{oc}=240 V, I_{oc}=6 A, P_{oc}=500 W. La segunda: ensayo de cortocircuito con el lado de baja cortocircuitado: V_{sc}=100 V, I_{sc}=40 A, P_{sc}=800 W. ✓ Ver solución paso a paso Paso 0. Y la tercera: el de vacío se hace por baja (la alta está abierta) ⇒ la rama paralelo saldrá referida a 240 V."
+"say": "La primera idea es esta: enunciado (Examen de junio de 2012.) Calcula los parámetros del circuito equivalente de un transformador de 50 Hz, 100 kVA, 2400:240 V con los siguientes resultados de ensayo: Ensayo de circuito abierto con el lado de alta abierto: V_{oc}=240 V, I_{oc}=6 A, P_{oc}=500 W. La segunda: ensayo de cortocircuito con el lado de baja cortocircuitado: V_{sc}=100 V, I_{sc}=40 A, P_{sc}=800 W. ✓ Ver solución paso a paso Paso 0. Y la tercera: el de vacío se hace por baja (la alta está abierta) ⇒ la rama paralelo saldrá referida a 240 V.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Examen de junio de 2012.) Calcula los parámetros del circuito equivalente de un…",
+"Ensayo de cortocircuito con el lado de baja cortocircuitado: V_{sc}=100 V, I_{sc}=40 A…",
+"El de vacío se hace por baja (la alta está abierta) ⇒ la rama paralelo saldrá referida a 240 V…"
+]
 },
 {
 "t": "tex",
@@ -697,6 +827,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: saber de dónde sale el par de cualquier máquina eléctrica: cómo se produce el campo en el entrehierro, cómo aparece la fuerza sobre los…",
 "say": "En un minuto, lo esencial de conversión de energía electromecánica. Objetivo: saber de dónde sale el par de cualquier máquina eléctrica: cómo se produce el campo en el entrehierro, cómo aparece la fuerza sobre los conductores (Lorentz) y la fuerza electromotriz inducida (Faraday), y cómo se cierra el balance de energía."
+},
+{
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Toda máquina eléctrica transforma energía a través del campo magnético del entrehierro; el balance energético permite deducir el par.",
+"say": "Mira esta figura del tema. Toda máquina eléctrica transforma energía a través del campo magnético del entrehierro; el balance energético permite deducir el par."
 },
 {
 "t": "steps",
@@ -739,16 +877,22 @@ window.REELS = [
 "say": "Vamos con dos campos que se «atraen» son un motor. Todas las máquinas rotativas (de continua, asíncronas, síncronas) producen par por el mismo mecanismo: el campo del estátor y el del rotor tratan de alinearse, como dos imanes. El par depende de la intensidad de cada campo y del ángulo entre ellos: T∝B_{s}B_{r}senδ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Dos campos que se «atraen» son…",
 "items": [
-"Todas las máquinas rotativas (de continua, asíncronas, síncronas) producen par por el mismo…",
-"El par depende de la intensidad de cada campo y del ángulo entre ellos: T∝B_{s}B_{r}senδ.",
+"Todas las máquinas rotativas (de continua, asíncronas, síncronas) producen par…",
+"El par depende de la intensidad de cada campo y del ángulo entre ellos…",
 "Con δ=0 están alineados y el par es nulo; con δ=90^{°} el par es máximo."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todas las máquinas rotativas (de continua, asíncronas, síncronas) producen par por el mismo mecanismo: el campo del estátor y el del rotor tratan de alinearse, como dos imanes. La segunda: el par depende de la intensidad de cada campo y del ángulo entre ellos: T∝B_{s}B_{r}senδ. Y la tercera: con δ=0 están alineados y el par es nulo; con δ=90^{°} el par es máximo."
+"say": "La primera idea es esta: todas las máquinas rotativas (de continua, asíncronas, síncronas) producen par por el mismo mecanismo: el campo del estátor y el del rotor tratan de alinearse, como dos imanes. La segunda: el par depende de la intensidad de cada campo y del ángulo entre ellos: T∝B_{s}B_{r}senδ. Y la tercera: con δ=0 están alineados y el par es nulo; con δ=90^{°} el par es máximo.",
+"_head": "En pocas ideas",
+"_items": [
+"Todas las máquinas rotativas (de continua, asíncronas, síncronas) producen par por el mismo…",
+"El par depende de la intensidad de cada campo y del ángulo entre ellos: T∝B_{s}B_{r}senδ.",
+"Con δ=0 están alineados y el par es nulo; con δ=90^{°} el par es máximo."
+]
 },
 {
 "t": "end",
@@ -778,16 +922,30 @@ window.REELS = [
 "say": "Vamos con de la bobina al campo: densidad de conductores y fmm. Una fase con N_{s} espiras distribuidas senoidalmente produce en el entrehierro una fmm F(θ)=(N_{s}i)/pcosθ con valor de pico F=N_{s}i/p (con p = número de polos) y un campo B=μ_{0}F/l_{g}. Fíjate en la dependencia con l_{g}: entrehierro pequeño, mucho campo con poca corriente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El par es lo que crece la coenergía al girar. Sube la corriente hasta saturar y mira cómo se separa del caso lineal.",
+"say": "Mira esta figura del tema. El par es lo que crece la coenergía al girar. Sube la corriente hasta saturar y mira cómo se separa del caso lineal."
+},
+{
+"t": "mapa",
+"head": "De la bobina al campo: densidad…",
 "items": [
-"Una fase con N_{s} espiras distribuidas senoidalmente produce en el entrehierro una fmm…",
-"Fíjate en la dependencia con l_{g}: entrehierro pequeño, mucho campo con poca corriente .",
-"La conversión de energía se resume en el balance ei=Tω_{m} (potencia eléctrica = mecánica, sin…"
+"Una fase con N_{s} espiras distribuidas senoidalmente produce en el entrehierro…",
+"Fíjate en la dependencia con l_{g}: entrehierro pequeño, mucho campo con poca…",
+"La conversión de energía se resume en el balance ei=Tω_{m} (potencia eléctrica…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una fase con N_{s} espiras distribuidas senoidalmente produce en el entrehierro una fmm F(θ)=(N_{s}i)/pcosθ con valor de pico F=N_{s}i/p (con p = número de polos) y un campo B=μ_{0}F/l_{g}. La segunda: fíjate en la dependencia con l_{g}: entrehierro pequeño, mucho campo con poca corriente. Y la tercera: la conversión de energía se resume en el balance ei=Tω_{m} (potencia eléctrica = mecánica, sin pérdidas), con la fem e=Blu y la fuerza f=Bil de un conductor."
+"say": "La primera idea es esta: una fase con N_{s} espiras distribuidas senoidalmente produce en el entrehierro una fmm F(θ)=(N_{s}i)/pcosθ con valor de pico F=N_{s}i/p (con p = número de polos) y un campo B=μ_{0}F/l_{g}. La segunda: fíjate en la dependencia con l_{g}: entrehierro pequeño, mucho campo con poca corriente. Y la tercera: la conversión de energía se resume en el balance ei=Tω_{m} (potencia eléctrica = mecánica, sin pérdidas), con la fem e=Blu y la fuerza f=Bil de un conductor.",
+"_head": "En pocas ideas",
+"_items": [
+"Una fase con N_{s} espiras distribuidas senoidalmente produce en el entrehierro una fmm…",
+"Fíjate en la dependencia con l_{g}: entrehierro pequeño, mucho campo con poca corriente .",
+"La conversión de energía se resume en el balance ei=Tω_{m} (potencia eléctrica = mecánica, sin…"
+]
 },
 {
 "t": "end",
@@ -815,6 +973,14 @@ window.REELS = [
 "d": 6,
 "cap": "Es el principio de todos los motores.",
 "say": "Vamos con fuerza sobre un conductor y par. Un conductor con corriente dentro de un campo magnético sufre una fuerza. Es el principio de todos los motores."
+},
+{
+"t": "img",
+"src": "reels-img/t3-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El campo almacena energía igual al área a un lado de la curva de magnetización; la derivada de la coenergía con el ángulo da el par.",
+"say": "Mira esta figura del tema. El campo almacena energía igual al área a un lado de la curva de magnetización; la derivada de la coenergía con el ángulo da el par."
 },
 {
 "t": "tex",
@@ -876,6 +1042,14 @@ window.REELS = [
 "say": "Vamos con balance de potencias."
 },
 {
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Prueba a variar la velocidad y la corriente: la potencia eléctrica \\(ei\\) coincide con la mecánica \\(T\\omega\\).",
+"say": "Mira esta figura del tema. Prueba a variar la velocidad y la corriente: la potencia eléctrica \\(ei\\) coincide con la mecánica \\(T\\omega\\)."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -911,6 +1085,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -974,16 +1156,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Con 2 polos, δ=θ_{elec}=θ_{m}=20^{°}: El par tiende a alinear el campo del rotor con el del estátor, es decir, a reducir θ_{m}. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"El estátor tiene N_{s}=100 espiras por fase y por su fase a circula i_{a}=10 A; el rotor tiene…",
-"Calcula las amplitudes de las dos distribuciones de densidad de flujo y el par sobre el rotor.…",
+"El estátor tiene N_{s}=100 espiras por fase y por su fase a circula i_{a}=10 A…",
+"Calcula las amplitudes de las dos distribuciones de densidad de flujo y el par…",
 "Con p=2: Densidades de flujo."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el estátor tiene N_{s}=100 espiras por fase y por su fase a circula i_{a}=10 A; el rotor tiene N_{r}=50 espiras y circula i_{r}=5 A, con el rotor en la posición θ_{m}=20^{°}. La segunda: calcula las amplitudes de las dos distribuciones de densidad de flujo y el par sobre el rotor. ✓ Ver solución paso a paso Fuerzas magnetomotrices de pico. Y la tercera: con p=2: Densidades de flujo."
+"say": "La primera idea es esta: el estátor tiene N_{s}=100 espiras por fase y por su fase a circula i_{a}=10 A; el rotor tiene N_{r}=50 espiras y circula i_{r}=5 A, con el rotor en la posición θ_{m}=20^{°}. La segunda: calcula las amplitudes de las dos distribuciones de densidad de flujo y el par sobre el rotor. ✓ Ver solución paso a paso Fuerzas magnetomotrices de pico. Y la tercera: con p=2: Densidades de flujo.",
+"_head": "En pocas ideas",
+"_items": [
+"El estátor tiene N_{s}=100 espiras por fase y por su fase a circula i_{a}=10 A; el rotor tiene…",
+"Calcula las amplitudes de las dos distribuciones de densidad de flujo y el par sobre el rotor.…",
+"Con p=2: Densidades de flujo."
+]
 },
 {
 "t": "tex",
@@ -1023,6 +1211,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: manejar el circuito equivalente de la máquina de CC y su característica par-velocidad: calcular la velocidad con una carga dada, la tensión…",
 "say": "En un minuto, lo esencial de máquinas de corriente continua. Objetivo: manejar el circuito equivalente de la máquina de CC y su característica par-velocidad: calcular la velocidad con una carga dada, la tensión necesaria, el funcionamiento como generador y el frenado regenerativo en los cuatro cuadrantes."
+},
+{
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El campo del inductor y la corriente del inducido producen el par; el colector invierte la corriente en cada bobina para mantenerlo.",
+"say": "Mira esta figura del tema. El campo del inductor y la corriente del inducido producen el par; el colector invierte la corriente en cada bobina para mantenerlo."
 },
 {
 "t": "steps",
@@ -1065,16 +1261,30 @@ window.REELS = [
 "say": "Vamos con la máquina de continua en dos ecuaciones. Una máquina de corriente continua se entiende con dos ecuaciones que son «la misma ley» vista desde dos lados: la fuerza contraelectromotriz e_{a}=k_{E}ω_{m} (gira ⇒ aparece tensión) y el par T_{em}=k_{T}i_{a} (hay corriente ⇒ aparece par). Con la tensión del inducido V_{a}=R_{a}i_{a}+kω_{m} se obtiene todo lo demás."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La misma máquina con tres excitaciones distintas da tres curvas que no se parecen en nada.",
+"say": "Mira esta figura del tema. La misma máquina con tres excitaciones distintas da tres curvas que no se parecen en nada."
+},
+{
+"t": "mapa",
+"head": "La máquina de continua en dos…",
 "items": [
-"Una máquina de corriente continua se entiende con dos ecuaciones que son «la misma ley» vista…",
+"Una máquina de corriente continua se entiende con dos ecuaciones que son «la…",
 "En el SI k_{E}=k_{T}=k.",
 "Con la tensión del inducido V_{a}=R_{a}i_{a}+kω_{m} se obtiene todo lo demás."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una máquina de corriente continua se entiende con dos ecuaciones que son «la misma ley» vista desde dos lados: la fuerza contraelectromotriz e_{a}=k_{E}ω_{m} (gira ⇒ aparece tensión) y el par T_{em}=k_{T}i_{a} (hay corriente ⇒ aparece par). La segunda: en el SI k_{E}=k_{T}=k. Y la tercera: con la tensión del inducido V_{a}=R_{a}i_{a}+kω_{m} se obtiene todo lo demás."
+"say": "La primera idea es esta: una máquina de corriente continua se entiende con dos ecuaciones que son «la misma ley» vista desde dos lados: la fuerza contraelectromotriz e_{a}=k_{E}ω_{m} (gira ⇒ aparece tensión) y el par T_{em}=k_{T}i_{a} (hay corriente ⇒ aparece par). La segunda: en el SI k_{E}=k_{T}=k. Y la tercera: con la tensión del inducido V_{a}=R_{a}i_{a}+kω_{m} se obtiene todo lo demás.",
+"_head": "En pocas ideas",
+"_items": [
+"Una máquina de corriente continua se entiende con dos ecuaciones que son «la misma ley» vista…",
+"En el SI k_{E}=k_{T}=k.",
+"Con la tensión del inducido V_{a}=R_{a}i_{a}+kω_{m} se obtiene todo lo demás."
+]
 },
 {
 "t": "end",
@@ -1104,16 +1314,30 @@ window.REELS = [
 "say": "Vamos con característica par-velocidad y control. Despejando: ω_{m}=(V_{a})/k-(R_{a})/(k^{2})T: es una recta con ordenada ω_{0}=V_{a}/k (velocidad en vacío) y pendiente -R_{a}/k^{2} (cuanto menor R_{a}, más «rígida»). Se controla la velocidad de dos maneras: variando V_{a} (la recta se desplaza hacia abajo, mismo par disponible) o debilitando el campo (k baja: sube ω_{0} pero el par por amperio baja)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Reducir la tensión desplaza la recta par–velocidad hacia abajo sin cambiar su pendiente; debilitar el campo la inclina y sube la velocidad.",
+"say": "Mira esta figura del tema. Reducir la tensión desplaza la recta par–velocidad hacia abajo sin cambiar su pendiente; debilitar el campo la inclina y sube la velocidad."
+},
+{
+"t": "mapa",
+"head": "Característica par-velocidad y…",
 "items": [
-"Despejando: ω_{m}=(V_{a})/k-(R_{a})/(k^{2})T: es una recta con ordenada ω_{0}=V_{a}/k…",
-"Se controla la velocidad de dos maneras: variando V_{a} (la recta se desplaza hacia abajo…",
-"Dinámica: con Jdω/dt=T-T_{L}-Bω y una carga constante, la velocidad evoluciona con la…"
+"Despejando: ω_{m}=(V_{a})/k-(R_{a})/(k^{2})T: es una recta con ordenada…",
+"Se controla la velocidad de dos maneras: variando V_{a} (la recta se desplaza…",
+"Dinámica: con Jdω/dt=T-T_{L}-Bω y una carga constante, la velocidad evoluciona…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: despejando: ω_{m}=(V_{a})/k-(R_{a})/(k^{2})T: es una recta con ordenada ω_{0}=V_{a}/k (velocidad en vacío) y pendiente -R_{a}/k^{2} (cuanto menor R_{a}, más «rígida»). La segunda: se controla la velocidad de dos maneras: variando V_{a} (la recta se desplaza hacia abajo, mismo par disponible) o debilitando el campo (k baja: sube ω_{0} pero el par por amperio baja). Y la tercera: dinámica: con Jdω/dt=T-T_{L}-Bω y una carga constante, la velocidad evoluciona con la constante de tiempo electromecánica τ_{m}=JR_{a}/k^{2}, mucho mayor que la eléctrica L_{a}/R_{a}."
+"say": "La primera idea es esta: despejando: ω_{m}=(V_{a})/k-(R_{a})/(k^{2})T: es una recta con ordenada ω_{0}=V_{a}/k (velocidad en vacío) y pendiente -R_{a}/k^{2} (cuanto menor R_{a}, más «rígida»). La segunda: se controla la velocidad de dos maneras: variando V_{a} (la recta se desplaza hacia abajo, mismo par disponible) o debilitando el campo (k baja: sube ω_{0} pero el par por amperio baja). Y la tercera: dinámica: con Jdω/dt=T-T_{L}-Bω y una carga constante, la velocidad evoluciona con la constante de tiempo electromecánica τ_{m}=JR_{a}/k^{2}, mucho mayor que la eléctrica L_{a}/R_{a}.",
+"_head": "En pocas ideas",
+"_items": [
+"Despejando: ω_{m}=(V_{a})/k-(R_{a})/(k^{2})T: es una recta con ordenada ω_{0}=V_{a}/k…",
+"Se controla la velocidad de dos maneras: variando V_{a} (la recta se desplaza hacia abajo…",
+"Dinámica: con Jdω/dt=T-T_{L}-Bω y una carga constante, la velocidad evoluciona con la…"
+]
 },
 {
 "t": "end",
@@ -1180,6 +1404,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con ecuaciones del motor y del generador."
+},
+{
+"t": "img",
+"src": "reels-img/t4-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia la tensión y la carga: el punto de funcionamiento recorre la recta par-velocidad.",
+"say": "Mira esta figura del tema. Cambia la tensión y la carga: el punto de funcionamiento recorre la recta par-velocidad."
 },
 {
 "t": "tex",
@@ -1249,6 +1481,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t4-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: fcem, cambio de carga, velocidad y potencia.",
+"say": "Mira esta figura del tema. Sube el paso: fcem, cambio de carga, velocidad y potencia."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1297,6 +1537,14 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Examen de junio de 2012.) Un motor de CC de imanes permanentes tiene R_{a}=0,25 Ω, L_{a}=12 mH, k_{E}=k_{T}=0,5 (SI) y J=0,015 kg·m². Su par nominal es de 4 N·m."
 },
 {
+"t": "img",
+"src": "reels-img/t4-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1310,16 +1558,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Representa la característica par-velocidad en régimen permanente para V_{a}=120 V. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Examen de junio de 2012.) Un motor de CC de imanes permanentes tiene R_{a}=0,25 Ω…",
-"Representa la característica par-velocidad en régimen permanente para V_{a}=120 V.",
+"Enunciado (Examen de junio de 2012.) Un motor de CC de imanes permanentes tiene…",
+"Representa la característica par-velocidad en régimen permanente para V_{a}=120…",
 "El motor arrastra una carga de par constante 3 N·m ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Examen de junio de 2012.) Un motor de CC de imanes permanentes tiene R_{a}=0,25 Ω, L_{a}=12 mH, k_{E}=k_{T}=0,5 (SI) y J=0,015 kg·m². La segunda: representa la característica par-velocidad en régimen permanente para V_{a}=120 V. Y la tercera: el motor arrastra una carga de par constante 3 N·m."
+"say": "La primera idea es esta: enunciado (Examen de junio de 2012.) Un motor de CC de imanes permanentes tiene R_{a}=0,25 Ω, L_{a}=12 mH, k_{E}=k_{T}=0,5 (SI) y J=0,015 kg·m². La segunda: representa la característica par-velocidad en régimen permanente para V_{a}=120 V. Y la tercera: el motor arrastra una carga de par constante 3 N·m.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Examen de junio de 2012.) Un motor de CC de imanes permanentes tiene R_{a}=0,25 Ω…",
+"Representa la característica par-velocidad en régimen permanente para V_{a}=120 V.",
+"El motor arrastra una carga de par constante 3 N·m ."
+]
 },
 {
 "t": "tex",
@@ -1359,6 +1613,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: entender cómo tres corrientes alternas desfasadas 120° crean un campo magnético giratorio, y manejar la herramienta que lo describe: el…",
 "say": "En un minuto, lo esencial de máquinas de alterna y vectores espaciales. Objetivo: entender cómo tres corrientes alternas desfasadas 120° crean un campo magnético giratorio, y manejar la herramienta que lo describe: el vector espacial, con el que se escriben las ecuaciones de tensiones y de par de todas las máquinas de alterna."
+},
+{
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La suma vectorial de las tres fuerzas magnetomotrices tiene módulo constante y gira a la velocidad de sincronismo.",
+"say": "Mira esta figura del tema. La suma vectorial de las tres fuerzas magnetomotrices tiene módulo constante y gira a la velocidad de sincronismo."
 },
 {
 "t": "steps",
@@ -1401,16 +1663,30 @@ window.REELS = [
 "say": "Vamos con el vector espacial: tres corrientes, un solo vector. En una máquina trifásica hay tres corrientes i_{a},i_{b},i_{c} y tres campos que se suman en el espacio. En lugar de seguirlos por separado, se ponen en un único vector espacial i_{s}=i_{a}+i_{b}e^{j2π/3}+i_{c}e^{j4π/3}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve ωt: en el marco que gira, tres senoides se convierten en dos valores constantes.",
+"say": "Mira esta figura del tema. Mueve ωt: en el marco que gira, tres senoides se convierten en dos valores constantes."
+},
+{
+"t": "mapa",
+"head": "El vector espacial: tres…",
 "items": [
-"En una máquina trifásica hay tres corrientes i_{a},i_{b},i_{c} y tres campos que se suman en…",
+"En una máquina trifásica hay tres corrientes i_{a},i_{b},i_{c} y tres campos…",
 "En lugar de seguirlos por separado, se ponen en un único vector espacial…",
-"Con corrientes senoidales equilibradas ese vector tiene módulo constante (3/2I) y gira a la…"
+"Con corrientes senoidales equilibradas ese vector tiene módulo constante (3/2I)…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en una máquina trifásica hay tres corrientes i_{a},i_{b},i_{c} y tres campos que se suman en el espacio. La segunda: en lugar de seguirlos por separado, se ponen en un único vector espacial i_{s}=i_{a}+i_{b}e^{j2π/3}+i_{c}e^{j4π/3}. Y la tercera: con corrientes senoidales equilibradas ese vector tiene módulo constante (3/2I) y gira a la velocidad ω : es el campo giratorio, la base de las máquinas de alterna."
+"say": "La primera idea es esta: en una máquina trifásica hay tres corrientes i_{a},i_{b},i_{c} y tres campos que se suman en el espacio. La segunda: en lugar de seguirlos por separado, se ponen en un único vector espacial i_{s}=i_{a}+i_{b}e^{j2π/3}+i_{c}e^{j4π/3}. Y la tercera: con corrientes senoidales equilibradas ese vector tiene módulo constante (3/2I) y gira a la velocidad ω : es el campo giratorio, la base de las máquinas de alterna.",
+"_head": "En pocas ideas",
+"_items": [
+"En una máquina trifásica hay tres corrientes i_{a},i_{b},i_{c} y tres campos que se suman en…",
+"En lugar de seguirlos por separado, se ponen en un único vector espacial…",
+"Con corrientes senoidales equilibradas ese vector tiene módulo constante (3/2I) y gira a la…"
+]
 },
 {
 "t": "end",
@@ -1440,16 +1716,22 @@ window.REELS = [
 "say": "Vamos con campo giratorio, sincronismo y ecuación del estátor. Si el vector de corriente gira a ω, la fmm y el campo también: campo giratorio a la velocidad de sincronismo n_{s}=120f/p (rpm) con p polos. La relación entre ángulo eléctrico y mecánico es θ=()/p2θ_{m}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Campo giratorio, sincronismo y…",
 "items": [
-"Si el vector de corriente gira a ω, la fmm y el campo también: campo giratorio a la velocidad…",
+"Si el vector de corriente gira a ω, la fmm y el campo también: campo giratorio…",
 "La relación entre ángulo eléctrico y mecánico es θ=()/p2θ_{m}.",
 "La tensión del estátor se escribe como una sola ecuación con vectores…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si el vector de corriente gira a ω, la fmm y el campo también: campo giratorio a la velocidad de sincronismo n_{s}=120f/p (rpm) con p polos. La segunda: la relación entre ángulo eléctrico y mecánico es θ=()/p2θ_{m}. Y la tercera: la tensión del estátor se escribe como una sola ecuación con vectores: v_{s}=R_{s}i_{s}+L_{ls}(di_{s})/dt+(dλ_{ms})/dt; en régimen senoidal equilibrado, sin campo del rotor, es una sola bobina de inductancia L_{m}."
+"say": "La primera idea es esta: si el vector de corriente gira a ω, la fmm y el campo también: campo giratorio a la velocidad de sincronismo n_{s}=120f/p (rpm) con p polos. La segunda: la relación entre ángulo eléctrico y mecánico es θ=()/p2θ_{m}. Y la tercera: la tensión del estátor se escribe como una sola ecuación con vectores: v_{s}=R_{s}i_{s}+L_{ls}(di_{s})/dt+(dλ_{ms})/dt; en régimen senoidal equilibrado, sin campo del rotor, es una sola bobina de inductancia L_{m}.",
+"_head": "En pocas ideas",
+"_items": [
+"Si el vector de corriente gira a ω, la fmm y el campo también: campo giratorio a la velocidad…",
+"La relación entre ángulo eléctrico y mecánico es θ=()/p2θ_{m}.",
+"La tensión del estátor se escribe como una sola ecuación con vectores…"
+]
 },
 {
 "t": "end",
@@ -1529,6 +1811,14 @@ window.REELS = [
 "say": "Vamos con vectores espaciales. Para analizar el sistema trifásico se representan las tres magnitudes con un único vector espacial complejo, que rota con el campo. Se usa la transformación de Clarke (estático) y la de Park (girando con el rotor)."
 },
 {
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Al referir las magnitudes a un sistema que gira con el campo, los senoides se vuelven constantes y se controlan como en corriente continua.",
+"say": "Mira esta figura del tema. Al referir las magnitudes a un sistema que gira con el campo, los senoides se vuelven constantes y se controlan como en corriente continua."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1541,15 +1831,20 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Con Park, las magnitudes en régimen permanente se vuelven constantes. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Vectores espaciales",
 "items": [
-"Para analizar el sistema trifásico se representan las tres magnitudes con un único vector…",
+"Para analizar el sistema trifásico se representan las tres magnitudes con un…",
 "Con Park, las magnitudes en régimen permanente se vuelven constantes."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para analizar el sistema trifásico se representan las tres magnitudes con un único vector espacial complejo, que rota con el campo. La segunda: con Park, las magnitudes en régimen permanente se vuelven constantes."
+"say": "La primera idea es esta: para analizar el sistema trifásico se representan las tres magnitudes con un único vector espacial complejo, que rota con el campo. La segunda: con Park, las magnitudes en régimen permanente se vuelven constantes.",
+"_head": "En pocas ideas",
+"_items": [
+"Para analizar el sistema trifásico se representan las tres magnitudes con un único vector…",
+"Con Park, las magnitudes en régimen permanente se vuelven constantes."
+]
 },
 {
 "t": "text",
@@ -1585,6 +1880,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t5-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia el instante y las amplitudes: observa cómo las tres corrientes se componen en un vector de módulo constante.",
+"say": "Mira esta figura del tema. Cambia el instante y las amplitudes: observa cómo las tres corrientes se componen en un vector de módulo constante."
 },
 {
 "t": "steps",
@@ -1635,6 +1938,14 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Examen de junio de 2012.) En una máquina de CA trifásica, V_{a}=√2·230∠20^{°} V con el rotor en circuito abierto (no crea campo). La inductancia de magnetización vale L_{m}=60 mH, el sistema es senoidal equilibrado a 50 Hz y se desprecian la resistencia y la inductancia de dispersión del estátor."
 },
 {
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1648,16 +1959,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Calcula y dibuja los tres fasores de la corriente de magnetización. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Examen de junio de 2012.) En una máquina de CA trifásica, V_{a}=√2·230∠20^{°} V con…",
-"La inductancia de magnetización vale L_{m}=60 mH, el sistema es senoidal equilibrado a 50 Hz y…",
-"Calcula y dibuja los vectores espaciales e_{ms} y i_{ms} en el instante t=0. ✓ Ver solución…"
+"Enunciado (Examen de junio de 2012.) En una máquina de CA trifásica…",
+"La inductancia de magnetización vale L_{m}=60 mH, el sistema es senoidal…",
+"Calcula y dibuja los vectores espaciales e_{ms} y i_{ms} en el instante t=0. ✓…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Examen de junio de 2012.) En una máquina de CA trifásica, V_{a}=√2·230∠20^{°} V con el rotor en circuito abierto (no crea campo). La segunda: la inductancia de magnetización vale L_{m}=60 mH, el sistema es senoidal equilibrado a 50 Hz y se desprecian la resistencia y la inductancia de dispersión del estátor. Y la tercera: calcula y dibuja los vectores espaciales e_{ms} y i_{ms} en el instante t=0. ✓ Ver solución paso a paso 1) Fasores de corriente."
+"say": "La primera idea es esta: enunciado (Examen de junio de 2012.) En una máquina de CA trifásica, V_{a}=√2·230∠20^{°} V con el rotor en circuito abierto (no crea campo). La segunda: la inductancia de magnetización vale L_{m}=60 mH, el sistema es senoidal equilibrado a 50 Hz y se desprecian la resistencia y la inductancia de dispersión del estátor. Y la tercera: calcula y dibuja los vectores espaciales e_{ms} y i_{ms} en el instante t=0. ✓ Ver solución paso a paso 1) Fasores de corriente.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Examen de junio de 2012.) En una máquina de CA trifásica, V_{a}=√2·230∠20^{°} V con…",
+"La inductancia de magnetización vale L_{m}=60 mH, el sistema es senoidal equilibrado a 50 Hz y…",
+"Calcula y dibuja los vectores espaciales e_{ms} y i_{ms} en el instante t=0. ✓ Ver solución…"
+]
 },
 {
 "t": "tex",
@@ -1697,6 +2014,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: manejar el circuito equivalente por fase del motor de inducción en régimen permanente: deslizamiento, reparto de potencias, curva…",
 "say": "En un minuto, lo esencial de máquinas asíncronas. Objetivo: manejar el circuito equivalente por fase del motor de inducción en régimen permanente: deslizamiento, reparto de potencias, curva par-deslizamiento, par máximo, arranque y control de velocidad."
+},
+{
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El rotor necesita deslizar respecto al campo para inducir corrientes; el par máximo aparece a un deslizamiento intermedio.",
+"say": "Mira esta figura del tema. El rotor necesita deslizar respecto al campo para inducir corrientes; el par máximo aparece a un deslizamiento intermedio."
 },
 {
 "t": "steps",
@@ -1739,16 +2064,30 @@ window.REELS = [
 "say": "Vamos con por qué se llama «asíncrona» y qué es el deslizamiento. El campo del estátor gira a la velocidad de sincronismo n_{s}, pero el rotor (de barras en cortocircuito) gira siempre algo más lento : si fuera igual de rápido no vería flujo variable, no se inducirían corrientes y no habría par. A la diferencia relativa se le llama deslizamiento s=(n_{s}-n)/(n_{s})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Según la velocidad relativa respecto al campo giratorio, la máquina asíncrona actúa como motor, generador o freno.",
+"say": "Mira esta figura del tema. Según la velocidad relativa respecto al campo giratorio, la máquina asíncrona actúa como motor, generador o freno."
+},
+{
+"t": "mapa",
+"head": "Por qué se llama «asíncrona» y…",
 "items": [
-"El campo del estátor gira a la velocidad de sincronismo n_{s}, pero el rotor (de barras en…",
+"El campo del estátor gira a la velocidad de sincronismo n_{s}, pero el rotor…",
 "A la diferencia relativa se le llama deslizamiento s=(n_{s}-n)/(n_{s}).",
 "En marcha nominal es del 2–5 %; en el arranque s=1 y en sincronismo s=0."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el campo del estátor gira a la velocidad de sincronismo n_{s}, pero el rotor (de barras en cortocircuito) gira siempre algo más lento : si fuera igual de rápido no vería flujo variable, no se inducirían corrientes y no habría par. La segunda: A la diferencia relativa se le llama deslizamiento s=(n_{s}-n)/(n_{s}). Y la tercera: en marcha nominal es del 2–5 %; en el arranque s=1 y en sincronismo s=0."
+"say": "La primera idea es esta: el campo del estátor gira a la velocidad de sincronismo n_{s}, pero el rotor (de barras en cortocircuito) gira siempre algo más lento : si fuera igual de rápido no vería flujo variable, no se inducirían corrientes y no habría par. La segunda: A la diferencia relativa se le llama deslizamiento s=(n_{s}-n)/(n_{s}). Y la tercera: en marcha nominal es del 2–5 %; en el arranque s=1 y en sincronismo s=0.",
+"_head": "En pocas ideas",
+"_items": [
+"El campo del estátor gira a la velocidad de sincronismo n_{s}, pero el rotor (de barras en…",
+"A la diferencia relativa se le llama deslizamiento s=(n_{s}-n)/(n_{s}).",
+"En marcha nominal es del 2–5 %; en el arranque s=1 y en sincronismo s=0."
+]
 },
 {
 "t": "end",
@@ -1778,16 +2117,30 @@ window.REELS = [
 "say": "Vamos con el circuito equivalente: la resistencia «mágica» R_{r}/s. Por fase, el motor es como un transformador cuyo secundario es el rotor. Lo importante: la resistencia del rotor aparece dividida por el deslizamiento, R_{r}'/s=R_{r}'+R_{r}'(1-s)/s."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Aumenta la resistencia del rotor: el par máximo no cambia, pero se desplaza hacia el arranque.",
+"say": "Mira esta figura del tema. Aumenta la resistencia del rotor: el par máximo no cambia, pero se desplaza hacia el arranque."
+},
+{
+"t": "mapa",
+"head": "El circuito equivalente: la…",
 "items": [
 "Por fase, el motor es como un transformador cuyo secundario es el rotor.",
 "Lo importante: la resistencia del rotor aparece dividida por el deslizamiento…",
-"El primer término son las pérdidas en el cobre del rotor; el segundo, la carga mecánica (la…"
+"El primer término son las pérdidas en el cobre del rotor; el segundo, la carga…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: por fase, el motor es como un transformador cuyo secundario es el rotor. La segunda: lo importante: la resistencia del rotor aparece dividida por el deslizamiento, R_{r}'/s=R_{r}'+R_{r}'(1-s)/s. Y la tercera: el primer término son las pérdidas en el cobre del rotor; el segundo, la carga mecánica (la potencia útil)."
+"say": "La primera idea es esta: por fase, el motor es como un transformador cuyo secundario es el rotor. La segunda: lo importante: la resistencia del rotor aparece dividida por el deslizamiento, R_{r}'/s=R_{r}'+R_{r}'(1-s)/s. Y la tercera: el primer término son las pérdidas en el cobre del rotor; el segundo, la carga mecánica (la potencia útil).",
+"_head": "En pocas ideas",
+"_items": [
+"Por fase, el motor es como un transformador cuyo secundario es el rotor.",
+"Lo importante: la resistencia del rotor aparece dividida por el deslizamiento…",
+"El primer término son las pérdidas en el cobre del rotor; el segundo, la carga mecánica (la…"
+]
 },
 {
 "t": "end",
@@ -1815,6 +2168,14 @@ window.REELS = [
 "d": 6,
 "cap": "Por eso se llama asíncrona.",
 "say": "Vamos con máquina asíncrona (de inducción). El rotor gira a una velocidad menor que la de sincronismo. Por eso se llama asíncrona."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El variador no cambia el motor: desplaza su curva de par moviendo la frecuencia y la tensión a la vez.",
+"say": "Mira esta figura del tema. El variador no cambia el motor: desplaza su curva de par moviendo la frecuencia y la tensión a la vez."
 },
 {
 "t": "tex",
@@ -1913,6 +2274,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t6-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: n_s, s, f₂, pérdidas en el cobre, potencia mecánica y par.",
+"say": "Mira esta figura del tema. Sube el paso: n_s, s, f₂, pérdidas en el cobre, potencia mecánica y par."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1961,6 +2330,14 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Examen de junio de 2013.) Un motor asíncrono de 2 polos tiene estos valores: 400 V rms, 50 Hz, R_{s}=0,3 Ω, R_{r}'=0,3 Ω, X_{ls}=0,6 Ω, X_{lr}'=0,6 Ω y X_{m}=30 Ω. A un deslizamiento s=0,03 las pérdidas en el rotor son de 120 W."
 },
 {
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1974,16 +2351,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Calcula la tensión de fase a la entrada, la intensidad de entrada y el factor de potencia. ✓ Ver solución paso a paso Paso 1. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Examen de junio de 2013.) Un motor asíncrono de 2 polos tiene estos valores: 400 V…",
-"Calcula la tensión de fase a la entrada, la intensidad de entrada y el factor de potencia. ✓…",
+"Enunciado (Examen de junio de 2013.) Un motor asíncrono de 2 polos tiene estos…",
+"Calcula la tensión de fase a la entrada, la intensidad de entrada y el factor…",
 "De las pérdidas del rotor a la corriente."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Examen de junio de 2013.) Un motor asíncrono de 2 polos tiene estos valores: 400 V rms, 50 Hz, R_{s}=0,3 Ω, R_{r}'=0,3 Ω, X_{ls}=0,6 Ω, X_{lr}'=0,6 Ω y X_{m}=30 Ω. La segunda: calcula la tensión de fase a la entrada, la intensidad de entrada y el factor de potencia. ✓ Ver solución paso a paso Paso 1. Y la tercera: de las pérdidas del rotor a la corriente."
+"say": "La primera idea es esta: enunciado (Examen de junio de 2013.) Un motor asíncrono de 2 polos tiene estos valores: 400 V rms, 50 Hz, R_{s}=0,3 Ω, R_{r}'=0,3 Ω, X_{ls}=0,6 Ω, X_{lr}'=0,6 Ω y X_{m}=30 Ω. La segunda: calcula la tensión de fase a la entrada, la intensidad de entrada y el factor de potencia. ✓ Ver solución paso a paso Paso 1. Y la tercera: de las pérdidas del rotor a la corriente.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Examen de junio de 2013.) Un motor asíncrono de 2 polos tiene estos valores: 400 V…",
+"Calcula la tensión de fase a la entrada, la intensidad de entrada y el factor de potencia. ✓…",
+"De las pérdidas del rotor a la corriente."
+]
 },
 {
 "t": "tex",
@@ -2025,16 +2408,22 @@ window.REELS = [
 "say": "Vamos con motor asíncrono: deslizamiento y reparto de potencias. El deslizamiento relaciona la velocidad del rotor con la de sincronismo y fija cómo se reparte la potencia del entrehierro. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Motor asíncrono: deslizamiento…",
 "items": [
-"El deslizamiento relaciona la velocidad del rotor con la de sincronismo y fija cómo se reparte…",
+"El deslizamiento relaciona la velocidad del rotor con la de sincronismo y fija…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el deslizamiento relaciona la velocidad del rotor con la de sincronismo y fija cómo se reparte la potencia del entrehierro. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: el deslizamiento relaciona la velocidad del rotor con la de sincronismo y fija cómo se reparte la potencia del entrehierro. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"El deslizamiento relaciona la velocidad del rotor con la de sincronismo y fija cómo se reparte…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -2062,6 +2451,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: analizar la máquina síncrona de imanes permanentes (PMAC) y el generador síncrono: diagrama fasorial, par en función de la corriente…",
 "say": "En un minuto, lo esencial de máquinas síncronas de imanes permanentes. Objetivo: analizar la máquina síncrona de imanes permanentes (PMAC) y el generador síncrono: diagrama fasorial, par en función de la corriente, tensión que debe dar la UPP y ángulo de carga."
+},
+{
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El rotor de imanes permanentes engancha con el campo del estátor y gira a la velocidad de sincronismo, sin deslizamiento.",
+"say": "Mira esta figura del tema. El rotor de imanes permanentes engancha con el campo del estátor y gira a la velocidad de sincronismo, sin deslizamiento."
 },
 {
 "t": "steps",
@@ -2104,16 +2501,30 @@ window.REELS = [
 "say": "Vamos con un imán en el rotor es un «campo gratis». En una máquina síncrona de imanes permanentes el rotor ya trae su campo (el del imán), de valor constante, y gira exactamente a la velocidad del campo del estátor: f=n/60·()/p2. Al girar, el flujo del imán induce en el estátor una tensión E=ω_{e}λ_{fr} proporcional a la velocidad (la «fem»)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El punto de trabajo tiene que caber en el círculo y en la elipse a la vez. Sube la velocidad y verás por qué hace falta debilitar el campo.",
+"say": "Mira esta figura del tema. El punto de trabajo tiene que caber en el círculo y en la elipse a la vez. Sube la velocidad y verás por qué hace falta debilitar el campo."
+},
+{
+"t": "mapa",
+"head": "Un imán en el rotor es un…",
 "items": [
-"En una máquina síncrona de imanes permanentes el rotor ya trae su campo (el del imán), de…",
-"Al girar, el flujo del imán induce en el estátor una tensión E=ω_{e}λ_{fr} proporcional a la…",
-"Por fase, la máquina es una fuente de tensión E en serie con una impedancia R_{s}+jX_{s}…"
+"En una máquina síncrona de imanes permanentes el rotor ya trae su campo (el del…",
+"Al girar, el flujo del imán induce en el estátor una tensión E=ω_{e}λ_{fr}…",
+"Por fase, la máquina es una fuente de tensión E en serie con una impedancia…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en una máquina síncrona de imanes permanentes el rotor ya trae su campo (el del imán), de valor constante, y gira exactamente a la velocidad del campo del estátor: f=n/60·()/p2. La segunda: al girar, el flujo del imán induce en el estátor una tensión E=ω_{e}λ_{fr} proporcional a la velocidad (la «fem»). Y la tercera: por fase, la máquina es una fuente de tensión E en serie con una impedancia R_{s}+jX_{s}: V=E+(R_{s}+jX_{s})I."
+"say": "La primera idea es esta: en una máquina síncrona de imanes permanentes el rotor ya trae su campo (el del imán), de valor constante, y gira exactamente a la velocidad del campo del estátor: f=n/60·()/p2. La segunda: al girar, el flujo del imán induce en el estátor una tensión E=ω_{e}λ_{fr} proporcional a la velocidad (la «fem»). Y la tercera: por fase, la máquina es una fuente de tensión E en serie con una impedancia R_{s}+jX_{s}: V=E+(R_{s}+jX_{s})I.",
+"_head": "En pocas ideas",
+"_items": [
+"En una máquina síncrona de imanes permanentes el rotor ya trae su campo (el del imán), de…",
+"Al girar, el flujo del imán induce en el estátor una tensión E=ω_{e}λ_{fr} proporcional a la…",
+"Por fase, la máquina es una fuente de tensión E en serie con una impedancia R_{s}+jX_{s}…"
+]
 },
 {
 "t": "end",
@@ -2143,16 +2554,30 @@ window.REELS = [
 "say": "Vamos con ángulo de carga, velocidad base y debilitamiento. El diagrama fasorial V=E+jX_{s}I tiene un ángulo δ entre V y E ( ángulo de carga ): crece con la carga y da la potencia P=VE/(X_{s})senδ por fase. En generador, la relación entre E y V manda: sobreexcitado (Ecosδ>V) entrega reactiva a la red, subexcitado la absorbe."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con la corriente de eje directo a cero, el par es proporcional a la de eje en cuadratura; el lazo de velocidad fija esa referencia.",
+"say": "Mira esta figura del tema. Con la corriente de eje directo a cero, el par es proporcional a la de eje en cuadratura; el lazo de velocidad fija esa referencia."
+},
+{
+"t": "mapa",
+"head": "Ángulo de carga, velocidad base…",
 "items": [
-"El diagrama fasorial V=E+jX_{s}I tiene un ángulo δ entre V y E ( ángulo de carga ): crece con…",
-"Como el inversor tiene una tensión máxima, existe una velocidad base (donde |V| llega a ese…",
-"En generador, la relación entre E y V manda: sobreexcitado (Ecosδ>V) entrega reactiva a la…"
+"El diagrama fasorial V=E+jX_{s}I tiene un ángulo δ entre V y E ( ángulo de…",
+"Como el inversor tiene una tensión máxima, existe una velocidad base (donde |V|…",
+"En generador, la relación entre E y V manda: sobreexcitado (Ecosδ>V) entrega…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el diagrama fasorial V=E+jX_{s}I tiene un ángulo δ entre V y E ( ángulo de carga ): crece con la carga y da la potencia P=VE/(X_{s})senδ por fase. La segunda: como el inversor tiene una tensión máxima, existe una velocidad base (donde |V| llega a ese máximo): por debajo se dispone del par máximo; por encima hay que reducir el par con T∝1/ω (potencia constante) y, si hace falta, inyectar corriente de eje directo para debilitar el campo. Y la tercera: en generador, la relación entre E y V manda: sobreexcitado (Ecosδ>V) entrega reactiva a la red, subexcitado la absorbe."
+"say": "La primera idea es esta: el diagrama fasorial V=E+jX_{s}I tiene un ángulo δ entre V y E ( ángulo de carga ): crece con la carga y da la potencia P=VE/(X_{s})senδ por fase. La segunda: como el inversor tiene una tensión máxima, existe una velocidad base (donde |V| llega a ese máximo): por debajo se dispone del par máximo; por encima hay que reducir el par con T∝1/ω (potencia constante) y, si hace falta, inyectar corriente de eje directo para debilitar el campo. Y la tercera: en generador, la relación entre E y V manda: sobreexcitado (Ecosδ>V) entrega reactiva a la red, subexcitado la absorbe.",
+"_head": "En pocas ideas",
+"_items": [
+"El diagrama fasorial V=E+jX_{s}I tiene un ángulo δ entre V y E ( ángulo de carga ): crece con…",
+"Como el inversor tiene una tensión máxima, existe una velocidad base (donde |V| llega a ese…",
+"En generador, la relación entre E y V manda: sobreexcitado (Ecosδ>V) entrega reactiva a la…"
+]
 },
 {
 "t": "end",
@@ -2229,6 +2654,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t7-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia la velocidad y la corriente en cuadratura: observa el fasor \\(\\bar V\\) y el ángulo de carga.",
+"say": "Mira esta figura del tema. Cambia la velocidad y la corriente en cuadratura: observa el fasor \\(\\bar V\\) y el ángulo de carga."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2277,6 +2710,14 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Examen de septiembre de 2012.) En una máquina trifásica de 2 polos sin escobillas (PMAC), la constante de par y la de tensión valen k_{T}=k_{E}=0,5 en unidades del SI. La inductancia síncrona es 15 mH y se desprecia la resistencia del estátor."
 },
 {
+"t": "img",
+"src": "reels-img/t7-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -2290,16 +2731,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. El control la mantiene en fase con la fem, así que el par sólo depende de su módulo: Paso 3. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Examen de septiembre de 2012.) En una máquina trifásica de 2 polos sin escobillas…",
-"El motor suministra un par de 3 N·m a 3000 rpm en régimen permanente senoidal equilibrado.",
-"Calcula la tensión por fase que debe dar la UPP y la corriente que suministra al motor. ✓ Ver…"
+"Enunciado (Examen de septiembre de 2012.) En una máquina trifásica de 2 polos…",
+"El motor suministra un par de 3 N·m a 3000 rpm en régimen permanente senoidal…",
+"Calcula la tensión por fase que debe dar la UPP y la corriente que suministra…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Examen de septiembre de 2012.) En una máquina trifásica de 2 polos sin escobillas (PMAC), la constante de par y la de tensión valen k_{T}=k_{E}=0,5 en unidades del SI. La segunda: el motor suministra un par de 3 N·m a 3000 rpm en régimen permanente senoidal equilibrado. Y la tercera: calcula la tensión por fase que debe dar la UPP y la corriente que suministra al motor. ✓ Ver solución paso a paso Paso 1."
+"say": "La primera idea es esta: enunciado (Examen de septiembre de 2012.) En una máquina trifásica de 2 polos sin escobillas (PMAC), la constante de par y la de tensión valen k_{T}=k_{E}=0,5 en unidades del SI. La segunda: el motor suministra un par de 3 N·m a 3000 rpm en régimen permanente senoidal equilibrado. Y la tercera: calcula la tensión por fase que debe dar la UPP y la corriente que suministra al motor. ✓ Ver solución paso a paso Paso 1.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Examen de septiembre de 2012.) En una máquina trifásica de 2 polos sin escobillas…",
+"El motor suministra un par de 3 N·m a 3000 rpm en régimen permanente senoidal equilibrado.",
+"Calcula la tensión por fase que debe dar la UPP y la corriente que suministra al motor. ✓ Ver…"
+]
 },
 {
 "t": "tex",
@@ -2339,6 +2786,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: entender el principio del motor de reluctancia conmutada (SRM): cómo la variación de la inductancia con la posición produce par, cómo se…",
 "say": "En un minuto, lo esencial de motores de reluctancia variable. Objetivo: entender el principio del motor de reluctancia conmutada (SRM): cómo la variación de la inductancia con la posición produce par, cómo se calcula con la coenergía y qué secuencia de conmutación hace falta."
+},
+{
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Avanza la posición del rotor: la inductancia sube y baja, y solo hay par donde crece.",
+"say": "Mira esta figura del tema. Avanza la posición del rotor: la inductancia sube y baja, y solo hay par donde crece."
 },
 {
 "t": "steps",
@@ -2381,16 +2836,30 @@ window.REELS = [
 "say": "Vamos con un motor sin imanes ni devanado en el rotor. En un motor de reluctancia variable (SRM) el rotor es solo hierro con salientes (dientes); el estátor tiene fases concentradas. Al alimentar una fase, el rotor se mueve hacia la posición en la que el circuito magnético tiene mínima reluctancia (el diente se alinea con el polo excitado): es la misma fuerza con la que un imán atrae un trozo de hierro."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se excitan las fases en secuencia y el rotor gira hacia el polo activo para minimizar la reluctancia del circuito.",
+"say": "Mira esta figura del tema. Se excitan las fases en secuencia y el rotor gira hacia el polo activo para minimizar la reluctancia del circuito."
+},
+{
+"t": "mapa",
+"head": "Un motor sin imanes ni devanado…",
 "items": [
-"En un motor de reluctancia variable (SRM) el rotor es solo hierro con salientes (dientes); el…",
-"Al alimentar una fase, el rotor se mueve hacia la posición en la que el circuito magnético…",
+"En un motor de reluctancia variable (SRM) el rotor es solo hierro con salientes…",
+"Al alimentar una fase, el rotor se mueve hacia la posición en la que el…",
 "Alimentando las fases en secuencia, el rotor da «pasos» continuos."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un motor de reluctancia variable (SRM) el rotor es solo hierro con salientes (dientes); el estátor tiene fases concentradas. La segunda: al alimentar una fase, el rotor se mueve hacia la posición en la que el circuito magnético tiene mínima reluctancia (el diente se alinea con el polo excitado): es la misma fuerza con la que un imán atrae un trozo de hierro. Y la tercera: alimentando las fases en secuencia, el rotor da «pasos» continuos."
+"say": "La primera idea es esta: en un motor de reluctancia variable (SRM) el rotor es solo hierro con salientes (dientes); el estátor tiene fases concentradas. La segunda: al alimentar una fase, el rotor se mueve hacia la posición en la que el circuito magnético tiene mínima reluctancia (el diente se alinea con el polo excitado): es la misma fuerza con la que un imán atrae un trozo de hierro. Y la tercera: alimentando las fases en secuencia, el rotor da «pasos» continuos.",
+"_head": "En pocas ideas",
+"_items": [
+"En un motor de reluctancia variable (SRM) el rotor es solo hierro con salientes (dientes); el…",
+"Al alimentar una fase, el rotor se mueve hacia la posición en la que el circuito magnético…",
+"Alimentando las fases en secuencia, el rotor da «pasos» continuos."
+]
 },
 {
 "t": "end",
@@ -2420,16 +2889,30 @@ window.REELS = [
 "say": "Vamos con el par sale de la variación de la inductancia. La inductancia de una fase depende de la posición: es máxima (L_{max}) con el diente alineado y mínima (L_{min}) con el hueco enfrente. El par con corriente i es T=1/2i^{2}dL/dθ: solo hay par mientras L cambia con la posición, y su signo lo marca la pendiente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El par instantáneo es proporcional a la derivada de la inductancia con la posición, de modo que cada fase se excita solo mientras L crece.",
+"say": "Mira esta figura del tema. El par instantáneo es proporcional a la derivada de la inductancia con la posición, de modo que cada fase se excita solo mientras L crece."
+},
+{
+"t": "mapa",
+"head": "El par sale de la variación de…",
 "items": [
-"La inductancia de una fase depende de la posición: es máxima (L_{max}) con el diente alineado…",
-"El par con corriente i es T=1/2i^{2}dL/dθ: solo hay par mientras L cambia con la posición , y…",
-"Por eso se excita cada fase en el tramo en que L crece (par motor), y se desexcita después (si…"
+"La inductancia de una fase depende de la posición: es máxima (L_{max}) con el…",
+"El par con corriente i es T=1/2i^{2}dL/dθ: solo hay par mientras L cambia con…",
+"Por eso se excita cada fase en el tramo en que L crece (par motor), y se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la inductancia de una fase depende de la posición: es máxima (L_{max}) con el diente alineado y mínima (L_{min}) con el hueco enfrente. La segunda: el par con corriente i es T=1/2i^{2}dL/dθ: solo hay par mientras L cambia con la posición, y su signo lo marca la pendiente. Y la tercera: por eso se excita cada fase en el tramo en que L crece (par motor), y se desexcita después (si no, frenaría)."
+"say": "La primera idea es esta: la inductancia de una fase depende de la posición: es máxima (L_{max}) con el diente alineado y mínima (L_{min}) con el hueco enfrente. La segunda: el par con corriente i es T=1/2i^{2}dL/dθ: solo hay par mientras L cambia con la posición, y su signo lo marca la pendiente. Y la tercera: por eso se excita cada fase en el tramo en que L crece (par motor), y se desexcita después (si no, frenaría).",
+"_head": "En pocas ideas",
+"_items": [
+"La inductancia de una fase depende de la posición: es máxima (L_{max}) con el diente alineado…",
+"El par con corriente i es T=1/2i^{2}dL/dθ: solo hay par mientras L cambia con la posición , y…",
+"Por eso se excita cada fase en el tramo en que L crece (par motor), y se desexcita después (si…"
+]
 },
 {
 "t": "end",
@@ -2457,6 +2940,14 @@ window.REELS = [
 "d": 6,
 "cap": "El par aparece porque el rotor tiende a colocarse donde la reluctancia es mínima.",
 "say": "Vamos con principio de reluctancia variable. Un motor de reluctancia variable (SRM) tiene polos salientes en estator y rotor, sin imanes ni bobinas en el rotor. El par aparece porque el rotor tiende a colocarse donde la reluctancia es mínima."
+},
+{
+"t": "img",
+"src": "reels-img/t8-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los ángulos de encendido y apagado y mira qué le pasa al par total.",
+"say": "Mira esta figura del tema. Mueve los ángulos de encendido y apagado y mira qué le pasa al par total."
 },
 {
 "t": "steps",
@@ -2553,6 +3044,14 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Un motor de reluctancia conmutada 6/4 (3 fases) tiene una inductancia de fase que varía entre L_{min}=10 mH (posición desalineada) y L_{max}=60 mH (alineada), con un arco de polo de β=30^{°}. Por la fase excitada circulan 8 A constantes mientras los polos se solapan."
 },
 {
+"t": "img",
+"src": "reels-img/t8-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -2566,16 +3065,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. El rotor entra en la rampa de bajada de L, donde dL/dθ=-0,0955 H/rad. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Un motor de reluctancia conmutada 6/4 (3 fases) tiene una inductancia de fase que…",
-"Calcula: a) la pendiente dL/dθ; b) el par instantáneo durante el solape; c) el trabajo por…",
+"Enunciado Un motor de reluctancia conmutada 6/4 (3 fases) tiene una inductancia…",
+"Calcula: a) la pendiente dL/dθ; b) el par instantáneo durante el solape; c) el…",
 "Hay que pasar el arco a radianes: β=30^{°}=0,5236 rad. b) Par instantáneo."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Un motor de reluctancia conmutada 6/4 (3 fases) tiene una inductancia de fase que varía entre L_{min}=10 mH (posición desalineada) y L_{max}=60 mH (alineada), con un arco de polo de β=30^{°}. La segunda: calcula: a) la pendiente dL/dθ; b) el par instantáneo durante el solape; c) el trabajo por golpe y el par medio; d) qué ocurre si la fase sigue excitada pasada la alineación. ✓ Ver solución paso a paso a) Pendiente. Y la tercera: hay que pasar el arco a radianes: β=30^{°}=0,5236 rad. b) Par instantáneo."
+"say": "La primera idea es esta: enunciado Un motor de reluctancia conmutada 6/4 (3 fases) tiene una inductancia de fase que varía entre L_{min}=10 mH (posición desalineada) y L_{max}=60 mH (alineada), con un arco de polo de β=30^{°}. La segunda: calcula: a) la pendiente dL/dθ; b) el par instantáneo durante el solape; c) el trabajo por golpe y el par medio; d) qué ocurre si la fase sigue excitada pasada la alineación. ✓ Ver solución paso a paso a) Pendiente. Y la tercera: hay que pasar el arco a radianes: β=30^{°}=0,5236 rad. b) Par instantáneo.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Un motor de reluctancia conmutada 6/4 (3 fases) tiene una inductancia de fase que…",
+"Calcula: a) la pendiente dL/dθ; b) el par instantáneo durante el solape; c) el trabajo por…",
+"Hay que pasar el arco a radianes: β=30^{°}=0,5236 rad. b) Par instantáneo."
+]
 },
 {
 "t": "tex",

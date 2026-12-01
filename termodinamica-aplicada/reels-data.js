@@ -16,16 +16,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Sustancia pura: qué significa. Una sustancia pura tiene la misma composición química en todas partes (agua, R-134a, nitrógeno). Basta con dos propiedades intensivas independientes para fijar su estado (por ejemplo, P y T, o P y v)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: fase del agua (T y P)",
+"say": "Mira esta figura del tema. Simulador: fase del agua (T y P)"
+},
+{
+"t": "mapa",
+"head": "Desde cero: Sustancia pura: qué…",
 "items": [
-"Una sustancia pura tiene la misma composición química en todas partes (agua, R-134a…",
-"Basta con dos propiedades intensivas independientes para fijar su estado (por ejemplo, P y T…",
-"Si la sustancia es una mezcla de fases de la misma composición, sigue siendo una sustancia…"
+"Una sustancia pura tiene la misma composición química en todas partes (agua…",
+"Basta con dos propiedades intensivas independientes para fijar su estado (por…",
+"Si la sustancia es una mezcla de fases de la misma composición, sigue siendo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una sustancia pura tiene la misma composición química en todas partes (agua, R-134a, nitrógeno). La segunda: basta con dos propiedades intensivas independientes para fijar su estado (por ejemplo, P y T, o P y v). Y la tercera: si la sustancia es una mezcla de fases de la misma composición, sigue siendo una sustancia pura."
+"say": "La primera idea es esta: una sustancia pura tiene la misma composición química en todas partes (agua, R-134a, nitrógeno). La segunda: basta con dos propiedades intensivas independientes para fijar su estado (por ejemplo, P y T, o P y v). Y la tercera: si la sustancia es una mezcla de fases de la misma composición, sigue siendo una sustancia pura.",
+"_head": "En pocas ideas",
+"_items": [
+"Una sustancia pura tiene la misma composición química en todas partes (agua, R-134a…",
+"Basta con dos propiedades intensivas independientes para fijar su estado (por ejemplo, P y T…",
+"Si la sustancia es una mezcla de fases de la misma composición, sigue siendo una sustancia…"
+]
 },
 {
 "t": "end",
@@ -55,16 +69,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Desde cero: cómo leer la tabla de saturación. La tabla de saturación de agua (Moran A-2 por temperatura, A-3 por presión) tiene estas columnas: T, P_sat, v_f, v_g, u_f, u_g, h_f, h_fg, h_g, s_f, s_fg, s_g. Las columnas f se refieren al líquido saturado y las g al vapor saturado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Durante la vaporización la temperatura permanece en el valor de saturación y el calor aportado transforma líquido en vapor.",
+"say": "Mira esta figura del tema. Durante la vaporización la temperatura permanece en el valor de saturación y el calor aportado transforma líquido en vapor."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Desde cero: cómo…",
 "items": [
-"La tabla de saturación de agua (Moran A-2 por temperatura, A-3 por presión) tiene estas…",
+"La tabla de saturación de agua (Moran A-2 por temperatura, A-3 por presión)…",
 "Las columnas f se refieren al líquido saturado y las g al vapor saturado.",
 "Para una mezcla usa la fórmula de arriba."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la tabla de saturación de agua (Moran A-2 por temperatura, A-3 por presión) tiene estas columnas: T, P_sat, v_f, v_g, u_f, u_g, h_f, h_fg, h_g, s_f, s_fg, s_g. La segunda: las columnas f se refieren al líquido saturado y las g al vapor saturado. Y la tercera: para una mezcla usa la fórmula de arriba."
+"say": "La primera idea es esta: la tabla de saturación de agua (Moran A-2 por temperatura, A-3 por presión) tiene estas columnas: T, P_sat, v_f, v_g, u_f, u_g, h_f, h_fg, h_g, s_f, s_fg, s_g. La segunda: las columnas f se refieren al líquido saturado y las g al vapor saturado. Y la tercera: para una mezcla usa la fórmula de arriba.",
+"_head": "En pocas ideas",
+"_items": [
+"La tabla de saturación de agua (Moran A-2 por temperatura, A-3 por presión) tiene estas…",
+"Las columnas f se refieren al líquido saturado y las g al vapor saturado.",
+"Para una mezcla usa la fórmula de arriba."
+]
 },
 {
 "t": "end",
@@ -92,6 +120,14 @@ window.REELS = [
 "d": 6,
 "cap": "Por eso basta conocer dos propiedades independientes para fijar el estado.",
 "say": "Vamos con fases de una sustancia pura. Una sustancia pura en equilibrio líquido-vapor tiene una relación fija entre presión y temperatura de saturación. Por eso basta conocer dos propiedades independientes para fijar el estado."
+},
+{
+"t": "img",
+"src": "reels-img/t1-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las curvas separan sólido, líquido y vapor; el punto triple reúne las tres y el crítico cierra la curva de vaporización.",
+"say": "Mira esta figura del tema. Las curvas separan sólido, líquido y vapor; el punto triple reúne las tres y el crítico cierra la curva de vaporización."
 },
 {
 "t": "tex",
@@ -153,6 +189,14 @@ window.REELS = [
 "say": "Vamos con cómo usar las tablas."
 },
 {
+"t": "img",
+"src": "reels-img/t1-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: mezcla líquido-vapor con título x",
+"say": "Mira esta figura del tema. Simulador: mezcla líquido-vapor con título x"
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -193,15 +237,28 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué es un gas ideal. Un gas ideal son moléculas que casi no se atraen ni se repelen y que ocupan un volumen despreciable frente al del recipiente. Es una idealización, pero a presiones moderadas (unos pocos bar) y temperaturas por encima de unos cientos de kelvin, el aire, el nitrógeno y el oxígeno se comportan así con errores de unos pocos por ciento."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: proceso politrópico de aire (n = 1 es isoterma)",
+"say": "Mira esta figura del tema. Simulador: proceso politrópico de aire (n = 1 es isoterma)"
+},
+{
+"t": "mapa",
+"head": "Desde cero: Qué es un gas ideal",
 "items": [
-"Un gas ideal son moléculas que casi no se atraen ni se repelen y que ocupan un volumen…",
-"Es una idealización, pero a presiones moderadas (unos pocos bar) y temperaturas por encima de…"
+"Un gas ideal son moléculas que casi no se atraen ni se repelen y que ocupan un…",
+"Es una idealización, pero a presiones moderadas (unos pocos bar) y temperaturas…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un gas ideal son moléculas que casi no se atraen ni se repelen y que ocupan un volumen despreciable frente al del recipiente. La segunda: es una idealización, pero a presiones moderadas (unos pocos bar) y temperaturas por encima de unos cientos de kelvin, el aire, el nitrógeno y el oxígeno se comportan así con errores de unos pocos por ciento."
+"say": "La primera idea es esta: un gas ideal son moléculas que casi no se atraen ni se repelen y que ocupan un volumen despreciable frente al del recipiente. La segunda: es una idealización, pero a presiones moderadas (unos pocos bar) y temperaturas por encima de unos cientos de kelvin, el aire, el nitrógeno y el oxígeno se comportan así con errores de unos pocos por ciento.",
+"_head": "En pocas ideas",
+"_items": [
+"Un gas ideal son moléculas que casi no se atraen ni se repelen y que ocupan un volumen…",
+"Es una idealización, pero a presiones moderadas (unos pocos bar) y temperaturas por encima de…"
+]
 },
 {
 "t": "end",
@@ -230,8 +287,16 @@ window.REELS = [
 "say": "Vamos con desde cero: Desde cero: por qué sirven las tablas de aire. Cuando el rango de temperaturas es grande, c_p deja de ser constante. Entonces se usa la tabla de aire A-22 de Moran."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "A presión constante hace falta más calor para subir un grado porque parte se va en expansión; la diferencia es la constante del gas.",
+"say": "Mira esta figura del tema. A presión constante hace falta más calor para subir un grado porque parte se va en expansión; la diferencia es la constante del gas."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Desde cero: por qué…",
 "items": [
 "Cuando el rango de temperaturas es grande, c_p deja de ser constante.",
 "Entonces se usa la tabla de aire A-22 de Moran.",
@@ -239,7 +304,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando el rango de temperaturas es grande, c_p deja de ser constante. La segunda: entonces se usa la tabla de aire A-22 de Moran. Y la tercera: tiene columnas T, h, u, s°, p_r y v_r."
+"say": "La primera idea es esta: cuando el rango de temperaturas es grande, c_p deja de ser constante. La segunda: entonces se usa la tabla de aire A-22 de Moran. Y la tercera: tiene columnas T, h, u, s°, p_r y v_r.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando el rango de temperaturas es grande, c_p deja de ser constante.",
+"Entonces se usa la tabla de aire A-22 de Moran.",
+"Tiene columnas T, h, u, s°, p_r y v_r."
+]
 },
 {
 "t": "end",
@@ -269,15 +340,20 @@ window.REELS = [
 "say": "Vamos con desde cero: Un ejercicio que te ahorra fallos. Si el enunciado te da dos estados de un gas, calcula primero T en kelvin, luego P en kPa y luego v = RT/P. Si los tres valores tienen unidades coherentes, el resultado sale bien casi siempre."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Desde cero: Un ejercicio que te…",
 "items": [
-"Si el enunciado te da dos estados de un gas, calcula primero T en kelvin, luego P en kPa y…",
-"Si los tres valores tienen unidades coherentes, el resultado sale bien casi siempre."
+"Si el enunciado te da dos estados de un gas, calcula primero T en kelvin, luego…",
+"Si los tres valores tienen unidades coherentes, el resultado sale bien casi…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si el enunciado te da dos estados de un gas, calcula primero T en kelvin, luego P en kPa y luego v = RT/P. La segunda: si los tres valores tienen unidades coherentes, el resultado sale bien casi siempre."
+"say": "La primera idea es esta: si el enunciado te da dos estados de un gas, calcula primero T en kelvin, luego P en kPa y luego v = RT/P. La segunda: si los tres valores tienen unidades coherentes, el resultado sale bien casi siempre.",
+"_head": "En pocas ideas",
+"_items": [
+"Si el enunciado te da dos estados de un gas, calcula primero T en kelvin, luego P en kPa y…",
+"Si los tres valores tienen unidades coherentes, el resultado sale bien casi siempre."
+]
 },
 {
 "t": "end",
@@ -304,6 +380,14 @@ window.REELS = [
 "d": 6,
 "cap": "Es buena aproximación a baja presión y temperatura alta, lejos de la condensación.",
 "say": "Vamos con ecuación de los gases ideales. Un gas ideal cumple Pv=RT, con R específica del gas (R=R/M). Es buena aproximación a baja presión y temperatura alta, lejos de la condensación."
+},
+{
+"t": "img",
+"src": "reels-img/t2-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sin intercambio de calor la presión sube más deprisa que a temperatura constante, porque además aumenta la temperatura.",
+"say": "Mira esta figura del tema. Sin intercambio de calor la presión sube más deprisa que a temperatura constante, porque además aumenta la temperatura."
 },
 {
 "t": "tex",
@@ -398,8 +482,8 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué es el trabajo de frontera. Si el pistón se mueve, el gas empuja y hace trabajo sobre el entorno. El trabajo de frontera es la fuerza por el desplazamiento: W = ∫P dV."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Desde cero: Qué es el trabajo…",
 "items": [
 "Si el pistón se mueve, el gas empuja y hace trabajo sobre el entorno.",
 "El trabajo de frontera es la fuerza por el desplazamiento: W = ∫P dV.",
@@ -407,7 +491,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si el pistón se mueve, el gas empuja y hace trabajo sobre el entorno. La segunda: el trabajo de frontera es la fuerza por el desplazamiento: W = ∫P dV. Y la tercera: es la energía que \"sale\" con el movimiento del émbolo."
+"say": "La primera idea es esta: si el pistón se mueve, el gas empuja y hace trabajo sobre el entorno. La segunda: el trabajo de frontera es la fuerza por el desplazamiento: W = ∫P dV. Y la tercera: es la energía que \"sale\" con el movimiento del émbolo.",
+"_head": "En pocas ideas",
+"_items": [
+"Si el pistón se mueve, el gas empuja y hace trabajo sobre el entorno.",
+"El trabajo de frontera es la fuerza por el desplazamiento: W = ∫P dV.",
+"Es la energía que \"sale\" con el movimiento del émbolo."
+]
 },
 {
 "t": "end",
@@ -437,16 +527,22 @@ window.REELS = [
 "say": "Vamos con desde cero: Desde cero: cómo se usa la primera ley. Escribe el balance antes de nada. Mira qué términos son cero (volumen constante, adiabático, sin cambio de energía cinética)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Desde cero: Desde cero: cómo se…",
 "items": [
 "Escribe el balance antes de nada.",
-"Mira qué términos son cero (volumen constante, adiabático, sin cambio de energía cinética).",
+"Mira qué términos son cero (volumen constante, adiabático, sin cambio de…",
 "Luego calcula ΔU, W y Q con las fórmulas de arriba."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: escribe el balance antes de nada. La segunda: mira qué términos son cero (volumen constante, adiabático, sin cambio de energía cinética). Y la tercera: luego calcula ΔU, W y Q con las fórmulas de arriba."
+"say": "La primera idea es esta: escribe el balance antes de nada. La segunda: mira qué términos son cero (volumen constante, adiabático, sin cambio de energía cinética). Y la tercera: luego calcula ΔU, W y Q con las fórmulas de arriba.",
+"_head": "En pocas ideas",
+"_items": [
+"Escribe el balance antes de nada.",
+"Mira qué términos son cero (volumen constante, adiabático, sin cambio de energía cinética).",
+"Luego calcula ΔU, W y Q con las fórmulas de arriba."
+]
 },
 {
 "t": "end",
@@ -474,6 +570,14 @@ window.REELS = [
 "d": 6,
 "cap": "El trabajo de expansión es el área bajo la curva P–v.",
 "say": "Vamos con primer principio para sistemas cerrados. La energía de un sistema cerrado cambia por el calor que entra y el trabajo que sale. El trabajo de expansión es el área bajo la curva P–v."
+},
+{
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En un sistema cerrado, lo que entra como calor y sale como trabajo se acumula como energía interna, cinética o potencial.",
+"say": "Mira esta figura del tema. En un sistema cerrado, lo que entra como calor y sale como trabajo se acumula como energía interna, cinética o potencial."
 },
 {
 "t": "tex",
@@ -535,6 +639,14 @@ window.REELS = [
 "say": "Vamos con balance con entalpía. En procesos a presión constante, el calor es igual a la variación de entalpía, porque el trabajo de expansión se incluye en h=u+Pv."
 },
 {
+"t": "img",
+"src": "reels-img/t3-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En un diagrama P–V el trabajo de expansión o compresión es el área bajo la curva del proceso.",
+"say": "Mira esta figura del tema. En un diagrama P–V el trabajo de expansión o compresión es el área bajo la curva del proceso."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -573,16 +685,22 @@ window.REELS = [
 "say": "Vamos con desde cero: Volumen de control y régimen estacionario. Dibuja una línea discontinua alrededor del dispositivo. Eso es el volumen de control."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Desde cero: Volumen de control…",
 "items": [
 "Dibuja una línea discontinua alrededor del dispositivo.",
 "Eso es el volumen de control .",
-"La masa y la energía pueden entrar y salir por las secciones de entrada y salida."
+"La masa y la energía pueden entrar y salir por las secciones de entrada y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dibuja una línea discontinua alrededor del dispositivo. La segunda: eso es el volumen de control. Y la tercera: la masa y la energía pueden entrar y salir por las secciones de entrada y salida."
+"say": "La primera idea es esta: dibuja una línea discontinua alrededor del dispositivo. La segunda: eso es el volumen de control. Y la tercera: la masa y la energía pueden entrar y salir por las secciones de entrada y salida.",
+"_head": "En pocas ideas",
+"_items": [
+"Dibuja una línea discontinua alrededor del dispositivo.",
+"Eso es el volumen de control .",
+"La masa y la energía pueden entrar y salir por las secciones de entrada y salida."
+]
 },
 {
 "t": "end",
@@ -612,16 +730,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Desde cero: por qué la válvula conserva la entalpía. En una válvula el fluido pasa de alta a baja presión sin hacer trabajo ni recibir calor apreciable, y su velocidad cambia poco. El balance de energía se reduce a h₁ = h₂."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con las hipótesis habituales, el balance de energía de cada dispositivo se simplifica a una relación entre entalpías.",
+"say": "Mira esta figura del tema. Con las hipótesis habituales, el balance de energía de cada dispositivo se simplifica a una relación entre entalpías."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Desde cero: por qué…",
 "items": [
-"En una válvula el fluido pasa de alta a baja presión sin hacer trabajo ni recibir calor…",
+"En una válvula el fluido pasa de alta a baja presión sin hacer trabajo ni…",
 "El balance de energía se reduce a h₁ = h₂.",
 "Así que no hay que buscar ninguna otra relación: solo la entalpía se conserva."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en una válvula el fluido pasa de alta a baja presión sin hacer trabajo ni recibir calor apreciable, y su velocidad cambia poco. La segunda: el balance de energía se reduce a h₁ = h₂. Y la tercera: así que no hay que buscar ninguna otra relación: solo la entalpía se conserva."
+"say": "La primera idea es esta: en una válvula el fluido pasa de alta a baja presión sin hacer trabajo ni recibir calor apreciable, y su velocidad cambia poco. La segunda: el balance de energía se reduce a h₁ = h₂. Y la tercera: así que no hay que buscar ninguna otra relación: solo la entalpía se conserva.",
+"_head": "En pocas ideas",
+"_items": [
+"En una válvula el fluido pasa de alta a baja presión sin hacer trabajo ni recibir calor…",
+"El balance de energía se reduce a h₁ = h₂.",
+"Así que no hay que buscar ninguna otra relación: solo la entalpía se conserva."
+]
 },
 {
 "t": "end",
@@ -649,6 +781,14 @@ window.REELS = [
 "d": 6,
 "cap": "Su balance incluye el flujo de energía que entra y sale con la masa, además del calor y el trabajo.",
 "say": "Vamos con volumen de control. Un sistema abierto intercambia masa con el entorno. Su balance incluye el flujo de energía que entra y sale con la masa, además del calor y el trabajo."
+},
+{
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En régimen permanente, el calor y el trabajo del volumen de control igualan al cambio de entalpía del flujo másico.",
+"say": "Mira esta figura del tema. En régimen permanente, el calor y el trabajo del volumen de control igualan al cambio de entalpía del flujo másico."
 },
 {
 "t": "tex",
@@ -696,6 +836,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con equipos típicos."
+},
+{
+"t": "img",
+"src": "reels-img/t4-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: turbina con rendimiento isentrópico",
+"say": "Mira esta figura del tema. Simulador: turbina con rendimiento isentrópico"
 },
 {
 "t": "steps",
@@ -746,16 +894,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué dice el segundo principio. Hay dos enunciados equivalentes. Kelvin-Planck : no existe una máquina que convierta todo el calor de un foco en trabajo sin dejar nada más."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Una máquina térmica cíclica no puede convertir todo el calor en trabajo: debe ceder una parte a un foco más frío.",
+"say": "Mira esta figura del tema. Una máquina térmica cíclica no puede convertir todo el calor en trabajo: debe ceder una parte a un foco más frío."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Qué dice el segundo…",
 "items": [
 "Hay dos enunciados equivalentes.",
-"Kelvin-Planck : no existe una máquina que convierta todo el calor de un foco en trabajo sin…",
-"Clausius : no existe un proceso cuyo único resultado sea pasar calor de un foco frío a uno…"
+"Kelvin-Planck : no existe una máquina que convierta todo el calor de un foco en…",
+"Clausius : no existe un proceso cuyo único resultado sea pasar calor de un foco…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: hay dos enunciados equivalentes. La segunda: kelvin-Planck : no existe una máquina que convierta todo el calor de un foco en trabajo sin dejar nada más. Y la tercera: clausius : no existe un proceso cuyo único resultado sea pasar calor de un foco frío a uno caliente."
+"say": "La primera idea es esta: hay dos enunciados equivalentes. La segunda: kelvin-Planck : no existe una máquina que convierta todo el calor de un foco en trabajo sin dejar nada más. Y la tercera: clausius : no existe un proceso cuyo único resultado sea pasar calor de un foco frío a uno caliente.",
+"_head": "En pocas ideas",
+"_items": [
+"Hay dos enunciados equivalentes.",
+"Kelvin-Planck : no existe una máquina que convierta todo el calor de un foco en trabajo sin…",
+"Clausius : no existe un proceso cuyo único resultado sea pasar calor de un foco frío a uno…"
+]
 },
 {
 "t": "end",
@@ -785,16 +947,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Desde cero: por qué kelvin. Estas fórmulas usan temperaturas absolutas. Si usas °C, el cociente T_C/T_H puede dar valores absurdos (por ejemplo, con 0 °C y 100 °C daría 0, cuando el rendimiento real no es cero)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: ciclo de Carnot entre dos focos",
+"say": "Mira esta figura del tema. Simulador: ciclo de Carnot entre dos focos"
+},
+{
+"t": "mapa",
+"head": "Desde cero: Desde cero: por qué…",
 "items": [
 "Estas fórmulas usan temperaturas absolutas .",
-"Si usas °C, el cociente T_C/T_H puede dar valores absurdos (por ejemplo, con 0 °C y 100 °C…",
+"Si usas °C, el cociente T_C/T_H puede dar valores absurdos (por ejemplo, con 0…",
 "Convierte siempre antes de calcular."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: estas fórmulas usan temperaturas absolutas. La segunda: si usas °C, el cociente T_C/T_H puede dar valores absurdos (por ejemplo, con 0 °C y 100 °C daría 0, cuando el rendimiento real no es cero). Y la tercera: convierte siempre antes de calcular."
+"say": "La primera idea es esta: estas fórmulas usan temperaturas absolutas. La segunda: si usas °C, el cociente T_C/T_H puede dar valores absurdos (por ejemplo, con 0 °C y 100 °C daría 0, cuando el rendimiento real no es cero). Y la tercera: convierte siempre antes de calcular.",
+"_head": "En pocas ideas",
+"_items": [
+"Estas fórmulas usan temperaturas absolutas .",
+"Si usas °C, el cociente T_C/T_H puede dar valores absurdos (por ejemplo, con 0 °C y 100 °C…",
+"Convierte siempre antes de calcular."
+]
 },
 {
 "t": "end",
@@ -822,6 +998,14 @@ window.REELS = [
 "d": 6,
 "cap": "El segundo principio fija la dirección: el calor pasa de caliente a frío, y no al revés sin coste.",
 "say": "Vamos con por qué hace falta el segundo principio. El primer principio dice que la energía se conserva, pero no dice en qué sentido ocurren los procesos. El segundo principio fija la dirección: el calor pasa de caliente a frío, y no al revés sin coste."
+},
+{
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En el plano T–s el ciclo de Carnot es un rectángulo; ninguna máquina entre esos focos supera su rendimiento.",
+"say": "Mira esta figura del tema. En el plano T–s el ciclo de Carnot es un rectángulo; ninguna máquina entre esos focos supera su rendimiento."
 },
 {
 "t": "tex",
@@ -920,16 +1104,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué es la entropía. Si fueras a describir un sistema con la mínima información, la entropía mide cuántas configuraciones internas son compatibles con lo que ves. Un gas que se expande a un volumen mayor tiene más formas de estar repartido: su entropía sube."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Balance de entropía de un volumen de control",
+"say": "Mira esta figura del tema. Balance de entropía de un volumen de control"
+},
+{
+"t": "mapa",
+"head": "Desde cero: Qué es la entropía",
 "items": [
-"Si fueras a describir un sistema con la mínima información, la entropía mide cuántas…",
-"Un gas que se expande a un volumen mayor tiene más formas de estar repartido: su entropía sube.",
+"Si fueras a describir un sistema con la mínima información, la entropía mide…",
+"Un gas que se expande a un volumen mayor tiene más formas de estar repartido…",
 "Para el cálculo, la definición práctica es: δ Q rev ​ / T ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si fueras a describir un sistema con la mínima información, la entropía mide cuántas configuraciones internas son compatibles con lo que ves. La segunda: un gas que se expande a un volumen mayor tiene más formas de estar repartido: su entropía sube. Y la tercera: para el cálculo, la definición práctica es: δ Q rev ​ / T."
+"say": "La primera idea es esta: si fueras a describir un sistema con la mínima información, la entropía mide cuántas configuraciones internas son compatibles con lo que ves. La segunda: un gas que se expande a un volumen mayor tiene más formas de estar repartido: su entropía sube. Y la tercera: para el cálculo, la definición práctica es: δ Q rev ​ / T.",
+"_head": "En pocas ideas",
+"_items": [
+"Si fueras a describir un sistema con la mínima información, la entropía mide cuántas…",
+"Un gas que se expande a un volumen mayor tiene más formas de estar repartido: su entropía sube.",
+"Para el cálculo, la definición práctica es: δ Q rev ​ / T ."
+]
 },
 {
 "t": "end",
@@ -959,8 +1157,16 @@ window.REELS = [
 "say": "Vamos con desde cero: Desde cero: el signo de S_gen. Si S_gen sale negativo, el proceso es imposible. Si sale cero, es reversible (ideal)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: generación de entropía por transferencia de calor",
+"say": "Mira esta figura del tema. Simulador: generación de entropía por transferencia de calor"
+},
+{
+"t": "mapa",
+"head": "Desde cero: Desde cero: el…",
 "items": [
 "Si S_gen sale negativo, el proceso es imposible.",
 "Si sale cero, es reversible (ideal).",
@@ -968,7 +1174,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si S_gen sale negativo, el proceso es imposible. La segunda: si sale cero, es reversible (ideal). Y la tercera: si sale positivo, es posible e irreversible."
+"say": "La primera idea es esta: si S_gen sale negativo, el proceso es imposible. La segunda: si sale cero, es reversible (ideal). Y la tercera: si sale positivo, es posible e irreversible.",
+"_head": "En pocas ideas",
+"_items": [
+"Si S_gen sale negativo, el proceso es imposible.",
+"Si sale cero, es reversible (ideal).",
+"Si sale positivo, es posible e irreversible."
+]
 },
 {
 "t": "end",
@@ -996,6 +1208,14 @@ window.REELS = [
 "d": 6,
 "cap": "En un proceso reversible, el calor intercambiado dividido por la temperatura da la variación de entropía.",
 "say": "Vamos con entropía. La entropía mide la irreversibilidad y el desorden de la energía. En un proceso reversible, el calor intercambiado dividido por la temperatura da la variación de entropía."
+},
+{
+"t": "img",
+"src": "reels-img/t6-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En un proceso reversible, el calor intercambiado es el área bajo la curva en el diagrama T–s.",
+"say": "Mira esta figura del tema. En un proceso reversible, el calor intercambiado es el área bajo la curva en el diagrama T–s."
 },
 {
 "t": "tex",
@@ -1057,6 +1277,14 @@ window.REELS = [
 "say": "Vamos con balance de entropía. La generación de entropía ′S_{gen} mide la irreversibilidad. Un proceso es imposible si da ′S_{gen}<0."
 },
 {
+"t": "img",
+"src": "reels-img/t6-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La entropía generada se ve como el desplazamiento horizontal del estado real respecto al isoentrópico, que implica menos trabajo útil.",
+"say": "Mira esta figura del tema. La entropía generada se ve como el desplazamiento horizontal del estado real respecto al isoentrópico, que implica menos trabajo útil."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1069,15 +1297,20 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Es una buena comprobación de los resultados. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Balance de entropía",
 "items": [
 "Un proceso es imposible si da ′S_{gen}<0.",
 "Es una buena comprobación de los resultados."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un proceso es imposible si da ′S_{gen}<0. La segunda: es una buena comprobación de los resultados."
+"say": "La primera idea es esta: un proceso es imposible si da ′S_{gen}<0. La segunda: es una buena comprobación de los resultados.",
+"_head": "En pocas ideas",
+"_items": [
+"Un proceso es imposible si da ′S_{gen}<0.",
+"Es una buena comprobación de los resultados."
+]
 },
 {
 "t": "end",
@@ -1107,16 +1340,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué es un ciclo de potencia. Es una secuencia de procesos que vuelve al estado inicial. El fluido absorbe calor en una caldera o cámara de combustión, produce trabajo en una turbina, cede calor en un condensador o al ambiente y vuelve al punto de partida."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La bomba sube la presión del líquido, la caldera lo vaporiza, la turbina extrae trabajo y el condensador devuelve el fluido a líquido.",
+"say": "Mira esta figura del tema. La bomba sube la presión del líquido, la caldera lo vaporiza, la turbina extrae trabajo y el condensador devuelve el fluido a líquido."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Qué es un ciclo de…",
 "items": [
 "Es una secuencia de procesos que vuelve al estado inicial.",
-"El fluido absorbe calor en una caldera o cámara de combustión, produce trabajo en una turbina…",
-"El trabajo neto es la diferencia entre el de la turbina y el del compresor o bomba."
+"El fluido absorbe calor en una caldera o cámara de combustión, produce trabajo…",
+"El trabajo neto es la diferencia entre el de la turbina y el del compresor o…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: es una secuencia de procesos que vuelve al estado inicial. La segunda: el fluido absorbe calor en una caldera o cámara de combustión, produce trabajo en una turbina, cede calor en un condensador o al ambiente y vuelve al punto de partida. Y la tercera: el trabajo neto es la diferencia entre el de la turbina y el del compresor o bomba."
+"say": "La primera idea es esta: es una secuencia de procesos que vuelve al estado inicial. La segunda: el fluido absorbe calor en una caldera o cámara de combustión, produce trabajo en una turbina, cede calor en un condensador o al ambiente y vuelve al punto de partida. Y la tercera: el trabajo neto es la diferencia entre el de la turbina y el del compresor o bomba.",
+"_head": "En pocas ideas",
+"_items": [
+"Es una secuencia de procesos que vuelve al estado inicial.",
+"El fluido absorbe calor en una caldera o cámara de combustión, produce trabajo en una turbina…",
+"El trabajo neto es la diferencia entre el de la turbina y el del compresor o bomba."
+]
 },
 {
 "t": "end",
@@ -1144,6 +1391,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con desde cero: Rankine y Brayton, en dos frases."
+},
+{
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la turbina de gas el aire se comprime, se calienta con la combustión y se expande; el rendimiento crece con la relación de presiones.",
+"say": "Mira esta figura del tema. En la turbina de gas el aire se comprime, se calienta con la combustión y se expande; el rendimiento crece con la relación de presiones."
 },
 {
 "t": "steps",
@@ -1181,6 +1436,14 @@ window.REELS = [
 "d": 6,
 "cap": "Tiene una bomba, una caldera, una turbina y un condensador.",
 "say": "Vamos con ciclo de Rankine. El ciclo de Rankine es el ciclo de referencia de las centrales de vapor. Tiene una bomba, una caldera, una turbina y un condensador."
+},
+{
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: ciclo Brayton ideal con aire frío",
+"say": "Mira esta figura del tema. Simulador: ciclo Brayton ideal con aire frío"
 },
 {
 "t": "tex",
@@ -1244,6 +1507,14 @@ window.REELS = [
 "say": "Vamos con ciclo de Brayton. El ciclo de Brayton describe las turbinas de gas: compresión, combustión a presión constante, expansión en la turbina y enfriamiento."
 },
 {
+"t": "img",
+"src": "reels-img/t7-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Ciclo Brayton ideal en diagrama T-s (aire frío, r_p = 8)",
+"say": "Mira esta figura del tema. Ciclo Brayton ideal en diagrama T-s (aire frío, r_p = 8)"
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1282,16 +1553,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué es el ciclo ideal de aire. Para entender el motor no hace falta la química de la combustión. El ciclo de aire estándar sustituye la combustión por un aporte de calor y el escape por una cesión de calor a volumen constante."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: Otto y Diesel frente a la relación de compresión",
+"say": "Mira esta figura del tema. Simulador: Otto y Diesel frente a la relación de compresión"
+},
+{
+"t": "mapa",
+"head": "Desde cero: Qué es el ciclo…",
 "items": [
 "Para entender el motor no hace falta la química de la combustión.",
-"El ciclo de aire estándar sustituye la combustión por un aporte de calor y el escape por una…",
+"El ciclo de aire estándar sustituye la combustión por un aporte de calor y el…",
 "Así el aire es el único fluido y el ciclo es fácil de calcular."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para entender el motor no hace falta la química de la combustión. La segunda: el ciclo de aire estándar sustituye la combustión por un aporte de calor y el escape por una cesión de calor a volumen constante. Y la tercera: así el aire es el único fluido y el ciclo es fácil de calcular."
+"say": "La primera idea es esta: para entender el motor no hace falta la química de la combustión. La segunda: el ciclo de aire estándar sustituye la combustión por un aporte de calor y el escape por una cesión de calor a volumen constante. Y la tercera: así el aire es el único fluido y el ciclo es fácil de calcular.",
+"_head": "En pocas ideas",
+"_items": [
+"Para entender el motor no hace falta la química de la combustión.",
+"El ciclo de aire estándar sustituye la combustión por un aporte de calor y el escape por una…",
+"Así el aire es el único fluido y el ciclo es fácil de calcular."
+]
 },
 {
 "t": "end",
@@ -1319,6 +1604,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con ciclos de cuatro tiempos y dos tiempos."
+},
+{
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En el ciclo Otto el calor se aporta con el pistón casi parado; el rendimiento depende solo de la relación de compresión.",
+"say": "Mira esta figura del tema. En el ciclo Otto el calor se aporta con el pistón casi parado; el rendimiento depende solo de la relación de compresión."
 },
 {
 "t": "tex",
@@ -1381,15 +1674,28 @@ window.REELS = [
 "say": "Vamos con diferencias con el ciclo real. El ciclo real tiene pérdidas por fricción, intercambio de calor con las paredes y combustión incompleta. Por eso el rendimiento real es mucho menor que el teórico."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La relación de compresión compara el volumen total con el volumen de la cámara de combustión cuando el pistón está arriba.",
+"say": "Mira esta figura del tema. La relación de compresión compara el volumen total con el volumen de la cámara de combustión cuando el pistón está arriba."
+},
+{
+"t": "mapa",
+"head": "Diferencias con el ciclo real",
 "items": [
-"El ciclo real tiene pérdidas por fricción, intercambio de calor con las paredes y combustión…",
+"El ciclo real tiene pérdidas por fricción, intercambio de calor con las paredes…",
 "Por eso el rendimiento real es mucho menor que el teórico."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el ciclo real tiene pérdidas por fricción, intercambio de calor con las paredes y combustión incompleta. La segunda: por eso el rendimiento real es mucho menor que el teórico."
+"say": "La primera idea es esta: el ciclo real tiene pérdidas por fricción, intercambio de calor con las paredes y combustión incompleta. La segunda: por eso el rendimiento real es mucho menor que el teórico.",
+"_head": "En pocas ideas",
+"_items": [
+"El ciclo real tiene pérdidas por fricción, intercambio de calor con las paredes y combustión…",
+"Por eso el rendimiento real es mucho menor que el teórico."
+]
 },
 {
 "t": "text",
@@ -1426,15 +1732,28 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué hace un refrigerador. Un refrigerador no \"crea frío\": transporta calor de un espacio frío a uno caliente, gastando trabajo. El refrigerante absorbe calor del interior evaporándose a baja presión y lo cede fuera condensándose a alta presión."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: COP de Carnot y COP real",
+"say": "Mira esta figura del tema. Simulador: COP de Carnot y COP real"
+},
+{
+"t": "mapa",
+"head": "Desde cero: Qué hace un…",
 "items": [
-"Un refrigerador no \"crea frío\": transporta calor de un espacio frío a uno caliente, gastando…",
-"El refrigerante absorbe calor del interior evaporándose a baja presión y lo cede fuera…"
+"Un refrigerador no \"crea frío\": transporta calor de un espacio frío a uno…",
+"El refrigerante absorbe calor del interior evaporándose a baja presión y lo…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un refrigerador no \"crea frío\": transporta calor de un espacio frío a uno caliente, gastando trabajo. La segunda: el refrigerante absorbe calor del interior evaporándose a baja presión y lo cede fuera condensándose a alta presión."
+"say": "La primera idea es esta: un refrigerador no \"crea frío\": transporta calor de un espacio frío a uno caliente, gastando trabajo. La segunda: el refrigerante absorbe calor del interior evaporándose a baja presión y lo cede fuera condensándose a alta presión.",
+"_head": "En pocas ideas",
+"_items": [
+"Un refrigerador no \"crea frío\": transporta calor de un espacio frío a uno caliente, gastando…",
+"El refrigerante absorbe calor del interior evaporándose a baja presión y lo cede fuera…"
+]
 },
 {
 "t": "end",
@@ -1463,16 +1782,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Desde cero: por qué la válvula conserva h. Como en el tema 4, la válvula no hace trabajo ni recibe calor. El líquido que entra a la válvula sale como mezcla líquido-vapor a baja presión: una parte se evapora y enfría el resto."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El compresor eleva la presión del vapor, el condensador cede calor al ambiente, la válvula reduce la presión y el evaporador absorbe calor del…",
+"say": "Mira esta figura del tema. El compresor eleva la presión del vapor, el condensador cede calor al ambiente, la válvula reduce la presión y el evaporador absorbe calor del recinto frío."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Desde cero: por qué…",
 "items": [
 "Como en el tema 4, la válvula no hace trabajo ni recibe calor.",
 "Por tanto h₃ = h₄.",
-"El líquido que entra a la válvula sale como mezcla líquido-vapor a baja presión: una parte se…"
+"El líquido que entra a la válvula sale como mezcla líquido-vapor a baja…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: como en el tema 4, la válvula no hace trabajo ni recibe calor. La segunda: por tanto h₃ = h₄. Y la tercera: el líquido que entra a la válvula sale como mezcla líquido-vapor a baja presión: una parte se evapora y enfría el resto."
+"say": "La primera idea es esta: como en el tema 4, la válvula no hace trabajo ni recibe calor. La segunda: por tanto h₃ = h₄. Y la tercera: el líquido que entra a la válvula sale como mezcla líquido-vapor a baja presión: una parte se evapora y enfría el resto.",
+"_head": "En pocas ideas",
+"_items": [
+"Como en el tema 4, la válvula no hace trabajo ni recibe calor.",
+"Por tanto h₃ = h₄.",
+"El líquido que entra a la válvula sale como mezcla líquido-vapor a baja presión: una parte se…"
+]
 },
 {
 "t": "end",
@@ -1500,6 +1833,14 @@ window.REELS = [
 "d": 6,
 "cap": "El fluido refrigerante cambia de fase: evapora a baja presión y condensa a alta presión.",
 "say": "Vamos con ciclo de compresión de vapor. Un frigorífico extrae calor de un foco frío haciendo trabajo. El fluido refrigerante cambia de fase: evapora a baja presión y condensa a alta presión."
+},
+{
+"t": "img",
+"src": "reels-img/t9-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El coeficiente de operación compara el frío producido con el trabajo consumido y puede ser mayor que uno.",
+"say": "Mira esta figura del tema. El coeficiente de operación compara el frío producido con el trabajo consumido y puede ser mayor que uno."
 },
 {
 "t": "tex",
@@ -1548,6 +1889,14 @@ window.REELS = [
 "say": "Vamos con mejoras del ciclo."
 },
 {
+"t": "img",
+"src": "reels-img/t9-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Esquema del ciclo de refrigeración en diagrama P-h",
+"say": "Mira esta figura del tema. Esquema del ciclo de refrigeración en diagrama P-h"
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1585,16 +1934,30 @@ window.REELS = [
 "say": "Vamos con desde cero: Mezcla de gases ideales. Cada gas se comporta como si ocupara solo el volumen total a la temperatura de la mezcla. La presión de cada componente es su presión parcial : p i ​ = y i ​ P, con y i ​ = n i ​ / n."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada punto del diagrama es un estado del aire húmedo; las curvas de humedad relativa suben con la temperatura y marcan el límite de saturación.",
+"say": "Mira esta figura del tema. Cada punto del diagrama es un estado del aire húmedo; las curvas de humedad relativa suben con la temperatura y marcan el límite de saturación."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Mezcla de gases…",
 "items": [
-"Cada gas se comporta como si ocupara solo el volumen total a la temperatura de la mezcla.",
-"La presión de cada componente es su presión parcial : p i ​ = y i ​ P , con y i ​ = n i ​ / n .",
+"Cada gas se comporta como si ocupara solo el volumen total a la temperatura de…",
+"La presión de cada componente es su presión parcial : p i ​ = y i ​ P , con y i…",
 "Las fracciones molares suman 1."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada gas se comporta como si ocupara solo el volumen total a la temperatura de la mezcla. La segunda: la presión de cada componente es su presión parcial : p i ​ = y i ​ P, con y i ​ = n i ​ / n. Y la tercera: las fracciones molares suman 1."
+"say": "La primera idea es esta: cada gas se comporta como si ocupara solo el volumen total a la temperatura de la mezcla. La segunda: la presión de cada componente es su presión parcial : p i ​ = y i ​ P, con y i ​ = n i ​ / n. Y la tercera: las fracciones molares suman 1.",
+"_head": "En pocas ideas",
+"_items": [
+"Cada gas se comporta como si ocupara solo el volumen total a la temperatura de la mezcla.",
+"La presión de cada componente es su presión parcial : p i ​ = y i ​ P , con y i ​ = n i ​ / n .",
+"Las fracciones molares suman 1."
+]
 },
 {
 "t": "end",
@@ -1622,6 +1985,14 @@ window.REELS = [
 "d": 6,
 "cap": "El aire húmedo tiene aire seco y vapor de agua.",
 "say": "Vamos con desde cero: Desde cero: qué mide la psicrometría. El aire húmedo tiene aire seco y vapor de agua."
+},
+{
+"t": "img",
+"src": "reels-img/t10-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: aire húmedo con T y HR",
+"say": "Mira esta figura del tema. Simulador: aire húmedo con T y HR"
 },
 {
 "t": "steps",
@@ -1662,6 +2033,14 @@ window.REELS = [
 "d": 6,
 "cap": "La presión de cada componente es su presión parcial.",
 "say": "Vamos con mezcla de gases ideales. En una mezcla de gases ideales, cada componente se comporta como si ocupara solo el volumen total a su temperatura. La presión de cada componente es su presión parcial."
+},
+{
+"t": "img",
+"src": "reels-img/t10-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Calentar mueve el estado horizontalmente, humidificar lo sube y enfriar por debajo del punto de rocío lo hace bajar siguiendo la saturación.",
+"say": "Mira esta figura del tema. Calentar mueve el estado horizontalmente, humidificar lo sube y enfriar por debajo del punto de rocío lo hace bajar siguiendo la saturación."
 },
 {
 "t": "tex",
@@ -1712,6 +2091,14 @@ window.REELS = [
 "d": 6,
 "cap": "Dos propiedades fijan el estado del aire húmedo.",
 "say": "Vamos con psicrometría. La psicrometría estudia la mezcla de aire seco y vapor de agua. Dos propiedades fijan el estado del aire húmedo."
+},
+{
+"t": "img",
+"src": "reels-img/t10-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mezcla adiabática de dos corrientes de aire húmedo (esquema)",
+"say": "Mira esta figura del tema. Mezcla adiabática de dos corrientes de aire húmedo (esquema)"
 },
 {
 "t": "tex",
@@ -1773,8 +2160,16 @@ window.REELS = [
 "say": "Vamos con desde cero: Qué es una reacción de combustión. Es una reacción química en la que el combustible (carbono, hidrógeno) se oxida. Con metano, CH₄, la reacción completa produce CO₂ y H₂O."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se ajustan los átomos de cada elemento; el aire aporta nitrógeno que acompaña al oxígeno sin reaccionar.",
+"say": "Mira esta figura del tema. Se ajustan los átomos de cada elemento; el aire aporta nitrógeno que acompaña al oxígeno sin reaccionar."
+},
+{
+"t": "mapa",
+"head": "Desde cero: Qué es una reacción…",
 "items": [
 "Es una reacción química en la que el combustible (carbono, hidrógeno) se oxida.",
 "Con metano, CH₄, la reacción completa produce CO₂ y H₂O.",
@@ -1782,7 +2177,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: es una reacción química en la que el combustible (carbono, hidrógeno) se oxida. La segunda: con metano, CH₄, la reacción completa produce CO₂ y H₂O. Y la tercera: el aire aporta el oxígeno, junto con el nitrógeno que lo acompaña."
+"say": "La primera idea es esta: es una reacción química en la que el combustible (carbono, hidrógeno) se oxida. La segunda: con metano, CH₄, la reacción completa produce CO₂ y H₂O. Y la tercera: el aire aporta el oxígeno, junto con el nitrógeno que lo acompaña.",
+"_head": "En pocas ideas",
+"_items": [
+"Es una reacción química en la que el combustible (carbono, hidrógeno) se oxida.",
+"Con metano, CH₄, la reacción completa produce CO₂ y H₂O.",
+"El aire aporta el oxígeno, junto con el nitrógeno que lo acompaña."
+]
 },
 {
 "t": "end",
@@ -1810,6 +2211,14 @@ window.REELS = [
 "d": 6,
 "cap": "La ecuación ajustada indica cuánto aire se necesita por cada kilogramo de combustible.",
 "say": "Vamos con combustión completa y estequiometría. En la combustión, los reactivos se transforman en productos con conservación de átomos. La ecuación ajustada indica cuánto aire se necesita por cada kilogramo de combustible."
+},
+{
+"t": "img",
+"src": "reels-img/t11-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Simulador: exceso de aire, productos y punto de rocío",
+"say": "Mira esta figura del tema. Simulador: exceso de aire, productos y punto de rocío"
 },
 {
 "t": "tex",
@@ -1871,15 +2280,28 @@ window.REELS = [
 "say": "Vamos con temperatura adiabática de llama. Si la combustión es adiabática, la energía liberada por la reacción calienta los productos. La temperatura que se alcanza es la temperatura adiabática de llama, que depende del dosado y de la disociación a altas temperaturas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La temperatura de llama adiabática baja al aumentar el exceso de aire, porque la misma energía calienta más masa de gases.",
+"say": "Mira esta figura del tema. La temperatura de llama adiabática baja al aumentar el exceso de aire, porque la misma energía calienta más masa de gases."
+},
+{
+"t": "mapa",
+"head": "Temperatura adiabática de llama",
 "items": [
-"Si la combustión es adiabática, la energía liberada por la reacción calienta los productos.",
-"La temperatura que se alcanza es la temperatura adiabática de llama, que depende del dosado y…"
+"Si la combustión es adiabática, la energía liberada por la reacción calienta…",
+"La temperatura que se alcanza es la temperatura adiabática de llama, que…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si la combustión es adiabática, la energía liberada por la reacción calienta los productos. La segunda: la temperatura que se alcanza es la temperatura adiabática de llama, que depende del dosado y de la disociación a altas temperaturas."
+"say": "La primera idea es esta: si la combustión es adiabática, la energía liberada por la reacción calienta los productos. La segunda: la temperatura que se alcanza es la temperatura adiabática de llama, que depende del dosado y de la disociación a altas temperaturas.",
+"_head": "En pocas ideas",
+"_items": [
+"Si la combustión es adiabática, la energía liberada por la reacción calienta los productos.",
+"La temperatura que se alcanza es la temperatura adiabática de llama, que depende del dosado y…"
+]
 },
 {
 "t": "end",

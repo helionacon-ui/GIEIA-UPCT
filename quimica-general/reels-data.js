@@ -16,16 +16,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de estructura de la materia. Objetivo: Explicar los modelos atómicos (Dalton, Thomson, Rutherford, Bohr, mecánica ondulatoria), usar la ecuación de Rydberg y De Broglie, y escribir configuraciones electrónicas con sus propiedades magnéticas. Dalton: (1803): cada elemento está formado por átomos indivisibles e indestructibles en los cambios químicos; todos los átomos de un elemento son iguales en masa y propiedades; los compuestos combinan átomos en relaciones numéricas enteras."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Estructura de la materia",
 "items": [
-"Objetivo: Explicar los modelos atómicos (Dalton, Thomson, Rutherford, Bohr, mecánica…",
-"Dalton: (1803): cada elemento está formado por átomos indivisibles e indestructibles en los…",
-"Thomson (1897) mide m/e de los rayos catódicos: el electrón; Millikan mide su carga…"
+"Objetivo: Explicar los modelos atómicos (Dalton, Thomson, Rutherford, Bohr…",
+"Dalton: (1803): cada elemento está formado por átomos indivisibles e…",
+"Thomson (1897) mide m/e de los rayos catódicos: el electrón; Millikan mide su…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Explicar los modelos atómicos (Dalton, Thomson, Rutherford, Bohr, mecánica ondulatoria), usar la ecuación de Rydberg y De Broglie, y escribir configuraciones electrónicas con sus propiedades magnéticas. La segunda: dalton: (1803): cada elemento está formado por átomos indivisibles e indestructibles en los cambios químicos; todos los átomos de un elemento son iguales en masa y propiedades; los compuestos combinan átomos en relaciones numéricas enteras. Y la tercera: thomson (1897) mide m/e de los rayos catódicos: el electrón; Millikan mide su carga, -1,6022×10^{-19} C."
+"say": "La primera idea es esta: objetivo: Explicar los modelos atómicos (Dalton, Thomson, Rutherford, Bohr, mecánica ondulatoria), usar la ecuación de Rydberg y De Broglie, y escribir configuraciones electrónicas con sus propiedades magnéticas. La segunda: dalton: (1803): cada elemento está formado por átomos indivisibles e indestructibles en los cambios químicos; todos los átomos de un elemento son iguales en masa y propiedades; los compuestos combinan átomos en relaciones numéricas enteras. Y la tercera: thomson (1897) mide m/e de los rayos catódicos: el electrón; Millikan mide su carga, -1,6022×10^{-19} C.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Explicar los modelos atómicos (Dalton, Thomson, Rutherford, Bohr, mecánica…",
+"Dalton: (1803): cada elemento está formado por átomos indivisibles e indestructibles en los…",
+"Thomson (1897) mide m/e de los rayos catódicos: el electrón; Millikan mide su carga…"
+]
 },
 {
 "t": "end",
@@ -55,16 +69,22 @@ window.REELS = [
 "say": "Vamos con luz, energía y cuantos. La luz se comporta como onda (c=λν) y como partícula: cada fotón lleva una energía indivisible E=hν=hc/λ. A menor longitud de onda, mayor energía: un fotón UV vale más que uno rojo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Luz, energía y cuantos",
 "items": [
-"La luz se comporta como onda (c=λν) y como partícula: cada fotón lleva una energía indivisible…",
+"La luz se comporta como onda (c=λν) y como partícula: cada fotón lleva una…",
 "A menor longitud de onda, mayor energía: un fotón UV vale más que uno rojo.",
-"Cuando un átomo absorbe o emite luz, solo lo hace en paquetes concretos , por eso los…"
+"Cuando un átomo absorbe o emite luz, solo lo hace en paquetes concretos , por…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la luz se comporta como onda (c=λν) y como partícula: cada fotón lleva una energía indivisible E=hν=hc/λ. La segunda: A menor longitud de onda, mayor energía: un fotón UV vale más que uno rojo. Y la tercera: cuando un átomo absorbe o emite luz, solo lo hace en paquetes concretos, por eso los espectros atómicos son rayas y no un arcoíris continuo."
+"say": "La primera idea es esta: la luz se comporta como onda (c=λν) y como partícula: cada fotón lleva una energía indivisible E=hν=hc/λ. La segunda: A menor longitud de onda, mayor energía: un fotón UV vale más que uno rojo. Y la tercera: cuando un átomo absorbe o emite luz, solo lo hace en paquetes concretos, por eso los espectros atómicos son rayas y no un arcoíris continuo.",
+"_head": "En pocas ideas",
+"_items": [
+"La luz se comporta como onda (c=λν) y como partícula: cada fotón lleva una energía indivisible…",
+"A menor longitud de onda, mayor energía: un fotón UV vale más que uno rojo.",
+"Cuando un átomo absorbe o emite luz, solo lo hace en paquetes concretos , por eso los…"
+]
 },
 {
 "t": "end",
@@ -94,16 +114,30 @@ window.REELS = [
 "say": "Vamos con bohr, de Broglie y los números cuánticos. Bohr: el electrón del hidrógeno solo puede estar en niveles con energía E_{n}=-13,6/n^{2} eV. Al saltar de n_{i} a n_{f} emite o absorbe un fotón de energía |E_{f}-E_{i}|."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los niveles se juntan al subir. Los saltos al nivel 2 caen en el visible (serie de Balmer); los saltos al nivel 1 son ultravioleta (Lyman).",
+"say": "Mira esta figura del tema. Los niveles se juntan al subir. Los saltos al nivel 2 caen en el visible (serie de Balmer); los saltos al nivel 1 son ultravioleta (Lyman)."
+},
+{
+"t": "mapa",
+"head": "Bohr, de Broglie y los números…",
 "items": [
-"Bohr: el electrón del hidrógeno solo puede estar en niveles con energía E_{n}=-13,6/n^{2} eV.",
+"Bohr: el electrón del hidrógeno solo puede estar en niveles con energía…",
 "Al saltar de n_{i} a n_{f} emite o absorbe un fotón de energía |E_{f}-E_{i}|.",
 "La serie de Balmer (visible) termina en n_{f}=2."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: bohr: el electrón del hidrógeno solo puede estar en niveles con energía E_{n}=-13,6/n^{2} eV. La segunda: al saltar de n_{i} a n_{f} emite o absorbe un fotón de energía |E_{f}-E_{i}|. Y la tercera: la serie de Balmer (visible) termina en n_{f}=2."
+"say": "La primera idea es esta: bohr: el electrón del hidrógeno solo puede estar en niveles con energía E_{n}=-13,6/n^{2} eV. La segunda: al saltar de n_{i} a n_{f} emite o absorbe un fotón de energía |E_{f}-E_{i}|. Y la tercera: la serie de Balmer (visible) termina en n_{f}=2.",
+"_head": "En pocas ideas",
+"_items": [
+"Bohr: el electrón del hidrógeno solo puede estar en niveles con energía E_{n}=-13,6/n^{2} eV.",
+"Al saltar de n_{i} a n_{f} emite o absorbe un fotón de energía |E_{f}-E_{i}|.",
+"La serie de Balmer (visible) termina en n_{f}=2."
+]
 },
 {
 "t": "end",
@@ -131,6 +165,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con de Dalton al modelo cuántico, en una línea cada uno."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las flechas son los espines. Los tres orbitales 2p tienen la misma energía, así que los electrones se reparten con espines paralelos (regla de Hund).",
+"say": "Mira esta figura del tema. Las flechas son los espines. Los tres orbitales 2p tienen la misma energía, así que los electrones se reparten con espines paralelos (regla de Hund)."
 },
 {
 "t": "tex",
@@ -287,6 +329,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de sistema periódico. Objetivo: Relacionar la posición de un elemento con su configuración electrónica y predecir radio, energía de ionización, afinidad electrónica, electronegatividad, carácter metálico y valencia. Isótopos: átomos del mismo Z y distinto A (distinto número de neutrones), p. ej. ^{20}_{10}Ne (90,51 %), ^{21}_{10}Ne, ^{22}_{10}Ne; la masa atómica de la tabla es la media ponderada."
 },
 {
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada alcalino arranca un periodo con la EI más baja y cada gas noble lo cierra con la más alta. Las dos caídas dentro del periodo se explican por…",
+"say": "Mira esta figura del tema. Cada alcalino arranca un periodo con la EI más baja y cada gas noble lo cierra con la más alta. Las dos caídas dentro del periodo se explican por subniveles."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -327,16 +377,22 @@ window.REELS = [
 "say": "Vamos con cómo se lee la tabla periódica. La posición de un elemento es su configuración electrónica: el periodo es el nivel n más externo y el grupo indica cuántos electrones de valencia tiene. Grupos 1–2: bloque s; 13–18: bloque p (2 electrones s + 1 a 6 p); 3–12: bloque d."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo se lee la tabla periódica",
 "items": [
-"La posición de un elemento es su configuración electrónica: el periodo es el nivel n más…",
-"Grupos 1–2: bloque s; 13–18: bloque p (2 electrones s + 1 a 6 p); 3–12: bloque d.",
-"Los electrones de valencia son los que forman enlaces; los internos solo apantallan."
+"La posición de un elemento es su configuración electrónica: el periodo es el…",
+"Grupos 1–2: bloque s; 13–18: bloque p (2 electrones s + 1 a 6 p); 3–12: bloque…",
+"Los electrones de valencia son los que forman enlaces; los internos solo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la posición de un elemento es su configuración electrónica: el periodo es el nivel n más externo y el grupo indica cuántos electrones de valencia tiene. La segunda: grupos 1–2: bloque s; 13–18: bloque p (2 electrones s + 1 a 6 p); 3–12: bloque d. Y la tercera: los electrones de valencia son los que forman enlaces; los internos solo apantallan."
+"say": "La primera idea es esta: la posición de un elemento es su configuración electrónica: el periodo es el nivel n más externo y el grupo indica cuántos electrones de valencia tiene. La segunda: grupos 1–2: bloque s; 13–18: bloque p (2 electrones s + 1 a 6 p); 3–12: bloque d. Y la tercera: los electrones de valencia son los que forman enlaces; los internos solo apantallan.",
+"_head": "En pocas ideas",
+"_items": [
+"La posición de un elemento es su configuración electrónica: el periodo es el nivel n más…",
+"Grupos 1–2: bloque s; 13–18: bloque p (2 electrones s + 1 a 6 p); 3–12: bloque d.",
+"Los electrones de valencia son los que forman enlaces; los internos solo apantallan."
+]
 },
 {
 "t": "end",
@@ -366,16 +422,22 @@ window.REELS = [
 "say": "Vamos con tendencias periódicas y carga nuclear efectiva. La carga que realmente «siente» un electrón externo es Z_{ef}=Z-σ, con σ el apantallamiento de los demás electrones. Al avanzar por un periodo, Z aumenta y el apantallamiento casi no cambia: Z_{ef} crece, el átomo se encoge y cuesta más arrancarle un electrón."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tendencias periódicas y carga…",
 "items": [
-"La carga que realmente «siente» un electrón externo es Z_{ef}=Z-σ, con σ el apantallamiento de…",
-"Al avanzar por un periodo , Z aumenta y el apantallamiento casi no cambia: Z_{ef} crece, el…",
-"Al bajar por un grupo , se añade una capa: el radio crece y la energía de ionización baja."
+"La carga que realmente «siente» un electrón externo es Z_{ef}=Z-σ, con σ el…",
+"Al avanzar por un periodo , Z aumenta y el apantallamiento casi no cambia…",
+"Al bajar por un grupo , se añade una capa: el radio crece y la energía de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la carga que realmente «siente» un electrón externo es Z_{ef}=Z-σ, con σ el apantallamiento de los demás electrones. La segunda: al avanzar por un periodo, Z aumenta y el apantallamiento casi no cambia: Z_{ef} crece, el átomo se encoge y cuesta más arrancarle un electrón. Y la tercera: al bajar por un grupo, se añade una capa: el radio crece y la energía de ionización baja."
+"say": "La primera idea es esta: la carga que realmente «siente» un electrón externo es Z_{ef}=Z-σ, con σ el apantallamiento de los demás electrones. La segunda: al avanzar por un periodo, Z aumenta y el apantallamiento casi no cambia: Z_{ef} crece, el átomo se encoge y cuesta más arrancarle un electrón. Y la tercera: al bajar por un grupo, se añade una capa: el radio crece y la energía de ionización baja.",
+"_head": "En pocas ideas",
+"_items": [
+"La carga que realmente «siente» un electrón externo es Z_{ef}=Z-σ, con σ el apantallamiento de…",
+"Al avanzar por un periodo , Z aumenta y el apantallamiento casi no cambia: Z_{ef} crece, el…",
+"Al bajar por un grupo , se añade una capa: el radio crece y la energía de ionización baja."
+]
 },
 {
 "t": "end",
@@ -403,6 +465,14 @@ window.REELS = [
 "d": 6,
 "cap": "La tabla periódica es la configuración electrónica dibujada: los elementos de un grupo tienen la misma configuración en…",
 "say": "Vamos con por qué la tabla tiene esa forma. La tabla periódica es la configuración electrónica dibujada: los elementos de un grupo tienen la misma configuración en la capa de valencia, y por eso propiedades parecidas."
+},
+{
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los bloques s, p, d y f coinciden con el último subnivel ocupado. Las propiedades varían de forma regular a lo largo de periodos y grupos.",
+"say": "Mira esta figura del tema. Los bloques s, p, d y f coinciden con el último subnivel ocupado. Las propiedades varían de forma regular a lo largo de periodos y grupos."
 },
 {
 "t": "steps",
@@ -489,6 +559,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t2-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -536,16 +614,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo pregunta de teoría 6-9) Ordena por radio atómico, energía de ionización y carácter metálico: Na, Mg, Cl, K. Justifica con la configuración electrónica. ✓ Ver solución paso a paso Configuraciones: Na [Ne]3s¹, Mg [Ne]3s², Cl [Ne]3s²3p⁵, K [Ar]4s¹."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo pregunta de teoría 6-9) Ordena por radio atómico, energía de ionización y…",
-"Justifica con la configuración electrónica. ✓ Ver solución paso a paso Configuraciones: Na…",
-"Radio: K > Na > Mg > Cl (K tiene n = 4; en el periodo 3 crece Z_{ef} de Na a Cl)."
+"Enunciado (Tipo pregunta de teoría 6-9) Ordena por radio atómico, energía de…",
+"Justifica con la configuración electrónica. ✓ Ver solución paso a paso…",
+"Radio: K > Na > Mg > Cl (K tiene n = 4; en el periodo 3 crece Z_{ef} de Na a…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo pregunta de teoría 6-9) Ordena por radio atómico, energía de ionización y carácter metálico: Na, Mg, Cl, K. La segunda: justifica con la configuración electrónica. ✓ Ver solución paso a paso Configuraciones: Na [Ne]3s¹, Mg [Ne]3s², Cl [Ne]3s²3p⁵, K [Ar]4s¹. Y la tercera: radio: K > Na > Mg > Cl (K tiene n = 4; en el periodo 3 crece Z_{ef} de Na a Cl)."
+"say": "La primera idea es esta: enunciado (Tipo pregunta de teoría 6-9) Ordena por radio atómico, energía de ionización y carácter metálico: Na, Mg, Cl, K. La segunda: justifica con la configuración electrónica. ✓ Ver solución paso a paso Configuraciones: Na [Ne]3s¹, Mg [Ne]3s², Cl [Ne]3s²3p⁵, K [Ar]4s¹. Y la tercera: radio: K > Na > Mg > Cl (K tiene n = 4; en el periodo 3 crece Z_{ef} de Na a Cl).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo pregunta de teoría 6-9) Ordena por radio atómico, energía de ionización y…",
+"Justifica con la configuración electrónica. ✓ Ver solución paso a paso Configuraciones: Na…",
+"Radio: K > Na > Mg > Cl (K tiene n = 4; en el periodo 3 crece Z_{ef} de Na a Cl)."
+]
 },
 {
 "t": "end",
@@ -575,16 +659,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de enlace químico. Objetivo: Describir los enlaces iónico (energía de red, Born-Landé, Born-Haber), covalente (Lewis, carga formal, resonancia, VSEPR, polaridad, enlace de valencia e hibridación, orbitales moleculares), metálico (nube electrónica, teoría de bandas, semiconductores) y las fuerzas intermoleculares. Un enlace se forma cuando al acercarse los átomos la energía potencial del sistema disminuye hasta un mínimo (longitud de enlace) donde atracción y repulsión se compensan."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Enlace químico",
 "items": [
-"Objetivo: Describir los enlaces iónico (energía de red, Born-Landé, Born-Haber), covalente…",
-"Un enlace se forma cuando al acercarse los átomos la energía potencial del sistema disminuye…",
-"Tipos: electrostáticos (iónico, otros, puente de hidrógeno), covalentes y metálicos."
+"Objetivo: Describir los enlaces iónico (energía de red, Born-Landé…",
+"Un enlace se forma cuando al acercarse los átomos la energía potencial del…",
+"Tipos: electrostáticos (iónico, otros, puente de hidrógeno), covalentes y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Describir los enlaces iónico (energía de red, Born-Landé, Born-Haber), covalente (Lewis, carga formal, resonancia, VSEPR, polaridad, enlace de valencia e hibridación, orbitales moleculares), metálico (nube electrónica, teoría de bandas, semiconductores) y las fuerzas intermoleculares. La segunda: un enlace se forma cuando al acercarse los átomos la energía potencial del sistema disminuye hasta un mínimo (longitud de enlace) donde atracción y repulsión se compensan. Y la tercera: tipos: electrostáticos (iónico, otros, puente de hidrógeno), covalentes y metálicos."
+"say": "La primera idea es esta: objetivo: Describir los enlaces iónico (energía de red, Born-Landé, Born-Haber), covalente (Lewis, carga formal, resonancia, VSEPR, polaridad, enlace de valencia e hibridación, orbitales moleculares), metálico (nube electrónica, teoría de bandas, semiconductores) y las fuerzas intermoleculares. La segunda: un enlace se forma cuando al acercarse los átomos la energía potencial del sistema disminuye hasta un mínimo (longitud de enlace) donde atracción y repulsión se compensan. Y la tercera: tipos: electrostáticos (iónico, otros, puente de hidrógeno), covalentes y metálicos.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Describir los enlaces iónico (energía de red, Born-Landé, Born-Haber), covalente…",
+"Un enlace se forma cuando al acercarse los átomos la energía potencial del sistema disminuye…",
+"Tipos: electrostáticos (iónico, otros, puente de hidrógeno), covalentes y metálicos."
+]
 },
 {
 "t": "end",
@@ -614,16 +704,30 @@ window.REELS = [
 "say": "Vamos con los tres tipos de enlace y cuándo aparece cada uno. Todo enlace es una forma de que los átomos bajen su energía compartiendo o transfiriendo electrones. Entre ambos extremos, un enlace covalente entre átomos distintos es polar : el átomo más electronegativo se queda una carga parcial negativa."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La diferencia de electronegatividad (ΔEN) decide el reparto: grande, transferencia; pequeña, compartición; ninguna atracción propia, mar de…",
+"say": "Mira esta figura del tema. La diferencia de electronegatividad (ΔEN) decide el reparto: grande, transferencia; pequeña, compartición; ninguna atracción propia, mar de electrones."
+},
+{
+"t": "mapa",
+"head": "Los tres tipos de enlace y…",
 "items": [
-"Todo enlace es una forma de que los átomos bajen su energía compartiendo o transfiriendo…",
-"Una guía rápida: iónico (metal + no metal, gran diferencia de electronegatividad): se forma…",
-"Entre ambos extremos, un enlace covalente entre átomos distintos es polar : el átomo más…"
+"Todo enlace es una forma de que los átomos bajen su energía compartiendo o…",
+"Una guía rápida: iónico (metal + no metal, gran diferencia de…",
+"Entre ambos extremos, un enlace covalente entre átomos distintos es polar : el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todo enlace es una forma de que los átomos bajen su energía compartiendo o transfiriendo electrones. La segunda: una guía rápida: iónico (metal + no metal, gran diferencia de electronegatividad): se forma una red de iones, sólidos duros de punto de fusión alto que conducen fundidos; covalente (no metal + no metal): se comparten pares de electrones, con moléculas discretas o redes gigantes (diamante, SiO₂); metálico : cationes en un «mar» de electrones, conductores y maleables. Y la tercera: entre ambos extremos, un enlace covalente entre átomos distintos es polar : el átomo más electronegativo se queda una carga parcial negativa."
+"say": "La primera idea es esta: todo enlace es una forma de que los átomos bajen su energía compartiendo o transfiriendo electrones. La segunda: una guía rápida: iónico (metal + no metal, gran diferencia de electronegatividad): se forma una red de iones, sólidos duros de punto de fusión alto que conducen fundidos; covalente (no metal + no metal): se comparten pares de electrones, con moléculas discretas o redes gigantes (diamante, SiO₂); metálico : cationes en un «mar» de electrones, conductores y maleables. Y la tercera: entre ambos extremos, un enlace covalente entre átomos distintos es polar : el átomo más electronegativo se queda una carga parcial negativa.",
+"_head": "En pocas ideas",
+"_items": [
+"Todo enlace es una forma de que los átomos bajen su energía compartiendo o transfiriendo…",
+"Una guía rápida: iónico (metal + no metal, gran diferencia de electronegatividad): se forma…",
+"Entre ambos extremos, un enlace covalente entre átomos distintos es polar : el átomo más…"
+]
 },
 {
 "t": "end",
@@ -653,16 +757,22 @@ window.REELS = [
 "say": "Vamos con lewis, VSEPR y energía reticular. Receta de Lewis: (1) cuenta los electrones de valencia totales (ajusta por la carga), (2) coloca el átomo menos electronegativo en el centro y une con enlaces sencillos, (3) completa octetos de fuera hacia dentro, (4) si sobran electrones, ponlos en el central; si faltan, forma enlaces múltiples. Comprueba con la carga formal =n_{v}-n_{nb}-1/2n_{b}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lewis, VSEPR y energía reticular",
 "items": [
-"Receta de Lewis: (1) cuenta los electrones de valencia totales (ajusta por la carga), (2)…",
+"Receta de Lewis: (1) cuenta los electrones de valencia totales (ajusta por la…",
 "Comprueba con la carga formal =n_{v}-n_{nb}-1/2n_{b}.",
-"VSEPR: cuenta los «grupos» (enlaces + pares libres) alrededor del central: se repelen y se…"
+"VSEPR: cuenta los «grupos» (enlaces + pares libres) alrededor del central: se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta de Lewis: (1) cuenta los electrones de valencia totales (ajusta por la carga), (2) coloca el átomo menos electronegativo en el centro y une con enlaces sencillos, (3) completa octetos de fuera hacia dentro, (4) si sobran electrones, ponlos en el central; si faltan, forma enlaces múltiples. La segunda: comprueba con la carga formal =n_{v}-n_{nb}-1/2n_{b}. Y la tercera: VSEPR: cuenta los «grupos» (enlaces + pares libres) alrededor del central: se repelen y se colocan lo más lejos posible."
+"say": "La primera idea es esta: receta de Lewis: (1) cuenta los electrones de valencia totales (ajusta por la carga), (2) coloca el átomo menos electronegativo en el centro y une con enlaces sencillos, (3) completa octetos de fuera hacia dentro, (4) si sobran electrones, ponlos en el central; si faltan, forma enlaces múltiples. La segunda: comprueba con la carga formal =n_{v}-n_{nb}-1/2n_{b}. Y la tercera: VSEPR: cuenta los «grupos» (enlaces + pares libres) alrededor del central: se repelen y se colocan lo más lejos posible.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta de Lewis: (1) cuenta los electrones de valencia totales (ajusta por la carga), (2)…",
+"Comprueba con la carga formal =n_{v}-n_{nb}-1/2n_{b}.",
+"VSEPR: cuenta los «grupos» (enlaces + pares libres) alrededor del central: se repelen y se…"
+]
 },
 {
 "t": "end",
@@ -731,6 +841,14 @@ window.REELS = [
 "say": "Vamos con forma de las moléculas (RPECV). Ejemplos con 4 regiones: CH_{4} (tetraédrica, 109,5°), NH_{3} (piramidal, ~107°) y H_{2}O (angular, ~104,5°). Los pares solitarios repelen más y cierran el ángulo."
 },
 {
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El agua y el metano comparten 4 pares alrededor del átomo central, pero los dos pares libres del oxígeno cierran el ángulo de 109,5° a 104,5°.",
+"say": "Mira esta figura del tema. El agua y el metano comparten 4 pares alrededor del átomo central, pero los dos pares libres del oxígeno cierran el ángulo de 109,5° a 104,5°."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -776,6 +894,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -826,15 +952,20 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 3.22 de los apuntes) Energía reticular del CaCl₂ con: Δ H_{f}^{0}(CaCl_{2})=-796, afinidad electrónica del Cl = −349, sublimación del Ca = 178, disociación del Cl₂ = 244, 1.ª y 2.ª ionización del Ca = 590 y 1149 kJ/mol. ✓ Ver solución paso a paso Camino por etapas: Ca(s) → Ca(g) (+178); Cl₂(g) → 2Cl(g) (+244, aquí hace falta el mol entero porque hay dos Cl); Ca(g) → Ca²⁺(g) (+590 + 1149); 2Cl(g) + 2e⁻ → 2Cl⁻(g) (2 × (−349) = −698); iones → cristal (U). Hess: -796=178+244+590+1149-698+U ⇒ U = −2259 kJ/mol (se desprenden 2259 kJ por mol de cristal)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
 "Enunciado (Problema 3.22 de los apuntes) Energía reticular del CaCl₂ con: Δ…",
-"Hess: -796=178+244+590+1149-698+U ⇒ U = −2259 kJ/mol (se desprenden 2259 kJ por mol de…"
+"Hess: -796=178+244+590+1149-698+U ⇒ U = −2259 kJ/mol (se desprenden 2259 kJ por…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 3.22 de los apuntes) Energía reticular del CaCl₂ con: Δ H_{f}^{0}(CaCl_{2})=-796, afinidad electrónica del Cl = −349, sublimación del Ca = 178, disociación del Cl₂ = 244, 1.ª y 2.ª ionización del Ca = 590 y 1149 kJ/mol. ✓ Ver solución paso a paso Camino por etapas: Ca(s) → Ca(g) (+178); Cl₂(g) → 2Cl(g) (+244, aquí hace falta el mol entero porque hay dos Cl); Ca(g) → Ca²⁺(g) (+590 + 1149); 2Cl(g) + 2e⁻ → 2Cl⁻(g) (2 × (−349) = −698); iones → cristal (U). La segunda: hess: -796=178+244+590+1149-698+U ⇒ U = −2259 kJ/mol (se desprenden 2259 kJ por mol de cristal)."
+"say": "La primera idea es esta: enunciado (Problema 3.22 de los apuntes) Energía reticular del CaCl₂ con: Δ H_{f}^{0}(CaCl_{2})=-796, afinidad electrónica del Cl = −349, sublimación del Ca = 178, disociación del Cl₂ = 244, 1.ª y 2.ª ionización del Ca = 590 y 1149 kJ/mol. ✓ Ver solución paso a paso Camino por etapas: Ca(s) → Ca(g) (+178); Cl₂(g) → 2Cl(g) (+244, aquí hace falta el mol entero porque hay dos Cl); Ca(g) → Ca²⁺(g) (+590 + 1149); 2Cl(g) + 2e⁻ → 2Cl⁻(g) (2 × (−349) = −698); iones → cristal (U). La segunda: hess: -796=178+244+590+1149-698+U ⇒ U = −2259 kJ/mol (se desprenden 2259 kJ por mol de cristal).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 3.22 de los apuntes) Energía reticular del CaCl₂ con: Δ…",
+"Hess: -796=178+244+590+1149-698+U ⇒ U = −2259 kJ/mol (se desprenden 2259 kJ por mol de…"
+]
 },
 {
 "t": "end",
@@ -863,16 +994,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de formulación inorgánica. Objetivo: Nombrar y formular óxidos, hidruros, hidróxidos, hidrácidos, oxoácidos, sales (neutras, ácidas) e iones en nomenclatura sistemática, de Stock y tradicional. Valencia: número de electrones que un átomo gana, pierde o comparte."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En los exámenes suele pedirse Stock o sistemática. Para Fe₂O₃: el hierro está en estado +3 porque 3 · 2 = 6 compensa los tres O²⁻.",
+"say": "Mira esta figura del tema. En los exámenes suele pedirse Stock o sistemática. Para Fe₂O₃: el hierro está en estado +3 porque 3 · 2 = 6 compensa los tres O²⁻."
+},
+{
+"t": "mapa",
+"head": "Formulación inorgánica",
 "items": [
-"Objetivo: Nombrar y formular óxidos, hidruros, hidróxidos, hidrácidos, oxoácidos, sales…",
+"Objetivo: Nombrar y formular óxidos, hidruros, hidróxidos, hidrácidos…",
 "Valencia: número de electrones que un átomo gana, pierde o comparte.",
-"Tabla de los apuntes: metales 1 (Li Na K Rb Cs Ag), 2 (Be Mg Ca Sr Ba Cd Zn), 3 (Al), 1-2 (Cu…"
+"Tabla de los apuntes: metales 1 (Li Na K Rb Cs Ag), 2 (Be Mg Ca Sr Ba Cd Zn), 3…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Nombrar y formular óxidos, hidruros, hidróxidos, hidrácidos, oxoácidos, sales (neutras, ácidas) e iones en nomenclatura sistemática, de Stock y tradicional. La segunda: valencia: número de electrones que un átomo gana, pierde o comparte. Y la tercera: tabla de los apuntes: metales 1 (Li Na K Rb Cs Ag), 2 (Be Mg Ca Sr Ba Cd Zn), 3 (Al), 1-2 (Cu Hg), 1-3 (Au Tl), 2-3 (Fe Co Ni), 2-4 (Sn Pb Pt), 2-3-6 (Cr), 2-3-4-6-7 (Mn); no metales F −1; Cl Br I ±1,3,5,7; O −2; S Se Te ±2,4,6; N 1,2,±3,4,5; P As Sb ±3,5; C 2,±4; Si 4; B ±3."
+"say": "La primera idea es esta: objetivo: Nombrar y formular óxidos, hidruros, hidróxidos, hidrácidos, oxoácidos, sales (neutras, ácidas) e iones en nomenclatura sistemática, de Stock y tradicional. La segunda: valencia: número de electrones que un átomo gana, pierde o comparte. Y la tercera: tabla de los apuntes: metales 1 (Li Na K Rb Cs Ag), 2 (Be Mg Ca Sr Ba Cd Zn), 3 (Al), 1-2 (Cu Hg), 1-3 (Au Tl), 2-3 (Fe Co Ni), 2-4 (Sn Pb Pt), 2-3-6 (Cr), 2-3-4-6-7 (Mn); no metales F −1; Cl Br I ±1,3,5,7; O −2; S Se Te ±2,4,6; N 1,2,±3,4,5; P As Sb ±3,5; C 2,±4; Si 4; B ±3.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Nombrar y formular óxidos, hidruros, hidróxidos, hidrácidos, oxoácidos, sales…",
+"Valencia: número de electrones que un átomo gana, pierde o comparte.",
+"Tabla de los apuntes: metales 1 (Li Na K Rb Cs Ag), 2 (Be Mg Ca Sr Ba Cd Zn), 3 (Al), 1-2 (Cu…"
+]
 },
 {
 "t": "end",
@@ -902,16 +1047,30 @@ window.REELS = [
 "say": "Vamos con números de oxidación: la base de toda la formulación. El número de oxidación es la carga que tendría un átomo si todos los enlaces fueran iónicos. Reglas mínimas: elementos libres 0; H +1 (−1 en hidruros metálicos); O −2 (−1 en peróxidos); alcalinos +1, alcalinotérreos +2, Al +3; halógenos −1 salvo con oxígeno; y la suma en una especie neutra es 0 (en un ion, su carga)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Modo test: elige entre cuatro opciones (dos de ellas son el error típico: II por III, -ito por -ato, -al por -ol…). Modo fichas: destapa y márcate.…",
+"say": "Mira esta figura del tema. Modo test: elige entre cuatro opciones (dos de ellas son el error típico: II por III, -ito por -ato, -al por -ol…). Modo fichas: destapa y márcate. Repite hasta no fallar."
+},
+{
+"t": "mapa",
+"head": "Números de oxidación: la base…",
 "items": [
-"El número de oxidación es la carga que tendría un átomo si todos los enlaces fueran iónicos.",
-"Reglas mínimas: elementos libres 0; H +1 (−1 en hidruros metálicos); O −2 (−1 en peróxidos)…",
-"Con esto se formula casi todo: se «cruzan» las cargas (el número de oxidación de uno pasa a…"
+"El número de oxidación es la carga que tendría un átomo si todos los enlaces…",
+"Reglas mínimas: elementos libres 0; H +1 (−1 en hidruros metálicos); O −2 (−1…",
+"Con esto se formula casi todo: se «cruzan» las cargas (el número de oxidación…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el número de oxidación es la carga que tendría un átomo si todos los enlaces fueran iónicos. La segunda: reglas mínimas: elementos libres 0; H +1 (−1 en hidruros metálicos); O −2 (−1 en peróxidos); alcalinos +1, alcalinotérreos +2, Al +3; halógenos −1 salvo con oxígeno; y la suma en una especie neutra es 0 (en un ion, su carga). Y la tercera: con esto se formula casi todo: se «cruzan» las cargas (el número de oxidación de uno pasa a subíndice del otro) y se simplifica."
+"say": "La primera idea es esta: el número de oxidación es la carga que tendría un átomo si todos los enlaces fueran iónicos. La segunda: reglas mínimas: elementos libres 0; H +1 (−1 en hidruros metálicos); O −2 (−1 en peróxidos); alcalinos +1, alcalinotérreos +2, Al +3; halógenos −1 salvo con oxígeno; y la suma en una especie neutra es 0 (en un ion, su carga). Y la tercera: con esto se formula casi todo: se «cruzan» las cargas (el número de oxidación de uno pasa a subíndice del otro) y se simplifica.",
+"_head": "En pocas ideas",
+"_items": [
+"El número de oxidación es la carga que tendría un átomo si todos los enlaces fueran iónicos.",
+"Reglas mínimas: elementos libres 0; H +1 (−1 en hidruros metálicos); O −2 (−1 en peróxidos)…",
+"Con esto se formula casi todo: se «cruzan» las cargas (el número de oxidación de uno pasa a…"
+]
 },
 {
 "t": "end",
@@ -941,16 +1100,30 @@ window.REELS = [
 "say": "Vamos con óxidos, hidróxidos, ácidos, oxisales: el esquema. Óxido: metálico + agua → hidróxido; óxido no metálico + agua → oxoácido; ácido + hidróxido → sal + agua. Un oxoácido pierde H^{+} para dar el anión (terminación -ico → -ato, -oso → -ito) y este se une a un catión para formar la oxisal."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Metal y oxígeno dan óxido básico, que con agua da hidróxido; no metal y oxígeno dan óxido ácido, que con agua da oxoácido. Base y ácido se…",
+"say": "Mira esta figura del tema. Metal y oxígeno dan óxido básico, que con agua da hidróxido; no metal y oxígeno dan óxido ácido, que con agua da oxoácido. Base y ácido se neutralizan en sal."
+},
+{
+"t": "mapa",
+"head": "Óxidos, hidróxidos, ácidos…",
 "items": [
-"Óxido: metálico + agua → hidróxido ; óxido no metálico + agua → oxoácido ; ácido + hidróxido →…",
-"Un oxoácido pierde H^{+} para dar el anión (terminación -ico → -ato, -oso → -ito) y este se…",
-"Prefijos y sufijos tradicionales de los cuatro estados de un halógeno: hipo-…-oso (+1), …-oso…"
+"Óxido: metálico + agua → hidróxido ; óxido no metálico + agua → oxoácido …",
+"Un oxoácido pierde H^{+} para dar el anión (terminación -ico → -ato, -oso →…",
+"Prefijos y sufijos tradicionales de los cuatro estados de un halógeno…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: óxido: metálico + agua → hidróxido; óxido no metálico + agua → oxoácido; ácido + hidróxido → sal + agua. La segunda: un oxoácido pierde H^{+} para dar el anión (terminación -ico → -ato, -oso → -ito) y este se une a un catión para formar la oxisal. Y la tercera: prefijos y sufijos tradicionales de los cuatro estados de un halógeno: hipo-…-oso (+1), …-oso (+3), …-ico (+5), per-…-ico (+7); por ejemplo HClO, HClO₂, HClO₃, HClO₄."
+"say": "La primera idea es esta: óxido: metálico + agua → hidróxido; óxido no metálico + agua → oxoácido; ácido + hidróxido → sal + agua. La segunda: un oxoácido pierde H^{+} para dar el anión (terminación -ico → -ato, -oso → -ito) y este se une a un catión para formar la oxisal. Y la tercera: prefijos y sufijos tradicionales de los cuatro estados de un halógeno: hipo-…-oso (+1), …-oso (+3), …-ico (+5), per-…-ico (+7); por ejemplo HClO, HClO₂, HClO₃, HClO₄.",
+"_head": "En pocas ideas",
+"_items": [
+"Óxido: metálico + agua → hidróxido ; óxido no metálico + agua → oxoácido ; ácido + hidróxido →…",
+"Un oxoácido pierde H^{+} para dar el anión (terminación -ico → -ato, -oso → -ito) y este se…",
+"Prefijos y sufijos tradicionales de los cuatro estados de un halógeno: hipo-…-oso (+1), …-oso…"
+]
 },
 {
 "t": "end",
@@ -1113,16 +1286,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de formulación de la química del carbono. Objetivo: Nombrar y formular hidrocarburos (alcanos, alquenos, alquinos, aromáticos), alcoholes, éteres, aldehídos, cetonas, ácidos, ésteres, aminas, amidas, nitrilos y nitroderivados, con el orden de prioridad de las funciones. Los hidrocarburos se clasifican en alifáticos (saturados = alcanos C_nH_{2n+2}; insaturados = alquenos con C=C y alquinos con C≡C; cíclicos) y aromáticos (benceno)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Formulación de la química del…",
 "items": [
-"Objetivo: Nombrar y formular hidrocarburos (alcanos, alquenos, alquinos, aromáticos)…",
-"Los hidrocarburos se clasifican en alifáticos (saturados = alcanos C_nH_{2n+2}; insaturados =…",
+"Objetivo: Nombrar y formular hidrocarburos (alcanos, alquenos, alquinos…",
+"Los hidrocarburos se clasifican en alifáticos (saturados = alcanos C_nH_{2n+2}…",
 "Raíces: met, et, prop, but, pent, hex, hept, oct, non, dec, undec, dodec."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Nombrar y formular hidrocarburos (alcanos, alquenos, alquinos, aromáticos), alcoholes, éteres, aldehídos, cetonas, ácidos, ésteres, aminas, amidas, nitrilos y nitroderivados, con el orden de prioridad de las funciones. La segunda: los hidrocarburos se clasifican en alifáticos (saturados = alcanos C_nH_{2n+2}; insaturados = alquenos con C=C y alquinos con C≡C; cíclicos) y aromáticos (benceno). Y la tercera: raíces: met, et, prop, but, pent, hex, hept, oct, non, dec, undec, dodec."
+"say": "La primera idea es esta: objetivo: Nombrar y formular hidrocarburos (alcanos, alquenos, alquinos, aromáticos), alcoholes, éteres, aldehídos, cetonas, ácidos, ésteres, aminas, amidas, nitrilos y nitroderivados, con el orden de prioridad de las funciones. La segunda: los hidrocarburos se clasifican en alifáticos (saturados = alcanos C_nH_{2n+2}; insaturados = alquenos con C=C y alquinos con C≡C; cíclicos) y aromáticos (benceno). Y la tercera: raíces: met, et, prop, but, pent, hex, hept, oct, non, dec, undec, dodec.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Nombrar y formular hidrocarburos (alcanos, alquenos, alquinos, aromáticos)…",
+"Los hidrocarburos se clasifican en alifáticos (saturados = alcanos C_nH_{2n+2}; insaturados =…",
+"Raíces: met, et, prop, but, pent, hex, hept, oct, non, dec, undec, dodec."
+]
 },
 {
 "t": "end",
@@ -1152,16 +1331,30 @@ window.REELS = [
 "say": "Vamos con cómo se nombra una cadena: cuatro pasos. (1) Busca la cadena principal : la que contiene el grupo funcional de mayor prioridad y, entre varias, la más larga. (2) Numérala desde el extremo que dé el localizador más bajo al grupo funcional, luego a las insaturaciones y luego a los sustituyentes."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la fórmula esquelética los extremos y los vértices son carbonos; los hidrógenos se completan hasta cuatro enlaces. Se numera desde el extremo más…",
+"say": "Mira esta figura del tema. En la fórmula esquelética los extremos y los vértices son carbonos; los hidrógenos se completan hasta cuatro enlaces. Se numera desde el extremo más cercano a la rama."
+},
+{
+"t": "mapa",
+"head": "Cómo se nombra una cadena…",
 "items": [
-"(1) Busca la cadena principal : la que contiene el grupo funcional de mayor prioridad y, entre…",
-"(2) Numérala desde el extremo que dé el localizador más bajo al grupo funcional, luego a las…",
+"(1) Busca la cadena principal : la que contiene el grupo funcional de mayor…",
+"(2) Numérala desde el extremo que dé el localizador más bajo al grupo…",
 "(3) Nombra los sustituyentes en orden alfabético con su localizador."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: (1) Busca la cadena principal : la que contiene el grupo funcional de mayor prioridad y, entre varias, la más larga. La segunda: (2) Numérala desde el extremo que dé el localizador más bajo al grupo funcional, luego a las insaturaciones y luego a los sustituyentes. Y la tercera: (3) Nombra los sustituyentes en orden alfabético con su localizador."
+"say": "La primera idea es esta: (1) Busca la cadena principal : la que contiene el grupo funcional de mayor prioridad y, entre varias, la más larga. La segunda: (2) Numérala desde el extremo que dé el localizador más bajo al grupo funcional, luego a las insaturaciones y luego a los sustituyentes. Y la tercera: (3) Nombra los sustituyentes en orden alfabético con su localizador.",
+"_head": "En pocas ideas",
+"_items": [
+"(1) Busca la cadena principal : la que contiene el grupo funcional de mayor prioridad y, entre…",
+"(2) Numérala desde el extremo que dé el localizador más bajo al grupo funcional, luego a las…",
+"(3) Nombra los sustituyentes en orden alfabético con su localizador."
+]
 },
 {
 "t": "end",
@@ -1191,16 +1384,30 @@ window.REELS = [
 "say": "Vamos con isomería. Los isómeros comparten fórmula molecular pero tienen distinta estructura. Los de cadena cambian el esqueleto (butano / metilpropano); los de posición, el lugar del grupo (propan-1-ol / propan-2-ol); los de función, el grupo mismo (etanol / dimetil éter)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Modo test: elige entre cuatro opciones (dos de ellas son el error típico: II por III, -ito por -ato, -al por -ol…). Modo fichas: destapa y márcate.…",
+"say": "Mira esta figura del tema. Modo test: elige entre cuatro opciones (dos de ellas son el error típico: II por III, -ito por -ato, -al por -ol…). Modo fichas: destapa y márcate. Repite hasta no fallar."
+},
+{
+"t": "mapa",
+"head": "Isomería",
 "items": [
 "Los isómeros comparten fórmula molecular pero tienen distinta estructura.",
-"Los de cadena cambian el esqueleto (butano / metilpropano); los de posición , el lugar del…",
-"La isomería geométrica (cis/trans, E/Z) exige un doble enlace con dos sustituyentes distintos…"
+"Los de cadena cambian el esqueleto (butano / metilpropano); los de posición …",
+"La isomería geométrica (cis/trans, E/Z) exige un doble enlace con dos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los isómeros comparten fórmula molecular pero tienen distinta estructura. La segunda: los de cadena cambian el esqueleto (butano / metilpropano); los de posición, el lugar del grupo (propan-1-ol / propan-2-ol); los de función, el grupo mismo (etanol / dimetil éter). Y la tercera: la isomería geométrica (cis/trans, E/Z) exige un doble enlace con dos sustituyentes distintos en cada carbono; la óptica, un carbono quiral, con cuatro sustituyentes diferentes."
+"say": "La primera idea es esta: los isómeros comparten fórmula molecular pero tienen distinta estructura. La segunda: los de cadena cambian el esqueleto (butano / metilpropano); los de posición, el lugar del grupo (propan-1-ol / propan-2-ol); los de función, el grupo mismo (etanol / dimetil éter). Y la tercera: la isomería geométrica (cis/trans, E/Z) exige un doble enlace con dos sustituyentes distintos en cada carbono; la óptica, un carbono quiral, con cuatro sustituyentes diferentes.",
+"_head": "En pocas ideas",
+"_items": [
+"Los isómeros comparten fórmula molecular pero tienen distinta estructura.",
+"Los de cadena cambian el esqueleto (butano / metilpropano); los de posición , el lugar del…",
+"La isomería geométrica (cis/trans, E/Z) exige un doble enlace con dos sustituyentes distintos…"
+]
 },
 {
 "t": "end",
@@ -1265,6 +1472,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se lee un nombre orgánico."
+},
+{
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con varios grupos en la molécula, el de más prioridad es el sufijo del nombre y se numera la cadena para darle el localizador más bajo.",
+"say": "Mira esta figura del tema. Con varios grupos en la molécula, el de más prioridad es el sufijo del nombre y se numera la cadena para darle el localizador más bajo."
 },
 {
 "t": "steps",
@@ -1362,16 +1577,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de estados de agregación. Objetivo: Usar las leyes de los gases, la ecuación de estado ideal, la ley de Dalton, la teoría cinético-molecular, la ecuación de van der Waals y describir sólidos (cristales, celdas, rayos X) y líquidos (viscosidad, tensión superficial, capilaridad). Gases: cuatro variables (n, V, T, P) y una ecuación de estado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las partículas del sólido solo vibran en posiciones fijas; en el líquido resbalan unas sobre otras; en el gas se mueven libres y casi sin interacción.",
+"say": "Mira esta figura del tema. Las partículas del sólido solo vibran en posiciones fijas; en el líquido resbalan unas sobre otras; en el gas se mueven libres y casi sin interacción."
+},
+{
+"t": "mapa",
+"head": "Estados de agregación",
 "items": [
-"Objetivo: Usar las leyes de los gases, la ecuación de estado ideal, la ley de Dalton, la…",
+"Objetivo: Usar las leyes de los gases, la ecuación de estado ideal, la ley de…",
 "Gases: cuatro variables (n, V, T, P) y una ecuación de estado.",
-"Presión = fuerza/área (Pa); barómetro de Torricelli; columna de líquido P=ρ gh; 1 atm = 760…"
+"Presión = fuerza/área (Pa); barómetro de Torricelli; columna de líquido P=ρ gh…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Usar las leyes de los gases, la ecuación de estado ideal, la ley de Dalton, la teoría cinético-molecular, la ecuación de van der Waals y describir sólidos (cristales, celdas, rayos X) y líquidos (viscosidad, tensión superficial, capilaridad). La segunda: gases: cuatro variables (n, V, T, P) y una ecuación de estado. Y la tercera: presión = fuerza/área (Pa); barómetro de Torricelli; columna de líquido P=ρ gh; 1 atm = 760 mmHg = 760 torr = 101 325 Pa = 1,013 bar."
+"say": "La primera idea es esta: objetivo: Usar las leyes de los gases, la ecuación de estado ideal, la ley de Dalton, la teoría cinético-molecular, la ecuación de van der Waals y describir sólidos (cristales, celdas, rayos X) y líquidos (viscosidad, tensión superficial, capilaridad). La segunda: gases: cuatro variables (n, V, T, P) y una ecuación de estado. Y la tercera: presión = fuerza/área (Pa); barómetro de Torricelli; columna de líquido P=ρ gh; 1 atm = 760 mmHg = 760 torr = 101 325 Pa = 1,013 bar.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Usar las leyes de los gases, la ecuación de estado ideal, la ley de Dalton, la…",
+"Gases: cuatro variables (n, V, T, P) y una ecuación de estado.",
+"Presión = fuerza/área (Pa); barómetro de Torricelli; columna de líquido P=ρ gh; 1 atm = 760…"
+]
 },
 {
 "t": "end",
@@ -1401,16 +1630,22 @@ window.REELS = [
 "say": "Vamos con la ecuación del gas ideal: qué significa cada letra. PV=nRT reúne las tres leyes clásicas: a T fija, P y V son inversos (Boyle); a P fija, V crece con T (Charles); y volúmenes iguales de gases a igual P,T tienen igual número de moléculas (Avogadro). La T debe ir siempre en kelvin."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La ecuación del gas ideal: qué…",
 "items": [
-"PV=nRT reúne las tres leyes clásicas: a T fija, P y V son inversos (Boyle); a P fija, V crece…",
+"PV=nRT reúne las tres leyes clásicas: a T fija, P y V son inversos (Boyle); a P…",
 "La T debe ir siempre en kelvin .",
-"Elige la R que coincida con tus unidades: 0,082 atm·L/(mol·K) si usas atm y litros; 8,314…"
+"Elige la R que coincida con tus unidades: 0,082 atm·L/(mol·K) si usas atm y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: PV=nRT reúne las tres leyes clásicas: a T fija, P y V son inversos (Boyle); a P fija, V crece con T (Charles); y volúmenes iguales de gases a igual P,T tienen igual número de moléculas (Avogadro). La segunda: la T debe ir siempre en kelvin. Y la tercera: elige la R que coincida con tus unidades: 0,082 atm·L/(mol·K) si usas atm y litros; 8,314 J/(mol·K) si usas SI."
+"say": "La primera idea es esta: PV=nRT reúne las tres leyes clásicas: a T fija, P y V son inversos (Boyle); a P fija, V crece con T (Charles); y volúmenes iguales de gases a igual P,T tienen igual número de moléculas (Avogadro). La segunda: la T debe ir siempre en kelvin. Y la tercera: elige la R que coincida con tus unidades: 0,082 atm·L/(mol·K) si usas atm y litros; 8,314 J/(mol·K) si usas SI.",
+"_head": "En pocas ideas",
+"_items": [
+"PV=nRT reúne las tres leyes clásicas: a T fija, P y V son inversos (Boyle); a P fija, V crece…",
+"La T debe ir siempre en kelvin .",
+"Elige la R que coincida con tus unidades: 0,082 atm·L/(mol·K) si usas atm y litros; 8,314…"
+]
 },
 {
 "t": "end",
@@ -1440,16 +1675,22 @@ window.REELS = [
 "say": "Vamos con mezclas, cinética molecular y gases reales. Dalton: en una mezcla, cada gas se comporta como si estuviera solo: P_{i}=χ_{i}P_{tot}, con χ_{i}=n_{i}/n_{tot}. Teoría cinética: la temperatura mide la energía cinética media de las moléculas, 3/2kT; la velocidad cuadrática media es √(3RT/M), así que a la misma T las moléculas ligeras van más deprisa."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Mezclas, cinética molecular y…",
 "items": [
-"Dalton: en una mezcla, cada gas se comporta como si estuviera solo: P_{i}=χ_{i}P_{tot}, con…",
-"Teoría cinética: la temperatura mide la energía cinética media de las moléculas, 3/2kT; la…",
-"Los gases reales se desvían del ideal a alta presión y baja temperatura: la ecuación de van…"
+"Dalton: en una mezcla, cada gas se comporta como si estuviera solo…",
+"Teoría cinética: la temperatura mide la energía cinética media de las…",
+"Los gases reales se desvían del ideal a alta presión y baja temperatura: la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dalton: en una mezcla, cada gas se comporta como si estuviera solo: P_{i}=χ_{i}P_{tot}, con χ_{i}=n_{i}/n_{tot}. La segunda: teoría cinética: la temperatura mide la energía cinética media de las moléculas, 3/2kT; la velocidad cuadrática media es √(3RT/M), así que a la misma T las moléculas ligeras van más deprisa. Y la tercera: los gases reales se desvían del ideal a alta presión y baja temperatura: la ecuación de van der Waals corrige con a (atracción entre moléculas) y b (volumen propio)."
+"say": "La primera idea es esta: dalton: en una mezcla, cada gas se comporta como si estuviera solo: P_{i}=χ_{i}P_{tot}, con χ_{i}=n_{i}/n_{tot}. La segunda: teoría cinética: la temperatura mide la energía cinética media de las moléculas, 3/2kT; la velocidad cuadrática media es √(3RT/M), así que a la misma T las moléculas ligeras van más deprisa. Y la tercera: los gases reales se desvían del ideal a alta presión y baja temperatura: la ecuación de van der Waals corrige con a (atracción entre moléculas) y b (volumen propio).",
+"_head": "En pocas ideas",
+"_items": [
+"Dalton: en una mezcla, cada gas se comporta como si estuviera solo: P_{i}=χ_{i}P_{tot}, con…",
+"Teoría cinética: la temperatura mide la energía cinética media de las moléculas, 3/2kT; la…",
+"Los gases reales se desvían del ideal a alta presión y baja temperatura: la ecuación de van…"
+]
 },
 {
 "t": "end",
@@ -1477,6 +1718,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con los gases: de las leyes al modelo."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las tres leyes son casos particulares de pV = nRT con dos magnitudes fijas. Charles y Gay-Lussac son rectas que pasan por el origen en kelvin.",
+"say": "Mira esta figura del tema. Las tres leyes son casos particulares de pV = nRT con dos magnitudes fijas. Charles y Gay-Lussac son rectas que pasan por el origen en kelvin."
 },
 {
 "t": "tex",
@@ -1619,6 +1868,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1667,16 +1924,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 6.3 de los apuntes) Un recipiente vacío pesa 40,1305 g; lleno de agua a 25 °C (ρ = 0,997 g/mL) pesa 138,2410 g y lleno de propileno a 740,3 mmHg y 24 °C pesa 40,2959 g. Masa molecular del propileno. ✓ Ver solución paso a paso Volumen: (138,2410-40,1305)/0,997=98,41 mL."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 6.3 de los apuntes) Un recipiente vacío pesa 40,1305 g; lleno de agua a 25…",
+"Enunciado (Problema 6.3 de los apuntes) Un recipiente vacío pesa 40,1305 g…",
 "Masa molecular del propileno. ✓ Ver solución paso a paso Volumen…",
 "Masa de gas: 40,2959-40,1305=0,1654 g."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 6.3 de los apuntes) Un recipiente vacío pesa 40,1305 g; lleno de agua a 25 °C (ρ = 0,997 g/mL) pesa 138,2410 g y lleno de propileno a 740,3 mmHg y 24 °C pesa 40,2959 g. La segunda: masa molecular del propileno. ✓ Ver solución paso a paso Volumen: (138,2410-40,1305)/0,997=98,41 mL. Y la tercera: masa de gas: 40,2959-40,1305=0,1654 g."
+"say": "La primera idea es esta: enunciado (Problema 6.3 de los apuntes) Un recipiente vacío pesa 40,1305 g; lleno de agua a 25 °C (ρ = 0,997 g/mL) pesa 138,2410 g y lleno de propileno a 740,3 mmHg y 24 °C pesa 40,2959 g. La segunda: masa molecular del propileno. ✓ Ver solución paso a paso Volumen: (138,2410-40,1305)/0,997=98,41 mL. Y la tercera: masa de gas: 40,2959-40,1305=0,1654 g.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 6.3 de los apuntes) Un recipiente vacío pesa 40,1305 g; lleno de agua a 25…",
+"Masa molecular del propileno. ✓ Ver solución paso a paso Volumen…",
+"Masa de gas: 40,2959-40,1305=0,1654 g."
+]
 },
 {
 "t": "end",
@@ -1706,16 +1969,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de reacciones químicas y estequiometría. Objetivo: Ajustar ecuaciones, manejar el mol, calcular composiciones y fórmulas empíricas, concentraciones y diluciones, reactivo limitante y rendimiento. Una reacción química convierte reactivos en productos; evidencias: cambio de color, precipitado, desprendimiento de gas, calor absorbido o desprendido (aunque la confirmación es el análisis de los productos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cuatro H₂ solo permiten dos O₂ (hacen falta 2 H₂ por cada O₂), por eso del tercero sobra uno. La cantidad de producto la fija el limitante.",
+"say": "Mira esta figura del tema. Cuatro H₂ solo permiten dos O₂ (hacen falta 2 H₂ por cada O₂), por eso del tercero sobra uno. La cantidad de producto la fija el limitante."
+},
+{
+"t": "mapa",
+"head": "Reacciones químicas y…",
 "items": [
-"Objetivo: Ajustar ecuaciones, manejar el mol, calcular composiciones y fórmulas empíricas…",
-"Una reacción química convierte reactivos en productos; evidencias: cambio de color…",
-"Ajuste : los átomos se conservan; consejos de los apuntes: ajusta primero el elemento que…"
+"Objetivo: Ajustar ecuaciones, manejar el mol, calcular composiciones y fórmulas…",
+"Una reacción química convierte reactivos en productos; evidencias: cambio de…",
+"Ajuste : los átomos se conservan; consejos de los apuntes: ajusta primero el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Ajustar ecuaciones, manejar el mol, calcular composiciones y fórmulas empíricas, concentraciones y diluciones, reactivo limitante y rendimiento. La segunda: una reacción química convierte reactivos en productos; evidencias: cambio de color, precipitado, desprendimiento de gas, calor absorbido o desprendido (aunque la confirmación es el análisis de los productos). Y la tercera: ajuste : los átomos se conservan; consejos de los apuntes: ajusta primero el elemento que aparece en menos sustancias, deja H y O para el final, usa coeficientes fraccionarios si hace falta y luego multiplica, comprueba."
+"say": "La primera idea es esta: objetivo: Ajustar ecuaciones, manejar el mol, calcular composiciones y fórmulas empíricas, concentraciones y diluciones, reactivo limitante y rendimiento. La segunda: una reacción química convierte reactivos en productos; evidencias: cambio de color, precipitado, desprendimiento de gas, calor absorbido o desprendido (aunque la confirmación es el análisis de los productos). Y la tercera: ajuste : los átomos se conservan; consejos de los apuntes: ajusta primero el elemento que aparece en menos sustancias, deja H y O para el final, usa coeficientes fraccionarios si hace falta y luego multiplica, comprueba.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Ajustar ecuaciones, manejar el mol, calcular composiciones y fórmulas empíricas…",
+"Una reacción química convierte reactivos en productos; evidencias: cambio de color…",
+"Ajuste : los átomos se conservan; consejos de los apuntes: ajusta primero el elemento que…"
+]
 },
 {
 "t": "end",
@@ -1745,16 +2022,30 @@ window.REELS = [
 "say": "Vamos con mol y ajuste: el método que siempre funciona. Un mol son 6,022×10^{23} partículas y su masa en gramos es la masa atómica o molecular. La ecuación ajustada dice cuántos moles reaccionan con cuántos, no cuántos gramos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada paso cambia un coeficiente (en color) y actualiza el conteo de átomos. Cuando las tres filas tienen ✓, la ecuación está ajustada.",
+"say": "Mira esta figura del tema. Cada paso cambia un coeficiente (en color) y actualiza el conteo de átomos. Cuando las tres filas tienen ✓, la ecuación está ajustada."
+},
+{
+"t": "mapa",
+"head": "Mol y ajuste: el método que…",
 "items": [
-"Un mol son 6,022×10^{23} partículas y su masa en gramos es la masa atómica o molecular.",
-"La ecuación ajustada dice cuántos moles reaccionan con cuántos, no cuántos gramos.",
-"Método: (1) ajusta, (2) pasa los datos a moles, (3) aplica las proporciones, (4) vuelve a las…"
+"Un mol son 6,022×10^{23} partículas y su masa en gramos es la masa atómica o…",
+"La ecuación ajustada dice cuántos moles reaccionan con cuántos, no cuántos…",
+"Método: (1) ajusta, (2) pasa los datos a moles, (3) aplica las proporciones…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un mol son 6,022×10^{23} partículas y su masa en gramos es la masa atómica o molecular. La segunda: la ecuación ajustada dice cuántos moles reaccionan con cuántos, no cuántos gramos. Y la tercera: método: (1) ajusta, (2) pasa los datos a moles, (3) aplica las proporciones, (4) vuelve a las unidades pedidas."
+"say": "La primera idea es esta: un mol son 6,022×10^{23} partículas y su masa en gramos es la masa atómica o molecular. La segunda: la ecuación ajustada dice cuántos moles reaccionan con cuántos, no cuántos gramos. Y la tercera: método: (1) ajusta, (2) pasa los datos a moles, (3) aplica las proporciones, (4) vuelve a las unidades pedidas.",
+"_head": "En pocas ideas",
+"_items": [
+"Un mol son 6,022×10^{23} partículas y su masa en gramos es la masa atómica o molecular.",
+"La ecuación ajustada dice cuántos moles reaccionan con cuántos, no cuántos gramos.",
+"Método: (1) ajusta, (2) pasa los datos a moles, (3) aplica las proporciones, (4) vuelve a las…"
+]
 },
 {
 "t": "end",
@@ -1784,16 +2075,30 @@ window.REELS = [
 "say": "Vamos con reactivo limitante, rendimiento y disoluciones. Si te dan cantidades de dos reactivos, uno se acaba antes: es el limitante y manda sobre el producto. Se halla dividiendo moles entre coeficiente: el menor cociente es el limitante."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: ajuste, moles, relación estequiométrica y masas.",
+"say": "Mira esta figura del tema. Sube el paso: ajuste, moles, relación estequiométrica y masas."
+},
+{
+"t": "mapa",
+"head": "Reactivo limitante, rendimiento…",
 "items": [
-"Si te dan cantidades de dos reactivos, uno se acaba antes: es el limitante y manda sobre el…",
+"Si te dan cantidades de dos reactivos, uno se acaba antes: es el limitante y…",
 "Se halla dividiendo moles entre coeficiente: el menor cociente es el limitante.",
 "El rendimiento real compara lo obtenido con lo teórico: η=real/teórico×100."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si te dan cantidades de dos reactivos, uno se acaba antes: es el limitante y manda sobre el producto. La segunda: se halla dividiendo moles entre coeficiente: el menor cociente es el limitante. Y la tercera: el rendimiento real compara lo obtenido con lo teórico: η=real/teórico×100."
+"say": "La primera idea es esta: si te dan cantidades de dos reactivos, uno se acaba antes: es el limitante y manda sobre el producto. La segunda: se halla dividiendo moles entre coeficiente: el menor cociente es el limitante. Y la tercera: el rendimiento real compara lo obtenido con lo teórico: η=real/teórico×100.",
+"_head": "En pocas ideas",
+"_items": [
+"Si te dan cantidades de dos reactivos, uno se acaba antes: es el limitante y manda sobre el…",
+"Se halla dividiendo moles entre coeficiente: el menor cociente es el limitante.",
+"El rendimiento real compara lo obtenido con lo teórico: η=real/teórico×100."
+]
 },
 {
 "t": "end",
@@ -1821,6 +2126,14 @@ window.REELS = [
 "d": 6,
 "cap": "Todo cálculo estequiométrico pasa por los moles.",
 "say": "Vamos con el mol y la estequiometría. Una ecuación química ajustada da la proporción de moles, no de gramos. Todo cálculo estequiométrico pasa por los moles."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -1911,6 +2224,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t7-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Para convertir entre masa, partículas, volumen de gas o concentración, primero se va a moles y de ahí a lo que pide el enunciado.",
+"say": "Mira esta figura del tema. Para convertir entre masa, partículas, volumen de gas o concentración, primero se va a moles y de ahí a lo que pide el enunciado."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1959,15 +2280,20 @@ window.REELS = [
 "say": "Vamos con ajuste de ecuaciones paso a paso. Ajustar una reacción es igualar los átomos de cada elemento a los dos lados, cambiando solo los coeficientes. Se hace un elemento cada vez: primero el que aparece en menos compuestos y el oxígeno o el hidrógeno al final."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ajuste de ecuaciones paso a paso",
 "items": [
-"Ajustar una reacción es igualar los átomos de cada elemento a los dos lados, cambiando solo…",
-"Se hace un elemento cada vez: primero el que aparece en menos compuestos y el oxígeno o el…"
+"Ajustar una reacción es igualar los átomos de cada elemento a los dos lados…",
+"Se hace un elemento cada vez: primero el que aparece en menos compuestos y el…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: ajustar una reacción es igualar los átomos de cada elemento a los dos lados, cambiando solo los coeficientes. La segunda: se hace un elemento cada vez: primero el que aparece en menos compuestos y el oxígeno o el hidrógeno al final."
+"say": "La primera idea es esta: ajustar una reacción es igualar los átomos de cada elemento a los dos lados, cambiando solo los coeficientes. La segunda: se hace un elemento cada vez: primero el que aparece en menos compuestos y el oxígeno o el hidrógeno al final.",
+"_head": "En pocas ideas",
+"_items": [
+"Ajustar una reacción es igualar los átomos de cada elemento a los dos lados, cambiando solo…",
+"Se hace un elemento cada vez: primero el que aparece en menos compuestos y el oxígeno o el…"
+]
 },
 {
 "t": "text",
@@ -2004,16 +2330,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 7.8 de los apuntes) Al calentar NH₄Cl y Ca(OH)₂ se forman NH₃, CaCl₂ y H₂O. Con 33,0 g de cada sólido, ¿cuántos gramos de NH₃ se obtienen y qué reactivo sobra y en qué cantidad? ✓ Ver solución paso a paso 2NH_{4}Cl+Ca(OH)_{2}→2NH_{3}+CaCl_{2}+2H_{2}O."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 7.8 de los apuntes) Al calentar NH₄Cl y Ca(OH)₂ se forman NH₃, CaCl₂ y H₂O.",
-"Con 33,0 g de cada sólido, ¿cuántos gramos de NH₃ se obtienen y qué reactivo sobra y en qué…",
+"Enunciado (Problema 7.8 de los apuntes) Al calentar NH₄Cl y Ca(OH)₂ se forman…",
+"Con 33,0 g de cada sólido, ¿cuántos gramos de NH₃ se obtienen y qué reactivo…",
 "Moles: NH₄Cl 33/53,5 = 0,617; Ca(OH)₂ 33/74,1 = 0,445."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 7.8 de los apuntes) Al calentar NH₄Cl y Ca(OH)₂ se forman NH₃, CaCl₂ y H₂O. La segunda: con 33,0 g de cada sólido, ¿cuántos gramos de NH₃ se obtienen y qué reactivo sobra y en qué cantidad? ✓ Ver solución paso a paso 2NH_{4}Cl+Ca(OH)_{2}→2NH_{3}+CaCl_{2}+2H_{2}O. Y la tercera: moles: NH₄Cl 33/53,5 = 0,617; Ca(OH)₂ 33/74,1 = 0,445."
+"say": "La primera idea es esta: enunciado (Problema 7.8 de los apuntes) Al calentar NH₄Cl y Ca(OH)₂ se forman NH₃, CaCl₂ y H₂O. La segunda: con 33,0 g de cada sólido, ¿cuántos gramos de NH₃ se obtienen y qué reactivo sobra y en qué cantidad? ✓ Ver solución paso a paso 2NH_{4}Cl+Ca(OH)_{2}→2NH_{3}+CaCl_{2}+2H_{2}O. Y la tercera: moles: NH₄Cl 33/53,5 = 0,617; Ca(OH)₂ 33/74,1 = 0,445.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 7.8 de los apuntes) Al calentar NH₄Cl y Ca(OH)₂ se forman NH₃, CaCl₂ y H₂O.",
+"Con 33,0 g de cada sólido, ¿cuántos gramos de NH₃ se obtienen y qué reactivo sobra y en qué…",
+"Moles: NH₄Cl 33/53,5 = 0,617; Ca(OH)₂ 33/74,1 = 0,445."
+]
 },
 {
 "t": "end",
@@ -2043,16 +2375,22 @@ window.REELS = [
 "say": "Vamos con estequiometría de la combustión del propano. Los coeficientes de la reacción ajustada relacionan moles, y los moles se convierten en gramos con la masa molar. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estequiometría de la combustión…",
 "items": [
-"Los coeficientes de la reacción ajustada relacionan moles, y los moles se convierten en gramos…",
+"Los coeficientes de la reacción ajustada relacionan moles, y los moles se…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los coeficientes de la reacción ajustada relacionan moles, y los moles se convierten en gramos con la masa molar. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: los coeficientes de la reacción ajustada relacionan moles, y los moles se convierten en gramos con la masa molar. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Los coeficientes de la reacción ajustada relacionan moles, y los moles se convierten en gramos…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -2082,16 +2420,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de energía de las reacciones químicas (termoquímica). Objetivo: Manejar trabajo, calor, energía interna, entalpía y capacidades caloríficas; aplicar el primer principio a procesos de gases; calcular calores de reacción con entalpías de formación, Hess y Kirchhoff; entender entropía, segundo y tercer principio y energía libre de Gibbs. Trabajo: W=-P_{op}Δ V; en varias etapas el trabajo de expansión es mayor; máximo en infinitas etapas (reversible): W=-∫ PdV=-nRTln(V_{f}/V_{i}) para gas ideal isotermo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si no se puede medir una reacción directamente, se combina con otras cuyas entalpías son conocidas hasta obtener la deseada.",
+"say": "Mira esta figura del tema. Si no se puede medir una reacción directamente, se combina con otras cuyas entalpías son conocidas hasta obtener la deseada."
+},
+{
+"t": "mapa",
+"head": "Energía de las reacciones…",
 "items": [
-"Objetivo: Manejar trabajo, calor, energía interna, entalpía y capacidades caloríficas; aplicar…",
-"Definiciones: estado (valores de las variables), cambio de estado (reversible = infinitas…",
-"Trabajo: W=-P_{op}Δ V; en varias etapas el trabajo de expansión es mayor; máximo en infinitas…"
+"Objetivo: Manejar trabajo, calor, energía interna, entalpía y capacidades…",
+"Definiciones: estado (valores de las variables), cambio de estado (reversible =…",
+"Trabajo: W=-P_{op}Δ V; en varias etapas el trabajo de expansión es mayor…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Manejar trabajo, calor, energía interna, entalpía y capacidades caloríficas; aplicar el primer principio a procesos de gases; calcular calores de reacción con entalpías de formación, Hess y Kirchhoff; entender entropía, segundo y tercer principio y energía libre de Gibbs. La segunda: definiciones: estado (valores de las variables), cambio de estado (reversible = infinitas etapas, infinitamente lento, invertible; irreversible = velocidad finita, el único real), transformaciones isotermas, isobaras, isócoras, adiabáticas; funciones de estado (U, H, S, G: dependen solo del estado, no del camino) frente a magnitudes de transformación (q, W); ecuación de estado relaciona variables (PV = nRT). Y la tercera: trabajo: W=-P_{op}Δ V; en varias etapas el trabajo de expansión es mayor; máximo en infinitas etapas (reversible): W=-∫ PdV=-nRTln(V_{f}/V_{i}) para gas ideal isotermo."
+"say": "La primera idea es esta: objetivo: Manejar trabajo, calor, energía interna, entalpía y capacidades caloríficas; aplicar el primer principio a procesos de gases; calcular calores de reacción con entalpías de formación, Hess y Kirchhoff; entender entropía, segundo y tercer principio y energía libre de Gibbs. La segunda: definiciones: estado (valores de las variables), cambio de estado (reversible = infinitas etapas, infinitamente lento, invertible; irreversible = velocidad finita, el único real), transformaciones isotermas, isobaras, isócoras, adiabáticas; funciones de estado (U, H, S, G: dependen solo del estado, no del camino) frente a magnitudes de transformación (q, W); ecuación de estado relaciona variables (PV = nRT). Y la tercera: trabajo: W=-P_{op}Δ V; en varias etapas el trabajo de expansión es mayor; máximo en infinitas etapas (reversible): W=-∫ PdV=-nRTln(V_{f}/V_{i}) para gas ideal isotermo.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Manejar trabajo, calor, energía interna, entalpía y capacidades caloríficas; aplicar…",
+"Definiciones: estado (valores de las variables), cambio de estado (reversible = infinitas…",
+"Trabajo: W=-P_{op}Δ V; en varias etapas el trabajo de expansión es mayor; máximo en infinitas…"
+]
 },
 {
 "t": "end",
@@ -2121,16 +2473,22 @@ window.REELS = [
 "say": "Vamos con primer principio: energía, calor y trabajo. La energía interna de un sistema solo cambia por calor q o trabajo W: Δ U=q+W (convenio: positivo lo que recibe el sistema). A volumen constante q_{V}=Δ U; a presión constante q_{P}=Δ H, donde H=U+PV."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Primer principio: energía…",
 "items": [
-"La energía interna de un sistema solo cambia por calor q o trabajo W: Δ U=q+W (convenio…",
+"La energía interna de un sistema solo cambia por calor q o trabajo W: Δ U=q+W…",
 "A volumen constante q_{V}=Δ U; a presión constante q_{P}=Δ H, donde H=U+PV.",
 "Casi todas las reacciones ocurren a presión constante, por eso se tabula Δ H."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la energía interna de un sistema solo cambia por calor q o trabajo W: Δ U=q+W (convenio: positivo lo que recibe el sistema). La segunda: A volumen constante q_{V}=Δ U; a presión constante q_{P}=Δ H, donde H=U+PV. Y la tercera: casi todas las reacciones ocurren a presión constante, por eso se tabula Δ H."
+"say": "La primera idea es esta: la energía interna de un sistema solo cambia por calor q o trabajo W: Δ U=q+W (convenio: positivo lo que recibe el sistema). La segunda: A volumen constante q_{V}=Δ U; a presión constante q_{P}=Δ H, donde H=U+PV. Y la tercera: casi todas las reacciones ocurren a presión constante, por eso se tabula Δ H.",
+"_head": "En pocas ideas",
+"_items": [
+"La energía interna de un sistema solo cambia por calor q o trabajo W: Δ U=q+W (convenio…",
+"A volumen constante q_{V}=Δ U; a presión constante q_{P}=Δ H, donde H=U+PV.",
+"Casi todas las reacciones ocurren a presión constante, por eso se tabula Δ H."
+]
 },
 {
 "t": "end",
@@ -2160,16 +2518,22 @@ window.REELS = [
 "say": "Vamos con hess, entropía y espontaneidad. La entalpía es función de estado: Δ H_{r}^{0}=ΣνΔ H_{f}^{0}(prod)-ΣνΔ H_{f}^{0}(reac) (ley de Hess), con Δ H_{f}^{0} de los elementos en su estado estándar igual a 0. Invertir una reacción cambia el signo de Δ H; multiplicarla, la multiplica."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Hess, entropía y espontaneidad",
 "items": [
-"La entalpía es función de estado: Δ H_{r}^{0}=ΣνΔ H_{f}^{0}(prod)-ΣνΔ H_{f}^{0}(reac) (ley de…",
+"La entalpía es función de estado: Δ H_{r}^{0}=ΣνΔ H_{f}^{0}(prod)-ΣνΔ…",
 "Invertir una reacción cambia el signo de Δ H; multiplicarla, la multiplica.",
-"La entropía S mide el desorden: aumenta al pasar de sólido a gas y al aumentar el número de…"
+"La entropía S mide el desorden: aumenta al pasar de sólido a gas y al aumentar…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la entalpía es función de estado: Δ H_{r}^{0}=ΣνΔ H_{f}^{0}(prod)-ΣνΔ H_{f}^{0}(reac) (ley de Hess), con Δ H_{f}^{0} de los elementos en su estado estándar igual a 0. La segunda: invertir una reacción cambia el signo de Δ H; multiplicarla, la multiplica. Y la tercera: la entropía S mide el desorden: aumenta al pasar de sólido a gas y al aumentar el número de moles gaseosos."
+"say": "La primera idea es esta: la entalpía es función de estado: Δ H_{r}^{0}=ΣνΔ H_{f}^{0}(prod)-ΣνΔ H_{f}^{0}(reac) (ley de Hess), con Δ H_{f}^{0} de los elementos en su estado estándar igual a 0. La segunda: invertir una reacción cambia el signo de Δ H; multiplicarla, la multiplica. Y la tercera: la entropía S mide el desorden: aumenta al pasar de sólido a gas y al aumentar el número de moles gaseosos.",
+"_head": "En pocas ideas",
+"_items": [
+"La entalpía es función de estado: Δ H_{r}^{0}=ΣνΔ H_{f}^{0}(prod)-ΣνΔ H_{f}^{0}(reac) (ley de…",
+"Invertir una reacción cambia el signo de Δ H; multiplicarla, la multiplica.",
+"La entropía S mide el desorden: aumenta al pasar de sólido a gas y al aumentar el número de…"
+]
 },
 {
 "t": "end",
@@ -2250,6 +2614,14 @@ window.REELS = [
 "say": "Vamos con cómo calcular Δ H."
 },
 {
+"t": "img",
+"src": "reels-img/t8-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Toda reacción debe subir primero la colina de la energía de activación. Que el balance final sea calor liberado o absorbido depende de dónde queden…",
+"say": "Mira esta figura del tema. Toda reacción debe subir primero la colina de la energía de activación. Que el balance final sea calor liberado o absorbido depende de dónde queden los productos."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -2317,6 +2689,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t8-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2365,16 +2745,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 8.2 de los apuntes) Un mol de gas ideal monoatómico recorre el ciclo: 1 (2 atm, PV = 22,4 atm·L) → 2 (4 atm, PV = 22,4) por la isoterma A; 2 → 3 (4 atm, PV = 44,8) por la isobara B; 3 → 1 por la isócora C. Completa P, V, T de cada estado y q, W, ΔU de cada etapa y del ciclo. ✓ Ver solución paso a paso Estados: 1: 2 atm, 11,2 L, 273 K."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 8.2 de los apuntes) Un mol de gas ideal monoatómico recorre el ciclo: 1 (2…",
-"Completa P, V, T de cada estado y q, W, ΔU de cada etapa y del ciclo. ✓ Ver solución paso a…",
+"Enunciado (Problema 8.2 de los apuntes) Un mol de gas ideal monoatómico recorre…",
+"Completa P, V, T de cada estado y q, W, ΔU de cada etapa y del ciclo. ✓ Ver…",
 "2: 4 atm, 5,6 L, 273 K."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 8.2 de los apuntes) Un mol de gas ideal monoatómico recorre el ciclo: 1 (2 atm, PV = 22,4 atm·L) → 2 (4 atm, PV = 22,4) por la isoterma A; 2 → 3 (4 atm, PV = 44,8) por la isobara B; 3 → 1 por la isócora C. La segunda: completa P, V, T de cada estado y q, W, ΔU de cada etapa y del ciclo. ✓ Ver solución paso a paso Estados: 1: 2 atm, 11,2 L, 273 K. Y la tercera: 2: 4 atm, 5,6 L, 273 K."
+"say": "La primera idea es esta: enunciado (Problema 8.2 de los apuntes) Un mol de gas ideal monoatómico recorre el ciclo: 1 (2 atm, PV = 22,4 atm·L) → 2 (4 atm, PV = 22,4) por la isoterma A; 2 → 3 (4 atm, PV = 44,8) por la isobara B; 3 → 1 por la isócora C. La segunda: completa P, V, T de cada estado y q, W, ΔU de cada etapa y del ciclo. ✓ Ver solución paso a paso Estados: 1: 2 atm, 11,2 L, 273 K. Y la tercera: 2: 4 atm, 5,6 L, 273 K.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 8.2 de los apuntes) Un mol de gas ideal monoatómico recorre el ciclo: 1 (2…",
+"Completa P, V, T de cada estado y q, W, ΔU de cada etapa y del ciclo. ✓ Ver solución paso a…",
+"2: 4 atm, 5,6 L, 273 K."
+]
 },
 {
 "t": "end",
@@ -2404,16 +2790,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de equilibrio químico. Objetivo: Caracterizar el equilibrio (dinámico, espontáneo, independiente del camino, compromiso entalpía-entropía), relacionar ΔG° con K, pasar entre Kp y Kc, aplicar van 't Hoff, Le Chatelier y reacciones acopladas, y resolver cuadros de equilibrio. Un sistema está en equilibrio si sus propiedades no cambian con el tiempo y tampoco cambian al aislarlo (si solo se cumple lo primero es un estado estacionario)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Equilibrio químico",
 "items": [
-"Objetivo: Caracterizar el equilibrio (dinámico, espontáneo, independiente del camino…",
-"Un sistema está en equilibrio si sus propiedades no cambian con el tiempo y tampoco cambian al…",
+"Objetivo: Caracterizar el equilibrio (dinámico, espontáneo, independiente del…",
+"Un sistema está en equilibrio si sus propiedades no cambian con el tiempo y…",
 "Equilibrio mecánico, material (químico y de fases) y térmico."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Caracterizar el equilibrio (dinámico, espontáneo, independiente del camino, compromiso entalpía-entropía), relacionar ΔG° con K, pasar entre Kp y Kc, aplicar van 't Hoff, Le Chatelier y reacciones acopladas, y resolver cuadros de equilibrio. La segunda: un sistema está en equilibrio si sus propiedades no cambian con el tiempo y tampoco cambian al aislarlo (si solo se cumple lo primero es un estado estacionario). Y la tercera: equilibrio mecánico, material (químico y de fases) y térmico."
+"say": "La primera idea es esta: objetivo: Caracterizar el equilibrio (dinámico, espontáneo, independiente del camino, compromiso entalpía-entropía), relacionar ΔG° con K, pasar entre Kp y Kc, aplicar van 't Hoff, Le Chatelier y reacciones acopladas, y resolver cuadros de equilibrio. La segunda: un sistema está en equilibrio si sus propiedades no cambian con el tiempo y tampoco cambian al aislarlo (si solo se cumple lo primero es un estado estacionario). Y la tercera: equilibrio mecánico, material (químico y de fases) y térmico.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Caracterizar el equilibrio (dinámico, espontáneo, independiente del camino…",
+"Un sistema está en equilibrio si sus propiedades no cambian con el tiempo y tampoco cambian al…",
+"Equilibrio mecánico, material (químico y de fases) y térmico."
+]
 },
 {
 "t": "end",
@@ -2443,16 +2843,22 @@ window.REELS = [
 "say": "Vamos con qué dice la constante de equilibrio. En el equilibrio las velocidades directa e inversa se igualan y las concentraciones dejan de cambiar (aunque la reacción no se «para»). Para aA+bBrightleftharpoons cC+dD, K_{c}=([C]^{c}[D]^{d})/([A]^{a}[B]^{b}); los sólidos y líquidos puros no aparecen."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué dice la constante de…",
 "items": [
-"En el equilibrio las velocidades directa e inversa se igualan y las concentraciones dejan de…",
-"Para aA+bBrightleftharpoons cC+dD, K_{c}=([C]^{c}[D]^{d})/([A]^{a}[B]^{b}); los sólidos y…",
+"En el equilibrio las velocidades directa e inversa se igualan y las…",
+"Para aA+bBrightleftharpoons cC+dD, K_{c}=([C]^{c}[D]^{d})/([A]^{a}[B]^{b}); los…",
 "K≫1: predominan los productos; K≪1: los reactivos."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en el equilibrio las velocidades directa e inversa se igualan y las concentraciones dejan de cambiar (aunque la reacción no se «para»). La segunda: para aA+bBrightleftharpoons cC+dD, K_{c}=([C]^{c}[D]^{d})/([A]^{a}[B]^{b}); los sólidos y líquidos puros no aparecen. Y la tercera: K≫1: predominan los productos; K≪1: los reactivos."
+"say": "La primera idea es esta: en el equilibrio las velocidades directa e inversa se igualan y las concentraciones dejan de cambiar (aunque la reacción no se «para»). La segunda: para aA+bBrightleftharpoons cC+dD, K_{c}=([C]^{c}[D]^{d})/([A]^{a}[B]^{b}); los sólidos y líquidos puros no aparecen. Y la tercera: K≫1: predominan los productos; K≪1: los reactivos.",
+"_head": "En pocas ideas",
+"_items": [
+"En el equilibrio las velocidades directa e inversa se igualan y las concentraciones dejan de…",
+"Para aA+bBrightleftharpoons cC+dD, K_{c}=([C]^{c}[D]^{d})/([A]^{a}[B]^{b}); los sólidos y…",
+"K≫1: predominan los productos; K≪1: los reactivos."
+]
 },
 {
 "t": "end",
@@ -2482,16 +2888,30 @@ window.REELS = [
 "say": "Vamos con método ICE y Le Châtelier. Para calcular concentraciones en equilibrio, monta una tabla de tres filas: I nicial, C ambio (con x y los coeficientes) y E quilibrio. Sustituye en K y resuelve la ecuación en x; si K es muy pequeña, puedes suponer x≪ inicial y simplificar (y comprobar después)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: tabla ICE, ley de acción de masas y comprobación.",
+"say": "Mira esta figura del tema. Sube el paso: tabla ICE, ley de acción de masas y comprobación."
+},
+{
+"t": "mapa",
+"head": "Método ICE y Le Châtelier",
 "items": [
-"Para calcular concentraciones en equilibrio, monta una tabla de tres filas: I nicial, C ambio…",
-"Sustituye en K y resuelve la ecuación en x; si K es muy pequeña, puedes suponer x≪ inicial y…",
-"Le Châtelier: si perturbas un equilibrio, este se desplaza para contrarrestar el cambio."
+"Para calcular concentraciones en equilibrio, monta una tabla de tres filas: I…",
+"Sustituye en K y resuelve la ecuación en x; si K es muy pequeña, puedes suponer…",
+"Le Châtelier: si perturbas un equilibrio, este se desplaza para contrarrestar…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para calcular concentraciones en equilibrio, monta una tabla de tres filas: I nicial, C ambio (con x y los coeficientes) y E quilibrio. La segunda: sustituye en K y resuelve la ecuación en x; si K es muy pequeña, puedes suponer x≪ inicial y simplificar (y comprobar después). Y la tercera: le Châtelier: si perturbas un equilibrio, este se desplaza para contrarrestar el cambio."
+"say": "La primera idea es esta: para calcular concentraciones en equilibrio, monta una tabla de tres filas: I nicial, C ambio (con x y los coeficientes) y E quilibrio. La segunda: sustituye en K y resuelve la ecuación en x; si K es muy pequeña, puedes suponer x≪ inicial y simplificar (y comprobar después). Y la tercera: le Châtelier: si perturbas un equilibrio, este se desplaza para contrarrestar el cambio.",
+"_head": "En pocas ideas",
+"_items": [
+"Para calcular concentraciones en equilibrio, monta una tabla de tres filas: I nicial, C ambio…",
+"Sustituye en K y resuelve la ecuación en x; si K es muy pequeña, puedes suponer x≪ inicial y…",
+"Le Châtelier: si perturbas un equilibrio, este se desplaza para contrarrestar el cambio."
+]
 },
 {
 "t": "end",
@@ -2519,6 +2939,14 @@ window.REELS = [
 "d": 6,
 "cap": "Un equilibrio dinámico : la reacción directa y la inversa siguen ocurriendo con la misma velocidad, así que las…",
 "say": "Vamos con qué es el equilibrio. Un equilibrio dinámico : la reacción directa y la inversa siguen ocurriendo con la misma velocidad, así que las concentraciones no cambian."
+},
+{
+"t": "img",
+"src": "reels-img/t9-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se llega al mismo equilibrio partiendo de A o de B. K solo cambia con la temperatura; el cociente Q compara el estado actual con K.",
+"say": "Mira esta figura del tema. Se llega al mismo equilibrio partiendo de A o de B. K solo cambia con la temperatura; el cociente Q compara el estado actual con K."
 },
 {
 "t": "tex",
@@ -2578,6 +3006,14 @@ window.REELS = [
 "d": 6,
 "cap": "Si perturbas un equilibrio, este se desplaza para contrarrestar la perturbación.",
 "say": "Vamos con principio de Le Châtelier. Si perturbas un equilibrio, este se desplaza para contrarrestar la perturbación."
+},
+{
+"t": "img",
+"src": "reels-img/t9-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Subir la presión favorece el lado con menos moles de gas (aquí, 2 frente a 4). Calentar favorece el sentido endotérmico, que es el inverso de la…",
+"say": "Mira esta figura del tema. Subir la presión favorece el lado con menos moles de gas (aquí, 2 frente a 4). Calentar favorece el sentido endotérmico, que es el inverso de la síntesis."
 },
 {
 "t": "steps",
@@ -2668,16 +3104,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de equilibrio de fases y disoluciones. Objetivo: Leer diagramas de fases (líneas, punto triple, punto crítico), aplicar la regla de las fases, Clapeyron y Clausius-Clapeyron, las leyes de Raoult y Henry, las propiedades coligativas y los diagramas de mezclas (destilación, azeótropos, eutécticos). Una fase es estable cuando tiene la menor G a esa P y T; la temperatura de transición es donde se igualan (grafito/diamante: 3 kJ/mol, pero cinética lentísima)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sobre una línea hay equilibrio entre dos fases; en el punto triple, las tres. El hielo funde al aumentar la presión porque el agua líquida es más…",
+"say": "Mira esta figura del tema. Sobre una línea hay equilibrio entre dos fases; en el punto triple, las tres. El hielo funde al aumentar la presión porque el agua líquida es más densa."
+},
+{
+"t": "mapa",
+"head": "Equilibrio de fases y…",
 "items": [
-"Objetivo: Leer diagramas de fases (líneas, punto triple, punto crítico), aplicar la regla de…",
-"Una fase es estable cuando tiene la menor G a esa P y T; la temperatura de transición es donde…",
-"Diagrama de fases de una sustancia pura: regiones sólido/líquido/gas; líneas frontera (presión…"
+"Objetivo: Leer diagramas de fases (líneas, punto triple, punto crítico)…",
+"Una fase es estable cuando tiene la menor G a esa P y T; la temperatura de…",
+"Diagrama de fases de una sustancia pura: regiones sólido/líquido/gas; líneas…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Leer diagramas de fases (líneas, punto triple, punto crítico), aplicar la regla de las fases, Clapeyron y Clausius-Clapeyron, las leyes de Raoult y Henry, las propiedades coligativas y los diagramas de mezclas (destilación, azeótropos, eutécticos). La segunda: una fase es estable cuando tiene la menor G a esa P y T; la temperatura de transición es donde se igualan (grafito/diamante: 3 kJ/mol, pero cinética lentísima). Y la tercera: diagrama de fases de una sustancia pura: regiones sólido/líquido/gas; líneas frontera (presión de vapor del líquido y del sólido, fusión); punto triple (agua: 273,16 K y 4,58 mmHg); punto crítico (por encima de T_c no hay líquido: fluido supercrítico); punto de ebullición normal (P_vap = 1 atm) y de fusión normal."
+"say": "La primera idea es esta: objetivo: Leer diagramas de fases (líneas, punto triple, punto crítico), aplicar la regla de las fases, Clapeyron y Clausius-Clapeyron, las leyes de Raoult y Henry, las propiedades coligativas y los diagramas de mezclas (destilación, azeótropos, eutécticos). La segunda: una fase es estable cuando tiene la menor G a esa P y T; la temperatura de transición es donde se igualan (grafito/diamante: 3 kJ/mol, pero cinética lentísima). Y la tercera: diagrama de fases de una sustancia pura: regiones sólido/líquido/gas; líneas frontera (presión de vapor del líquido y del sólido, fusión); punto triple (agua: 273,16 K y 4,58 mmHg); punto crítico (por encima de T_c no hay líquido: fluido supercrítico); punto de ebullición normal (P_vap = 1 atm) y de fusión normal.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Leer diagramas de fases (líneas, punto triple, punto crítico), aplicar la regla de…",
+"Una fase es estable cuando tiene la menor G a esa P y T; la temperatura de transición es donde…",
+"Diagrama de fases de una sustancia pura: regiones sólido/líquido/gas; líneas frontera (presión…"
+]
 },
 {
 "t": "end",
@@ -2707,16 +3157,30 @@ window.REELS = [
 "say": "Vamos con regla de las fases y diagramas. Un diagrama de fases muestra qué fase es estable a cada P y T. Sobre una curva coexisten dos fases (L=1, un grado de libertad); en el punto triple, tres (L=0)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Regla de las fases y diagramas",
 "items": [
 "Un diagrama de fases muestra qué fase es estable a cada P y T.",
-"Sobre una curva coexisten dos fases (L=1, un grado de libertad); en el punto triple, tres…",
-"La regla L=C-F+2 cuenta cuántas variables puedes variar libremente sin cambiar el número de…"
+"Sobre una curva coexisten dos fases (L=1, un grado de libertad); en el punto…",
+"La regla L=C-F+2 cuenta cuántas variables puedes variar libremente sin cambiar…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un diagrama de fases muestra qué fase es estable a cada P y T. La segunda: sobre una curva coexisten dos fases (L=1, un grado de libertad); en el punto triple, tres (L=0). Y la tercera: la regla L=C-F+2 cuenta cuántas variables puedes variar libremente sin cambiar el número de fases."
+"say": "La primera idea es esta: un diagrama de fases muestra qué fase es estable a cada P y T. La segunda: sobre una curva coexisten dos fases (L=1, un grado de libertad); en el punto triple, tres (L=0). Y la tercera: la regla L=C-F+2 cuenta cuántas variables puedes variar libremente sin cambiar el número de fases.",
+"_head": "En pocas ideas",
+"_items": [
+"Un diagrama de fases muestra qué fase es estable a cada P y T.",
+"Sobre una curva coexisten dos fases (L=1, un grado de libertad); en el punto triple, tres…",
+"La regla L=C-F+2 cuenta cuántas variables puedes variar libremente sin cambiar el número de…"
+]
 },
 {
 "t": "end",
@@ -2746,16 +3210,22 @@ window.REELS = [
 "say": "Vamos con disoluciones: Raoult y propiedades coligativas. Raoult: en una disolución ideal, la presión parcial de cada componente es P_{i}=χ_{i}P_{i}^{*}. El vapor está enriquecido en el más volátil."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Disoluciones: Raoult y…",
 "items": [
-"Raoult: en una disolución ideal, la presión parcial de cada componente es P_{i}=χ_{i}P_{i}^{*}.",
+"Raoult: en una disolución ideal, la presión parcial de cada componente es…",
 "El vapor está enriquecido en el más volátil .",
 "Un soluto no volátil rebaja la presión de vapor."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: raoult: en una disolución ideal, la presión parcial de cada componente es P_{i}=χ_{i}P_{i}^{*}. La segunda: el vapor está enriquecido en el más volátil. Y la tercera: un soluto no volátil rebaja la presión de vapor."
+"say": "La primera idea es esta: raoult: en una disolución ideal, la presión parcial de cada componente es P_{i}=χ_{i}P_{i}^{*}. La segunda: el vapor está enriquecido en el más volátil. Y la tercera: un soluto no volátil rebaja la presión de vapor.",
+"_head": "En pocas ideas",
+"_items": [
+"Raoult: en una disolución ideal, la presión parcial de cada componente es P_{i}=χ_{i}P_{i}^{*}.",
+"El vapor está enriquecido en el más volátil .",
+"Un soluto no volátil rebaja la presión de vapor."
+]
 },
 {
 "t": "end",
@@ -2820,6 +3290,14 @@ window.REELS = [
 "d": 6,
 "cap": "Un soluto no volátil reduce la presión de vapor .",
 "say": "Vamos con ley de Raoult y propiedades coligativas. Un soluto no volátil reduce la presión de vapor."
+},
+{
+"t": "img",
+"src": "reels-img/t10-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La curva de la disolución está más baja, así que necesita más temperatura para igualar la presión exterior: T_eb′ > T_eb.",
+"say": "Mira esta figura del tema. La curva de la disolución está más baja, así que necesita más temperatura para igualar la presión exterior: T_eb′ > T_eb."
 },
 {
 "t": "tex",
@@ -2930,16 +3408,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 10.11 y 10.14 de los apuntes) a) Etanol (P* = 44,5 mmHg) y metanol (P* = 88,7 mmHg) a 20 °C: 60 g de etanol + 40 g de metanol. P_{Et}=0,51·44,5=22,7 mmHg; P_{Me}=0,49·88,7=43,4 mmHg; P=66,1 mmHg."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 10.11 y 10.14 de los apuntes) a) Etanol (P* = 44,5 mmHg) y metanol (P* =…",
-"Fracciones molares, presiones parciales, total y composición del vapor. b) El agua del mar…",
+"Enunciado (Problemas 10.11 y 10.14 de los apuntes) a) Etanol (P* = 44,5 mmHg) y…",
+"Fracciones molares, presiones parciales, total y composición del vapor. b) El…",
 "P_{Et}=0,51·44,5=22,7 mmHg; P_{Me}=0,49·88,7=43,4 mmHg; P=66,1 mmHg."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 10.11 y 10.14 de los apuntes) a) Etanol (P* = 44,5 mmHg) y metanol (P* = 88,7 mmHg) a 20 °C: 60 g de etanol + 40 g de metanol. La segunda: fracciones molares, presiones parciales, total y composición del vapor. b) El agua del mar congela a −2,30 °C (K_{f}=1,86); presión osmótica de la sangre de un pez isotónico a 20 °C. ✓ Ver solución paso a paso a) Moles: etanol 60/46 = 1,304; metanol 40/32 = 1,25; χ_{Et}=0,51, χ_{Me}=0,49. Y la tercera: p_{Et}=0,51·44,5=22,7 mmHg; P_{Me}=0,49·88,7=43,4 mmHg; P=66,1 mmHg."
+"say": "La primera idea es esta: enunciado (Problemas 10.11 y 10.14 de los apuntes) a) Etanol (P* = 44,5 mmHg) y metanol (P* = 88,7 mmHg) a 20 °C: 60 g de etanol + 40 g de metanol. La segunda: fracciones molares, presiones parciales, total y composición del vapor. b) El agua del mar congela a −2,30 °C (K_{f}=1,86); presión osmótica de la sangre de un pez isotónico a 20 °C. ✓ Ver solución paso a paso a) Moles: etanol 60/46 = 1,304; metanol 40/32 = 1,25; χ_{Et}=0,51, χ_{Me}=0,49. Y la tercera: p_{Et}=0,51·44,5=22,7 mmHg; P_{Me}=0,49·88,7=43,4 mmHg; P=66,1 mmHg.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 10.11 y 10.14 de los apuntes) a) Etanol (P* = 44,5 mmHg) y metanol (P* =…",
+"Fracciones molares, presiones parciales, total y composición del vapor. b) El agua del mar…",
+"P_{Et}=0,51·44,5=22,7 mmHg; P_{Me}=0,49·88,7=43,4 mmHg; P=66,1 mmHg."
+]
 },
 {
 "t": "end",
@@ -2969,16 +3453,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de complementos de la guía docente: cinética, ácido-base, redox y pila Daniell. Objetivo: Cubrir los temas 7, 9, 10 y 12 de la guía docente que no están en los apuntes del profesor pero sí en el programa y en las prácticas: velocidad de reacción, pH, pilas y ecuación de Nernst, reactividad orgánica. Cinética: velocidad v=-1/a(d[A])/dt=k[A]^{m}[B]^{n} (órdenes experimentales); orden 1: [A]=[A]_{0}e^{-kt}, t_{1/2}=ln2/k; orden 2: 1/[A]=1/[A]_{0}+kt."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Complementos de la guía…",
 "items": [
-"Objetivo: Cubrir los temas 7, 9, 10 y 12 de la guía docente que no están en los apuntes del…",
-"Cinética: velocidad v=-1/a(d[A])/dt=k[A]^{m}[B]^{n} (órdenes experimentales); orden 1…",
+"Objetivo: Cubrir los temas 7, 9, 10 y 12 de la guía docente que no están en los…",
+"Cinética: velocidad v=-1/a(d[A])/dt=k[A]^{m}[B]^{n} (órdenes experimentales)…",
 "Arrhenius k=Ae^{-E_{a}/RT}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Cubrir los temas 7, 9, 10 y 12 de la guía docente que no están en los apuntes del profesor pero sí en el programa y en las prácticas: velocidad de reacción, pH, pilas y ecuación de Nernst, reactividad orgánica. La segunda: cinética: velocidad v=-1/a(d[A])/dt=k[A]^{m}[B]^{n} (órdenes experimentales); orden 1: [A]=[A]_{0}e^{-kt}, t_{1/2}=ln2/k; orden 2: 1/[A]=1/[A]_{0}+kt. Y la tercera: arrhenius k=Ae^{-E_{a}/RT}."
+"say": "La primera idea es esta: objetivo: Cubrir los temas 7, 9, 10 y 12 de la guía docente que no están en los apuntes del profesor pero sí en el programa y en las prácticas: velocidad de reacción, pH, pilas y ecuación de Nernst, reactividad orgánica. La segunda: cinética: velocidad v=-1/a(d[A])/dt=k[A]^{m}[B]^{n} (órdenes experimentales); orden 1: [A]=[A]_{0}e^{-kt}, t_{1/2}=ln2/k; orden 2: 1/[A]=1/[A]_{0}+kt. Y la tercera: arrhenius k=Ae^{-E_{a}/RT}.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Cubrir los temas 7, 9, 10 y 12 de la guía docente que no están en los apuntes del…",
+"Cinética: velocidad v=-1/a(d[A])/dt=k[A]^{m}[B]^{n} (órdenes experimentales); orden 1…",
+"Arrhenius k=Ae^{-E_{a}/RT}."
+]
 },
 {
 "t": "end",
@@ -3008,16 +3498,22 @@ window.REELS = [
 "say": "Vamos con cinética: qué tan rápido, no hacia dónde. La cinética estudia la velocidad; la termodinámica, si la reacción es posible. La velocidad sigue una ley experimental v=k[A]^{m}[B]^{n}, cuyos órdenes no son los coeficientes estequiométricos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cinética: qué tan rápido, no…",
 "items": [
 "La cinética estudia la velocidad ; la termodinámica, si la reacción es posible.",
-"La velocidad sigue una ley experimental v=k[A]^{m}[B]^{n}, cuyos órdenes no son los…",
+"La velocidad sigue una ley experimental v=k[A]^{m}[B]^{n}, cuyos órdenes no son…",
 "Para orden 1: ln[A]=ln[A]_{0}-kt y t_{1/2}=ln2/k (constante)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la cinética estudia la velocidad; la termodinámica, si la reacción es posible. La segunda: la velocidad sigue una ley experimental v=k[A]^{m}[B]^{n}, cuyos órdenes no son los coeficientes estequiométricos. Y la tercera: para orden 1: ln[A]=ln[A]_{0}-kt y t_{1/2}=ln2/k (constante)."
+"say": "La primera idea es esta: la cinética estudia la velocidad; la termodinámica, si la reacción es posible. La segunda: la velocidad sigue una ley experimental v=k[A]^{m}[B]^{n}, cuyos órdenes no son los coeficientes estequiométricos. Y la tercera: para orden 1: ln[A]=ln[A]_{0}-kt y t_{1/2}=ln2/k (constante).",
+"_head": "En pocas ideas",
+"_items": [
+"La cinética estudia la velocidad ; la termodinámica, si la reacción es posible.",
+"La velocidad sigue una ley experimental v=k[A]^{m}[B]^{n}, cuyos órdenes no son los…",
+"Para orden 1: ln[A]=ln[A]_{0}-kt y t_{1/2}=ln2/k (constante)."
+]
 },
 {
 "t": "end",
@@ -3047,8 +3543,8 @@ window.REELS = [
 "say": "Vamos con ácido-base y redox. pH: =-log[H^{+}]. Ácido débil: [H^{+}]=√(K_{a}C) si está poco disociado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ácido-base y redox",
 "items": [
 "pH: =-log[H^{+}].",
 "Ácido fuerte: [H^{+}]=C.",
@@ -3056,7 +3552,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: pH: =-log[H^{+}]. La segunda: ácido fuerte: [H^{+}]=C. Y la tercera: ácido débil: [H^{+}]=√(K_{a}C) si está poco disociado."
+"say": "La primera idea es esta: pH: =-log[H^{+}]. La segunda: ácido fuerte: [H^{+}]=C. Y la tercera: ácido débil: [H^{+}]=√(K_{a}C) si está poco disociado.",
+"_head": "En pocas ideas",
+"_items": [
+"pH: =-log[H^{+}].",
+"Ácido fuerte: [H^{+}]=C.",
+"Ácido débil: [H^{+}]=√(K_{a}C) si está poco disociado."
+]
 },
 {
 "t": "end",
@@ -3137,6 +3639,14 @@ window.REELS = [
 "say": "Vamos con ácidos y bases."
 },
 {
+"t": "img",
+"src": "reels-img/t11-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cerca del punto de equivalencia unas gotas bastan para cambiar varias unidades de pH; un indicador que vire dentro del salto marca el final.",
+"say": "Mira esta figura del tema. Cerca del punto de equivalencia unas gotas bastan para cambiar varias unidades de pH; un indicador que vire dentro del salto marca el final."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -3202,6 +3712,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con redox y pilas."
+},
+{
+"t": "img",
+"src": "reels-img/t11-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El zinc, con menor potencial de reducción, se oxida; los electrones recorren el circuito externo y los iones del puente salino mantienen la…",
+"say": "Mira esta figura del tema. El zinc, con menor potencial de reducción, se oxida; los electrones recorren el circuito externo y los iones del puente salino mantienen la neutralidad."
 },
 {
 "t": "tex",
@@ -3302,16 +3820,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Práctica 2, pila Daniell) Calcula el potencial teórico de la pila Zn|ZnSO₄ 0,1 M‖CuSO₄ 0,002 M|Cu y de la pila con CuSO₄ 0,1 M. Explica la variación con la concentración y qué pasa al quitar el puente salino. ✓ Ver solución paso a paso E^{0}=0,34-(-0,76)=1,10 V; n = 2."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Práctica 2, pila Daniell) Calcula el potencial teórico de la pila Zn|ZnSO₄ 0,1…",
-"Explica la variación con la concentración y qué pasa al quitar el puente salino. ✓ Ver…",
+"Enunciado (Práctica 2, pila Daniell) Calcula el potencial teórico de la pila…",
+"Explica la variación con la concentración y qué pasa al quitar el puente…",
 "Con Cu²⁺ 0,002 M: E=1,10-0,059/2log0,1/0,002=1,10-0,0295·1,70= 1,05 V ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Práctica 2, pila Daniell) Calcula el potencial teórico de la pila Zn|ZnSO₄ 0,1 M‖CuSO₄ 0,002 M|Cu y de la pila con CuSO₄ 0,1 M. La segunda: explica la variación con la concentración y qué pasa al quitar el puente salino. ✓ Ver solución paso a paso E^{0}=0,34-(-0,76)=1,10 V; n = 2. Y la tercera: con Cu²⁺ 0,002 M: E=1,10-0,059/2log0,1/0,002=1,10-0,0295·1,70= 1,05 V."
+"say": "La primera idea es esta: enunciado (Práctica 2, pila Daniell) Calcula el potencial teórico de la pila Zn|ZnSO₄ 0,1 M‖CuSO₄ 0,002 M|Cu y de la pila con CuSO₄ 0,1 M. La segunda: explica la variación con la concentración y qué pasa al quitar el puente salino. ✓ Ver solución paso a paso E^{0}=0,34-(-0,76)=1,10 V; n = 2. Y la tercera: con Cu²⁺ 0,002 M: E=1,10-0,059/2log0,1/0,002=1,10-0,0295·1,70= 1,05 V.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Práctica 2, pila Daniell) Calcula el potencial teórico de la pila Zn|ZnSO₄ 0,1…",
+"Explica la variación con la concentración y qué pasa al quitar el puente salino. ✓ Ver…",
+"Con Cu²⁺ 0,002 M: E=1,10-0,059/2log0,1/0,002=1,10-0,0295·1,70= 1,05 V ."
+]
 },
 {
 "t": "end",
@@ -3341,16 +3873,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de cinética química. Objetivo: definir velocidad de reacción, obtener la ecuación de velocidad a partir de datos experimentales, integrar los órdenes 0, 1 y 2, y manejar la ecuación de Arrhenius y el papel del catalizador. Es el tema 7 del temario oficial."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cinética química",
 "items": [
-"Objetivo: definir velocidad de reacción, obtener la ecuación de velocidad a partir de datos…",
+"Objetivo: definir velocidad de reacción, obtener la ecuación de velocidad a…",
 "Es el tema 7 del temario oficial.",
-"La termodinámica dice si una reacción puede ocurrir; la cinética, a qué velocidad ."
+"La termodinámica dice si una reacción puede ocurrir; la cinética, a qué…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: definir velocidad de reacción, obtener la ecuación de velocidad a partir de datos experimentales, integrar los órdenes 0, 1 y 2, y manejar la ecuación de Arrhenius y el papel del catalizador. La segunda: es el tema 7 del temario oficial. Y la tercera: la termodinámica dice si una reacción puede ocurrir; la cinética, a qué velocidad."
+"say": "La primera idea es esta: objetivo: definir velocidad de reacción, obtener la ecuación de velocidad a partir de datos experimentales, integrar los órdenes 0, 1 y 2, y manejar la ecuación de Arrhenius y el papel del catalizador. La segunda: es el tema 7 del temario oficial. Y la tercera: la termodinámica dice si una reacción puede ocurrir; la cinética, a qué velocidad.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: definir velocidad de reacción, obtener la ecuación de velocidad a partir de datos…",
+"Es el tema 7 del temario oficial.",
+"La termodinámica dice si una reacción puede ocurrir; la cinética, a qué velocidad ."
+]
 },
 {
 "t": "end",
@@ -3484,15 +4022,20 @@ window.REELS = [
 "say": "Vamos con leyes de velocidad integradas. El orden 1 es el único cuya semivida no depende de la concentración inicial. Si en una tabla ves que el tiempo en caer a la mitad es siempre el mismo, es de primer orden sin más comprobaciones."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Leyes de velocidad integradas",
 "items": [
-"El procedimiento para identificar el orden a partir de datos de concentración frente al tiempo…",
+"El procedimiento para identificar el orden a partir de datos de concentración…",
 "Es exactamente lo que se hace en la práctica de laboratorio."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el procedimiento para identificar el orden a partir de datos de concentración frente al tiempo es probar las tres representaciones y quedarse con la que dé una recta. La segunda: es exactamente lo que se hace en la práctica de laboratorio."
+"say": "La primera idea es esta: el procedimiento para identificar el orden a partir de datos de concentración frente al tiempo es probar las tres representaciones y quedarse con la que dé una recta. La segunda: es exactamente lo que se hace en la práctica de laboratorio.",
+"_head": "En pocas ideas",
+"_items": [
+"El procedimiento para identificar el orden a partir de datos de concentración frente al tiempo…",
+"Es exactamente lo que se hace en la práctica de laboratorio."
+]
 },
 {
 "t": "end",
@@ -3654,16 +4197,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de reacciones ácido-base. Objetivo: manejar las tres definiciones de ácido y base, calcular el pH de ácidos y bases fuertes y débiles, entender la hidrólisis de sales, las disoluciones reguladoras y las valoraciones. Es el tema 9 del temario oficial."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Reacciones ácido-base",
 "items": [
-"Objetivo: manejar las tres definiciones de ácido y base, calcular el pH de ácidos y bases…",
+"Objetivo: manejar las tres definiciones de ácido y base, calcular el pH de…",
 "Es el tema 9 del temario oficial.",
 "Arrhenius: ácido da H⁺, base da OH⁻ (solo en agua)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: manejar las tres definiciones de ácido y base, calcular el pH de ácidos y bases fuertes y débiles, entender la hidrólisis de sales, las disoluciones reguladoras y las valoraciones. La segunda: es el tema 9 del temario oficial. Y la tercera: arrhenius: ácido da H⁺, base da OH⁻ (solo en agua)."
+"say": "La primera idea es esta: objetivo: manejar las tres definiciones de ácido y base, calcular el pH de ácidos y bases fuertes y débiles, entender la hidrólisis de sales, las disoluciones reguladoras y las valoraciones. La segunda: es el tema 9 del temario oficial. Y la tercera: arrhenius: ácido da H⁺, base da OH⁻ (solo en agua).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: manejar las tres definiciones de ácido y base, calcular el pH de ácidos y bases…",
+"Es el tema 9 del temario oficial.",
+"Arrhenius: ácido da H⁺, base da OH⁻ (solo en agua)."
+]
 },
 {
 "t": "end",
@@ -3693,16 +4242,22 @@ window.REELS = [
 "say": "Vamos con el error del punto de equivalencia. Mucha gente da por hecho que en el punto de equivalencia el pH es 7. Solo es cierto en una valoración de ácido fuerte con base fuerte, porque la sal que queda es neutra."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El error del punto de…",
 "items": [
 "Mucha gente da por hecho que en el punto de equivalencia el pH es 7.",
-"Solo es cierto en una valoración de ácido fuerte con base fuerte , porque la sal que queda es…",
-"La razón es la hidrólisis : el ion que proviene del componente débil reacciona con el agua y…"
+"Solo es cierto en una valoración de ácido fuerte con base fuerte , porque la…",
+"La razón es la hidrólisis : el ion que proviene del componente débil reacciona…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: mucha gente da por hecho que en el punto de equivalencia el pH es 7. La segunda: solo es cierto en una valoración de ácido fuerte con base fuerte, porque la sal que queda es neutra. Y la tercera: la razón es la hidrólisis : el ion que proviene del componente débil reacciona con el agua y desplaza el pH."
+"say": "La primera idea es esta: mucha gente da por hecho que en el punto de equivalencia el pH es 7. La segunda: solo es cierto en una valoración de ácido fuerte con base fuerte, porque la sal que queda es neutra. Y la tercera: la razón es la hidrólisis : el ion que proviene del componente débil reacciona con el agua y desplaza el pH.",
+"_head": "En pocas ideas",
+"_items": [
+"Mucha gente da por hecho que en el punto de equivalencia el pH es 7.",
+"Solo es cierto en una valoración de ácido fuerte con base fuerte , porque la sal que queda es…",
+"La razón es la hidrólisis : el ion que proviene del componente débil reacciona con el agua y…"
+]
 },
 {
 "t": "text",
@@ -3896,16 +4451,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de reacciones redox y electroquímica. Objetivo: asignar números de oxidación, ajustar reacciones redox por el método del ion-electrón en medio ácido y básico, montar una pila, calcular su fem y aplicar las leyes de Faraday. Es el tema 10 del temario oficial."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Reacciones redox y…",
 "items": [
-"Objetivo: asignar números de oxidación, ajustar reacciones redox por el método del…",
+"Objetivo: asignar números de oxidación, ajustar reacciones redox por el método…",
 "Es el tema 10 del temario oficial.",
 "Una reacción redox es una transferencia de electrones."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: asignar números de oxidación, ajustar reacciones redox por el método del ion-electrón en medio ácido y básico, montar una pila, calcular su fem y aplicar las leyes de Faraday. La segunda: es el tema 10 del temario oficial. Y la tercera: una reacción redox es una transferencia de electrones."
+"say": "La primera idea es esta: objetivo: asignar números de oxidación, ajustar reacciones redox por el método del ion-electrón en medio ácido y básico, montar una pila, calcular su fem y aplicar las leyes de Faraday. La segunda: es el tema 10 del temario oficial. Y la tercera: una reacción redox es una transferencia de electrones.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: asignar números de oxidación, ajustar reacciones redox por el método del…",
+"Es el tema 10 del temario oficial.",
+"Una reacción redox es una transferencia de electrones."
+]
 },
 {
 "t": "end",
@@ -3983,15 +4544,20 @@ window.REELS = [
 "say": "Vamos con ánodo y cátodo: cómo no confundirse. Lo que nunca cambia: ánodo-oxidación, cátodo-reducción. Las dos palabras que empiezan por vocal van juntas, y las dos que empiezan por consonante también."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ánodo y cátodo: cómo no…",
 "items": [
-"En una pila (galvánica, espontánea) el ánodo es el negativo y el cátodo el positivo.",
-"En una electrólisis (forzada) los signos se invierten, aunque las definiciones no: el ánodo…"
+"En una pila (galvánica, espontánea) el ánodo es el negativo y el cátodo el…",
+"En una electrólisis (forzada) los signos se invierten, aunque las definiciones…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en una pila (galvánica, espontánea) el ánodo es el negativo y el cátodo el positivo. La segunda: en una electrólisis (forzada) los signos se invierten, aunque las definiciones no: el ánodo sigue siendo donde se oxida."
+"say": "La primera idea es esta: en una pila (galvánica, espontánea) el ánodo es el negativo y el cátodo el positivo. La segunda: en una electrólisis (forzada) los signos se invierten, aunque las definiciones no: el ánodo sigue siendo donde se oxida.",
+"_head": "En pocas ideas",
+"_items": [
+"En una pila (galvánica, espontánea) el ánodo es el negativo y el cátodo el positivo.",
+"En una electrólisis (forzada) los signos se invierten, aunque las definiciones no: el ánodo…"
+]
 },
 {
 "t": "end",
@@ -4074,15 +4640,20 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. A la izquierda el ánodo, a la derecha el cátodo; la doble barra es el puente salino. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La pila y su notación",
 "items": [
-"Una pila separa las dos semirreacciones en dos compartimentos unidos por un puente salino …",
-"A la izquierda el ánodo, a la derecha el cátodo; la doble barra es el puente salino."
+"Una pila separa las dos semirreacciones en dos compartimentos unidos por un…",
+"A la izquierda el ánodo, a la derecha el cátodo; la doble barra es el puente…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una pila separa las dos semirreacciones en dos compartimentos unidos por un puente salino, que cierra el circuito iónico y mantiene la neutralidad de cada disolución. La segunda: A la izquierda el ánodo, a la derecha el cátodo; la doble barra es el puente salino."
+"say": "La primera idea es esta: una pila separa las dos semirreacciones en dos compartimentos unidos por un puente salino, que cierra el circuito iónico y mantiene la neutralidad de cada disolución. La segunda: A la izquierda el ánodo, a la derecha el cátodo; la doble barra es el puente salino.",
+"_head": "En pocas ideas",
+"_items": [
+"Una pila separa las dos semirreacciones en dos compartimentos unidos por un puente salino …",
+"A la izquierda el ánodo, a la derecha el cátodo; la doble barra es el puente salino."
+]
 },
 {
 "t": "text",
@@ -4210,16 +4781,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de reactividad de las funciones orgánicas. Objetivo: reconocer los grupos funcionales, nombrar los compuestos principales y conocer la reactividad característica de cada familia. Es el tema 12 del temario oficial, que completa la formulación del tema 5."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Reactividad de las funciones…",
 "items": [
-"Objetivo: reconocer los grupos funcionales, nombrar los compuestos principales y conocer la…",
+"Objetivo: reconocer los grupos funcionales, nombrar los compuestos principales…",
 "Es el tema 12 del temario oficial, que completa la formulación del tema 5.",
-"La química del carbono se organiza por grupos funcionales : el esqueleto de carbonos aporta…"
+"La química del carbono se organiza por grupos funcionales : el esqueleto de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: reconocer los grupos funcionales, nombrar los compuestos principales y conocer la reactividad característica de cada familia. La segunda: es el tema 12 del temario oficial, que completa la formulación del tema 5. Y la tercera: la química del carbono se organiza por grupos funcionales : el esqueleto de carbonos aporta poco y es el grupo el que decide cómo reacciona la molécula."
+"say": "La primera idea es esta: objetivo: reconocer los grupos funcionales, nombrar los compuestos principales y conocer la reactividad característica de cada familia. La segunda: es el tema 12 del temario oficial, que completa la formulación del tema 5. Y la tercera: la química del carbono se organiza por grupos funcionales : el esqueleto de carbonos aporta poco y es el grupo el que decide cómo reacciona la molécula.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: reconocer los grupos funcionales, nombrar los compuestos principales y conocer la…",
+"Es el tema 12 del temario oficial, que completa la formulación del tema 5.",
+"La química del carbono se organiza por grupos funcionales : el esqueleto de carbonos aporta…"
+]
 },
 {
 "t": "end",

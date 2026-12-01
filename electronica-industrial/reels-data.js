@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de introducción a la electrónica. Objetivo: Situar la electrónica analógica y digital, repasar los conceptos de circuito necesarios (divisores, Thévenin, carga) y entender los semiconductores, el dopado y la unión PN. La electrónica trabaja con señales que llevan información."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un átomo con un electrón de más aporta un portador libre (N); uno con uno de menos deja un hueco que se comporta como carga positiva (P).",
+"say": "Mira esta figura del tema. Un átomo con un electrón de más aporta un portador libre (N); uno con uno de menos deja un hueco que se comporta como carga positiva (P)."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,30 @@ window.REELS = [
 "say": "Vamos con los semiconductores en dos ideas. El silicio puro conduce poco. Se le dopa : con átomos pentavalentes (fósforo) sobran electrones libres → tipo N; con trivalentes (boro) faltan electrones, es decir, sobran huecos → tipo P."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Electrones y huecos se recombinan en la unión y dejan iones fijos que crean un campo eléctrico opuesto a seguir difundiendo.",
+"say": "Mira esta figura del tema. Electrones y huecos se recombinan en la unión y dejan iones fijos que crean un campo eléctrico opuesto a seguir difundiendo."
+},
+{
+"t": "mapa",
+"head": "Los semiconductores en dos ideas",
 "items": [
 "El silicio puro conduce poco.",
-"Se le dopa : con átomos pentavalentes (fósforo) sobran electrones libres → tipo N ; con…",
-"Ambos tipos son eléctricamente neutros ; solo cambia qué portador es mayoritario."
+"Se le dopa : con átomos pentavalentes (fósforo) sobran electrones libres → tipo…",
+"Ambos tipos son eléctricamente neutros ; solo cambia qué portador es…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el silicio puro conduce poco. La segunda: se le dopa : con átomos pentavalentes (fósforo) sobran electrones libres → tipo N; con trivalentes (boro) faltan electrones, es decir, sobran huecos → tipo P. Y la tercera: ambos tipos son eléctricamente neutros; solo cambia qué portador es mayoritario."
+"say": "La primera idea es esta: el silicio puro conduce poco. La segunda: se le dopa : con átomos pentavalentes (fósforo) sobran electrones libres → tipo N; con trivalentes (boro) faltan electrones, es decir, sobran huecos → tipo P. Y la tercera: ambos tipos son eléctricamente neutros; solo cambia qué portador es mayoritario.",
+"_head": "En pocas ideas",
+"_items": [
+"El silicio puro conduce poco.",
+"Se le dopa : con átomos pentavalentes (fósforo) sobran electrones libres → tipo N ; con…",
+"Ambos tipos son eléctricamente neutros ; solo cambia qué portador es mayoritario."
+]
 },
 {
 "t": "end",
@@ -95,16 +117,30 @@ window.REELS = [
 "say": "Vamos con dos herramientas que usarás en todo el curso. Divisor de tensión: dos resistencias en serie reparten la tensión en proporción a su valor, V_{x}=VR_{x}/Σ R, pero solo si no se saca corriente. Si conectas una carga, esta queda en paralelo con una de las resistencias y la tensión baja ( efecto de carga )."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Dos herramientas que usarás en…",
 "items": [
-"Divisor de tensión: dos resistencias en serie reparten la tensión en proporción a su valor…",
-"Si conectas una carga, esta queda en paralelo con una de las resistencias y la tensión baja (…",
-"Thévenin resume cualquier red lineal vista desde dos bornes como una fuente V_{th} en serie…"
+"Divisor de tensión: dos resistencias en serie reparten la tensión en proporción…",
+"Si conectas una carga, esta queda en paralelo con una de las resistencias y la…",
+"Thévenin resume cualquier red lineal vista desde dos bornes como una fuente…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: divisor de tensión: dos resistencias en serie reparten la tensión en proporción a su valor, V_{x}=VR_{x}/Σ R, pero solo si no se saca corriente. La segunda: si conectas una carga, esta queda en paralelo con una de las resistencias y la tensión baja ( efecto de carga ). Y la tercera: thévenin resume cualquier red lineal vista desde dos bornes como una fuente V_{th} en serie con R_{th}: así, cualquier carga se calcula en un solo paso."
+"say": "La primera idea es esta: divisor de tensión: dos resistencias en serie reparten la tensión en proporción a su valor, V_{x}=VR_{x}/Σ R, pero solo si no se saca corriente. La segunda: si conectas una carga, esta queda en paralelo con una de las resistencias y la tensión baja ( efecto de carga ). Y la tercera: thévenin resume cualquier red lineal vista desde dos bornes como una fuente V_{th} en serie con R_{th}: así, cualquier carga se calcula en un solo paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Divisor de tensión: dos resistencias en serie reparten la tensión en proporción a su valor…",
+"Si conectas una carga, esta queda en paralelo con una de las resistencias y la tensión baja (…",
+"Thévenin resume cualquier red lineal vista desde dos bornes como una fuente V_{th} en serie…"
+]
 },
 {
 "t": "end",
@@ -331,16 +367,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Repaso previo al tema 2) Una fuente de 15 V alimenta un divisor con R_{1}=10 kΩ y R_{2}=5 kΩ. a) Tensión en R_{2} en vacío. b) ¿Qué ocurre si se conecta una carga de 5 kΩ en paralelo con R_{2}? c) ¿Y si en lugar de la carga se conecta un seguidor de tensión? ✓ Ver solución paso a paso a) V_{2}=155/15=5 V. Equivalente Thévenin visto desde R_{2}: V_{th}=5 V, R_{th}=10∥5=3,33 kΩ. b) Con R_{L}=5 kΩ: R_{2}∥ R_{L}=2,5 kΩ ⇒ V=152,5/12,5=3 V."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Repaso previo al tema 2) Una fuente de 15 V alimenta un divisor con R_{1}=10 kΩ y…",
-"Equivalente Thévenin visto desde R_{2}: V_{th}=5 V, R_{th}=10∥5=3,33 kΩ. b) Con R_{L}=5 kΩ…",
-"La carga ha hundido la tensión un 40 % : ése es el efecto de carga, y es la razón de que los…"
+"Enunciado (Repaso previo al tema 2) Una fuente de 15 V alimenta un divisor con…",
+"Equivalente Thévenin visto desde R_{2}: V_{th}=5 V, R_{th}=10∥5=3,33 kΩ. b) Con…",
+"La carga ha hundido la tensión un 40 % : ése es el efecto de carga, y es la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Repaso previo al tema 2) Una fuente de 15 V alimenta un divisor con R_{1}=10 kΩ y R_{2}=5 kΩ. a) Tensión en R_{2} en vacío. b) ¿Qué ocurre si se conecta una carga de 5 kΩ en paralelo con R_{2}? c) ¿Y si en lugar de la carga se conecta un seguidor de tensión? ✓ Ver solución paso a paso a) V_{2}=155/15=5 V. La segunda: equivalente Thévenin visto desde R_{2}: V_{th}=5 V, R_{th}=10∥5=3,33 kΩ. b) Con R_{L}=5 kΩ: R_{2}∥ R_{L}=2,5 kΩ ⇒ V=152,5/12,5=3 V. Y la tercera: la carga ha hundido la tensión un 40 % : ése es el efecto de carga, y es la razón de que los problemas de examen pidan «añadir los componentes necesarios para que la corriente de entrada del circuito B no altere el valor». c) Un seguidor de tensión con amplificador operacional tiene resistencia de entrada enorme (idealmente infinita): no consume corriente, así que la tensión sigue siendo 5 V y la etapa siguiente recibe esa misma tensión con resistencia de salida casi nula."
+"say": "La primera idea es esta: enunciado (Repaso previo al tema 2) Una fuente de 15 V alimenta un divisor con R_{1}=10 kΩ y R_{2}=5 kΩ. a) Tensión en R_{2} en vacío. b) ¿Qué ocurre si se conecta una carga de 5 kΩ en paralelo con R_{2}? c) ¿Y si en lugar de la carga se conecta un seguidor de tensión? ✓ Ver solución paso a paso a) V_{2}=155/15=5 V. La segunda: equivalente Thévenin visto desde R_{2}: V_{th}=5 V, R_{th}=10∥5=3,33 kΩ. b) Con R_{L}=5 kΩ: R_{2}∥ R_{L}=2,5 kΩ ⇒ V=152,5/12,5=3 V. Y la tercera: la carga ha hundido la tensión un 40 % : ése es el efecto de carga, y es la razón de que los problemas de examen pidan «añadir los componentes necesarios para que la corriente de entrada del circuito B no altere el valor». c) Un seguidor de tensión con amplificador operacional tiene resistencia de entrada enorme (idealmente infinita): no consume corriente, así que la tensión sigue siendo 5 V y la etapa siguiente recibe esa misma tensión con resistencia de salida casi nula.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Repaso previo al tema 2) Una fuente de 15 V alimenta un divisor con R_{1}=10 kΩ y…",
+"Equivalente Thévenin visto desde R_{2}: V_{th}=5 V, R_{th}=10∥5=3,33 kΩ. b) Con R_{L}=5 kΩ…",
+"La carga ha hundido la tensión un 40 % : ése es el efecto de carga, y es la razón de que los…"
+]
 },
 {
 "t": "end",
@@ -410,16 +452,30 @@ window.REELS = [
 "say": "Vamos con un diodo es una válvula de una sola dirección. Modelo práctico: ON si hay tensión directa ≥ 0,7 V (se comporta como una fuente de 0,7 V que no deja pasar corriente hacia atrás); OFF si no (circuito abierto). En todo problema de diodos haz lo mismo: 1) supón un estado, 2) resuelve el circuito, 3) comprueba: en un diodo ON la corriente debe salir positiva; en uno OFF la tensión V_{AK} debe ser < 0,7 V."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Un diodo es una válvula de una…",
 "items": [
-"Modelo práctico: ON si hay tensión directa ≥ 0,7 V (se comporta como una fuente de 0,7 V que…",
-"En todo problema de diodos haz lo mismo: 1) supón un estado, 2) resuelve el circuito, 3)…",
+"Modelo práctico: ON si hay tensión directa ≥ 0,7 V (se comporta como una fuente…",
+"En todo problema de diodos haz lo mismo: 1) supón un estado, 2) resuelve el…",
 "Si falla, cambia la hipótesis."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: modelo práctico: ON si hay tensión directa ≥ 0,7 V (se comporta como una fuente de 0,7 V que no deja pasar corriente hacia atrás); OFF si no (circuito abierto). La segunda: en todo problema de diodos haz lo mismo: 1) supón un estado, 2) resuelve el circuito, 3) comprueba: en un diodo ON la corriente debe salir positiva; en uno OFF la tensión V_{AK} debe ser < 0,7 V. Y la tercera: si falla, cambia la hipótesis."
+"say": "La primera idea es esta: modelo práctico: ON si hay tensión directa ≥ 0,7 V (se comporta como una fuente de 0,7 V que no deja pasar corriente hacia atrás); OFF si no (circuito abierto). La segunda: en todo problema de diodos haz lo mismo: 1) supón un estado, 2) resuelve el circuito, 3) comprueba: en un diodo ON la corriente debe salir positiva; en uno OFF la tensión V_{AK} debe ser < 0,7 V. Y la tercera: si falla, cambia la hipótesis.",
+"_head": "En pocas ideas",
+"_items": [
+"Modelo práctico: ON si hay tensión directa ≥ 0,7 V (se comporta como una fuente de 0,7 V que…",
+"En todo problema de diodos haz lo mismo: 1) supón un estado, 2) resuelve el circuito, 3)…",
+"Si falla, cambia la hipótesis."
+]
 },
 {
 "t": "end",
@@ -449,16 +505,30 @@ window.REELS = [
 "say": "Vamos con de la alterna a la continua. Un rectificador deja pasar solo un sentido de la corriente. En media onda usa un diodo (conduce medio ciclo, V_{dc}=V_{p}/π); en onda completa (puente de 4 diodos) aprovecha ambos semiciclos (V_{dc}=2V_{p}/π), pero caen dos diodos (1,4 V)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El diodo corta los semiciclos negativos; un condensador en paralelo con la carga alisa los pulsos y deja una tensión casi continua con un pequeño…",
+"say": "Mira esta figura del tema. El diodo corta los semiciclos negativos; un condensador en paralelo con la carga alisa los pulsos y deja una tensión casi continua con un pequeño rizado."
+},
+{
+"t": "mapa",
+"head": "De la alterna a la continua",
 "items": [
 "Un rectificador deja pasar solo un sentido de la corriente.",
-"En media onda usa un diodo (conduce medio ciclo, V_{dc}=V_{p}/π); en onda completa (puente de…",
-"Para obtener una tensión casi constante se añade un condensador de filtro : se carga hasta el…"
+"En media onda usa un diodo (conduce medio ciclo, V_{dc}=V_{p}/π); en onda…",
+"Para obtener una tensión casi constante se añade un condensador de filtro : se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un rectificador deja pasar solo un sentido de la corriente. La segunda: en media onda usa un diodo (conduce medio ciclo, V_{dc}=V_{p}/π); en onda completa (puente de 4 diodos) aprovecha ambos semiciclos (V_{dc}=2V_{p}/π), pero caen dos diodos (1,4 V). Y la tercera: para obtener una tensión casi constante se añade un condensador de filtro : se carga hasta el pico y se descarga lentamente sobre la carga entre picos."
+"say": "La primera idea es esta: un rectificador deja pasar solo un sentido de la corriente. La segunda: en media onda usa un diodo (conduce medio ciclo, V_{dc}=V_{p}/π); en onda completa (puente de 4 diodos) aprovecha ambos semiciclos (V_{dc}=2V_{p}/π), pero caen dos diodos (1,4 V). Y la tercera: para obtener una tensión casi constante se añade un condensador de filtro : se carga hasta el pico y se descarga lentamente sobre la carga entre picos.",
+"_head": "En pocas ideas",
+"_items": [
+"Un rectificador deja pasar solo un sentido de la corriente.",
+"En media onda usa un diodo (conduce medio ciclo, V_{dc}=V_{p}/π); en onda completa (puente de…",
+"Para obtener una tensión casi constante se añade un condensador de filtro : se carga hasta el…"
+]
 },
 {
 "t": "end",
@@ -486,6 +556,14 @@ window.REELS = [
 "d": 6,
 "cap": "Así se logra el comportamiento rectificador.",
 "say": "Vamos con qué es la unión PN. Al unir un semiconductor tipo P (huecos) con uno tipo N (electrones) aparece una zona de carga espacial que impide el paso de corriente en un sentido. Así se logra el comportamiento rectificador."
+},
+{
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En directa la corriente crece exponencialmente a partir de unos 0,7 V; en inversa solo circula una pequeña fuga.",
+"say": "Mira esta figura del tema. En directa la corriente crece exponencialmente a partir de unos 0,7 V; en inversa solo circula una pequeña fuga."
 },
 {
 "t": "steps",
@@ -524,6 +602,14 @@ window.REELS = [
 "d": 6,
 "cap": "En primera aproximación, el diodo es un interruptor : cerrado en directa e inverso en inversa.",
 "say": "Vamos con modelo de diodo ideal y aproximaciones. En primera aproximación, el diodo es un interruptor : cerrado en directa e inverso en inversa. Con la caída de tensión, el diodo es una fuente de V_{γ}≈0,7 V en serie con un interruptor."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se identifica la parte conductora, se resta la caída del diodo, y se obtienen Vdc, Idc y la tensión inversa de pico.",
+"say": "Mira esta figura del tema. Sube el paso: se identifica la parte conductora, se resta la caída del diodo, y se obtienen Vdc, Idc y la tensión inversa de pico."
 },
 {
 "t": "tex",
@@ -679,15 +765,20 @@ window.REELS = [
 "say": "Vamos con rectificador de media onda, paso a paso. En un rectificador con un solo diodo, la salida es la mitad positiva de la entrada, desplazada por la caída del diodo. Con esa forma de onda se calculan el valor medio, la corriente y la tensión inversa que soporta el diodo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Rectificador de media onda…",
 "items": [
-"En un rectificador con un solo diodo, la salida es la mitad positiva de la entrada, desplazada…",
-"Con esa forma de onda se calculan el valor medio, la corriente y la tensión inversa que…"
+"En un rectificador con un solo diodo, la salida es la mitad positiva de la…",
+"Con esa forma de onda se calculan el valor medio, la corriente y la tensión…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un rectificador con un solo diodo, la salida es la mitad positiva de la entrada, desplazada por la caída del diodo. La segunda: con esa forma de onda se calculan el valor medio, la corriente y la tensión inversa que soporta el diodo."
+"say": "La primera idea es esta: en un rectificador con un solo diodo, la salida es la mitad positiva de la entrada, desplazada por la caída del diodo. La segunda: con esa forma de onda se calculan el valor medio, la corriente y la tensión inversa que soporta el diodo.",
+"_head": "En pocas ideas",
+"_items": [
+"En un rectificador con un solo diodo, la salida es la mitad positiva de la entrada, desplazada…",
+"Con esa forma de onda se calculan el valor medio, la corriente y la tensión inversa que…"
+]
 },
 {
 "t": "text",
@@ -724,16 +815,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) Fuente de alimentación con transformador de 230/12 V eficaces, puente de diodos 1N4001, condensador de 1000 µF y carga de 220 Ω a 50 Hz. Calcular la tensión de pico a la salida, el rizado, la tensión media, la corriente media por cada diodo y la PIV; comprobar que los diodos valen. ✓ Ver solución paso a paso Pico del secundario : V_{p}=√2·12=16,97 V."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-11.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se calcula la tensión de pico, el rizado y la tensión media.",
+"say": "Mira esta figura del tema. Sube el paso: se calcula la tensión de pico, el rizado y la tensión media."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) Fuente de alimentación con transformador de 230/12 V eficaces, puente…",
-"Calcular la tensión de pico a la salida, el rizado, la tensión media, la corriente media por…",
+"Enunciado (Tipo examen) Fuente de alimentación con transformador de 230/12 V…",
+"Calcular la tensión de pico a la salida, el rizado, la tensión media, la…",
 "Con el puente caen dos diodos: V_{p}'=16,97-1,4=15,57 V."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) Fuente de alimentación con transformador de 230/12 V eficaces, puente de diodos 1N4001, condensador de 1000 µF y carga de 220 Ω a 50 Hz. La segunda: calcular la tensión de pico a la salida, el rizado, la tensión media, la corriente media por cada diodo y la PIV; comprobar que los diodos valen. ✓ Ver solución paso a paso Pico del secundario : V_{p}=√2·12=16,97 V. Y la tercera: con el puente caen dos diodos: V_{p}'=16,97-1,4=15,57 V."
+"say": "La primera idea es esta: enunciado (Tipo examen) Fuente de alimentación con transformador de 230/12 V eficaces, puente de diodos 1N4001, condensador de 1000 µF y carga de 220 Ω a 50 Hz. La segunda: calcular la tensión de pico a la salida, el rizado, la tensión media, la corriente media por cada diodo y la PIV; comprobar que los diodos valen. ✓ Ver solución paso a paso Pico del secundario : V_{p}=√2·12=16,97 V. Y la tercera: con el puente caen dos diodos: V_{p}'=16,97-1,4=15,57 V.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) Fuente de alimentación con transformador de 230/12 V eficaces, puente…",
+"Calcular la tensión de pico a la salida, el rizado, la tensión media, la corriente media por…",
+"Con el puente caen dos diodos: V_{p}'=16,97-1,4=15,57 V."
+]
 },
 {
 "t": "end",
@@ -763,16 +868,22 @@ window.REELS = [
 "say": "Vamos con rectificador en puente con filtro de condensador. Con un condensador a la salida del rectificador la tensión es casi continua; el rizado depende de la corriente, la frecuencia y la capacidad. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Rectificador en puente con…",
 "items": [
-"Con un condensador a la salida del rectificador la tensión es casi continua; el rizado depende…",
+"Con un condensador a la salida del rectificador la tensión es casi continua; el…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con un condensador a la salida del rectificador la tensión es casi continua; el rizado depende de la corriente, la frecuencia y la capacidad. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: con un condensador a la salida del rectificador la tensión es casi continua; el rizado depende de la corriente, la frecuencia y la capacidad. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Con un condensador a la salida del rectificador la tensión es casi continua; el rizado depende…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -840,16 +951,30 @@ window.REELS = [
 "say": "Vamos con el zener: un diodo hecho para trabajar en inversa. Un diodo zener se construye para que, polarizado en inversa, entre en ruptura a una tensión definida V_{Z} y la mantenga casi constante aunque cambie la corriente (entre I_{Zmin} e I_{ZM}). Se usa como regulador : una resistencia serie R_{S} absorbe el exceso de tensión, y el zener fija la salida."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Polarizado en inversa, el Zener mantiene casi constante su tensión aunque cambie la corriente; la resistencia en serie absorbe el exceso.",
+"say": "Mira esta figura del tema. Polarizado en inversa, el Zener mantiene casi constante su tensión aunque cambie la corriente; la resistencia en serie absorbe el exceso."
+},
+{
+"t": "mapa",
+"head": "El zener: un diodo hecho para…",
 "items": [
-"Un diodo zener se construye para que, polarizado en inversa , entre en ruptura a una tensión…",
-"Se usa como regulador : una resistencia serie R_{S} absorbe el exceso de tensión, y el zener…",
-"Receta: (1) comprueba que el zener está en ruptura (quítalo y mira si la tensión en vacío…"
+"Un diodo zener se construye para que, polarizado en inversa , entre en ruptura…",
+"Se usa como regulador : una resistencia serie R_{S} absorbe el exceso de…",
+"Receta: (1) comprueba que el zener está en ruptura (quítalo y mira si la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un diodo zener se construye para que, polarizado en inversa, entre en ruptura a una tensión definida V_{Z} y la mantenga casi constante aunque cambie la corriente (entre I_{Zmin} e I_{ZM}). La segunda: se usa como regulador : una resistencia serie R_{S} absorbe el exceso de tensión, y el zener fija la salida. Y la tercera: receta: (1) comprueba que el zener está en ruptura (quítalo y mira si la tensión en vacío supera V_{Z}); (2) I_{S}=(V_{in}-V_{Z})/R_{S}; (3) I_{Z}=I_{S}-I_{L}; (4) verifica I_{Zmin}≤ I_{Z}≤ I_{ZM} y P_{Z}=V_{Z}I_{Z}≤ P_{D}."
+"say": "La primera idea es esta: un diodo zener se construye para que, polarizado en inversa, entre en ruptura a una tensión definida V_{Z} y la mantenga casi constante aunque cambie la corriente (entre I_{Zmin} e I_{ZM}). La segunda: se usa como regulador : una resistencia serie R_{S} absorbe el exceso de tensión, y el zener fija la salida. Y la tercera: receta: (1) comprueba que el zener está en ruptura (quítalo y mira si la tensión en vacío supera V_{Z}); (2) I_{S}=(V_{in}-V_{Z})/R_{S}; (3) I_{Z}=I_{S}-I_{L}; (4) verifica I_{Zmin}≤ I_{Z}≤ I_{ZM} y P_{Z}=V_{Z}I_{Z}≤ P_{D}.",
+"_head": "En pocas ideas",
+"_items": [
+"Un diodo zener se construye para que, polarizado en inversa , entre en ruptura a una tensión…",
+"Se usa como regulador : una resistencia serie R_{S} absorbe el exceso de tensión, y el zener…",
+"Receta: (1) comprueba que el zener está en ruptura (quítalo y mira si la tensión en vacío…"
+]
 },
 {
 "t": "end",
@@ -879,16 +1004,22 @@ window.REELS = [
 "say": "Vamos con LED, fotodiodos y recortadores. Un LED es un diodo que emite luz: cae V_{F} (1,8–3,3 V según el color) y necesita su corriente limitada por una resistencia, R=(V-V_{F})/I_{F} (típ. Un fotodiodo en inversa genera corriente proporcional a la luz; una LDR baja su resistencia con la luz (se usa con un divisor)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "LED, fotodiodos y recortadores",
 "items": [
-"Un LED es un diodo que emite luz: cae V_{F} (1,8–3,3 V según el color) y necesita su corriente…",
+"Un LED es un diodo que emite luz: cae V_{F} (1,8–3,3 V según el color) y…",
 "I_{F}≈10–20 mA).",
-"Un fotodiodo en inversa genera corriente proporcional a la luz; una LDR baja su resistencia…"
+"Un fotodiodo en inversa genera corriente proporcional a la luz; una LDR baja su…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un LED es un diodo que emite luz: cae V_{F} (1,8–3,3 V según el color) y necesita su corriente limitada por una resistencia, R=(V-V_{F})/I_{F} (típ. La segunda: i_{F}≈10–20 mA). Y la tercera: un fotodiodo en inversa genera corriente proporcional a la luz; una LDR baja su resistencia con la luz (se usa con un divisor)."
+"say": "La primera idea es esta: un LED es un diodo que emite luz: cae V_{F} (1,8–3,3 V según el color) y necesita su corriente limitada por una resistencia, R=(V-V_{F})/I_{F} (típ. La segunda: i_{F}≈10–20 mA). Y la tercera: un fotodiodo en inversa genera corriente proporcional a la luz; una LDR baja su resistencia con la luz (se usa con un divisor).",
+"_head": "En pocas ideas",
+"_items": [
+"Un LED es un diodo que emite luz: cae V_{F} (1,8–3,3 V según el color) y necesita su corriente…",
+"I_{F}≈10–20 mA).",
+"Un fotodiodo en inversa genera corriente proporcional a la luz; una LDR baja su resistencia…"
+]
 },
 {
 "t": "end",
@@ -976,6 +1107,14 @@ window.REELS = [
 "say": "Vamos con LED y fotodiodo."
 },
 {
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El LED conduce desde su tensión directa y la corriente solo la fija el resto del circuito, así que la resistencia la limita al valor deseado.",
+"say": "Mira esta figura del tema. El LED conduce desde su tensión directa y la corriente solo la fija el resto del circuito, así que la resistencia la limita al valor deseado."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1035,6 +1174,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1083,16 +1230,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Examen de enero de 2023, problema 1) Un LED se enciende según la luz que recibe una LDR. La base del transistor la alimenta un divisor desde +5 V con R=10 kΩ arriba y la LDR a masa; en el colector, desde +12 V, están R_{C}=470 Ω y el LED."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Examen de enero de 2023, problema 1) Un LED se enciende según la luz que recibe una…",
-"La base del transistor la alimenta un divisor desde +5 V con R=10 kΩ arriba y la LDR a masa …",
-"Datos: LED V_{F}=1,8 V, I_{Fmin}=5 mA, I_{Fmax}=50 mA; transistor β = 100, V_{BE}=0,8 V…"
+"Enunciado (Examen de enero de 2023, problema 1) Un LED se enciende según la luz…",
+"La base del transistor la alimenta un divisor desde +5 V con R=10 kΩ arriba y…",
+"Datos: LED V_{F}=1,8 V, I_{Fmin}=5 mA, I_{Fmax}=50 mA; transistor β = 100…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Examen de enero de 2023, problema 1) Un LED se enciende según la luz que recibe una LDR. La segunda: la base del transistor la alimenta un divisor desde +5 V con R=10 kΩ arriba y la LDR a masa; en el colector, desde +12 V, están R_{C}=470 Ω y el LED. Y la tercera: datos: LED V_{F}=1,8 V, I_{Fmin}=5 mA, I_{Fmax}=50 mA; transistor β = 100, V_{BE}=0,8 V, V_{CEsat}=0,1 V; LDR 50 kΩ a oscuras y 1 kΩ con mucha luz. a) Corriente del LED con R_{LDR}=15 kΩ. b) ¿Para qué valores de R_{LDR} está apagado (I_{F}<5 mA)? c) ¿Se enciende con luz o con oscuridad? ✓ Ver solución paso a paso a) Thévenin en la base con R_{LDR}=15 kΩ: V_{th}=515/(10+15)=3 V y R_{th}=10∥15=6 kΩ."
+"say": "La primera idea es esta: enunciado (Examen de enero de 2023, problema 1) Un LED se enciende según la luz que recibe una LDR. La segunda: la base del transistor la alimenta un divisor desde +5 V con R=10 kΩ arriba y la LDR a masa; en el colector, desde +12 V, están R_{C}=470 Ω y el LED. Y la tercera: datos: LED V_{F}=1,8 V, I_{Fmin}=5 mA, I_{Fmax}=50 mA; transistor β = 100, V_{BE}=0,8 V, V_{CEsat}=0,1 V; LDR 50 kΩ a oscuras y 1 kΩ con mucha luz. a) Corriente del LED con R_{LDR}=15 kΩ. b) ¿Para qué valores de R_{LDR} está apagado (I_{F}<5 mA)? c) ¿Se enciende con luz o con oscuridad? ✓ Ver solución paso a paso a) Thévenin en la base con R_{LDR}=15 kΩ: V_{th}=515/(10+15)=3 V y R_{th}=10∥15=6 kΩ.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Examen de enero de 2023, problema 1) Un LED se enciende según la luz que recibe una…",
+"La base del transistor la alimenta un divisor desde +5 V con R=10 kΩ arriba y la LDR a masa …",
+"Datos: LED V_{F}=1,8 V, I_{Fmin}=5 mA, I_{Fmax}=50 mA; transistor β = 100, V_{BE}=0,8 V…"
+]
 },
 {
 "t": "end",
@@ -1120,6 +1273,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Polarizar y analizar transistores bipolares y MOSFET, distinguir sus zonas de trabajo, trazar la recta de carga y diseñar circuitos de…",
 "say": "En un minuto, lo esencial de el transistor: BJT y MOSFET. Objetivo: Polarizar y analizar transistores bipolares y MOSFET, distinguir sus zonas de trabajo, trazar la recta de carga y diseñar circuitos de conmutación. BJT: tres terminales (base, colector, emisor) y dos uniones."
+},
+{
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la zona activa las curvas son casi horizontales: I_C depende de I_B y apenas de V_CE, lo que permite amplificar.",
+"say": "Mira esta figura del tema. En la zona activa las curvas son casi horizontales: I_C depende de I_B y apenas de V_CE, lo que permite amplificar."
 },
 {
 "t": "steps",
@@ -1160,16 +1321,22 @@ window.REELS = [
 "say": "Vamos con el BJT: una corriente pequeña controla una grande. En un BJT (NPN) una pequeña corriente de base I_{B} gobierna la de colector: I_{C}=β I_{B} mientras el transistor esté en zona activa. Tiene tres regiones: corte (V_{BE}<0,7 V: I_{B}=0, I_{C}=0), activa (V_{BE}=0,7 V y V_{CE}>V_{CEsat}: amplificador) y saturación (V_{CE}≈0,2 V: el circuito exterior limita I_{C}, ya no vale β I_{B})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El BJT: una corriente pequeña…",
 "items": [
-"En un BJT (NPN) una pequeña corriente de base I_{B} gobierna la de colector: I_{C}=β I_{B}…",
-"Tiene tres regiones: corte (V_{BE}<0,7 V: I_{B}=0, I_{C}=0), activa (V_{BE}=0,7 V y…",
-"Como interruptor trabaja entre corte y saturación; como amplificador , en activa."
+"En un BJT (NPN) una pequeña corriente de base I_{B} gobierna la de colector…",
+"Tiene tres regiones: corte (V_{BE}<0,7 V: I_{B}=0, I_{C}=0), activa (V_{BE}=0,7…",
+"Como interruptor trabaja entre corte y saturación; como amplificador , en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un BJT (NPN) una pequeña corriente de base I_{B} gobierna la de colector: I_{C}=β I_{B} mientras el transistor esté en zona activa. La segunda: tiene tres regiones: corte (V_{BE}<0,7 V: I_{B}=0, I_{C}=0), activa (V_{BE}=0,7 V y V_{CE}>V_{CEsat}: amplificador) y saturación (V_{CE}≈0,2 V: el circuito exterior limita I_{C}, ya no vale β I_{B}). Y la tercera: como interruptor trabaja entre corte y saturación; como amplificador, en activa."
+"say": "La primera idea es esta: en un BJT (NPN) una pequeña corriente de base I_{B} gobierna la de colector: I_{C}=β I_{B} mientras el transistor esté en zona activa. La segunda: tiene tres regiones: corte (V_{BE}<0,7 V: I_{B}=0, I_{C}=0), activa (V_{BE}=0,7 V y V_{CE}>V_{CEsat}: amplificador) y saturación (V_{CE}≈0,2 V: el circuito exterior limita I_{C}, ya no vale β I_{B}). Y la tercera: como interruptor trabaja entre corte y saturación; como amplificador, en activa.",
+"_head": "En pocas ideas",
+"_items": [
+"En un BJT (NPN) una pequeña corriente de base I_{B} gobierna la de colector: I_{C}=β I_{B}…",
+"Tiene tres regiones: corte (V_{BE}<0,7 V: I_{B}=0, I_{C}=0), activa (V_{BE}=0,7 V y…",
+"Como interruptor trabaja entre corte y saturación; como amplificador , en activa."
+]
 },
 {
 "t": "end",
@@ -1199,16 +1366,22 @@ window.REELS = [
 "say": "Vamos con el MOSFET: la puerta controla con tensión. El MOSFET de enriquecimiento (canal N) se controla con la tensión V_{GS}: no entra corriente por la puerta (I_{G}=0). Si V_{GS}>V_{T} hay canal y dos opciones: con V_{DS}≥ V_{GS}-V_{T}, saturación (zona de fuente de corriente): I_{D}=()/K2(V_{GS}-V_{T})^{2}; con V_{DS}<V_{GS}-V_{T}, zona óhmica (resistencia controlada): I_{D}=K[(V_{GS}-V_{T})V_{DS}-(V_{DS}^{2})/2]."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El MOSFET: la puerta controla…",
 "items": [
-"El MOSFET de enriquecimiento (canal N) se controla con la tensión V_{GS}: no entra corriente…",
+"El MOSFET de enriquecimiento (canal N) se controla con la tensión V_{GS}: no…",
 "Si V_{GS}<V_{T}: corte .",
-"Si V_{GS}>V_{T} hay canal y dos opciones: con V_{DS}≥ V_{GS}-V_{T}, saturación (zona de fuente…"
+"Si V_{GS}>V_{T} hay canal y dos opciones: con V_{DS}≥ V_{GS}-V_{T}, saturación…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el MOSFET de enriquecimiento (canal N) se controla con la tensión V_{GS}: no entra corriente por la puerta (I_{G}=0). La segunda: si V_{GS}<V_{T}: corte. Y la tercera: si V_{GS}>V_{T} hay canal y dos opciones: con V_{DS}≥ V_{GS}-V_{T}, saturación (zona de fuente de corriente): I_{D}=()/K2(V_{GS}-V_{T})^{2}; con V_{DS}<V_{GS}-V_{T}, zona óhmica (resistencia controlada): I_{D}=K[(V_{GS}-V_{T})V_{DS}-(V_{DS}^{2})/2]."
+"say": "La primera idea es esta: el MOSFET de enriquecimiento (canal N) se controla con la tensión V_{GS}: no entra corriente por la puerta (I_{G}=0). La segunda: si V_{GS}<V_{T}: corte. Y la tercera: si V_{GS}>V_{T} hay canal y dos opciones: con V_{DS}≥ V_{GS}-V_{T}, saturación (zona de fuente de corriente): I_{D}=()/K2(V_{GS}-V_{T})^{2}; con V_{DS}<V_{GS}-V_{T}, zona óhmica (resistencia controlada): I_{D}=K[(V_{GS}-V_{T})V_{DS}-(V_{DS}^{2})/2].",
+"_head": "En pocas ideas",
+"_items": [
+"El MOSFET de enriquecimiento (canal N) se controla con la tensión V_{GS}: no entra corriente…",
+"Si V_{GS}<V_{T}: corte .",
+"Si V_{GS}>V_{T} hay canal y dos opciones: con V_{DS}≥ V_{GS}-V_{T}, saturación (zona de fuente…"
+]
 },
 {
 "t": "end",
@@ -1236,6 +1409,14 @@ window.REELS = [
 "d": 6,
 "cap": "Una pequeña corriente de base controla una corriente de colector mucho mayor.",
 "say": "Vamos con transistor bipolar (BJT). Un BJT tiene tres terminales: base, colector y emisor. Una pequeña corriente de base controla una corriente de colector mucho mayor."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Pulsa «Nuevas preguntas» para generar otras tres. Primero estima \\(I_B\\) o \\(V_{GS}\\), después compara con el valor de saturación.",
+"say": "Mira esta figura del tema. Pulsa «Nuevas preguntas» para generar otras tres. Primero estima \\(I_B\\) o \\(V_{GS}\\), después compara con el valor de saturación."
 },
 {
 "t": "tex",
@@ -1287,6 +1468,14 @@ window.REELS = [
 "d": 6,
 "cap": "Por eso se usa mucho en conmutación y potencia.",
 "say": "Vamos con MOSFET. El MOSFET es un transistor controlado por tensión : la puerta (gate) apenas consume corriente. Por eso se usa mucho en conmutación y potencia."
+},
+{
+"t": "img",
+"src": "reels-img/t4-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sin tensión en el gate no hay canal y el transistor está cortado; superado el umbral, el canal conduce y actúa como un interruptor cerrado.",
+"say": "Mira esta figura del tema. Sin tensión en el gate no hay canal y el transistor está cortado; superado el umbral, el canal conduce y actúa como un interruptor cerrado."
 },
 {
 "t": "steps",
@@ -1343,6 +1532,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t4-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1391,16 +1588,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 3 del examen de enero de 2023 + diseño de relé) a) MOSFET con V_{DD}=12 V, R_{D}=2 kΩ, R_{G}=10 kΩ conectada a la puerta, K=0,48 mA/V², V_{T}=3 V, con el divisor que da V_{G}=6 V: hallar V_{GS}, I_{D}, V_{DS} y la zona de trabajo. b) Diseñar el ataque de un relé (bobina 70 Ω a 5 V) desde un microcontrolador que da 4,5 V y 40 mA máximos, con LED indicador y protección. ✓ Ver solución paso a paso a) Por la puerta no circula corriente ⇒ no hay caída en R_{G} ⇒ V_{GS}=V_{G}=6 V. Suponiendo saturación (zona activa): I_{D}=K/2(V_{GS}-V_{T})^{2}=0,48/2(6-3)^{2}=0,24·9=2,16 mA."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 3 del examen de enero de 2023 + diseño de relé) a) MOSFET con V_{DD}=12 V…",
-"Suponiendo saturación (zona activa): I_{D}=K/2(V_{GS}-V_{T})^{2}=0,48/2(6-3)^{2}=0,24·9=2,16…",
+"Enunciado (Problema 3 del examen de enero de 2023 + diseño de relé) a) MOSFET…",
+"Suponiendo saturación (zona activa)…",
 "V_{DS}=V_{DD}-I_{D}R_{D}=12-2,16·2=7,68 V."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 3 del examen de enero de 2023 + diseño de relé) a) MOSFET con V_{DD}=12 V, R_{D}=2 kΩ, R_{G}=10 kΩ conectada a la puerta, K=0,48 mA/V², V_{T}=3 V, con el divisor que da V_{G}=6 V: hallar V_{GS}, I_{D}, V_{DS} y la zona de trabajo. b) Diseñar el ataque de un relé (bobina 70 Ω a 5 V) desde un microcontrolador que da 4,5 V y 40 mA máximos, con LED indicador y protección. ✓ Ver solución paso a paso a) Por la puerta no circula corriente ⇒ no hay caída en R_{G} ⇒ V_{GS}=V_{G}=6 V. La segunda: suponiendo saturación (zona activa): I_{D}=K/2(V_{GS}-V_{T})^{2}=0,48/2(6-3)^{2}=0,24·9=2,16 mA. Y la tercera: v_{DS}=V_{DD}-I_{D}R_{D}=12-2,16·2=7,68 V."
+"say": "La primera idea es esta: enunciado (Problema 3 del examen de enero de 2023 + diseño de relé) a) MOSFET con V_{DD}=12 V, R_{D}=2 kΩ, R_{G}=10 kΩ conectada a la puerta, K=0,48 mA/V², V_{T}=3 V, con el divisor que da V_{G}=6 V: hallar V_{GS}, I_{D}, V_{DS} y la zona de trabajo. b) Diseñar el ataque de un relé (bobina 70 Ω a 5 V) desde un microcontrolador que da 4,5 V y 40 mA máximos, con LED indicador y protección. ✓ Ver solución paso a paso a) Por la puerta no circula corriente ⇒ no hay caída en R_{G} ⇒ V_{GS}=V_{G}=6 V. La segunda: suponiendo saturación (zona activa): I_{D}=K/2(V_{GS}-V_{T})^{2}=0,48/2(6-3)^{2}=0,24·9=2,16 mA. Y la tercera: v_{DS}=V_{DD}-I_{D}R_{D}=12-2,16·2=7,68 V.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 3 del examen de enero de 2023 + diseño de relé) a) MOSFET con V_{DD}=12 V…",
+"Suponiendo saturación (zona activa): I_{D}=K/2(V_{GS}-V_{T})^{2}=0,48/2(6-3)^{2}=0,24·9=2,16…",
+"V_{DS}=V_{DD}-I_{D}R_{D}=12-2,16·2=7,68 V."
+]
 },
 {
 "t": "end",
@@ -1470,16 +1673,22 @@ window.REELS = [
 "say": "Vamos con dos reglas para analizar cualquier amplificador operacional. Un AO ideal tiene ganancia infinita y no consume corriente en sus entradas. Con realimentación negativa (una resistencia de la salida a la entrada inversora) la salida se ajusta hasta que V_{+}=V_{-} ( cortocircuito virtual ) y i_{+}=i_{-}=0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Dos reglas para analizar…",
 "items": [
 "Un AO ideal tiene ganancia infinita y no consume corriente en sus entradas.",
-"Con realimentación negativa (una resistencia de la salida a la entrada inversora) la salida se…",
-"Con esas dos reglas: (1) escribe V_{-} (igual a V_{+}), (2) plantea la corriente en el nudo…"
+"Con realimentación negativa (una resistencia de la salida a la entrada…",
+"Con esas dos reglas: (1) escribe V_{-} (igual a V_{+}), (2) plantea la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un AO ideal tiene ganancia infinita y no consume corriente en sus entradas. La segunda: con realimentación negativa (una resistencia de la salida a la entrada inversora) la salida se ajusta hasta que V_{+}=V_{-} ( cortocircuito virtual ) y i_{+}=i_{-}=0. Y la tercera: con esas dos reglas: (1) escribe V_{-} (igual a V_{+}), (2) plantea la corriente en el nudo inversor, (3) despeja V_{o}."
+"say": "La primera idea es esta: un AO ideal tiene ganancia infinita y no consume corriente en sus entradas. La segunda: con realimentación negativa (una resistencia de la salida a la entrada inversora) la salida se ajusta hasta que V_{+}=V_{-} ( cortocircuito virtual ) y i_{+}=i_{-}=0. Y la tercera: con esas dos reglas: (1) escribe V_{-} (igual a V_{+}), (2) plantea la corriente en el nudo inversor, (3) despeja V_{o}.",
+"_head": "En pocas ideas",
+"_items": [
+"Un AO ideal tiene ganancia infinita y no consume corriente en sus entradas.",
+"Con realimentación negativa (una resistencia de la salida a la entrada inversora) la salida se…",
+"Con esas dos reglas: (1) escribe V_{-} (igual a V_{+}), (2) plantea la corriente en el nudo…"
+]
 },
 {
 "t": "end",
@@ -1509,8 +1718,8 @@ window.REELS = [
 "say": "Vamos con las configuraciones básicas. Inversor: V_{o}=-(R_{f}/R_{1})V_{i}. No inversor : V_{o}=(1+R_{f}/R_{1})V_{i}, con resistencia de entrada enorme."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las configuraciones básicas",
 "items": [
 "Inversor: V_{o}=-(R_{f}/R_{1})V_{i}.",
 "No inversor : V_{o}=(1+R_{f}/R_{1})V_{i}, con resistencia de entrada enorme.",
@@ -1518,7 +1727,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: inversor: V_{o}=-(R_{f}/R_{1})V_{i}. La segunda: no inversor : V_{o}=(1+R_{f}/R_{1})V_{i}, con resistencia de entrada enorme. Y la tercera: seguidor : V_{o}=V_{i}; sirve para aislar etapas y evitar el efecto de carga."
+"say": "La primera idea es esta: inversor: V_{o}=-(R_{f}/R_{1})V_{i}. La segunda: no inversor : V_{o}=(1+R_{f}/R_{1})V_{i}, con resistencia de entrada enorme. Y la tercera: seguidor : V_{o}=V_{i}; sirve para aislar etapas y evitar el efecto de carga.",
+"_head": "En pocas ideas",
+"_items": [
+"Inversor: V_{o}=-(R_{f}/R_{1})V_{i}.",
+"No inversor : V_{o}=(1+R_{f}/R_{1})V_{i}, con resistencia de entrada enorme.",
+"Seguidor : V_{o}=V_{i}; sirve para aislar etapas y evitar el efecto de carga."
+]
 },
 {
 "t": "end",
@@ -1546,6 +1761,14 @@ window.REELS = [
 "d": 6,
 "cap": "En el modelo ideal, la ganancia es infinita, la impedancia de entrada infinita y la de salida nula.",
 "say": "Vamos con el amplificador operacional ideal. Un amplificador operacional (AO) amplifica la diferencia entre sus dos entradas. En el modelo ideal, la ganancia es infinita, la impedancia de entrada infinita y la de salida nula."
+},
+{
+"t": "img",
+"src": "reels-img/t5-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El seguidor copia la tensión sin cargar la fuente; el no inversor la amplifica con ganancia siempre mayor o igual que 1.",
+"say": "Mira esta figura del tema. El seguidor copia la tensión sin cargar la fuente; el no inversor la amplifica con ganancia siempre mayor o igual que 1."
 },
 {
 "t": "tex",
@@ -1663,6 +1886,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t5-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con realimentación negativa la ganancia depende solo del cociente de dos resistencias, lo que la hace precisa y estable.",
+"say": "Mira esta figura del tema. Con realimentación negativa la ganancia depende solo del cociente de dos resistencias, lo que la hace precisa y estable."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1711,16 +1942,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 2 del examen de enero de 2023) Un sensor da 10 mV/°C y se quiere medir de 0 a 45 °C con un ADC de 0 a 5 V. a) Diseñar el acondicionamiento. b) Añadir protección para que la entrada del ADC no supere 5 V ni baje de −0,7 V, sabiendo que la temperatura puede llegar a 55 °C o bajar a −15 °C, sin alterar el valor en el rango normal. ✓ Ver solución paso a paso a) El sensor da V_{A}=0 V a 0 °C y V_{A}=0,45 V a 45 °C. Se quiere V_{B}=0 V y 5 V ⇒ m=(5-0)/(0,45-0)=11,1 y n=0-11,1·0=0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 2 del examen de enero de 2023) Un sensor da 10 mV/°C y se quiere medir de…",
+"Enunciado (Problema 2 del examen de enero de 2023) Un sensor da 10 mV/°C y se…",
 "Se quiere V_{B}=0 V y 5 V ⇒ m=(5-0)/(0,45-0)=11,1 y n=0-11,1·0=0.",
 "Como no hace falta offset, basta un amplificador no inversor de ganancia 11,1…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 2 del examen de enero de 2023) Un sensor da 10 mV/°C y se quiere medir de 0 a 45 °C con un ADC de 0 a 5 V. a) Diseñar el acondicionamiento. b) Añadir protección para que la entrada del ADC no supere 5 V ni baje de −0,7 V, sabiendo que la temperatura puede llegar a 55 °C o bajar a −15 °C, sin alterar el valor en el rango normal. ✓ Ver solución paso a paso a) El sensor da V_{A}=0 V a 0 °C y V_{A}=0,45 V a 45 °C. La segunda: se quiere V_{B}=0 V y 5 V ⇒ m=(5-0)/(0,45-0)=11,1 y n=0-11,1·0=0. Y la tercera: como no hace falta offset, basta un amplificador no inversor de ganancia 11,1: 1+(R_{f})/(R_{1})=11,1 ⇒ con R_{1}=10 kΩ, R_{f}=101 kΩ ⇒ valor comercial 100 kΩ (ganancia 11, error del 1 %), o 100 kΩ + ajuste."
+"say": "La primera idea es esta: enunciado (Problema 2 del examen de enero de 2023) Un sensor da 10 mV/°C y se quiere medir de 0 a 45 °C con un ADC de 0 a 5 V. a) Diseñar el acondicionamiento. b) Añadir protección para que la entrada del ADC no supere 5 V ni baje de −0,7 V, sabiendo que la temperatura puede llegar a 55 °C o bajar a −15 °C, sin alterar el valor en el rango normal. ✓ Ver solución paso a paso a) El sensor da V_{A}=0 V a 0 °C y V_{A}=0,45 V a 45 °C. La segunda: se quiere V_{B}=0 V y 5 V ⇒ m=(5-0)/(0,45-0)=11,1 y n=0-11,1·0=0. Y la tercera: como no hace falta offset, basta un amplificador no inversor de ganancia 11,1: 1+(R_{f})/(R_{1})=11,1 ⇒ con R_{1}=10 kΩ, R_{f}=101 kΩ ⇒ valor comercial 100 kΩ (ganancia 11, error del 1 %), o 100 kΩ + ajuste.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 2 del examen de enero de 2023) Un sensor da 10 mV/°C y se quiere medir de…",
+"Se quiere V_{B}=0 V y 5 V ⇒ m=(5-0)/(0,45-0)=11,1 y n=0-11,1·0=0.",
+"Como no hace falta offset, basta un amplificador no inversor de ganancia 11,1…"
+]
 },
 {
 "t": "end",
@@ -1750,16 +1995,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de introducción a la electrónica digital. Objetivo: pasar de la electrónica analógica a la digital: numeración binaria, álgebra de Boole, puertas lógicas, simplificación por Karnaugh y los bloques combinacionales y secuenciales básicos. Es la unidad 2 del temario oficial."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Introducción a la electrónica…",
 "items": [
-"Objetivo: pasar de la electrónica analógica a la digital: numeración binaria, álgebra de…",
+"Objetivo: pasar de la electrónica analógica a la digital: numeración binaria…",
 "Es la unidad 2 del temario oficial.",
-"En analógica la señal vale cualquier cosa; en digital solo dos valores, que se asocian a dos…"
+"En analógica la señal vale cualquier cosa; en digital solo dos valores, que se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: pasar de la electrónica analógica a la digital: numeración binaria, álgebra de Boole, puertas lógicas, simplificación por Karnaugh y los bloques combinacionales y secuenciales básicos. La segunda: es la unidad 2 del temario oficial. Y la tercera: en analógica la señal vale cualquier cosa; en digital solo dos valores, que se asocian a dos márgenes de tensión."
+"say": "La primera idea es esta: objetivo: pasar de la electrónica analógica a la digital: numeración binaria, álgebra de Boole, puertas lógicas, simplificación por Karnaugh y los bloques combinacionales y secuenciales básicos. La segunda: es la unidad 2 del temario oficial. Y la tercera: en analógica la señal vale cualquier cosa; en digital solo dos valores, que se asocian a dos márgenes de tensión.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: pasar de la electrónica analógica a la digital: numeración binaria, álgebra de…",
+"Es la unidad 2 del temario oficial.",
+"En analógica la señal vale cualquier cosa; en digital solo dos valores, que se asocian a dos…"
+]
 },
 {
 "t": "end",
@@ -1789,16 +2040,22 @@ window.REELS = [
 "say": "Vamos con por qué el mundo se pasó a digital. Una señal analógica que recorre un cable acumula ruido, y ese ruido ya no se puede quitar: forma parte de la señal. En digital, mientras el ruido no saque al nivel de su margen, el receptor regenera el valor exacto, 0 o 1, y el error desaparece."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Por qué el mundo se pasó a…",
 "items": [
-"Una señal analógica que recorre un cable acumula ruido, y ese ruido ya no se puede quitar…",
-"En digital, mientras el ruido no saque al nivel de su margen, el receptor regenera el valor…",
-"Eso se paga con el margen de ruido : la diferencia entre lo que una puerta garantiza a la…"
+"Una señal analógica que recorre un cable acumula ruido, y ese ruido ya no se…",
+"En digital, mientras el ruido no saque al nivel de su margen, el receptor…",
+"Eso se paga con el margen de ruido : la diferencia entre lo que una puerta…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una señal analógica que recorre un cable acumula ruido, y ese ruido ya no se puede quitar: forma parte de la señal. La segunda: en digital, mientras el ruido no saque al nivel de su margen, el receptor regenera el valor exacto, 0 o 1, y el error desaparece. Y la tercera: eso se paga con el margen de ruido : la diferencia entre lo que una puerta garantiza a la salida y lo que exige a la entrada."
+"say": "La primera idea es esta: una señal analógica que recorre un cable acumula ruido, y ese ruido ya no se puede quitar: forma parte de la señal. La segunda: en digital, mientras el ruido no saque al nivel de su margen, el receptor regenera el valor exacto, 0 o 1, y el error desaparece. Y la tercera: eso se paga con el margen de ruido : la diferencia entre lo que una puerta garantiza a la salida y lo que exige a la entrada.",
+"_head": "En pocas ideas",
+"_items": [
+"Una señal analógica que recorre un cable acumula ruido, y ese ruido ya no se puede quitar…",
+"En digital, mientras el ruido no saque al nivel de su margen, el receptor regenera el valor…",
+"Eso se paga con el margen de ruido : la diferencia entre lo que una puerta garantiza a la…"
+]
 },
 {
 "t": "end",
@@ -1927,15 +2184,20 @@ window.REELS = [
 "say": "Vamos con álgebra de Boole. De Morgan es la herramienta práctica del tema: sirve para convertir cualquier circuito a NAND, que es lo que de verdad se fabrica, y para simplificar expresiones con barras largas. En palabras: «la barra se parte y el signo cambia»."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Álgebra de Boole",
 "items": [
-"Todas las propiedades vienen por pares duales : cambiando AND por OR y 0 por 1 se pasa de una…",
+"Todas las propiedades vienen por pares duales : cambiando AND por OR y 0 por 1…",
 "Eso permite memorizar la mitad."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todas las propiedades vienen por pares duales : cambiando AND por OR y 0 por 1 se pasa de una a la otra. La segunda: eso permite memorizar la mitad."
+"say": "La primera idea es esta: todas las propiedades vienen por pares duales : cambiando AND por OR y 0 por 1 se pasa de una a la otra. La segunda: eso permite memorizar la mitad.",
+"_head": "En pocas ideas",
+"_items": [
+"Todas las propiedades vienen por pares duales : cambiando AND por OR y 0 por 1 se pasa de una…",
+"Eso permite memorizar la mitad."
+]
 },
 {
 "t": "end",
