@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Métodos de examen · Regulación Automática</title>
+<meta content="Las recetas para resolver los problemas de la asignatura, juntas y ordenadas por tema, paso a paso y con ejemplo." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#3c4fa8" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Regulación" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (transparencias de los temas, formulario oficial, guía docente, prácticas y el 1.er parcial resuelto de 2022/23) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Regulación Automática</a><span class="sep">›</span><span>Modelado de sistemas</span><span class="sep">›</span><span>T1 · Qué es controlar un sistema</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Modelado de sistemas</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Qué es controlar un sistema</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Señales y transformada de Laplace</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Modelado de sistemas físicos y linealización</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Diagramas de bloques y función de transferencia</a>
+<div class="grp">Análisis y diseño</div>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Análisis temporal: primer y segundo orden</a>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Sistemas realimentados: errores y sensibilidad</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Estabilidad y criterio de Routh-Hurwitz</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 El lugar de las raíces</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Diseño de compensadores de adelanto y atraso</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a aria-current="page" href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en cada parcial</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y MATLAB</a>
+</nav>
+<main>
+<section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
+<div class="sh"><span class="badge" aria-hidden="true">★</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="metodos">Métodos de examen</h2><p class="sub2">Todas las recetas para resolver problemas, juntas y ordenadas por tema: cómo se resuelve cada tipo, paso a paso y con su ejemplo.</p></div></div>
+<nav class="mtoc" aria-label="Métodos"><a href="#m1">T1 · Método paso a paso · Qué es controlar…</a><a href="#m2">T2 · Método paso a paso · Señales y…</a><a href="#m3">T3 · Método paso a paso · Modelado de…</a><a href="#m4">T4 · Método paso a paso · Diagramas de…</a><a href="#m5">T5 · Método paso a paso · Análisis temporal…</a><a href="#m6">T5 · Respuesta de un sistema de segundo…</a><a href="#m7">T6 · Método paso a paso · Sistemas…</a><a href="#m8">T7 · Método paso a paso · Estabilidad y…</a><a href="#m9">T7 · La tabla de Routh, paso a paso</a><a href="#m10">T8 · Método paso a paso · El lugar de las…</a><a href="#m11">T9 · Método de cancelación para un adelanto</a><a href="#m12">T9 · Procedimiento de diseño con Bode</a><a href="#m13">T9 · Método paso a paso · Diseño de…</a></nav><h3 class="mtema">T1 · Qué es controlar un sistema</h3>
+<div class="met" id="m1" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Método paso a paso · Qué es controlar un sistema</h3><ol class="steps"><li>Identifica <b>qué se quiere controlar</b> (la variable controlada) y <b>con qué</b> (la variable manipulada).</li>
+<li>Dibuja el <b>diagrama de bloques</b> con sus elementos: referencia, comparador, regulador, actuador, planta y sensor.</li>
+<li>Marca dónde entran las <b>perturbaciones</b>.</li>
+<li>Escribe la función de transferencia de cada bloque y cierra el lazo con la fórmula de realimentación.</li>
+<li>Comprueba la <b>ecuación característica</b>: es lo que decide la estabilidad y la forma de la respuesta.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Confundir <b>realimentación</b> con <b>retroalimentación positiva</b>: en control, el comparador <b>resta</b> salvo que se indique lo contrario.</li>
+<li>Pensar que más ganancia es siempre mejor: reduce el error, pero acerca los polos a la inestabilidad.</li>
+<li>Olvidar el <b>sensor</b> en el lazo: su dinámica forma parte de \(H(s)\) y puede desestabilizar.</li>
+<li>Suponer que el lazo abierto no sirve: en sistemas muy repetitivos y sin perturbaciones, es más barato y nunca se inestabiliza.</li>
+<li>Escribir \(G/(1-GH)\) cuando la realimentación es negativa.</li>
+</ul></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T2 · Señales y transformada de Laplace</h3>
+<div class="met" id="m2" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Método paso a paso · Señales y transformada de Laplace</h3><ol class="steps"><li>Escribe la ecuación diferencial y transforma término a término, con <b>condiciones iniciales nulas</b> si el enunciado lo dice.</li>
+<li>Despeja la variable de interés: queda un cociente de polinomios.</li>
+<li>Factoriza el denominador para localizar los <b>polos</b>.</li>
+<li>Descompón en <b>fracciones simples</b>, con un término por polo (y varios si hay polos repetidos).</li>
+<li>Identifica cada término en la tabla y suma: ésa es \(f(t)\).</li>
+<li>Comprueba con el <b>teorema del valor final</b> y, si puedes, con el del valor inicial.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Aplicar el <b>teorema del valor final</b> a un sistema inestable o con polos en el eje imaginario: da un número que no significa nada.</li>
+<li>Olvidar las condiciones iniciales cuando el enunciado <b>no</b> las anula.</li>
+<li>En polos complejos, intentar separar en dos fracciones con números complejos en vez de dejar el término cuadrático completo y ajustarlo a la forma de seno o coseno amortiguados.</li>
+<li>Confundir \(\dfrac{\omega}{s^2+\omega^2}\) (seno) con \(\dfrac{s}{s^2+\omega^2}\) (coseno).</li>
+<li>No multiplicar por \(s\) al aplicar los teoremas de valor inicial o final.</li>
+</ul></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T3 · Modelado de sistemas físicos y linealización</h3>
+<div class="met" id="m3" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Método paso a paso · Modelado de sistemas físicos y…</h3><ol class="steps"><li>Identifica las <b>variables</b> del sistema y cuáles son entradas, cuáles salidas y cuáles intermedias.</li>
+<li>Escribe una <b>ecuación por elemento</b>: cada depósito, cada masa, cada malla, cada sensor.</li>
+<li>Localiza las ecuaciones <b>no lineales</b> y márcalas.</li>
+<li>Calcula el <b>punto de funcionamiento</b>: anula todas las derivadas y resuelve el sistema algebraico.</li>
+<li><b>Linealiza</b> cada ecuación no lineal con Taylor, evaluando las derivadas en ese punto.</li>
+<li>Transforma por Laplace con condiciones iniciales nulas (los incrementos parten de cero) y escribe el <b>diagrama de bloques</b>.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Linealizar <b>sin calcular antes el punto de funcionamiento</b>: las derivadas hay que evaluarlas en él.</li>
+<li>Olvidar que, tras linealizar, las variables son <b>incrementos</b>: el resultado final hay que sumarlo al valor del punto de funcionamiento.</li>
+<li>Derivar respecto de la variable equivocada en una función de varias variables.</li>
+<li>Olvidar que el término independiente \(f(u_0)\) <b>desaparece</b> al trabajar con incrementos, porque se cancela con el estacionario.</li>
+<li>En trigonométricas, mezclar grados y radianes: \(\cos(u^3)\) con \(u=2\) significa \(\cos(8\ \text{rad})\).</li>
+<li>Escribir la ecuación de un depósito con el signo cambiado: lo que entra menos lo que sale es lo que se acumula.</li>
+</ul></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T4 · Diagramas de bloques y función de transferencia</h3>
+<div class="met" id="m4" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Método paso a paso · Diagramas de bloques y función de…</h3><ol class="steps"><li>Escribe <b>todas</b> las ecuaciones en el dominio de \(s\) y numéralas.</li>
+<li>Despeja en cada una la variable que produce, y dibuja su bloque.</li>
+<li>Une las señales; los puntos de resta son los comparadores.</li>
+<li>Simplifica de <b>dentro hacia fuera</b>: cierra primero los lazos internos.</li>
+<li>Si hay varias entradas, aplica <b>superposición</b> una por una.</li>
+<li>Comprueba el resultado con la <b>ganancia estática</b>: haz \(s=0\) y mira si el número tiene sentido físico.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Equivocar el <b>signo del denominador</b> en la fórmula de realimentación.</li>
+<li>Mover un sumador o una bifurcación <b>sin ajustar</b> la rama con el bloque correspondiente.</li>
+<li>Intentar simplificar lazos entrelazados sin desenredarlos antes: ahí conviene Mason.</li>
+<li>Olvidar que el <b>sensor</b> está en \(H(s)\) y que si no es unitario, la salida que se compara no es la salida real.</li>
+<li>Sumar las contribuciones de varias entradas <b>sin</b> haber anulado las demás al calcular cada una.</li>
+<li>Al pasar a ecuación diferencial, no respetar el orden de las derivadas del numerador (las de la entrada).</li>
+</ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T5 · Análisis temporal: primer y segundo orden</h3>
+<div class="met" id="m5" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Método paso a paso · Análisis temporal: primer y…</h3><ol class="steps"><li>Lleva la función de transferencia a la <b>forma canónica</b> y lee \(K\), \(\xi\) y \(\omega_n\).</li>
+<li>Localiza los <b>polos</b>: \(-\sigma\pm j\omega_d\), y comprueba si hay otros polos o ceros que influyan.</li>
+<li>Calcula las especificaciones con sus fórmulas: \(M_p\) a partir de \(\xi\), \(t_p\) de \(\omega_d\) y \(t_s\) de \(\sigma\).</li>
+<li>Si el problema va al revés (dan \(M_p\) y \(t_s\) y piden el sistema), despeja primero \(\xi\) del sobreimpulso y luego \(\omega_n\) del tiempo.</li>
+<li>Dibuja la respuesta: valor final, pico, y cuándo se establece.</li>
+<li><b>Comprueba</b> el valor final con \(G(0)\) y el sentido físico de los tiempos.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Mezclar los <b>criterios</b> de \(t_s\): \(3/\sigma\) es el del 5 % y \(4/\sigma\) el del 2 %. Hay que decir cuál se usa.</li>
+<li>Calcular \(M_p\) sobre el valor final equivocado: es respecto de \(y_{rp}\), no de la referencia, si la ganancia no es 1.</li>
+<li>Usar las fórmulas de segundo orden cuando hay <b>ceros cerca</b> o un tercer polo próximo: dejan de valer.</li>
+<li>Olvidar que \(\xi&gt;1\) significa <b>sin sobreimpulso</b>: entonces no hay \(t_p\) ni \(M_p\) que calcular.</li>
+<li>Confundir \(\omega_n\) (frecuencia natural, módulo del polo) con \(\omega_d\) (frecuencia amortiguada, parte imaginaria).</li>
+<li>No normalizar la función de transferencia antes de leer \(\xi\) y \(\omega_n\).</li>
+</ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m6" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Respuesta de un sistema de segundo orden, paso a paso</h3><p>Con ξ y ω_n se obtienen sin resolver la ecuación diferencial el sobreimpulso, el tiempo de pico y el de asentamiento.</p><figure class="fig"><p class="ft">Figura interactiva · Respuesta de un sistema de segundo orden, paso a paso</p><div data-sim="segundoPaso"></div><figcaption>Sube el paso: se calculan ω_d, t_p, M_p y t_s y se ve cómo encajan en la curva.</figcaption></figure><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T6 · Sistemas realimentados: errores y sensibilidad</h3>
+<div class="met" id="m7" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Método paso a paso · Sistemas realimentados: errores y…</h3><ol class="steps"><li>Comprueba primero que el lazo cerrado es <b>estable</b>: si no, el error no tiene sentido.</li>
+<li>Escribe la <b>cadena abierta</b> \(G(s)H(s)\) y cuenta los polos en el origen: ése es el <b>tipo</b>.</li>
+<li>Identifica la <b>entrada</b>: escalón, rampa o parábola (y su amplitud).</li>
+<li>Calcula el coeficiente estático que corresponda y aplica su fórmula.</li>
+<li>Si la entrada tiene amplitud \(A\), el error se multiplica por \(A\).</li>
+<li>Si piden mejorar el error, decide: ¿subir ganancia (lo reduce) o añadir un integrador (lo anula)?</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Calcular el error sin comprobar la <b>estabilidad</b>: el teorema del valor final da entonces un número sin significado.</li>
+<li>Contar el tipo mirando el <b>lazo cerrado</b> en vez de la cadena abierta \(GH\).</li>
+<li>Olvidar la <b>amplitud</b> de la entrada: ante una rampa de pendiente 5, el error es \(5/K_v\).</li>
+<li>Usar \(K_v\) con una entrada escalón, o \(K_p\) con una rampa.</li>
+<li>Creer que subir la ganancia anula el error: sólo lo <b>reduce</b>, y acerca el sistema a la inestabilidad.</li>
+<li>Con realimentación no unitaria, aplicar directamente las fórmulas de la tabla sin reducir antes el lazo.</li>
+</ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T7 · Estabilidad y criterio de Routh-Hurwitz</h3>
+<div class="met" id="m8" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Método paso a paso · Estabilidad y criterio de…</h3><ol class="steps"><li>Escribe la <b>ecuación característica</b> \(1+GH=0\) y ordénala en potencias decrecientes de \(s\).</li>
+<li>Aplica la <b>condición necesaria</b>: si falla, ya está, el sistema es inestable.</li>
+<li>Construye la <b>tabla de Routh</b> fila a fila.</li>
+<li>Cuenta los <b>cambios de signo</b> de la primera columna: ése es el número de polos inestables.</li>
+<li>Si hay un parámetro \(K\), impón que <b>todos</b> los elementos de la primera columna sean positivos y resuelve el sistema de inecuaciones.</li>
+<li>En el <b>límite de estabilidad</b>, usa el polinomio auxiliar para obtener la frecuencia de la oscilación mantenida.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Aplicar Routh a la función de transferencia en vez de a la <b>ecuación característica</b> \(1+GH=0\).</li>
+<li>Olvidar que la condición de coeficientes positivos es <b>necesaria pero no suficiente</b> a partir de orden 3.</li>
+<li>Equivocarse al alternar los coeficientes en las dos primeras filas.</li>
+<li>En la fila de ceros, no formar el <b>polinomio auxiliar</b> y perder la información de la oscilación.</li>
+<li>Dar sólo la cota superior de \(K\) y olvidar la inferior (habitualmente \(K&gt;0\)).</li>
+<li>Concluir «estable» cuando algún elemento de la primera columna es <b>cero</b>: eso es el límite, no la estabilidad.</li>
+</ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<div class="met" id="m9" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>La tabla de Routh, paso a paso</h3><p>La tabla de Routh permite decir cuántas raíces tiene un polinomio en el semiplano derecho sin calcularlas. Cada fila se construye con los dos anteriores, y el número de cambios de signo en la primera columna da la respuesta.</p><figure class="fig"><p class="ft">Figura interactiva · tabla de Routh de s³ + 2s² + 3s + 10</p><div data-sim="routhPaso"></div><figcaption>Sube el paso: se completan las filas, se cuentan los cambios de signo en la primera columna y se concluye la estabilidad.</figcaption></figure><div class="box trap"><h4>Trampas típicas</h4><ul><li>Concluir que el sistema es estable solo porque todos los coeficientes son positivos: es necesario, pero no suficiente.</li><li>Contar los ceros de la primera columna como cambios de signo sin tratarlos antes.</li><li>Confundir el número de cambios de signo con el número de raíces en el semiplano izquierdo.</li></ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T8 · El lugar de las raíces</h3>
+<div class="met" id="m10" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Método paso a paso · El lugar de las raíces</h3><ol class="steps"><li>Escribe la cadena abierta en forma de <b>polos y ceros</b> y márcalos en el plano (× y ○).</li>
+<li>Determina los <b>tramos del eje real</b> que pertenecen al lugar.</li>
+<li>Calcula el número de <b>asíntotas</b>, sus ángulos y el centroide.</li>
+<li>Busca los <b>puntos de ruptura</b> resolviendo \(dK/ds=0\), y quédate con las soluciones que caen dentro del lugar.</li>
+<li>Si hay polos complejos, calcula los <b>ángulos de salida</b>.</li>
+<li>Halla el <b>cruce con el eje imaginario</b> con Routh, y traza. Después usa la condición de módulo para la \(K\) de los puntos que te interesen.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Olvidar que el lugar es <b>simétrico</b> respecto del eje real: si sale asimétrico, hay un error.</li>
+<li>Contar mal los tramos del eje real: la regla es <b>número impar a la derecha</b>, contando polos y ceros con su multiplicidad.</li>
+<li>Tomar como punto de ruptura una raíz de \(dK/ds=0\) que <b>no pertenece</b> al lugar.</li>
+<li>Calcular el centroide con los <b>valores</b> de los polos cambiados de signo: es \(\sum p_i\) con los polos tal cual (negativos).</li>
+<li>Confundir el lugar con la respuesta: el LDR dice dónde están los polos, no cómo es la salida.</li>
+<li>Suponer que más ganancia siempre inestabiliza: en sistemas de primer y segundo orden sin ceros, el lugar nunca cruza al semiplano derecho.</li>
+</ul></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T9 · Diseño de compensadores de adelanto y atraso</h3>
+<div class="met" id="m11" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Método de cancelación para un adelanto</h3><p>Receta del adelanto en cuatro pasos: <b>(1)</b> de \(M_p\) y \(t_s\) sale el polo deseado \(s_d=-\sigma+j\omega_d\); <b>(2)</b> mide la <b>fase que falta</b>: \(\varphi=180^\circ-[\sum\angle\text{ceros}-\sum\angle\text{polos}]_{s_d}\) de la planta; <b>(3)</b> con el <b>método de cancelación</b> pon el cero del compensador sobre un polo de la planta y calcula el polo del compensador para que aporte \(\varphi\) (condición de ángulo); <b>(4)</b> halla \(K_c\) con la condición de módulo en \(s_d\). Comprueba al final los demás polos y el error estático (si no basta, añade un atraso). La alternativa, el método de la <b>bisectriz</b>, da el mayor cociente \(\beta\).</p><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<div class="met" id="m12" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Procedimiento de diseño con Bode</h3><ol class="pasos"><li>Ajusta \(K\) para cumplir el error en régimen permanente.</li><li>Dibuja el Bode y mide el margen de fase.</li><li>Calcula cuánta fase hay que añadir y elige \(\alpha\).</li><li>Coloca el compensador para que su máxima fase caiga en la nueva frecuencia de cruce.</li><li>Comprueba de nuevo los márgenes y el error.</li></ol><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<div class="met" id="m13" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Método paso a paso · Diseño de compensadores de…</h3><ol class="steps"><li>Traduce las especificaciones a un <b>polo deseado</b> \(s_d\) en el plano \(s\).</li>
+<li>Comprueba si \(s_d\) está en el lugar actual: evalúa la <b>condición de ángulo</b> con la planta.</li>
+<li>Si falta fase, diseña un <b>adelanto</b>: elige el método (cancelación o bisectriz) y coloca \(z\) y \(p\).</li>
+<li>Calcula \(K_c\) con la <b>condición de módulo</b> en \(s_d\).</li>
+<li>Comprueba el <b>error</b> resultante. Si no basta, añade una <b>red de atraso</b> con \(\beta\) igual al factor de mejora que necesites, colocada una década por debajo de \(\omega_d\).</li>
+<li><b>Verifica</b>: cierra el lazo, calcula los polos reales y comprueba \(M_p\), \(t_s\) y el error.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Diseñar el compensador <b>sin traducir</b> antes las especificaciones a un punto del plano \(s\).</li>
+<li>Colocar el par del atraso <b>lejos</b> del origen: entonces sí mueve el lugar y estropea el transitorio.</li>
+<li>Usar una red de adelanto para mejorar el error: no cambia el tipo del sistema.</li>
+<li>Olvidar comprobar el resultado cerrando el lazo: los polos no dominantes pueden alterar bastante la respuesta.</li>
+<li>Cancelar con el cero un polo <b>inestable</b> de la planta: la cancelación es sólo sobre el papel y el modo inestable sigue ahí.</li>
+<li>Dar el compensador sin la ganancia \(K_c\), que es parte del diseño.</li>
+</ul></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<p>En vídeo: <a href="lecciones.html">lecciones con preguntas</a> · <a href="reels.html">reels de 30 s</a> · Para practicar: <a href="examen-rapido.html">examen rápido</a>.</p></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>

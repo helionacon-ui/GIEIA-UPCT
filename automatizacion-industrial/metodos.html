@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Métodos de examen · Automatización Industrial</title>
+<meta content="Las recetas para resolver los problemas de la asignatura, juntas y ordenadas por tema, paso a paso y con ejemplo." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#3d4f5c" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Automatiz." name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2019-09">2019/20</time> (problemas y exámenes resueltos, entregables de las sesiones de prácticas y enunciados de los simuladores Lucas-Nülle) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Automatización Industrial</a><span class="sep">›</span><span>Neumática</span><span class="sep">›</span><span>T1 · Elementos neumáticos y su simbología</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Neumática</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Elementos neumáticos y su simbología</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Circuitos neumáticos y diagrama de estado</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Electroneumática: relés, enclavamiento y temporizadores</a>
+<div class="grp">Automatismos</div>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Circuito de mando y circuito de potencia</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Arranque de motores e inversión de giro</a>
+<div class="grp">GRAFCET</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 GRAFCET: etapas, transiciones y receptividades</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Estructuras: alternativas, paralelas, contadores y saltos</a>
+<div class="grp">PLC</div>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 El autómata programable: ciclo de scan y conexionado</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Del GRAFCET al diagrama de contactos</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Modos de marcha, seguridad y puesta en servicio</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a aria-current="page" href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y memorias</a>
+</nav>
+<main>
+<section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
+<div class="sh"><span class="badge" aria-hidden="true">★</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="metodos">Métodos de examen</h2><p class="sub2">Todas las recetas para resolver problemas, juntas y ordenadas por tema: cómo se resuelve cada tipo, paso a paso y con su ejemplo.</p></div></div>
+<nav class="mtoc" aria-label="Métodos"><a href="#m1">T1 · Método paso a paso · Elementos…</a><a href="#m2">T2 · Método paso a paso · Circuitos…</a><a href="#m3">T3 · Método paso a paso · Electroneumática…</a><a href="#m4">T4 · Método paso a paso · Circuito de mando…</a><a href="#m5">T5 · Método paso a paso · Arranque de…</a><a href="#m6">T5 · Arranque estrella-triángulo, paso a paso</a><a href="#m7">T6 · Método paso a paso · GRAFCET: etapas…</a><a href="#m8">T6 · El GRAFCET paso a paso: cómo evoluciona…</a><a href="#m9">T7 · Método paso a paso · Estructuras…</a><a href="#m10">T8 · Método paso a paso · El autómata…</a><a href="#m11">T9 · Método paso a paso · Del GRAFCET al…</a><a href="#m12">T10 · Método paso a paso · Modos de marcha…</a></nav><h3 class="mtema">T1 · Elementos neumáticos y su simbología</h3>
+<div class="met" id="m1" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Método paso a paso · Elementos neumáticos y su…</h3><ol class="steps"><li>Identifica el <b>actuador</b>: ¿simple o doble efecto? Eso ya dice si la válvula de mando es 3/2 o 5/2.</li><li>Cuenta las <b>vías</b> del símbolo de la válvula (los orificios que salen del cuadro) y las <b>posiciones</b> (los cuadros).</li><li>Mira los <b>accionamientos</b> de los extremos: con muelle a un lado es monoestable, con pilotaje en los dos es biestable.</li><li>Sigue el aire desde la fuente de presión a través de cada posición de la válvula, cuadro a cuadro, y anota qué cámara se llena.</li><li>Para la fuerza, usa el diámetro del <b>émbolo</b> en el avance y resta el del <b>vástago</b> en el retroceso.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Contar las posiciones como vías.</b> El primer número son las <b>conexiones</b> y el segundo los <b>cuadros</b> del símbolo. Una 5/2 tiene cinco tubos y dos cuadros, no al revés.</li><li><b>Dar la misma fuerza en los dos sentidos.</b> En el retroceso el área útil es menor porque el vástago ocupa el centro. Con D = 40 mm y d = 12 mm la diferencia es del <b>9 %</b>.</li><li><b>Poner la estranguladora al revés.</b> La antirretorno estranguladora regula <b>el sentido en el que estrangula</b>. Si se monta girada, se regula el avance en vez del retroceso.</li><li><b>Olvidar que el aire es compresible.</b> Un cilindro neumático no se para en una posición intermedia con precisión. Si el enunciado pide posicionar, la respuesta es hidráulica o servoaccionamiento.</li></ul></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T2 · Circuitos neumáticos y diagrama de estado</h3>
+<div class="met" id="m2" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Método paso a paso · Circuitos neumáticos y diagrama…</h3><ol class="steps"><li>Escribe primero la <b>secuencia abreviada</b> (A+ B+ A− B−): es el enunciado traducido.</li><li>Dibuja el <b>diagrama espacio-fase</b> con una línea por cilindro y numera las fases.</li><li>Coloca los <b>finales de carrera</b> en las posiciones donde termina cada movimiento y anótalos en el diagrama.</li><li>Monta el circuito: una 5/2 por cilindro, mando indirecto, y los finales de carrera pilotando la válvula del movimiento siguiente.</li><li>Comprueba si hay <b>solape</b>: si una misma válvula recibe señal por los dos pilotajes a la vez, hace falta cascada.</li><li>Añade la <b>emergencia</b> al final, cortando la alimentación de la cadena de señales.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Olvidar que una biestable recuerda.</b> Una válvula 5/2 biestable mantiene su posición al desaparecer la señal. Si se pilota el lado que ya estaba activo, no pasa nada: ese es el fallo típico del ciclo que arranca pero no repite.</li><li><b>No alimentar los finales de carrera.</b> Si el rodillo no tiene presión, no genera señal aunque lo pise el vástago. La válvula de habilitación es exactamente eso: el interruptor de la cadena de señales.</li><li><b>Poner la emergencia sólo en la señal de arranque.</b> Una emergencia tiene que devolver el cilindro a la posición segura <b>desde cualquier punto</b>, no simplemente impedir el siguiente ciclo.</li><li><b>Dibujar el diagrama de estado con el tiempo en el eje.</b> El eje horizontal son <b>fases</b>, no segundos. Una fase dura lo que tarde el movimiento.</li></ul></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T3 · Electroneumática: relés, enclavamiento y temporizadores</h3>
+<div class="met" id="m3" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Método paso a paso · Electroneumática: relés…</h3><ol class="steps"><li>Dibuja <b>dos esquemas</b>: el neumático con los solenoides y el eléctrico de mando.</li><li>En el de mando, pon una <b>rama por salida</b>: una para cada relé, una para cada temporizador, una para cada solenoide y una para cada piloto.</li><li>Empieza por el <b>enclavamiento</b>: pulsador de marcha en paralelo con un contacto propio del relé, y paro NC en serie.</li><li>Añade los <b>finales de carrera</b> como contactos en las ramas donde deban actuar; un mismo FC puede aparecer varias veces, NA en una rama y NC en otra.</li><li>Coloca los <b>temporizadores</b> alimentados por el contacto que arranca la cuenta, y usa sus contactos en la rama que debe esperar.</li><li>Repasa la <b>lista de piezas</b>: el examen la pide, con marca y denominación.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Dibujar un solo esquema mezclado.</b> Potencia neumática y mando eléctrico van en <b>esquemas separados</b>. Mezclarlos es el error de presentación más penalizado.</li><li><b>Poner el paro como contacto NA.</b> El paro y la emergencia son <b>siempre NC</b> y en serie. Con NA, un cable roto deja el sistema en marcha sin poder pararlo.</li><li><b>Olvidar el contacto de autoalimentación.</b> Sin él, el cilindro sólo se mueve mientras se mantenga pulsado el botón. Es exactamente el enunciado del ejercicio contrario.</li><li><b>Confundir TON y TOFF.</b> «Enciende el piloto y a los 5 segundos retrocede» es un retardo <b>a la conexión</b>. «Mantiene la salida 5 segundos más tras soltar» es a la <b>desconexión</b>.</li><li><b>Una válvula monoestable con dos solenoides.</b> Si la válvula tiene muelle de retorno, sólo lleva <b>un</b> solenoide. Con dos solenoides es biestable y recuerda la última orden.</li></ul></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T4 · Circuito de mando y circuito de potencia</h3>
+<div class="met" id="m4" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Método paso a paso · Circuito de mando y circuito de…</h3><ol class="steps"><li>Dibuja <b>siempre dos esquemas</b> y etiqueta cada uno. El de potencia va con las tres fases R-S-T arriba.</li><li>En potencia: interruptor general → protección contra cortocircuito → contactos principales de los contactores → relé térmico → motor.</li><li>En mando: la línea de alimentación, el contacto <b>NC del térmico</b> en serie, el paro NC, la marcha NA en paralelo con el contacto de autoalimentación, y la bobina.</li><li>Si hay dos contactores incompatibles, añade el <b>enclavamiento mutuo</b> con contactos NC cruzados antes de nada.</li><li>Comprueba el consumo: calcula la corriente nominal y verifica que la protección y la sección del cable son coherentes.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Poner el térmico en el circuito de mando.</b> El relé térmico va <b>en potencia</b>, atravesado por la corriente del motor. Lo que va en mando es su <b>contacto auxiliar NC</b>.</li><li><b>Olvidar el enclavamiento entre contactores.</b> Sin él, dos sentidos de giro cerrando a la vez son un cortocircuito franco entre dos fases. Es un suspenso automático.</li><li><b>Confundir magnetotérmico y relé térmico.</b> El magnetotérmico protege la <b>instalación</b> contra cortocircuitos; el térmico protege <b>el motor</b> contra sobrecargas. No se sustituyen.</li><li><b>Creer que un motor se para solo al perder una fase.</b> Sigue girando con más corriente, y es precisamente por eso por lo que se quema.</li><li><b>Dibujar la bobina del contactor en el circuito de potencia.</b> La bobina es siempre de mando. En potencia sólo van sus contactos principales.</li></ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T5 · Arranque de motores e inversión de giro</h3>
+<div class="met" id="m5" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Método paso a paso · Arranque de motores e inversión…</h3><ol class="steps"><li>Decide cuántos <b>contactores</b> hacen falta: 1 para directo, 2 para inversión, 3 para estrella-triángulo.</li><li>Dibuja el <b>circuito de potencia</b> con las conexiones de cada contactor al motor, con cuidado al cruzar las fases.</li><li>En mando, empieza por el <b>enclavamiento mutuo</b>: contactos NC cruzados entre los contactores incompatibles.</li><li>Añade el <b>enclavamiento de marcha</b> (autoalimentación) y el paro NC en serie con todo.</li><li>Coloca los <b>temporizadores</b> donde haya cambios automáticos: estrella→triángulo, o el tiempo de cada sentido.</li><li>Repasa el <b>contacto del térmico</b> en serie, al principio de la línea de mando.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Que KME y KMT cierren a la vez.</b> Es un cortocircuito entre fases. Hace falta enclavamiento mutuo <b>y</b> un tiempo muerto entre abrir uno y cerrar el otro.</li><li><b>Arrancar en estrella con carga plena.</b> En estrella el par es un tercio. Si la carga pide más, el motor no arranca y se queda calando hasta que salta el térmico.</li><li><b>Cruzar las tres fases para invertir.</b> Permutando las tres se vuelve al mismo sentido. Hay que cruzar <b>dos</b>, cualesquiera.</li><li><b>Invertir el giro sin pasar por paro.</b> El frenado a contracorriente provoca un pico de corriente mayor que el arranque y castiga mecánicamente la transmisión.</li><li><b>Conectar en triángulo un motor de 230/400 V en red de 400 V.</b> Se quema: en triángulo cada devanado vería los 400 V, cuando está diseñado para 230 V. El estrella-triángulo sólo vale si el motor funciona en triángulo a la tensión de red.</li></ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m6" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Arranque estrella-triángulo, paso a paso</h3><p>Conectar los devanados en estrella durante el arranque reduce la tensión por fase a 1/√3 de la de línea. Con eso la corriente de línea y el par de arranque quedan a un tercio de los valores en triángulo.</p><figure class="fig"><p class="ft">Figura interactiva · motor trifásico de 400 V con Z = 20 Ω por fase</p>
+<div style="font-family:system-ui,sans-serif"><div style="font-size:13px;color:#56635e;margin:4px 0">paso de la resolución (0 = problema): 0</div><div style="font-size:15px;line-height:1.5;margin-top:8px;min-height:90px"></div></div>
+<figcaption>Sube el paso: se calcula la tensión y la corriente por fase y de línea en triángulo, después en estrella, y se compara la relación entre ambas.</figcaption></figure><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar la tensión de fase de la estrella con la corriente de línea del triángulo sin convertir.</li><li>Olvidar que en estrella la corriente de línea coincide con la de fase.</li><li>Pensar que el arranque en estrella sirve con cualquier par de carga: el par resistente debe ser menor que un tercio del nominal.</li></ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T6 · GRAFCET: etapas, transiciones y receptividades</h3>
+<div class="met" id="m7" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Método paso a paso · GRAFCET: etapas, transiciones y…</h3><ol class="steps"><li>Lee el enunciado y subraya los <b>verbos de acción</b>: cada uno suele ser una etapa.</li><li>Identifica las <b>condiciones</b> entre acciones («cuando llegue a…», «tras 2 segundos…»): son las receptividades.</li><li>Dibuja la <b>etapa inicial</b> con doble cuadrado y la condición de arranque (normalmente el pulsador de inicio).</li><li>Encadena etapa → transición → etapa, poniendo a la derecha de cada etapa <b>sólo las salidas que deben estar activas en ella</b>.</li><li>Cierra el <b>bucle</b> al final volviendo a la etapa inicial o a la primera del ciclo.</li><li>Repasa que el estado inicial descrito en el enunciado (carro a la izquierda, imán arriba y apagado) <b>coincide</b> con el que resulta de la etapa inicial sin acciones.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Poner una acción en una etapa donde no debe seguir activa.</b> Una acción continua desaparece al salir de la etapa. Si un motor debe seguir girando en las dos etapas siguientes, hay que repetirlo o usar una acción memorizada.</li><li><b>Escribir la receptividad dentro del cuadro de la etapa.</b> Las receptividades van <b>junto a la raya de la transición</b>, nunca dentro de la etapa.</li><li><b>Olvidar la etapa inicial de doble cuadrado.</b> Sin ella, el GRAFCET no arranca. Es el primer punto que mira el corrector.</li><li><b>Confundir el final de carrera que se pisa con el que se abandona.</b> «Cuando se alcanza S14» es S14; «cuando deja de estar pisado» es S̄14. Son receptividades distintas y cambian el funcionamiento.</li><li><b>Dos etapas activas sin que sea una secuencia paralela.</b> Salvo divergencia en Y, en un GRAFCET lineal sólo hay <b>una</b> etapa activa en cada momento.</li></ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<div class="met" id="m8" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>El GRAFCET paso a paso: cómo evoluciona un ciclo</h3><p>Un GRAFCET evoluciona siguiendo cinco reglas; aquí se ve la evolución de una secuencia lineal sencilla con un cilindro.</p><figure class="fig"><p class="ft">Figura interactiva · El GRAFCET paso a paso: cómo evoluciona un ciclo</p><div data-sim="grafcetPaso"></div><figcaption>Sube el paso: la etapa activa avanza solo cuando se cumple la receptividad de la transición.</figcaption></figure><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=NF5FGdWy8yk" rel="noopener" target="_blank">✅Introducción al GRAFCET Etapas y Transiciones [𝘼𝙥𝙧𝙚𝙣…</a><p class="vm">Les Ingenieurs · YouTube</p></div></div><div class="vcard"><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=0p7-o5DZuJY" rel="noopener" target="_blank">3- Transiciones en el GRAFCET</a><p class="vm">Juan Carlos Martín Cas · YouTube</p></div></div></div></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T7 · Estructuras: alternativas, paralelas, contadores y saltos</h3>
+<div class="met" id="m9" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Método paso a paso · Estructuras: alternativas…</h3><ol class="steps"><li>Pregúntate si el proceso <b>elige</b> un camino (O, línea simple) o <b>hace varias cosas a la vez</b> (Y, doble línea).</li><li>Si es alternativa, comprueba que las receptividades son <b>excluyentes</b>; si no lo son, niega la otra.</li><li>Si es paralela, pon una <b>etapa de espera</b> al final de cada rama antes de la convergencia.</li><li>Para repetir N veces, monta un <b>bucle con contador</b> y no olvides la rama de salida que lo pone a cero.</li><li>Para los modos manual y automático, divide justo <b>después de la etapa inicial</b> con M/A y su negación.</li><li>Recorre el GRAFCET terminado simulando dos ciclos completos: el segundo es el que descubre los contadores sin reiniciar.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Dibujar una alternativa con doble línea.</b> La doble línea es el Y. Si se usa en una elección, el PLC activaría todas las ramas a la vez.</li><li><b>Receptividades no excluyentes en una alternativa.</b> Si <code>a</code> y <code>b</code> pueden ser ciertas simultáneamente, se activan dos ramas. Hay que escribir <code>a</code> y <code>b·ā</code>.</li><li><b>No reiniciar el contador.</b> Al terminar el bucle hay que poner <code>C1 = 0</code>. Sin eso, el ciclo siguiente no repite ninguna vez.</li><li><b>Convergencia en Y sin etapas de espera.</b> Si una rama termina antes, su última etapa se queda activa realizando su acción hasta que llegue la otra. Hace falta una etapa vacía de espera.</li><li><b>Olvidar que la parada afecta a todas las ramas.</b> En una secuencia paralela, la parada de emergencia debe desactivar <b>todas</b> las etapas activas, no sólo una.</li></ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T8 · El autómata programable: ciclo de scan y conexionado</h3>
+<div class="met" id="m10" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Método paso a paso · El autómata programable: ciclo de…</h3><ol class="steps"><li>Haz la <b>tabla de asignación</b> antes de programar: nombre simbólico, dirección y tipo de cada señal.</li><li>Dibuja el <b>conexionado</b>: entradas con sus pulsadores y su símbolo (NA, NC, detector), salidas con sus cargas.</li><li>Fíjate en si un sensor es <b>NA o NC</b> en el hardware: un final de carrera NC se lee como 1 cuando <b>no</b> está pisado, y hay que negarlo en el programa.</li><li>Reserva un rango de marcas para las etapas (M0.0, M0.1…) y otro para los temporizadores.</li><li>Si hay que calcular tiempos, aplica dos ciclos de scan más los retardos de módulo.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Creer que el PLC reacciona al instante.</b> Entre que una entrada cambia y la salida responde pueden pasar <b>dos ciclos de scan</b> más los retardos de los módulos.</li><li><b>Escribir la misma salida en dos sitios.</b> La imagen de proceso sólo guarda el último valor. Es el fallo que produce salidas que «parpadean sin motivo».</li><li><b>Ignorar que un final de carrera es NC.</b> Si el enunciado dice que los finales de carrera son NC y «se iluminan con 1 cuando no están pulsados», hay que usar el contacto negado en el programa.</li><li><b>Confiar la emergencia al programa.</b> La seta de emergencia se cablea <b>por hardware</b>, cortando la alimentación de las salidas. Un PLC bloqueado no ejecuta nada.</li><li><b>Usar entradas o salidas como memoria interna.</b> Para variables internas están las <b>marcas</b>. Una salida no utilizada no es una variable libre.</li></ul></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T9 · Del GRAFCET al diagrama de contactos</h3>
+<div class="met" id="m11" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Método paso a paso · Del GRAFCET al diagrama de…</h3><ol class="steps"><li>Numera las etapas y asígnales <b>marcas consecutivas</b>: E0 → M0.0, E1 → M0.1, y así.</li><li>Escribe la <b>parte secuencial</b>: un segmento por transición, siempre con el mismo patrón S/R.</li><li>El primer segmento es el de <b>FirstScan</b> activando la etapa inicial.</li><li>Escribe la <b>parte combinacional</b>: un segmento por salida, con todas sus etapas en paralelo.</li><li>Añade los <b>temporizadores</b> alimentados por su etapa, con la salida Q usada en la transición correspondiente.</li><li>Comprueba que <b>ninguna salida aparece en dos segmentos</b> y que ninguna etapa se activa en dos sitios distintos sin motivo.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Mezclar etapas y salidas en el mismo segmento.</b> Rompe la separación en dos partes y hace el programa imposible de depurar. Además, suele dar lugar a salidas que se activan un ciclo de más.</li><li><b>Poner la bobina normal en vez de set/reset.</b> Con una bobina normal, la etapa se desactivaría en cuanto dejase de cumplirse la receptividad: la secuencia no avanzaría nunca.</li><li><b>Invertir el orden de S y R.</b> Primero <b>S</b> de la siguiente etapa, después <b>R</b> de la anterior. Al revés, el propio contacto de la condición se abre antes de activar la siguiente.</li><li><b>Olvidar el segmento de FirstScan.</b> Sin él, al arrancar el PLC no hay ninguna etapa activa y el programa no hace absolutamente nada.</li><li><b>Escribir dos veces la misma salida.</b> Sólo cuenta la última escritura del ciclo. Todas las etapas que activan una salida van en <b>un solo segmento</b>, en paralelo.</li></ul></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T10 · Modos de marcha, seguridad y puesta en servicio</h3>
+<div class="met" id="m12" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Método paso a paso · Modos de marcha, seguridad y…</h3><ol class="steps"><li>Lee el enunciado buscando las palabras <b>modo</b>, <b>manual</b>, <b>parada</b>, <b>fallo</b> y <b>rearme</b>: cada una añade estructura al GRAFCET.</li><li>Pon la <b>divergencia de modos</b> justo después de la etapa inicial.</li><li>Escribe la <b>ecuación de fallo</b> y decide qué receptividades hay que bloquear con su negación.</li><li>Decide qué tipo de parada pide el enunciado: de ciclo, inmediata o emergencia. No son intercambiables.</li><li>Añade los <b>pilotos de señalización</b> en la parte combinacional: modos, fallo, marcha.</li><li>Comprueba que, tras un fallo y su borrado, el sistema queda en un <b>estado conocido</b> y no a medias.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li><b>Implementar la emergencia sólo en el programa.</b> La seta se cablea por hardware cortando la alimentación de las salidas. El programa puede además enterarse de ella, pero no puede ser lo único.</li><li><b>Que el fallo se borre solo.</b> Hay que memorizarlo y exigir una acción del operador para borrarlo; si no, nadie se entera de que ha habido un problema.</li><li><b>Cambiar de modo a mitad de ciclo.</b> Deja el sistema en una posición indefinida. Lo correcto es terminar el ciclo y cambiar en la etapa inicial.</li><li><b>Olvidar los pilotos de señalización.</b> El enunciado los pide explícitamente y son parte de la parte combinacional. Son puntos fáciles de perder.</li><li><b>No prever el rearme.</b> Tras una emergencia los actuadores están en posiciones arbitrarias. Hace falta una secuencia de retorno al origen antes de permitir el automático.</li></ul></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<p>En vídeo: <a href="lecciones.html">lecciones con preguntas</a> · <a href="reels.html">reels de 30 s</a> · Para practicar: <a href="examen-rapido.html">examen rápido</a>.</p></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Métodos de examen · Mecánica de Fluidos</title>
+<meta content="Las recetas para resolver los problemas de la asignatura, juntas y ordenadas por tema, paso a paso y con ejemplo." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1b7a8c" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Fluidos" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guía docente, apuntes de los 14 temas, formularios y colecciones de problemas resueltos) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Mecánica de Fluidos</a><span class="sep">›</span><span>Estática y cinemática</span><span class="sep">›</span><span>T1 · Naturaleza y propiedades de los fluidos</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Estática y cinemática</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Naturaleza y propiedades de los fluidos</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Fluidostática: presión y manometría</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Fuerzas hidrostáticas y flotación</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Cinemática y derivadas temporales</a>
+<div class="grp">Ecuaciones generales y flujo ideal</div>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Conservación de masa</a>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Conservación de impulso</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Conservación de energía</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Navier-Stokes y flujo laminar</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Análisis dimensional y semejanza</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Flujo ideal, Euler-Bernoulli y toberas</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a aria-current="page" href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<a href="problemas.html" style="--tc:var(--c8)">Los boletines oficiales</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas tipo resueltos</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y evaluación</a>
+</nav>
+<main>
+<section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
+<div class="sh"><span class="badge" aria-hidden="true">★</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="metodos">Métodos de examen</h2><p class="sub2">Todas las recetas para resolver problemas, juntas y ordenadas por tema: cómo se resuelve cada tipo, paso a paso y con su ejemplo.</p></div></div>
+<nav class="mtoc" aria-label="Métodos"><a href="#m1">T1 · Naturaleza y propiedades de los fluidos</a><a href="#m2">T1 · Problema tipo</a><a href="#m3">T2 · Manómetros: el método del recorrido</a><a href="#m4">T2 · Fluidostática: presión y manometría</a><a href="#m5">T2 · Problema tipo</a><a href="#m6">T2 · Manómetro diferencial en U, paso a paso</a><a href="#m7">T3 · Fuerzas hidrostáticas y flotación</a><a href="#m8">T3 · Problema tipo</a><a href="#m9">T4 · Cinemática y derivadas temporales</a><a href="#m10">T4 · Problema tipo</a><a href="#m11">T5 · Conservación de masa</a><a href="#m12">T5 · Problema tipo</a><a href="#m13">T6 · Conservación de impulso</a><a href="#m14">T6 · Problema tipo</a><a href="#m15">T7 · Conservación de energía</a><a href="#m16">T7 · Vaciado de un depósito, paso a paso</a><a href="#m17">T7 · Problema tipo</a><a href="#m18">T8 · Navier-Stokes y flujo laminar</a><a href="#m19">T8 · Problema tipo</a><a href="#m20">T9 · Análisis dimensional y semejanza</a><a href="#m21">T9 · Problema tipo</a><a href="#m22">T10 · Flujo ideal, Euler-Bernoulli y toberas</a><a href="#m23">T10 · Problema tipo</a></nav><h3 class="mtema">T1 · Naturaleza y propiedades de los fluidos</h3>
+<div class="met" id="m1" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Cómo se resuelve: Naturaleza y propiedades de los fluidos</h3><ol class="steps"><li>Identifica si el problema es de <b>fuerza viscosa</b> (placas, cojinetes, viscosímetros) o de <b>propiedades</b> (densidad, gas perfecto).</li>
+<li>En los de viscosidad, dibuja el <b>perfil de velocidad</b> y escribe el gradiente. Si el huelgo es pequeño, el perfil es <b>lineal</b>: \(dv/dy\approx V/e\).</li>
+<li>Calcula \(\tau=\mu V/e\) y, de ahí, la fuerza \(F=\tau A\) o el par \(T=F\cdot R\) integrando si el radio varía.</li>
+<li>Vigila las <b>unidades</b>: \(\mu\) en Pa·s (1 poise = 0,1 Pa·s), \(\nu\) en m²/s (1 stoke = 10⁻⁴ m²/s).</li>
+<li>Para gases, pasa siempre a <b>kelvin</b> y usa \(p=\rho RT\) con presiones absolutas.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Confundir \(\mu\) con \(\nu\)</b>. La dinámica va en Pa·s; la cinemática, en m²/s. En las fórmulas de esfuerzo entra siempre \(\mu\).</li>
+<li>Usar presiones manométricas en \(p=\rho RT\): esa ecuación exige presión <b>absoluta</b>.</li>
+<li>Suponer perfil lineal cuando el huelgo es grande o hay gradiente de presión: entonces el perfil es parabólico.</li>
+<li>Olvidar que la viscosidad de líquidos y gases cambia con T <b>en sentidos opuestos</b>.</li>
+<li>Decir que un fluido «no se comprime»: el agua tiene \(K\approx2{,}2\) GPa, no infinito, y de ahí sale el golpe de ariete.</li>
+</ul></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<div class="met" id="m2" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>El eje de un cojinete de <b>D = 80 mm</b> de diámetro y <b>L = 120 mm</b> de longitud gira a <b>1500 rpm</b> dentro de un casquillo, con un huelgo radial de <b>e = 0,1 mm</b> ocupado por un aceite de viscosidad <b>μ = 0,12 Pa·s</b>.</p>
+<p>Calcula el esfuerzo cortante sobre el eje, el par resistente y la potencia disipada por rozamiento viscoso.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Velocidad periférica.</b> \(\omega=1500\cdot\frac{2\pi}{60}=157{,}08\) rad/s y \(V=\omega R=157{,}08\cdot0{,}04=6{,}283\) m/s.</p>
+<p><b>Esfuerzo cortante.</b> El huelgo es diminuto frente al radio, así que el perfil es lineal:</p>
+\[\tau=\mu\frac{V}{e}=0{,}12\cdot\frac{6{,}283}{0{,}0001}=\mathbf{7540\ Pa}\]
+<p><b>Par resistente.</b> La fuerza tangencial actúa sobre la superficie lateral \(A=\pi DL=\pi\cdot0{,}08\cdot0{,}12=0{,}03016\) m²:</p>
+\[F=\tau A=7540\cdot0{,}03016=227{,}4\ \text{N}\qquad T=F\cdot R=227{,}4\cdot0{,}04=\mathbf{9{,}10\ N\cdot m}\]
+<p><b>Potencia disipada.</b></p>
+\[P=T\omega=9{,}10\cdot157{,}08=\mathbf{1429\ W}\]
+<p>Es decir, <b>1,4 kW</b> que se convierten en calor en una película de una décima de milímetro: de ahí que los cojinetes necesiten refrigeración y que la viscosidad del aceite sea un parámetro de diseño crítico.</p>
+<p class="muted">Comprobación de órdenes de magnitud: si el huelgo se duplicase, el par se reduciría a la mitad; si el aceite se calentase y \(\mu\) bajase a 0,06 Pa·s, también. Por eso un motor frío consume más.</p></div></details></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T2 · Fluidostática: presión y manometría</h3>
+<div class="met" id="m3" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Manómetros: el método del recorrido</h3><ol class="pasos"><li>Empieza en un extremo con una presión conocida o incógnita.</li><li>Recorre el tubo: <b>suma</b> \(\rho g h\) al <b>bajar</b>, <b>resta</b> al <b>subir</b>, usando la densidad del fluido por el que pasas.</li><li>Termina en el otro extremo e iguala a su presión.</li></ol><div class="eqd">\[p_A+\rho_1 g h_1-\rho_2 g h_2-\rho_3 g h_3=p_B\]</div><p>Con aire a baja presión, su peso se desprecia. El <b>tubo en U diferencial</b> da \(p_A-p_B=(\rho_m-\rho)\,g\,h\).</p><details class="dem"><summary><span class="pn">∴</span>Variación de presión en la atmósfera</summary><div class="inner"><p>La densidad del aire cambia con la altura, así que hay que integrar. Para temperatura <b>constante</b> (isoterma):</p>
+<div class="eqd">\[p=p_0\,e^{-gz/(RT)}\]</div>
+<p>Para atmósfera con gradiente lineal de temperatura \(T=T_0-\beta z\):</p>
+<div class="eqd">\[p=p_0\left(1-\frac{\beta z}{T_0}\right)^{g/(\beta R)}\]</div></div></details><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<div class="met" id="m4" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Cómo se resuelve: Fluidostática: presión y manometría</h3><ol class="steps"><li><b>Dibuja y numera</b> los puntos donde cambia de fluido o donde conoces la presión.</li>
+<li>Marca los puntos que están a <b>la misma cota en el mismo fluido continuo</b>: ahí la presión es igual. Es la ecuación que cierra el problema.</li>
+<li>Recorre cada rama desde un extremo conocido: \(p_{siguiente}=p_{anterior}\pm\rho g\Delta z\), con el signo + al <b>bajar</b>.</li>
+<li>Decide desde el principio si trabajas en presión <b>absoluta o manométrica</b> y no lo mezcles.</li>
+<li>En equilibrio relativo, sustituye \(\vec g\) por \(\vec g-\vec a\), dibuja la nueva superficie libre y aplica lo mismo.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Igualar presiones a la misma cota a través de fluidos distintos o de una discontinuidad</b>: la regla sólo vale dentro del mismo fluido continuo.</li>
+<li>Equivocar el signo al recorrer el manómetro. Truco: <b>al bajar la presión aumenta</b>.</li>
+<li>Despreciar la columna de aire cuando el enunciado la da (suele ser despreciable, pero hay que decirlo).</li>
+<li>En rotación, olvidar que <b>el volumen de líquido se conserva</b>: el vértice baja \(\omega^2R^2/4g\) y el borde sube otro tanto respecto al nivel en reposo.</li>
+<li>Mezclar presión absoluta y manométrica en el mismo cálculo.</li>
+</ul></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<div class="met" id="m5" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema 3.4 de la colección.)</b> La presión del aire en una tubería es de <b>450 kPa</b> (manométrica). Se mide con un <b>manómetro en U de mercurio</b> abierto a la atmósfera. La rama en contacto con el aire está a una altura <b>h = 1,5 cm</b> bajo el punto de medición.</p>
+<p>¿Qué desnivel H marcará el mercurio? Datos: \(d_{Hg}=13{,}6\), \(\rho_{H_2O}=1000\) kg/m³, \(\rho_{aire}=1{,}2\) kg/m³.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Paso 1. Puntos a la misma cota.</b> Llamamos \(i\) y \(d\) a los puntos de las ramas izquierda y derecha situados a la misma altura, dentro del <b>mercurio</b> (fluido continuo):</p>
+\[z_i=z_d\ \Rightarrow\ p_i=p_d\]
+<p><b>Paso 2. Recorremos cada rama.</b> Por la izquierda, bajando desde la tubería a través del aire:</p>
+\[p_i=p_T+\rho_{aire}\,g\,(h+H)\]
+<p>Por la derecha, bajando desde la atmósfera a través del mercurio:</p>
+\[p_d=p_a+\rho_{Hg}\,g\,H\]
+<p><b>Paso 3. Igualamos y despejamos</b> (en presiones manométricas, \(p_a=0\)):</p>
+\[H=\frac{p_T-\rho_{aire}gh}{(\rho_{Hg}-\rho_{aire})g}=\frac{450000-1{,}2\cdot9{,}81\cdot0{,}015}{(13600-1{,}2)\cdot9{,}81}=\mathbf{3{,}373\ m}\]
+<p><b>Comprobación del peso del aire.</b> Si se desprecia la columna de aire, \(H=450000/(13600\cdot9{,}81)=3{,}3729\) m: la diferencia está en la <b>cuarta cifra</b>. En líquidos frente a gases, la columna de gas casi siempre se desprecia, pero conviene decirlo y justificarlo.</p>
+<p class="muted">Un desnivel de 3,4 m de mercurio es enorme para un manómetro de laboratorio: con esa presión se usaría un manómetro Bourdon o un transductor, que es justo lo que se calibra en la práctica 1.</p></div></details></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<div class="met" id="m6" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Manómetro diferencial en U, paso a paso</h3><p>Un manómetro mide diferencias de presión con la altura de una columna de líquido; el truco está en restar el peso del fluido de las ramas.</p><figure class="fig"><p class="ft">Figura interactiva · Manómetro diferencial en U, paso a paso</p><div data-sim="manometroPaso"></div><figcaption>Sube el paso: se plantea la diferencia de presión y se calcula en pascales.</figcaption></figure><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T3 · Fuerzas hidrostáticas y flotación</h3>
+<div class="met" id="m7" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Cómo se resuelve: Fuerzas hidrostáticas y flotación</h3><ol class="steps"><li>Dibuja la <b>distribución de presiones</b> sobre la superficie: triángulo si empieza en la superficie libre, trapecio si está hundida.</li>
+<li>Calcula \(h_G\) (profundidad del centroide) y obtén \(F=\rho g h_GA\).</li>
+<li>Localiza el <b>centro de presiones</b> con \(y_{cp}=y_G+I_G/(y_GA)\). Ojo: \(y\) se mide <b>a lo largo de la compuerta</b>, no en vertical, si está inclinada.</li>
+<li>Si piden el momento respecto a un eje (compuerta con bisagra), multiplica \(F\) por la distancia del <b>centro de presiones</b> al eje.</li>
+<li>Para superficies curvas, calcula \(F_H\) y \(F_V\) por separado y compón; la resultante de una superficie cilíndrica <b>pasa por el centro</b> del cilindro.</li>
+<li>En flotación, plantea \(E=W\) y, si piden estabilidad, calcula \(I_0\) de la <b>sección de flotación</b>.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Aplicar la resultante en el centro de gravedad</b>: se aplica en el centro de presiones, siempre más abajo.</li>
+<li>Usar presión absoluta: para fuerzas sobre compuertas se trabaja en <b>manométrica</b>, porque la atmósfera empuja también por el otro lado.</li>
+<li>Confundir \(y\) (distancia sobre el plano inclinado) con \(h\) (profundidad vertical). Se relacionan por \(h=y\operatorname{sen}\alpha\).</li>
+<li>En superficies curvas, olvidar que el <b>volumen puede ser imaginario</b> (líquido debajo) y que entonces la vertical va hacia arriba.</li>
+<li>Calcular la estabilidad con la inercia del cuerpo en vez de la de la <b>sección de flotación</b>.</li>
+</ul></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<div class="met" id="m8" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Tipo del problema 4.6.)</b> Una <b>compuerta plana rectangular</b> de 2 m de ancho cierra un canal. Está articulada en su <b>eje superior</b>, situado en la superficie libre del agua, y tiene 3 m de altura, quedando completamente sumergida en posición vertical.</p>
+<p>Calcula la fuerza resultante del agua, la profundidad del centro de presiones y la fuerza horizontal que hay que aplicar en el <b>borde inferior</b> para mantenerla cerrada.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Resultante.</b> El centroide está a \(h_G=1{,}5\) m de profundidad y \(A=3\cdot2=6\) m²:</p>
+\[F=\rho g h_GA=1000\cdot9{,}81\cdot1{,}5\cdot6=\mathbf{88{,}29\ kN}\]
+<p><b>Centro de presiones.</b> Para un rectángulo, \(I_G=\dfrac{ba^3}{12}=\dfrac{2\cdot3^3}{12}=4{,}5\) m⁴:</p>
+\[y_{cp}=y_G+\frac{I_G}{y_GA}=1{,}5+\frac{4{,}5}{1{,}5\cdot6}=1{,}5+0{,}5=\mathbf{2{,}0\ m}\]
+<p>es decir, a <b>dos tercios</b> de la altura desde la superficie, como corresponde a una distribución triangular de presiones.</p>
+<p><b>Fuerza de cierre.</b> Tomando momentos respecto a la bisagra superior:</p>
+\[F_{cierre}\cdot3=F\cdot y_{cp}=88290\cdot2{,}0\quad\Rightarrow\quad F_{cierre}=\mathbf{58{,}86\ kN}\]
+<p><b>Comprobación rápida.</b> Para la compuerta rectangular con el borde superior en la superficie se puede ir directo: \(F=\frac{\rho gh^2b}{2}=\frac{1000\cdot9{,}81\cdot9\cdot2}{2}=88{,}29\) kN aplicada a \(2h/3=2\) m ✓. Merece la pena memorizar este caso, porque sale en casi todos los exámenes.</p></div></details></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T4 · Cinemática y derivadas temporales</h3>
+<div class="met" id="m9" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Cómo se resuelve: Cinemática y derivadas temporales</h3><ol class="steps"><li>Lee el campo \(\vec v\) y comprueba si <b>depende de t</b>: si no, el flujo es estacionario y las tres curvas coinciden.</li>
+<li>Para <b>líneas de corriente</b>, integra \(dx/u=dy/v\) con \(t\) como parámetro fijo.</li>
+<li>Para <b>trayectorias</b>, integra \(dx/dt=u\) y \(dy/dt=v\) con las condiciones iniciales, y elimina \(t\) si piden la curva.</li>
+<li>Para la <b>traza</b>, integra las trayectorias de las partículas que pasaron por el punto en todos los instantes \(\tau<t\) el="" en="" evalúalas="" instante="" li="" pedido.<="" y="">
+<li>Para la <b>aceleración</b>, escribe los cuatro términos y marca cuáles se anulan; no te saltes el convectivo aunque el flujo sea estacionario.</li></t\)></li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Decir que un flujo estacionario no tiene aceleración.</b> La tiene si el campo varía en el espacio: ése es el término convectivo.</li>
+<li>Confundir línea de corriente con trayectoria en flujo no estacionario: sólo coinciden si \(\partial\vec v/\partial t=0\).</li>
+<li>Integrar las líneas de corriente dejando \(t\) variar: en esa integración el tiempo está <b>congelado</b>.</li>
+<li>Olvidar la velocidad <b>relativa</b> en el teorema del transporte cuando el volumen de control se mueve (aspersores, cohetes, álabes móviles).</li>
+<li>Confundir vorticidad con rotación del fluido como un todo: un flujo puede circular y ser irrotacional (torbellino libre) y puede ir en línea recta y ser rotacional (flujo cortante).</li>
+</ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<div class="met" id="m10" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>Un campo de velocidades bidimensional y estacionario viene dado por \(u=ax\), \(v=-ay\), con \(a=2\) s⁻¹.</p>
+<p>Calcula: a) las líneas de corriente; b) la trayectoria de la partícula que en \(t=0\) está en (1, 1); c) la aceleración en el punto (2, 1); d) comprueba si el flujo es incompresible e irrotacional.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>a) Líneas de corriente.</b></p>
+\[\frac{dx}{u}=\frac{dy}{v}\ \Rightarrow\ \frac{dx}{ax}=\frac{dy}{-ay}\ \Rightarrow\ \ln x=-\ln y+C\ \Rightarrow\ \boxed{xy=K}\]
+<p>Son <b>hipérbolas</b>: el flujo típico de un punto de remanso, donde la corriente llega por el eje \(y\) y se desvía hacia el eje \(x\).</p>
+<p><b>b) Trayectoria.</b> Integramos el movimiento de la partícula:</p>
+\[\frac{dx}{dt}=2x\ \Rightarrow\ x=e^{2t};\qquad \frac{dy}{dt}=-2y\ \Rightarrow\ y=e^{-2t}\]
+<p>Eliminando \(t\): \(xy=1\). Como el flujo es <b>estacionario</b>, la trayectoria coincide con la línea de corriente que pasa por (1, 1), como tenía que ser.</p>
+<p><b>c) Aceleración.</b> No hay término local (\(\partial\vec v/\partial t=0\)), así que toda la aceleración es convectiva:</p>
+\[a_x=u\frac{\partial u}{\partial x}+v\frac{\partial u}{\partial y}=ax\cdot a=a^2x=4\cdot2=\mathbf{8\ m/s^2}\]
+\[a_y=u\frac{\partial v}{\partial x}+v\frac{\partial v}{\partial y}=(-ay)(-a)=a^2y=4\cdot1=\mathbf{4\ m/s^2}\]
+<p>Flujo estacionario con aceleración no nula: la partícula se acelera porque <b>se mueve a zonas de mayor velocidad</b>.</p>
+<p><b>d) Incompresible e irrotacional.</b></p>
+\[\nabla\cdot\vec v=\frac{\partial u}{\partial x}+\frac{\partial v}{\partial y}=a-a=0\ \checkmark\ \text{(incompresible)}\]
+\[\omega_z=\frac{\partial v}{\partial x}-\frac{\partial u}{\partial y}=0-0=0\ \checkmark\ \text{(irrotacional)}\]
+<p>Al ser incompresible e irrotacional, admite función de corriente \(\psi=axy\) y potencial \(\phi=\frac{a}{2}(x^2-y^2)\): es el flujo potencial de esquina que reaparece en el tema de flujo ideal.</p></div></details></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T5 · Conservación de masa</h3>
+<div class="met" id="m11" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Cómo se resuelve: Conservación de masa</h3><ol class="steps"><li><b>Dibuja el volumen de control</b> y márcalo: por dónde entra y sale masa, y si se mueve o deforma.</li>
+<li>Decide si hay <b>acumulación</b>: ¿cambia la masa dentro? Si el enunciado habla de un nivel que sube o baja, sí.</li>
+<li>Escribe el balance con signos: el flujo es <b>positivo hacia fuera</b> (\(\vec v\cdot\vec n&gt;0\) en las salidas).</li>
+<li>Si el fluido es incompresible, trabaja con <b>caudales</b>; si es un gas, con <b>gastos másicos</b> y no olvides \(\rho=p/RT\).</li>
+<li>En depósitos, plantea la ecuación diferencial, <b>separa variables</b> e integra con las condiciones del enunciado.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Igualar velocidades en vez de caudales.</b> Lo que se conserva es \(Av\), no \(v\).</li>
+<li>Con gases, igualar caudales volumétricos: se conserva el <b>gasto másico</b> \(\rho Av\), y la densidad cambia.</li>
+<li>Usar velocidad absoluta en volúmenes de control móviles.</li>
+<li>Olvidar el término de acumulación en depósitos y llegar a un absurdo (nivel constante).</li>
+<li>Confundir el área de paso: en un difusor de discos paralelos el área de salida es la <b>lateral</b> \(\pi Dh\), no \(\pi D^2/4\).</li>
+</ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m12" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 7.1 y 7.2 de la colección.)</b> a) Un tubo circular se bifurca: el agua entra por A, pasa por B y sale por C y D. La velocidad media en B es de <b>0,6 m/s</b> y en C de <b>2,7 m/s</b>. Datos: \(D_A=0{,}15\) m, \(D_B=0{,}30\) m, \(D_C=0{,}10\) m, \(D_D=0{,}05\) m. Calcula las velocidades medias en A y D y los caudales.</p>
+<p>b) Una tubería de <b>200 mm</b> transporta <b>1 m³/s</b> de agua y termina en un difusor formado por <b>dos discos paralelos de 500 mm</b> separados <b>100 mm</b>. Calcula la velocidad media en la tubería y a la salida del difusor.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>a) Bifurcación.</b> Régimen permanente e incompresible ⇒ se conserva el caudal. Primero el caudal total, con los datos del tramo B:</p>
+\[Q=v_BA_B=0{,}6\cdot\frac{\pi\cdot0{,}30^2}{4}=0{,}6\cdot0{,}07069=\mathbf{0{,}04241\ m^3/s}\]
+<p>Como A y B están en serie, \(Q_A=Q_B\):</p>
+\[v_A=\frac{Q}{A_A}=\frac{0{,}04241}{0{,}01767}=\mathbf{2{,}40\ m/s}\]
+<p>En la bifurcación, \(Q=Q_C+Q_D\):</p>
+\[Q_C=v_CA_C=2{,}7\cdot0{,}007854=0{,}02121\ \text{m}^3/\text{s}\quad\Rightarrow\quad Q_D=0{,}04241-0{,}02121=\mathbf{0{,}02121\ m^3/s}\]
+\[v_D=\frac{Q_D}{A_D}=\frac{0{,}02121}{0{,}0019635}=\mathbf{10{,}80\ m/s}\]
+<p>El caudal se reparte por igual, pero como el diámetro de D es la mitad que el de C, su velocidad es <b>cuatro veces mayor</b>.</p>
+<p><b>b) Difusor de discos.</b> En la tubería:</p>
+\[v_t=\frac{Q}{A}=\frac{1}{\pi\cdot0{,}2^2/4}=\frac{1}{0{,}03142}=\mathbf{31{,}83\ m/s}\]
+<p>A la salida del difusor el fluido sale <b>radialmente</b> por la superficie lateral del cilindro que forman los dos discos, de área \(A_s=\pi Dh=\pi\cdot0{,}5\cdot0{,}1=0{,}1571\) m²:</p>
+\[v_s=\frac{1}{0{,}1571}=\mathbf{6{,}37\ m/s}\]
+<p class="muted">La clave del apartado b es identificar <b>cuál es el área de paso</b>. Dibujar el volumen de control y preguntarse «¿por dónde sale realmente el fluido?» resuelve la mitad de los problemas de continuidad.</p></div></details></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T6 · Conservación de impulso</h3>
+<div class="met" id="m13" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Cómo se resuelve: Conservación de impulso</h3><ol class="steps"><li><b>Dibuja el volumen de control</b> cortando por donde conozcas presión y velocidad, y marca los <b>ejes</b>.</li>
+<li>Lista las fuerzas: presiones (manométricas) en cada corte, peso si importa, y la reacción incógnita.</li>
+<li>Calcula el gasto \(G=\rho Av\) y las velocidades con continuidad.</li>
+<li>Escribe el balance <b>por componentes</b>: \(\sum F_x=G(v_{2x}-v_{1x})\), ídem en y.</li>
+<li>Despeja la fuerza sobre el fluido y <b>cambia el signo</b> para dar la fuerza sobre el contorno (acción y reacción). Di claramente cuál estás dando.</li>
+<li>En problemas de giro, toma momentos respecto al eje y usa \(r v_\theta\), la componente <b>tangencial</b> de la velocidad absoluta.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Dar la fuerza sobre el fluido cuando piden la del contorno</b> (o al revés). Son iguales y opuestas: aclara siempre cuál es.</li>
+<li>Usar presiones absolutas en unas secciones y manométricas en otras.</li>
+<li>Olvidar la fuerza de presión en las secciones de corte: en conductos con presión alta suele ser <b>el término dominante</b>, mucho mayor que \(Gv\).</li>
+<li>Tratar la ecuación como escalar y perder las componentes.</li>
+<li>Usar velocidad absoluta en álabes móviles: ahí van las <b>relativas</b>.</li>
+<li>En el momento cinético, usar la velocidad relativa en vez de la componente tangencial de la <b>absoluta</b>.</li>
+</ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<div class="met" id="m14" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema 8.1 de la colección.)</b> Un gas perfecto (aire) circula por un <b>codo de 90° con reducción de área</b>. Las propiedades son uniformes en las secciones y las velocidades perpendiculares a ellas. El conducto está en reposo, se desprecian las fuerzas másicas y el régimen es permanente.</p>
+<p>Datos: \(p_a=p_1=1\) atm, \(T_1=15\) °C, \(A_1=1\) dm², \(U_1=30\) m/s, \(p_2=\frac34\) atm, \(T_2=303\) °C, \(A_2=\frac12\) dm². Calcula la velocidad de salida y la fuerza resultante sobre el conducto.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Paso 1. Densidades</b> con la ecuación de estado (presiones <b>absolutas</b>, temperaturas en kelvin):</p>
+\[\rho_1=\frac{p_1}{RT_1}=\frac{101325}{287\cdot288{,}15}=1{,}225\ \text{kg/m}^3;\qquad \rho_2=\frac{0{,}75\cdot101325}{287\cdot576{,}15}=0{,}4596\ \text{kg/m}^3\]
+<p><b>Paso 2. Gasto y velocidad de salida</b> (continuidad):</p>
+\[G=\rho_1A_1U_1=1{,}225\cdot0{,}01\cdot30=\mathbf{0{,}3676\ kg/s}\]
+\[U_2=\frac{G}{\rho_2A_2}=\frac{0{,}3676}{0{,}4596\cdot0{,}005}=\mathbf{159{,}96\ m/s}\]
+<p>El gas se acelera por partida doble: la sección se reduce a la mitad y la densidad cae a un tercio.</p>
+<p><b>Paso 3. Impulso por componentes.</b> Tomamos \(x\) en la dirección de entrada e \(y\) en la de salida. Con presiones <b>manométricas</b> (\(p_1-p_a=0\) y \(p_2-p_a=-0{,}25\) atm = −25 331 Pa):</p>
+<p>Eje x: la entrada aporta \(-GU_1\) de flujo de cantidad de movimiento y la presión manométrica es nula, así que</p>
+\[F_x=G(0-U_1)=-0{,}3676\cdot30=\mathbf{-11{,}03\ N}\]
+<p>Eje y: sale cantidad de movimiento \(GU_2\) y la presión manométrica en la salida empuja hacia dentro:</p>
+\[F_y=G\,U_2+(p_2-p_a)A_2=0{,}3676\cdot159{,}96+(-25331)\cdot0{,}005=58{,}8-126{,}7=\mathbf{-67{,}86\ N}\]
+<p><b>Resultante sobre el conducto:</b></p>
+\[|F|=\sqrt{11{,}03^2+67{,}86^2}=\mathbf{68{,}8\ N}\]
+<p class="muted">Fíjate en el apartado y: el término de presión (126,7 N) es <b>más del doble</b> que el de cantidad de movimiento (58,8 N) y además cambia el signo del resultado. Olvidar las presiones en las secciones es el error que más caro sale en este tema.</p></div></details></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T7 · Conservación de energía</h3>
+<div class="met" id="m15" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Cómo se resuelve: Conservación de energía</h3><ol class="steps"><li>Elige los <b>dos puntos</b> con más información: superficies libres (donde \(p=0\) manométrica y \(v\approx0\)) y salidas a la atmósfera.</li>
+<li>Fija el <b>plano de referencia</b> de cotas y decide si trabajas en presiones manométricas (líquidos) o absolutas (gases).</li>
+<li>Escribe Bernoulli generalizado completo y <b>tacha</b> los términos nulos, justificándolo.</li>
+<li>Si hay máquina, colócala con el signo correcto: la bomba <b>suma</b> en el lado de entrada, la turbina <b>resta</b>.</li>
+<li>Despeja y comprueba órdenes de magnitud: 1 bar ≈ 10 m de columna de agua; 10 m/s son 5,1 m de altura cinética.</li>
+<li>En problemas de gases, usa el balance de entalpías con \(c_p\Delta T\) y vigila el signo de \(\dot W\) (positivo si el fluido lo produce).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Aplicar Bernoulli con pérdidas importantes</b> (tuberías largas, válvulas): hay que usar la versión generalizada con \(h_f\).</li>
+<li>Equivocar el signo del trabajo: un <b>compresor consume</b> (\(\dot W&lt;0\) con el criterio de trabajo producido) y una turbina produce.</li>
+<li>Olvidar la energía cinética cuando las velocidades son altas: 200 m/s son 20 kJ/kg, comparables al salto de entalpía.</li>
+<li>Mezclar unidades: Bernoulli en metros exige dividir las presiones por \(\gamma=\rho g\), no por \(\rho\).</li>
+<li>Suponer \(v\approx0\) en un depósito pequeño que se vacía rápido.</li>
+<li>Usar temperaturas en °C en \(\Delta h=c_p\Delta T\): para diferencias da igual, pero no para \(p=\rho RT\).</li>
+</ul></div><figure class="fig manim-fig" id="anim-mf-t7b"><p class="ft">Animación · Vaciado de un depósito</p><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro.</figcaption></figure><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<div class="met" id="m16" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Vaciado de un depósito, paso a paso</h3><p>Bernoulli entre la superficie libre y un orificio permite calcular la velocidad de salida sin resolver ninguna ecuación diferencial, siempre que el nivel se mantenga aproximadamente constante.</p><figure class="fig"><p class="ft">Figura interactiva · salida por un orificio lateral (Torricelli)</p><div data-sim="torricelliPaso"></div><figcaption>Sube el paso: se elige el par de puntos, se simplifica Bernoulli, se obtiene v = √(2gh) y, con el área del orificio, el caudal.</figcaption></figure><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar que p₁ = p₂ = atm: la presión no aparece en la fórmula final.</li><li>Usar el diámetro del depósito en lugar del del orificio al calcular Q.</li><li>Tomar h como la altura total del depósito cuando el orificio está más abajo: h es la distancia entre la superficie y el orificio.</li></ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<div class="met" id="m17" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 9.1 y 9.2 de la colección.)</b> a) Una <b>turbina de vapor</b> consume 4500 kg/h y entrega <b>770 kW</b> en el eje. Las velocidades de entrada y salida son 65 y 290 m/s, y las entalpías 2800 y 2000 kJ/kg. Calcula la potencia térmica perdida por la carcasa.</p>
+<p>b) Un <b>compresor</b> aspira aire a velocidad despreciable a 85 kPa y 20 °C y lo descarga a 200 m/s y 600 kPa. El gasto es de 5 kg/s y consume 1500 kW. Calcula la temperatura de salida si es adiabático y si pierde 60 kW.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>a) Turbina.</b> Gasto: \(G=4500/3600=1{,}25\) kg/s. Balance de energía (sin variación de cota):</p>
+\[\dot Q-\dot W=G\left[(h_2-h_1)+\frac{v_2^2-v_1^2}{2}\right]\]
+\[\dot Q=770000+1{,}25\left[(2000-2800)\cdot10^3+\frac{290^2-65^2}{2}\right]=770000+1{,}25(-800000+39938)\]
+\[\dot Q=770000-950078=\mathbf{-180{,}1\ kW}\]
+<p>El signo negativo indica que la turbina <b>cede</b> 180 kW al ambiente. Obsérvese que el término cinético (39,9 kJ/kg) es sólo el <b>5 %</b> del salto de entalpía (800 kJ/kg), pero no es despreciable si se quiere precisión.</p>
+<p><b>b) Compresor adiabático.</b> Aquí el trabajo <b>entra</b> en el fluido, así que \(\dot W=-1500\) kW con el criterio de trabajo producido:</p>
+\[1500000=G\left[c_p(T_2-T_1)+\frac{v_2^2}{2}\right]=5\left[1004{,}5(T_2-293{,}15)+\frac{200^2}{2}\right]\]
+\[1004{,}5(T_2-293{,}15)=\frac{1500000}{5}-20000=280000\ \Rightarrow\ T_2=293{,}15+278{,}7=\mathbf{571{,}9\ K}=\mathbf{298{,}8\ ^\circ C}\]
+<p><b>Con 60 kW de pérdidas:</b> del trabajo aportado, 60 kW se van como calor, así que quedan 1440 kW para el fluido:</p>
+\[T_2=293{,}15+\frac{1440000/5-20000}{1004{,}5}=293{,}15+266{,}8=\mathbf{560{,}0\ K}=\mathbf{286{,}8\ ^\circ C}\]
+<p class="muted">Refrigerar el compresor baja la temperatura de salida 12 °C. La presión de 600 kPa no se ha usado: es un dato que serviría para calcular el rendimiento isentrópico, que no se pide. Reconocer <b>qué datos sobran</b> también es parte del examen.</p></div></details></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T8 · Navier-Stokes y flujo laminar</h3>
+<div class="met" id="m18" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Cómo se resuelve: Navier-Stokes y flujo laminar</h3><ol class="steps"><li>Calcula primero el <b>número de Reynolds</b>: decide todo lo demás.</li>
+<li>Si el problema pide un perfil, parte de Navier-Stokes y <b>tacha términos</b> justificando: estacionario, unidireccional, desarrollado (\(\partial u/\partial x=0\)), etc. Queda una ecuación diferencial ordinaria sencilla.</li>
+<li>Integra dos veces e impón las <b>condiciones de contorno</b>: velocidad nula en las paredes (condición de adherencia) o esfuerzo nulo en superficies libres.</li>
+<li>De \(u(y)\) saca lo que pidan: caudal (integrando), velocidad media, esfuerzo en la pared (\(\tau_w=\mu\,du/dy|_{pared}\)) o fuerza de arrastre.</li>
+<li>Para pérdidas en tuberías, \(Re\) ⇒ \(f\) (fórmula si es laminar, Moody si es turbulento) ⇒ \(h_f\) ⇒ Bernoulli generalizado.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Usar \(f=64/Re\) en régimen turbulento</b>: sólo vale en laminar.</li>
+<li>Confundir \(u_{max}\) con \(\bar v\): en tubo laminar \(u_{max}=2\bar v\), entre placas \(1{,}5\bar v\).</li>
+<li>Calcular \(Re\) con el radio en vez del diámetro (factor 2) o con \(\mu\) en poises.</li>
+<li>En secciones no circulares, usar la dimensión geométrica en vez del <b>diámetro hidráulico</b>.</li>
+<li>Olvidar que la ley de Poiseuille va con \(R^4\): reducir el diámetro un 20 % <b>más que duplica</b> la pérdida de carga a igual caudal.</li>
+<li>Suponer flujo desarrollado nada más entrar en el tubo: hay una longitud de entrada \(L_e\approx0{,}06\,Re\,D\) en laminar.</li>
+</ul></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<div class="met" id="m19" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>Un aceite de \(\mu=0{,}08\) Pa·s y \(\rho=900\) kg/m³ circula por una tubería horizontal de <b>D = 25 mm</b> y <b>L = 50 m</b> con un caudal de <b>0,8 L/s</b>.</p>
+<p>Calcula: a) la velocidad media y el número de Reynolds; b) el perfil de velocidad y la velocidad máxima; c) la pérdida de carga y la caída de presión; d) la potencia de bombeo necesaria.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>a) Velocidad media y Reynolds.</b></p>
+\[A=\frac{\pi\cdot0{,}025^2}{4}=4{,}909\cdot10^{-4}\ \text{m}^2;\qquad \bar v=\frac{0{,}0008}{4{,}909\cdot10^{-4}}=\mathbf{1{,}630\ m/s}\]
+\[Re=\frac{\rho\bar vD}{\mu}=\frac{900\cdot1{,}630\cdot0{,}025}{0{,}08}=\mathbf{458}\]
+<p>Muy por debajo de 2300: <b>régimen laminar</b>, así que valen las soluciones exactas.</p>
+<p><b>b) Perfil y velocidad máxima.</b> Es flujo de Poiseuille: parábola con el máximo en el eje,</p>
+\[u(r)=u_{max}\left(1-\frac{r^2}{R^2}\right),\qquad u_{max}=2\bar v=\mathbf{3{,}26\ m/s}\]
+<p><b>c) Pérdida de carga.</b> En laminar \(f=64/Re=64/458=0{,}1397\):</p>
+\[h_f=f\frac{L}{D}\frac{\bar v^2}{2g}=0{,}1397\cdot\frac{50}{0{,}025}\cdot\frac{1{,}630^2}{2\cdot9{,}81}=0{,}1397\cdot2000\cdot0{,}1354=\mathbf{37{,}8\ m}\]
+\[\Delta p=\rho gh_f=900\cdot9{,}81\cdot37{,}8=\mathbf{334\ kPa}\]
+<p>Comprobación con Hagen-Poiseuille, que debe dar lo mismo:</p>
+\[\Delta p=\frac{128\mu LQ}{\pi D^4}=\frac{128\cdot0{,}08\cdot50\cdot0{,}0008}{\pi\cdot0{,}025^4}=\frac{0{,}4096}{1{,}227\cdot10^{-6}}=334\ \text{kPa}\ \checkmark\]
+<p><b>d) Potencia.</b></p>
+\[P=\Delta p\cdot Q=334000\cdot0{,}0008=\mathbf{267\ W}\]
+<p class="muted">Observa el efecto de \(D^4\): si la tubería fuese de 30 mm en vez de 25, la caída de presión bajaría a \(334\cdot(25/30)^4=161\) kPa, menos de la mitad, y la potencia con ella. Por eso en instalaciones con aceite se sobredimensionan los diámetros.</p></div></details></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T9 · Análisis dimensional y semejanza</h3>
+<div class="met" id="m20" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Cómo se resuelve: Análisis dimensional y semejanza</h3><ol class="steps"><li>Lista <b>todas</b> las variables relevantes y escribe sus dimensiones en M, L, T (y Θ si hay temperatura).</li>
+<li>Cuenta \(n\) y determina \(k\) (normalmente 3): habrá \(n-k\) grupos.</li>
+<li>Elige <b>variables repetitivas</b> (tantas como \(k\)) que entre ellas contengan todas las dimensiones y que <b>no formen un adimensional</b>: típicamente una geométrica (\(L\)), una cinemática (\(v\)) y una de masa (\(\rho\)).</li>
+<li>Forma cada \(\Pi\) multiplicando las repetitivas elevadas a exponentes por una variable restante, e impón que el resultado sea adimensional.</li>
+<li>Reconoce los grupos resultantes: casi siempre son Re, Fr, Eu, \(C_D\)… Si sale uno raro, combínalo con los demás.</li>
+<li>En semejanza, iguala el adimensional dominante, saca la escala de velocidades y propaga a fuerzas, caudales y potencias.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Elegir mal las repetitivas</b>: no pueden formar entre ellas un grupo adimensional (por ejemplo, \(L\), \(v\) y \(t\) juntos, no).</li>
+<li>Olvidar una variable relevante: si falta \(\mu\), nunca aparecerá Reynolds.</li>
+<li>Igualar Re y Fr a la vez en un modelo con la misma gravedad y el mismo fluido: es <b>imposible</b> salvo que la escala sea 1.</li>
+<li>Confundir escala de longitudes con escala de velocidades: con Froude, \(v\) va con \(\sqrt{\lambda}\), no con \(\lambda\).</li>
+<li>Olvidar que las <b>fuerzas</b> escalan con \(\lambda^3\) en semejanza de Froude y con \(\lambda^0\) (iguales) en semejanza de Reynolds con el mismo fluido.</li>
+</ul></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<div class="met" id="m21" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>Se ensaya el modelo de un <b>barco a escala 1:25</b>. El prototipo navegará a <b>36 km/h</b>. En el canal de ensayos se mide una resistencia de <b>12 N</b> sobre el modelo.</p>
+<p>Calcula: a) a qué velocidad hay que remolcar el modelo; b) la resistencia equivalente del prototipo; c) por qué no se puede usar la semejanza de Reynolds; d) si el prototipo navega 1 h, ¿cuánto dura el ensayo equivalente?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>a) Velocidad del modelo.</b> En un barco domina la generación de <b>olas</b>, que es un fenómeno gravitatorio: hay que igualar el número de <b>Froude</b>.</p>
+\[Fr_m=Fr_p\ \Rightarrow\ \frac{v_m}{\sqrt{gL_m}}=\frac{v_p}{\sqrt{gL_p}}\ \Rightarrow\ v_m=v_p\sqrt{\frac{L_m}{L_p}}=10\cdot\sqrt{\frac{1}{25}}=\mathbf{2\ m/s}\]
+<p>(36 km/h = 10 m/s.)</p>
+<p><b>b) Resistencia del prototipo.</b> Con el mismo fluido y Froude igualado, el coeficiente de resistencia es el mismo, y la fuerza escala con \(\rho v^2L^2\):</p>
+\[\frac{F_p}{F_m}=\frac{v_p^2L_p^2}{v_m^2L_m^2}=\left(\frac{L_p}{L_m}\right)\left(\frac{L_p}{L_m}\right)^2=25^3=15625\]
+\[F_p=12\cdot15625=\mathbf{187{,}5\ kN}\]
+<p><b>c) Por qué no vale Reynolds.</b> Igualar Reynolds con el mismo fluido exigiría \(v_m=v_p\cdot25=250\) m/s: imposible en un canal de ensayos (y además el agua cavitaría). Como la gravedad es la misma en modelo y prototipo, <b>no se pueden igualar Fr y Re a la vez</b>; por eso se habla de <b>semejanza incompleta</b>: se iguala Froude para las olas y la resistencia de fricción se corrige después con una correlación de placa plana (método de Froude).</p>
+<p><b>d) Escala de tiempos.</b></p>
+\[\frac{t_m}{t_p}=\frac{L_m/v_m}{L_p/v_p}=\sqrt{\frac{L_m}{L_p}}=\frac{1}{5}\ \Rightarrow\ t_m=\mathbf{12\ minutos}\]
+<p class="muted">Las escalas de Froude son fáciles de recordar: longitudes \(\lambda\), velocidades y tiempos \(\sqrt\lambda\), fuerzas \(\lambda^3\) y potencias \(\lambda^{3{,}5}\).</p></div></details></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T10 · Flujo ideal, Euler-Bernoulli y toberas</h3>
+<div class="met" id="m22" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Cómo se resuelve: Flujo ideal, Euler-Bernoulli y toberas</h3><ol class="steps"><li>Comprueba si el flujo es <b>compresible</b>: si \(M&lt;0{,}3\), trátalo como incompresible y usa Bernoulli.</li>
+<li>Identifica las <b>condiciones de remanso</b> (depósito grande: \(v\approx0\), así que \(p_0\) y \(T_0\) son las del depósito).</li>
+<li>Calcula la <b>relación de presiones</b> \(p_0/p_b\) y compárala con la crítica 1,893: si es mayor, la tobera está <b>bloqueada</b> y en la garganta M = 1.</li>
+<li>Con el gasto bloqueado, usa directamente la fórmula de \(G_{max}\) con el <b>área de garganta</b>.</li>
+<li>En una convergente-divergente, calcula \(A_e/A^*\) y obtén los <b>dos</b> Mach de salida posibles (uno subsónico, otro supersónico); cada uno corresponde a una contrapresión distinta.</li>
+<li>Comprueba el resultado con las tablas de flujo compresible que dan en el examen.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li><b>Creer que bajando más la contrapresión sube el gasto</b> en una tobera bloqueada: no sube, es el resultado clave.</li>
+<li>Usar Bernoulli incompresible con Mach alto: a partir de M = 0,3 el error de densidad supera el 5 %.</li>
+<li>Tomar las condiciones del depósito como estáticas en la garganta: son de <b>remanso</b>.</li>
+<li>Elegir la raíz equivocada en \(A/A^*\): hay que decidir por el régimen que impone la contrapresión.</li>
+<li>Olvidar que en la parte divergente, si la contrapresión es intermedia, aparece una <b>onda de choque</b> y el flujo deja de ser isoentrópico.</li>
+<li>Mezclar °C y K o presiones manométricas: aquí todo es <b>absoluto y en kelvin</b>.</li>
+</ul></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<div class="met" id="m23" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema 14.16 de la colección.)</b> Un depósito grande contiene aire a \(T_a=318{,}15\) K y descarga a la atmósfera (\(p_b=100\) kPa) por una <b>tobera convergente</b> de 40 mm de diámetro mínimo. Calcula: i) la presión del depósito que produce flujo sónico a la salida; ii) el gasto; iii) el gasto si \(p_b\) baja un 10 %; iv) el gasto si \(p_0\) sube un 10 %.</p>
+<p>Con una <b>convergente-divergente</b> de 40 mm de garganta y 45 mm de salida: v) presiones de depósito para bloqueo sónico y para tobera adaptada; vi) el gasto en ambos casos.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>i) Presión de bloqueo.</b> Para que la salida sea sónica, la relación de presiones debe ser la crítica:</p>
+\[\frac{p_0}{p_b}=\left(\frac{\gamma+1}{2}\right)^{\frac{\gamma}{\gamma-1}}=1{,}2^{3{,}5}=1{,}893\ \Rightarrow\ p_0=1{,}893\cdot100=\mathbf{189{,}3\ kPa}\]
+<p><b>ii) Gasto.</b> Con \(A_t=\pi\cdot0{,}04^2/4=1{,}2566\cdot10^{-3}\) m²:</p>
+\[G=A_tp_0\sqrt{\frac{\gamma}{RT_0}}\left(\frac{\gamma+1}{2}\right)^{-3}=\mathbf{0{,}539\ kg/s}\]
+<p><b>iii) Si \(p_b\) baja un 10 %</b> (a 90 kPa): la tobera <b>ya estaba bloqueada</b>, así que la garganta sigue sónica y el gasto <b>no cambia</b>: \(G=0{,}539\) kg/s. La información de que la presión ha bajado no puede remontar la corriente: ésa es la esencia del bloqueo.</p>
+<p><b>iv) Si \(p_0\) sube un 10 %</b> (a 208,2 kPa): el gasto es <b>proporcional a \(p_0\)</b> (a \(T_0\) constante), así que sube un 10 %:</p>
+\[G=1{,}1\cdot0{,}539=\mathbf{0{,}593\ kg/s}\]
+<p><b>v) Tobera convergente-divergente.</b> La relación de áreas es</p>
+\[\frac{A_e}{A_t}=\left(\frac{45}{40}\right)^2=1{,}2656\]
+<p>Resolviendo \(A/A^*=1{,}2656\) salen <b>dos</b> Mach de salida: \(M_e=0{,}543\) (subsónico) y \(M_e=1{,}619\) (supersónico).</p>
+<ul><li><b>Bloqueo justo</b> (garganta sónica, salida subsónica): \(p_0=p_b/(p/p_0)_{M=0{,}543}=\mathbf{122{,}2\ kPa}\).</li>
+<li><b>Tobera adaptada</b> (expansión supersónica completa hasta \(p_b\)): \(p_0=p_b/(p/p_0)_{M=1{,}619}=\mathbf{437{,}1\ kPa}\).</li></ul>
+<p><b>vi) Gastos.</b> En ambos casos la garganta está sónica, así que \(G\propto p_0\):</p>
+\[G_{bloqueo}=\mathbf{0{,}348\ kg/s}\ (p_0=122{,}2\ \text{kPa});\qquad G_{adaptada}=\mathbf{1{,}245\ kg/s}\ (p_0=437{,}1\ \text{kPa})\]
+<p class="muted">Entre esas dos presiones de depósito la tobera funciona con <b>onda de choque</b> dentro del divergente, y por encima de 437 kPa, sobreexpandida. El gasto, en todo ese intervalo, sólo depende de \(p_0\) y \(T_0\): la garganta manda.</p></div></details></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<p>En vídeo: <a href="lecciones.html">lecciones con preguntas</a> · <a href="reels.html">reels de 30 s</a> · Para practicar: <a href="examen-rapido.html">examen rápido</a>.</p></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>

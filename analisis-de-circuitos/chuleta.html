@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Chuleta · Análisis de Circuitos</title>
+<meta content="Lo esencial de cada tema de la asignatura en una sola página, lista para imprimir." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#b06a00" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Circuitos" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes, boletines y prácticas) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Análisis de Circuitos</a><span class="sep">›</span><span>Primer parcial · continua y fasores</span><span class="sep">›</span><span>T1 · Magnitudes eléctricas</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Primer parcial · continua y fasores</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes eléctricas</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Circuitos de corriente continua: reducción de redes</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Teoremas fundamentales en continua</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Ondas periódicas, señal senoidal y fasor</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 R, L y C en alterna: impedancia y admitancia</a>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Potencia en corriente alterna</a>
+<div class="grp">Segundo parcial · alterna, transitorios y trifásica</div>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Teoremas fundamentales en alterna</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Régimen transitorio</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Sistemas trifásicos equilibrados</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Potencia en sistemas trifásicos</a>
+<div class="grp">Cuadripolos y elementos no lineales</div>
+<a href="tema-11.html" style="--tc:var(--c4)">T11 Redes de dos puertas (cuadripolos)</a>
+<a href="tema-12.html" style="--tc:var(--c5)">T12 Elementos no lineales: diodos y transistores</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a aria-current="page" href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<a href="problemas.html" style="--tc:var(--c8)">Los boletines oficiales</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas tipo resueltos</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas de laboratorio</a>
+</nav>
+<main>
+<section class="sec" id="chuleta" style="--tc:var(--c0);--tcs:var(--c0s)">
+<div class="sh"><span class="badge" aria-hidden="true">✎</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="chuleta-t">Chuleta</h2><p class="sub2">Lo esencial de cada tema en una sola página. Al imprimir sale en tres columnas y en blanco y negro.</p></div></div>
+<p class="no-print"><button type="button" class="bt" onclick="print()">🖨 Imprimir la chuleta</button></p><div class="chu"><div class="chc" style="--tc:var(--c2);--tcs:var(--c2s)"><h4>T1 · Magnitudes eléctricas</h4><ul><li><b>Corriente, tensión y potencia: la analogía del agua:</b> Imagina una tubería: la corriente i=dq/dt es el caudal de carga (amperios), la tensión v es la presión que empuja (voltios: energía por carga) y la…</li><li><b>Condensador y bobina: elementos que almacenan energía:</b> El condensador almacena energía en su campo eléctrico: i=Cdv/dt, w=1/2Cv<sup>2</sup>; su tensión no puede cambiar bruscamente .</li><li><b>Las cuatro magnitudes y de dónde salen:</b> La tensión siempre se define entre dos puntos ; la intensidad, a través de un elemento.</li><li><b>Lo que tienes que saber:</b> I=dq/dt; v=dw/dq; p=vi; W=∫ pdt.</li></ul></div><div class="chc" style="--tc:var(--c3);--tcs:var(--c3s)"><h4>T2 · Circuitos de corriente continua: reducción de redes</h4><ul><li><b>Reducir un circuito paso a paso:</b> Casi cualquier circuito sencillo se resuelve simplificándolo : dos resistencias en serie (misma corriente) se suman; dos en paralelo (misma tensión)…</li><li><b>Las leyes de Kirchhoff y cómo comprobar un resultado:</b> LCK: en un nudo, la suma de corrientes que entran es igual a la suma de las que salen (la carga no se acumula).</li><li><b>Transformación estrella–triángulo (Kennelly):</b> Cuando el circuito tiene resistencias que no están ni en serie ni en paralelo (típico de un puente), se transforma un triángulo en una estrella (o al…</li><li><b>Método de nudos:</b> Es la forma más rápida con muchas ramas y pocas tensiones.</li><li><b>Lo que tienes que saber:</b> LCK: Σ I=0 en cada nudo · LVK: Σ E=Σ IR en cada malla.</li></ul></div><div class="chc" style="--tc:var(--c4);--tcs:var(--c4s)"><h4>T3 · Teoremas fundamentales en continua</h4><ul><li><b>Mallas y nudos: sistematizar:</b> Cuando el circuito es grande, se plantea un sistema de ecuaciones.</li><li><b>Thévenin, Norton y máxima transferencia:</b> Cualquier parte lineal de un circuito vista desde dos terminales equivale a una fuente V<sub>th</sub> con una resistencia R<sub>th</sub> en serie.</li><li><b>Superposición:</b> En un circuito lineal , la respuesta total es la suma de las respuestas a cada fuente por separado.</li><li><b>Thévenin y Norton:</b> Cualquier parte lineal del circuito, vista desde dos terminales, equivale a una fuente de tensión con una resistencia en serie (Thévenin) o a una…</li><li><b>Lo que tienes que saber:</b> Mallas: [R][I]=[E], R<sub>ii</sub>=Σ R de la malla, R<sub>ij</sub>=-R compartida.</li></ul></div><div class="chc" style="--tc:var(--c5);--tcs:var(--c5s)"><h4>T4 · Ondas periódicas, señal senoidal y fasor</h4><ul><li><b>La senoide y sus tres números:</b> Una señal senoidal queda definida por amplitud V<sub>m</sub>, frecuencia f (o ω=2π f) y fase φ: v=V<sub>m</sub>sin(ω t+φ).</li><li><b>Fasores: convertir derivadas en multiplicaciones:</b> Operar con senoides en el tiempo exige trigonometría.</li><li><b>Fasores: sustituir derivar por multiplicar:</b> Una senoide queda determinada por su módulo y su fase (una vez fijada ω).</li><li><b>Lo que tienes que saber:</b> Ω=2π f=2π/T; v=V<sub>m</sub>sen(ω t+φ).</li></ul></div><div class="chc" style="--tc:var(--c6);--tcs:var(--c6s)"><h4>T5 · R, L y C en alterna: impedancia y admitancia</h4><ul><li><b>Impedancia: la «resistencia» en alterna:</b> En alterna, una bobina y un condensador se oponen a la corriente en función de la frecuencia: reactancias X<sub>L</sub>=ω L (crece con f) y X<sub>C</sub>=1/ω C…</li><li><b>Resonancia y filtros:</b> En un circuito RLC serie, a la frecuencia ω<sub>0</sub>=1/√LC las reactancias se igualan (X<sub>L</sub>=X<sub>C</sub>) y se cancelan: la impedancia es mínima (=R) y la…</li><li><b>Impedancia y admitancia:</b> Mnemotecnia: ELI the ICE man .</li><li><b>Lo que tienes que saber:</b> X<sub>L</sub>=ω L · X<sub>C</sub>=1/(ω C) · Z<sub>R</sub>=R, Z<sub>L</sub>=jX<sub>L</sub>, Z<sub>C</sub>=-jX<sub>C</sub>.</li></ul></div><div class="chc" style="--tc:var(--c7);--tcs:var(--c7s)"><h4>T6 · Potencia en corriente alterna</h4><ul><li><b>Tres potencias, un triángulo:</b> En alterna con carga reactiva hay tres potencias: la activa P=VIcosφ (W, la que se convierte en trabajo o calor), la reactiva Q=VIsinφ (var, la que…</li><li><b>Boucherot y corrección del factor de potencia:</b> Boucherot: en un conjunto de cargas, las potencias activas se suman, las reactivas se suman (con su signo) y de ahí se obtiene la aparente total…</li><li><b>Lo que tienes que saber:</b> P=VIcosφ (W) · Q=VIsenφ (var) · S=VI (VA) · S=VI<sup>*</sup>=P+jQ.</li><li><b>Triángulo de potencias y corrección del factor de potencia:</b> Las potencias activa, reactiva y aparente forman un triángulo; un condensador en paralelo reduce la reactiva sin cambiar la activa.</li></ul></div><div class="chc" style="--tc:var(--c8);--tcs:var(--c8s)"><h4>T7 · Teoremas fundamentales en alterna</h4><ul><li><b>Los teoremas siguen valiendo, con complejos:</b> Los métodos de mallas, nudos, superposición, Thévenin y Norton son idénticos a los de continua cambiando R→Z, G→Y y operando con números complejos.</li><li><b>Máxima transferencia en alterna:</b> En alterna, la máxima potencia a la carga se consigue cuando la impedancia de carga es el conjugado de la de Thévenin: Z<sub>L</sub>=Z<sub>th</sub><sup>*</sup> (se cancelan…</li><li><b>Lo que tienes que saber:</b> Mallas: [Z][I]=[E] · Nodos: [Y][V]=[I].</li></ul></div><div class="chc" style="--tc:var(--c1);--tcs:var(--c1s)"><h4>T8 · Régimen transitorio</h4><ul><li><b>Por qué hay transitorio:</b> Cuando se conecta o desconecta algo, la energía almacenada en condensadores y bobinas no puede cambiar de golpe: la tensión del condensador y la…</li><li><b>Primer orden: tres números y una exponencial:</b> Con un solo elemento almacenador, la respuesta es siempre x(t)=x<sub>∞</sub>+[x<sub>0</sub>-x<sub>∞</sub>]e<sup>-t/τ</sup>: se necesita el valor inicial x<sub>0</sub>, el final x<sub>∞</sub> y la…</li><li><b>Qué es un transitorio:</b> Cuando un circuito cambia (un interruptor, una fuente que se enciende), las bobinas y los condensadores no admiten saltos bruscos: i<sub>L</sub> y v<sub>C</sub> son…</li><li><b>Primer orden: RC y RL:</b> Esta fórmula de «tres datos» (valor inicial, valor final y τ) resuelve casi todos los problemas sin plantear la ecuación diferencial.</li><li><b>Lo que tienes que saber:</b> V<sub>C</sub> e i<sub>L</sub> son continuas: v<sub>C</sub>(0<sup>+</sup>)=v<sub>C</sub>(0<sup>-</sup>), i<sub>L</sub>(0<sup>+</sup>)=i<sub>L</sub>(0<sup>-</sup>).</li></ul></div><div class="chc" style="--tc:var(--c2);--tcs:var(--c2s)"><h4>T9 · Sistemas trifásicos equilibrados</h4><ul><li><b>Por qué la trifásica: tres fases a 120°:</b> Un sistema trifásico equilibrado son tres tensiones senoidales del mismo valor eficaz desfasadas 120<sup>°</sup> entre sí (secuencia directa: V∠0<sup>°</sup>…</li><li><b>Estrella y triángulo:</b> Una carga trifásica se conecta en estrella (Y: tres ramas unidas en el neutro) o en triángulo (Δ: ramas entre fases).</li><li><b>Lo que tienes que saber:</b> Estrella: V<sub>L</sub>=√3V<sub>F</sub>∠+30<sup>°</sup>, I<sub>L</sub>=I<sub>F</sub> · Triángulo: V<sub>L</sub>=V<sub>F</sub>, I<sub>L</sub>=√3I<sub>F</sub>∠-30<sup>°</sup>.</li></ul></div><div class="chc" style="--tc:var(--c3);--tcs:var(--c3s)"><h4>T10 · Potencia en sistemas trifásicos</h4><ul><li><b>Las fórmulas de potencia, con tensión y corriente de línea:</b> En un sistema equilibrado, la potencia total es tres veces la de una fase, y en función de las magnitudes de línea: P=√3V<sub>L</sub>I<sub>L</sub>cosφ…</li><li><b>Método de Aarón y corrección del cos φ:</b> En un sistema de 3 hilos, la potencia activa se mide con dos vatímetros (método de Aarón): P=W<sub>1</sub>+W<sub>2</sub> y Q=√3(W<sub>1</sub>-W<sub>2</sub>).</li><li><b>Lo que tienes que saber:</b> P=√3V<sub>L</sub>I<sub>L</sub>cosφ · Q=√3V<sub>L</sub>I<sub>L</sub>senφ · S=√3V<sub>L</sub>I<sub>L</sub>=√(P<sup>2</sup>+Q<sup>2</sup>).</li></ul></div><div class="chc" style="--tc:var(--c5);--tcs:var(--c5s)"><h4>T11 · Redes de dos puertas (cuadripolos)</h4><ul><li><b>Cómo se mide cada parámetro:</b> Todos los juegos se obtienen igual: se anula una variable y se mide el cociente.</li><li><b>Las cuatro descripciones:</b> Un cuadripolo lineal y sin fuentes independientes internas queda descrito por cuatro números complejos.</li><li><b>Reciprocidad y simetría:</b> Un amplificador con transistor no es recíproco: h<sub>21</sub>=β es grande y h<sub>12</sub> casi cero.</li><li><b>Equivalentes en T y en π:</b> Cualquier cuadripolo recíproco se puede sustituir por tres impedancias.</li></ul></div><div class="chc" style="--tc:var(--c4);--tcs:var(--c4s)"><h4>T12 · Elementos no lineales: diodos y transistores</h4><ul><li><b>Por qué deja de valer la superposición:</b> La superposición, Thévenin, Norton y Millman se demuestran todos a partir de la linealidad.</li><li><b>La unión PN:</b> La pendiente de la exponencial en el punto de trabajo da la resistencia dinámica r<sub>d</sub>=η V<sub>T</sub>/I<sub>D</sub>: a 1 mA son unos 25 Ω.</li><li><b>Rectificación y filtrado:</b> El puente gana en casi todo: mismo valor medio que la toma media, con la mitad de tensión inversa de pico que soportar y sin necesidad de…</li><li><b>Recortadores, fijadores y multiplicadores:</b> Zener como regulador: con una resistencia serie R<sub>S</sub>, la tensión de salida se mantiene en V<sub>Z</sub> mientras la corriente por el zener se mantenga entre…</li><li><b>El transistor bipolar:</b> Como interruptor se trabaja a propósito en saturación, forzando una corriente de base bastante mayor que I<sub>C</sub>/β (factor de sobreexcitación de 2 a…</li></ul></div></div></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>

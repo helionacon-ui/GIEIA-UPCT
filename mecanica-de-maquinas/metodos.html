@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Métodos de examen · Mecánica de Máquinas</title>
+<meta content="Las recetas para resolver los problemas de la asignatura, juntas y ordenadas por tema, paso a paso y con ejemplo." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#8c4a23" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Máquinas" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guiones de teoría, prácticas y exámenes de 2021 a 2023) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Mecánica de Máquinas</a><span class="sep">›</span><span>Fundamentos</span><span class="sep">›</span><span>T1 · Teoría de mecanismos y grados de libertad</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Fundamentos</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Teoría de mecanismos y grados de libertad</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Análisis cinemático de mecanismos planos</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Análisis dinámico, fuerzas vivas y volante de inercia</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Vibraciones en sistemas mecánicos</a>
+<div class="grp">Sistemas mecánicos</div>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Transmisiones por engranajes y trenes</a>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Transmisiones por correa y cadena</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Ejes, acoplamientos y apoyos</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Sistemas leva-seguidor</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a aria-current="page" href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<a href="problemas.html" style="--tc:var(--c8)">Los boletines oficiales</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas tipo resueltos</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y evaluación</a>
+</nav>
+<main>
+<section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
+<div class="sh"><span class="badge" aria-hidden="true">★</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="metodos">Métodos de examen</h2><p class="sub2">Todas las recetas para resolver problemas, juntas y ordenadas por tema: cómo se resuelve cada tipo, paso a paso y con su ejemplo.</p></div></div>
+<nav class="mtoc" aria-label="Métodos"><a href="#m1">T1 · Teoría de mecanismos y grados de…</a><a href="#m2">T1 · Problema tipo</a><a href="#m3">T2 · Análisis cinemático de mecanismos planos</a><a href="#m4">T2 · Problema tipo</a><a href="#m5">T3 · Análisis dinámico, fuerzas vivas y…</a><a href="#m6">T3 · Problema tipo</a><a href="#m7">T4 · Vibraciones en sistemas mecánicos</a><a href="#m8">T4 · Problema tipo</a><a href="#m9">T5 · Transmisiones por engranajes y trenes</a><a href="#m10">T5 · Tren de engranajes, paso a paso</a><a href="#m11">T5 · Problema tipo</a><a href="#m12">T6 · Transmisiones por correa y cadena</a><a href="#m13">T6 · Problema tipo</a><a href="#m14">T7 · Ejes, acoplamientos y apoyos</a><a href="#m15">T7 · Problema tipo</a><a href="#m16">T8 · Sistemas leva-seguidor</a><a href="#m17">T8 · Problema tipo</a></nav><h3 class="mtema">T1 · Teoría de mecanismos y grados de libertad</h3>
+<div class="met" id="m1" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Cómo se resuelve: Teoría de mecanismos y grados de libertad</h3><ol class="steps"><li>Dibuja el <b>esquema cinemático</b>: cada eslabón como una barra y cada par con su símbolo.</li><li><b>Numera los eslabones</b> empezando por el bastidor (1), y no olvides que todas las piezas fijas son un solo eslabón.</li><li>Lista los <b>pares</b> uno a uno indicando los dos eslabones que une y si es inferior (rotación, traslación, helicoidal) o superior (leva-varilla, rueda que rueda y desliza).</li><li>Aplica Grübler y <b>contrasta con la intuición</b>: si sale 1 y el mecanismo se mueve con una entrada, bien.</li><li>Si pide manivelas, ordena las longitudes y aplica Grashof.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Contar dos eslabones fijos: el bastidor es <b>uno solo</b>, aunque esté dibujado en varios sitios.</li><li>Olvidar el −1 cuando tres o más eslabones convergen en una misma articulación.</li><li>Tomar como superior un par que en realidad desliza en una guía (par inferior de traslación).</li><li>Usar Grashof como condición suficiente: cumplirla no garantiza manivela, sólo la hace posible.</li><li>Confundir mecanismo (GDL ≥ 1) con estructura (GDL ≤ 0).</li></ul></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<div class="met" id="m2" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>El mecanismo manivela-biela-corredera de un motor tiene bastidor (1), cigüeñal (2), biela (3) y pistón (4), con pares de rotación 1-2, 2-3 y 3-4 y uno de traslación 4-1. a) Calcula sus GDL. b) Un cuadrilátero articulado tiene barras de 40, 120, 100 y 90 mm, siendo el bastidor la de 120 mm. ¿Cumple Grashof? ¿Qué tipo de cuadrilátero es?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(n=4\) eslabones, \(p_i=4\) pares inferiores, \(p_s=0\):</p>
+<p>\(\mathrm{GDL}=3(4-1)-2\cdot4-0=9-8=\mathbf{1}\)</p>
+<p>Un solo grado de libertad ⇒ mecanismo <b>desmodrómico</b>: basta con imponer el giro del cigüeñal para que el movimiento de biela y pistón quede determinado.</p>
+<p>b) Ordenando: \(a=40\) (la más corta), \(b=90\), \(c=100\), \(d=120\) (la más larga).</p>
+<p>Grashof: \(a+d=40+120=160\) y \(b+c=90+100=190\) ⇒ \(160\le190\) ✓ <b>se cumple</b>, hay al menos una manivela.</p>
+<p>El eslabón <b>fijo</b> es el de 120 mm, que no es el más corto; el más corto (40 mm) es <b>contiguo</b> al fijo ⇒ cuadrilátero <b>manivela-balancín</b>: la barra de 40 mm da vueltas completas y la opuesta oscila.</p>
+<p>Si en cambio fijásemos la barra de 40 mm, sería de <b>doble manivela</b>; y si fijásemos la opuesta a ella, de <b>doble balancín</b>.</p></div></details></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T2 · Análisis cinemático de mecanismos planos</h3>
+<div class="met" id="m3" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Cómo se resuelve: Análisis cinemático de mecanismos planos</h3><ol class="steps"><li><b>Dibuja el mecanismo a escala</b> en la posición pedida: la cinemática gráfica vive de la posición concreta.</li><li>Elige el método: <b>CIR</b> si sólo piden velocidades (es mucho más rápido), <b>vectorial</b> si piden también aceleraciones.</li><li>Por CIR: localiza los evidentes (pares), numera, y completa con Kennedy trazando rectas; después \(v=\omega r\).</li><li>Por vectores: parte del punto conocido (el de la manivela), escribe \(\vec v_B=\vec v_A+\vec\omega\times\vec r\) y resuelve el sistema (módulos o direcciones desconocidas).</li><li>Para aceleraciones: calcula primero TODAS las normales (dependen de velocidades ya conocidas) y deja las tangenciales como incógnitas.</li><li>Si hay deslizamiento sobre un eslabón móvil, <b>añade Coriolis</b>.</li><li>Comprueba el sentido físico: la velocidad de un punto es siempre perpendicular al radio desde su CIR.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar la <b>aceleración de Coriolis</b> cuando hay una corredera sobre un eslabón que gira.</li><li>Poner la aceleración normal con sentido equivocado: va siempre <b>hacia el centro</b> de giro (de B hacia A).</li><li>Aplicar \(v=\omega r\) con un CIR que no es el absoluto del eslabón.</li><li>Confundir \(\vec v_B-\vec v_A\) (velocidad relativa) con la velocidad del punto de otro eslabón que coincide en el espacio.</li><li>Trabajar sin dibujar a escala: en cinemática gráfica, la posición manda.</li></ul></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<div class="met" id="m4" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>En un cuadrilátero articulado \(O_2ABO_4\) con \(\overline{O_2A}=100\) mm, \(\overline{AB}=300\) mm, \(\overline{O_4B}=250\) mm y \(\overline{O_2O_4}=350\) mm, la manivela 2 gira a \(\omega_2=5\) rad/s en sentido antihorario y constante (\(\alpha_2=0\)). En la posición en que \(O_2A\) es perpendicular a \(O_2O_4\), calcular \(\omega_3\), \(\omega_4\) y la aceleración angular \(\alpha_4\).</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Posición.</b> Con \(O_2=(0,0)\), \(O_4=(350,0)\) y \(A=(0,100)\) mm, el punto B es la intersección de la circunferencia de radio 300 centrada en A con la de radio 250 centrada en \(O_4\): tomando la configuración abierta, \(B=(267{,}4;\ 236{,}0)\) mm.</p>
+<p><b>Velocidades.</b> El punto A pertenece a la manivela:</p>
+<p>\(v_A=\omega_2\,\overline{O_2A}=5\cdot0{,}100=\mathbf{0{,}5\ m/s}\), perpendicular a \(O_2A\) (horizontal en esta posición).</p>
+<p>Para B, que pertenece a la vez a los eslabones 3 y 4:</p>
+<p>\(\underbrace{\vec\omega_4\times\vec r_{BO_4}}_{\vec v_B}=\vec v_A+\vec\omega_3\times\vec r_{BA}\)</p>
+<p>Son dos ecuaciones escalares (x e y) con dos incógnitas (\(\omega_3\) y \(\omega_4\)). Resolviendo:</p>
+<p>\(\omega_3=\mathbf{0{,}56\ rad/s}\) y \(\omega_4=\mathbf{1{,}80\ rad/s}\) (sentido horario), de donde</p>
+<p>\(v_B=\omega_4\,\overline{O_4B}=1{,}80\cdot0{,}250=\mathbf{0{,}450\ m/s}\) y \(v_{BA}=\omega_3\,\overline{AB}=0{,}56\cdot0{,}300=0{,}167\) m/s.</p>
+<p><b>Comprobación con CIR</b>: el \(I_{24}\) está donde se cortan las prolongaciones de \(O_2A\) y \(O_4B\), y debe cumplirse \(\omega_2\,\overline{O_2I_{24}}=\omega_4\,\overline{O_4I_{24}}\). Si no cuadra, hay un error en el polígono de velocidades.</p>
+<p><b>Aceleraciones.</b> Con \(\alpha_2=0\), el punto A sólo tiene componente normal:</p>
+<p>\(a_A=\omega_2^2\,\overline{O_2A}=25\cdot0{,}1=2{,}5\) m/s², dirigida de A hacia \(O_2\).</p>
+<p>\(\vec a_B=\vec a_A+\vec\alpha_3\times\vec r_{BA}-\omega_3^2\vec r_{BA}=\vec\alpha_4\times\vec r_{BO_4}-\omega_4^2\vec r_{BO_4}\)</p>
+<p>Las normales ya se conocen: \(\omega_3^2\overline{AB}=0{,}093\) m/s² y \(\omega_4^2\overline{O_4B}=0{,}809\) m/s². Quedan \(\alpha_3\) y \(\alpha_4\) como incógnitas, con dos ecuaciones escalares:</p>
+<p>\(\alpha_3=5{,}26\ \mathrm{rad/s^2}\) y \(\boxed{\alpha_4=4{,}51\ \mathrm{rad/s^2}}\).</p>
+<p><b>Lo que puntúa</b>: plantear bien las ecuaciones, dibujar las normales con el sentido correcto (siempre hacia el centro) y dejar claras las incógnitas. Si hubiese una corredera deslizando sobre un eslabón giratorio, habría que añadir el término de Coriolis \(2\vec\omega\times\vec v_{rel}\).</p></div></details></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T3 · Análisis dinámico, fuerzas vivas y volante de inercia</h3>
+<div class="met" id="m5" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Cómo se resuelve: Análisis dinámico, fuerzas vivas y volante de inercia</h3><ol class="steps"><li>Resuelve antes la <b>cinemática</b>: sin \(a_G\) y \(\alpha\) de cada eslabón no hay fuerzas de inercia.</li><li>Dibuja el <b>diagrama de sólido libre</b> de cada eslabón con sus fuerzas exteriores, las de los pares y las de inercia (\(-ma_G\) en G y \(-J_G\alpha\)).</li><li>Plantea \(\sum F_x=0\), \(\sum F_y=0\), \(\sum M=0\) empezando por el eslabón con menos incógnitas (normalmente el más alejado del motor).</li><li>Para el volante: calcula \(\Delta E_{c,max}\) como el <b>área máxima acumulada</b> entre los cortes de la curva \(M_m+M_r\), y aplica \(J_G=\Delta E_{c,max}/(\delta\omega_m^2)\).</li><li>Resta la inercia que ya aporta el mecanismo y dimensiona el disco (radio o espesor).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Aplicar la fuerza de inercia con el <b>signo cambiado</b>: es \(-m\vec a_G\), opuesta a la aceleración.</li><li>Olvidar el <b>par</b> de inercia \(-J_G\alpha\) en eslabones que giran con aceleración angular.</li><li>Usar \(\Delta E_c\) del ciclo completo (que vale 0 en régimen) en lugar de la <b>máxima variación acumulada</b> dentro del ciclo.</li><li>Confundir \(\delta\) (coeficiente de fluctuación de velocidad) con un rendimiento o con un porcentaje de energía.</li><li>Olvidar que un volante <b>más grande no es mejor</b>: ralentiza el arranque y la parada y encarece la máquina.</li></ul></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<div class="met" id="m6" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>Una máquina de régimen gira a \(\omega_m=300\) rpm. Del diagrama \((M_m+M_r)-\theta_2\) se obtiene que la máxima variación de energía cinética dentro del ciclo es \(\Delta E_{c,max}=1\,250\) J. Se quiere un coeficiente de fluctuación \(\delta=0{,}02\) y el mecanismo aporta ya \(J_{mec}=0{,}8\) kg·m². a) Momento de inercia del volante. b) Si es un disco de acero (\(\rho=7\,850\) kg/m³) de 30 mm de espesor, ¿qué radio tendrá? c) ¿Qué pasaría si se exigiera \(\delta=0{,}01\)?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(\omega_m=\dfrac{2\pi\cdot300}{60}=31{,}42\) rad/s.</p>
+<p>\(J_G=\dfrac{\Delta E_{c,max}}{\delta\,\omega_m^2}=\dfrac{1250}{0{,}02\cdot31{,}42^2}=\dfrac{1250}{19{,}74}=\mathbf{63{,}3\ kg\,m^2}\)</p>
+<p>\(J_{vol}=J_G-J_{mec}=63{,}3-0{,}8=\mathbf{62{,}5\ kg\,m^2}\) (el mecanismo apenas aporta nada: lo normal).</p>
+<p>b) Para un disco macizo, \(J_{vol}=\frac12\rho\,\pi R^4e\):</p>
+<p>\(R^4=\dfrac{2J_{vol}}{\rho\pi e}=\dfrac{2\cdot62{,}5}{7850\cdot\pi\cdot0{,}03}=\dfrac{125}{739{,}9}=0{,}1689\ \text{m}^4\) ⇒ \(R=\mathbf{0{,}641\ m}\).</p>
+<p>La masa sería \(m=\rho\pi R^2e=7850\cdot\pi\cdot0{,}641^2\cdot0{,}03=\mathbf{304\ kg}\): un volante es siempre una pieza pesada y voluminosa.</p>
+<p>c) Con \(\delta=0{,}01\) el momento de inercia se <b>duplica</b> (\(J_G=126{,}6\) kg·m²), pero el radio sólo crece con la raíz cuarta: \(R=0{,}762\) m (+19 %) y la masa sube a 430 kg. Exigir una marcha más regular se paga en masa, en coste y en tiempos de arranque y parada más lentos.</p></div></details></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T4 · Vibraciones en sistemas mecánicos</h3>
+<div class="met" id="m7" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Cómo se resuelve: Vibraciones en sistemas mecánicos</h3><ol class="steps"><li>Identifica los <b>parámetros equivalentes</b>: masa, \(k_{eq}\) (muelles en serie o en paralelo) y \(c_{eq}\).</li><li>Calcula \(\omega_n=\sqrt{k/m}\) y, si hay amortiguamiento, \(c_c\) y \(\xi\).</li><li>Pasa la excitación a rad/s: \(\omega_e=2\pi f=\frac{2\pi n}{60}\) con n en rpm.</li><li>Calcula \(r=\omega_e/\omega_n\) y aplica la fórmula de amplitud o de transmisibilidad.</li><li>En problemas de <b>diseño de apoyos</b> se recorre al revés: del TR exigido sale r, de r sale \(\omega_n\), y de ahí \(k=m\omega_n^2\) (divide entre el número de soportes).</li><li>Comprueba que \(r&gt;\sqrt2\): si no, no hay aislamiento posible con ese montaje.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Trabajar en rpm o en Hz dentro de las fórmulas: todo en <b>rad/s</b>.</li><li>Olvidar repartir la rigidez entre el <b>número de soportes</b> (los apoyos están en paralelo).</li><li>Creer que apoyos más rígidos aíslan mejor: con \(r&lt;\sqrt2\) la transmisibilidad es <b>mayor que 1</b> y se amplifica la vibración.</li><li>Usar \(TR=0{,}95\) cuando piden «atenuar un 95 %»: lo que se pide es \(TR=0{,}05\).</li><li>Equilibrar sólo estáticamente un rotor largo: hacen falta <b>dos planos</b> de corrección para anular también el momento.</li></ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<div class="met" id="m8" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Examen de enero de 2023, problema 4)</b> Un telescopio sobre una mesa sufre las vibraciones del vecino. Se decide apoyar el conjunto sobre elementos elásticos. Si se desea <b>atenuar un 95 %</b> las vibraciones que se producen a más de <b>50 Hz</b>, calcular la frecuencia natural y la rigidez necesarias. Masa total mesa + telescopio: <b>60 kg</b>.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Atenuar el 95 % significa que sólo pasa el 5 %: <b>TR = 0,05</b>. Sin amortiguamiento (apoyos elásticos puros) y con \(r&gt;\sqrt2\):</p>
+<p>\(TR=\dfrac{1}{r^2-1}=0{,}05\ \Rightarrow\ r^2-1=20\ \Rightarrow\ r^2=21\ \Rightarrow\ r=\sqrt{21}=4{,}583\)</p>
+<p>La frecuencia de excitación es \(\omega_e=2\pi\cdot50=314{,}16\) rad/s, luego</p>
+<p>\(\omega_n=\dfrac{\omega_e}{r}=\dfrac{314{,}16}{4{,}583}=\mathbf{68{,}6\ rad/s}\) ⇒ \(f_n=\dfrac{68{,}6}{2\pi}=\mathbf{10{,}9\ Hz}\)</p>
+<p>Y la rigidez del conjunto de apoyos:</p>
+<p>\(k=m\,\omega_n^2=60\cdot68{,}6^2=\mathbf{2{,}82\cdot10^5\ N/m}\approx282\ \text{kN/m}\)</p>
+<p><b>Comprobaciones</b>: \(r=4{,}58&gt;\sqrt2\) ✓, así que efectivamente aísla; y como el enunciado dice «a más de 50 Hz», para frecuencias mayores \(r\) crece y la transmisibilidad es aún menor ✓. La flecha estática sería \(\delta=mg/k=60\cdot9{,}81/282\,000=2{,}1\) mm, perfectamente razonable.</p>
+<p>Si hubiera cuatro apoyos, cada uno tendría \(k_i=282/4=70{,}5\) kN/m.</p></div></details></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T5 · Transmisiones por engranajes y trenes</h3>
+<div class="met" id="m9" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Cómo se resuelve: Transmisiones por engranajes y trenes</h3><ol class="steps"><li>Para la <b>geometría</b>: de m y z salen \(r_p\), p, \(r_b\), \(r_a\) y \(r_d\) de forma mecánica; cuidado con usar siempre el radio <b>primitivo</b> para las fuerzas.</li><li>Para las <b>fuerzas</b>: calcula el par (\(M=H/\omega\)), después \(F_t=M/r_p\) y de ahí la radial y la total.</li><li>Para un <b>tren ordinario</b>: multiplica las relaciones pareja a pareja; las ruedas locas se cancelan y sólo cambian el signo.</li><li>Para un <b>epicicloidal</b>: identifica planeta, satélites, corona y brazo; escribe Willis con las velocidades relativas al brazo y sustituye la condición del elemento fijo (\(\omega=0\)).</li><li>Comprueba el signo con el sentido físico y, si puedes, con el método de la tabla.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar el radio de cabeza o el de base en vez del <b>primitivo</b> para calcular \(F_t\).</li><li>Pensar que una rueda intermedia («loca») cambia la relación de transmisión: sólo cambia el <b>sentido</b>.</li><li>En Willis, olvidar restar \(\omega_c\) también en el denominador, o equivocar el signo del tren visto desde el brazo.</li><li>Engranar ruedas de módulos distintos: imposible, el requisito es <b>mismo módulo y mismo ángulo de presión</b>.</li><li>Dar por buena una pareja con \(\varepsilon&lt;1\): el engrane se interrumpiría.</li></ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m10" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Tren de engranajes, paso a paso</h3><p>En un tren de varias etapas, cada par da su relación de transmisión y las relaciones se multiplican. La velocidad se divide entre la relación total y el par se multiplica por ella, si no hay pérdidas.</p><figure class="fig"><p class="ft">Figura interactiva · tren de dos etapas: z₁ = 20, z₂ = 60, z₃ = 15, z₄ = 45</p><div data-sim="trenPaso"></div><figcaption>Sube el paso: se calcula la relación de cada etapa, la velocidad de cada eje, el par de salida y se comprueba la potencia.</figcaption></figure><div class="box trap"><h4>Trampas típicas</h4><ul><li>Invertir la relación: i = z_conducida/z_conductora, no al revés.</li><li>Olvidar que z₂ y z₃ giran igual porque van en el mismo eje.</li><li>Multiplicar la velocidad por la relación en lugar de dividir.</li></ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m11" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(2.º parcial, 13/12/2021, apartado 4-5)</b> Un engranaje cilíndrico recto 2 de \(z_2=35\) dientes y módulo \(m=2{,}5\) mm (ángulo de presión 20°) engrana con otro de \(z_3=60\) dientes. El eje que lo lleva transmite un par \(T=28{,}09\) N·m. Calcular \(r_{p2}\), el paso p, \(r_{b2}\), \(r_{a2}\), \(r_{d2}\), la distancia entre centros y las fuerzas en el punto de engrane.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Geometría de la rueda 2</b> (todo sale de m y z):</p>
+<p>\(r_{p2}=\dfrac{m\,z_2}{2}=\dfrac{2{,}5\cdot35}{2}=\mathbf{43{,}75\ mm}\)</p>
+<p>\(p=\pi m=\pi\cdot2{,}5=\mathbf{7{,}854\ mm}\)</p>
+<p>\(r_{b2}=r_{p2}\cos20^\circ=43{,}75\cdot0{,}9397=\mathbf{41{,}11\ mm}\)</p>
+<p>\(r_{a2}=r_{p2}+h_a=43{,}75+2{,}5=\mathbf{46{,}25\ mm}\)</p>
+<p>\(r_{d2}=r_{p2}-1{,}25m=43{,}75-3{,}125=\mathbf{40{,}625\ mm}\)</p>
+<p>Distancia entre centros: \(C_{nom}=\dfrac{m(z_2+z_3)}{2}=\dfrac{2{,}5\cdot95}{2}=\mathbf{118{,}75\ mm}\); relación \(\dfrac{\omega_2}{\omega_3}=\dfrac{60}{35}=1{,}714\) (reduce).</p>
+<p><b>Fuerzas en el punto de engrane P</b>, con el par del eje:</p>
+<p>\(F_t=\dfrac{T}{r_{p2}}=\dfrac{28{,}09}{0{,}04375}=\mathbf{642\ N}\) (tangencial, perpendicular al radio)</p>
+<p>\(F_r=F_t\tan20^\circ=642\cdot0{,}364=\mathbf{234\ N}\) (radial, hacia el centro de la rueda)</p>
+<p>\(F=\dfrac{F_t}{\cos20^\circ}=\dfrac{642}{0{,}9397}=\mathbf{683\ N}\) (resultante, sobre la línea de acción)</p>
+<p>En el esquema tridimensional que pide el examen hay que dibujar \(F_t\) y \(F_r\) aplicadas en P (a la altura del radio primitivo), con la resultante inclinada 20° respecto a la tangente. Al ser dientes <b>rectos</b> no hay componente axial; si fueran helicoidales habría que añadir \(F_a=F_t\tan\beta\).</p></div></details></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T6 · Transmisiones por correa y cadena</h3>
+<div class="met" id="m12" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Cómo se resuelve: Transmisiones por correa y cadena</h3><ol class="steps"><li>Calcula la velocidad de giro en rad/s y la <b>velocidad lineal</b> de la correa.</li><li>Obtén el par: \(M=H/\omega\) (ojo con los CV: 1 CV = 735,5 W).</li><li>De \(M=(F_A-F_B)d/2\) sale la <b>diferencia</b> de fuerzas.</li><li>Con Eytelwein y el ángulo de abrazamiento de la polea menor, obtén la segunda ecuación y resuelve \(F_A\) y \(F_B\) (o \(\mu\), si es lo que piden).</li><li>Si la velocidad es alta, descuenta \(F_c=mv^2\) en ambos ramales antes de aplicar Eytelwein.</li><li>Comprueba el rendimiento \(\eta=H_2/H_1\) y dibuja las fuerzas con su sentido real sobre el esquema.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar el ángulo de abrazamiento de la polea <b>grande</b>: el deslizamiento empieza siempre en la pequeña, que es la que abraza menos.</li><li>Trabajar en grados dentro de \(e^{\mu\phi}\): \(\phi\) va en <b>radianes</b>.</li><li>Olvidar convertir los CV a vatios (1 CV = 735,5 W).</li><li>Aplicar Eytelwein sin descontar la fuerza centrífuga cuando la velocidad es alta.</li><li>En cadenas, suponer un ramal flojo con tensión: en la cadena \(F_B\approx0\).</li></ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<div class="met" id="m13" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(2.º parcial, 13/12/2021, apartados 1-3)</b> Un motor eléctrico síncrono de \(H_m=4\) CV y 3 pares de polos (red de 50 Hz) acciona la polea 1, de \(d=100\) mm, mediante una correa plana con ángulo de abrazamiento \(\phi_1=120^\circ\). Se conoce la fuerza en el ramal tirante, \(F_A=1\,643\) N, y la relación \(i=\omega_1/\omega_2=4\). a) Par \(T_1\) en la polea 1. b) Coeficiente de rozamiento \(\mu\) y fuerza en el ramal flojo \(F_B\) (despreciando efectos centrífugos), y fuerza tangencial neta. c) Si la polea 2 recibe \(H_2=3{,}87\) CV, rendimiento de la transmisión y par \(T_2\).</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) Velocidad de sincronismo: \(n=\dfrac{60f}{p}=\dfrac{60\cdot50}{3}=1\,000\) rpm ⇒ \(\omega_1=\dfrac{2\pi\cdot1000}{60}=104{,}72\) rad/s.</p>
+<p>Potencia: \(H_m=4\cdot735{,}5=2\,942\) W.</p>
+<p>\(T_1=\dfrac{H_m}{\omega_1}=\dfrac{2942}{104{,}72}=\mathbf{28{,}09\ N\,m}\)</p>
+<p>b) Del par sale la diferencia de fuerzas:</p>
+<p>\(F_A-F_B=\dfrac{2T_1}{d}=\dfrac{2\cdot28{,}09}{0{,}1}=\mathbf{561{,}8\ N}\) ⇒ \(F_B=1643-561{,}8=\mathbf{1\,081{,}2\ N}\)</p>
+<p>Esa diferencia <b>es</b> la fuerza tangencial neta: \(F=561{,}8\) N.</p>
+<p>Aplicando Eytelwein con \(\phi=120^\circ=2{,}094\) rad:</p>
+<p>\(\dfrac{F_A}{F_B}=e^{\mu\phi}\ \Rightarrow\ \mu=\dfrac{\ln(1643/1081{,}2)}{2{,}094}=\dfrac{0{,}4185}{2{,}094}=\mathbf{0{,}20}\)</p>
+<p>c) \(\eta=\dfrac{H_2}{H_m}=\dfrac{3{,}87}{4}=\mathbf{96{,}75\ \%}\)</p>
+<p>\(\omega_2=\dfrac{\omega_1}{i}=\dfrac{104{,}72}{4}=26{,}18\) rad/s ⇒ \(T_2=\dfrac{3{,}87\cdot735{,}5}{26{,}18}=\mathbf{108{,}7\ N\,m}\)</p>
+<p>Coherente: la transmisión reduce la velocidad a la cuarta parte y multiplica el par casi por cuatro (3,87 veces, por las pérdidas).</p></div></details></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T7 · Ejes, acoplamientos y apoyos</h3>
+<div class="met" id="m14" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Cómo se resuelve: Ejes, acoplamientos y apoyos</h3><ol class="steps"><li>Calcula el <b>par</b> en el eje a partir de la potencia y la velocidad.</li><li>Obtén las <b>fuerzas de cada elemento</b> (engranaje, polea) con su dirección y su punto de aplicación.</li><li>Dibuja el eje como una viga con sus apoyos y descompón las fuerzas en los planos <b>vertical</b> y <b>horizontal</b>.</li><li>Plantea el equilibrio en cada plano y obtén las reacciones; compón después \(R=\sqrt{R_V^2+R_H^2}\).</li><li>Comprueba la <b>carga axial</b>: si existe, indica qué rodamiento la absorbe (sólo uno debe fijar axialmente el eje).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Sumar los ramales de la correa para calcular el <b>par</b> (es la diferencia) o restarlos para calcular la <b>carga sobre el eje</b> (es la suma).</li><li>Olvidar la componente <b>axial</b> de un engranaje helicoidal y, con ella, el rodamiento que debe absorberla.</li><li>Trabajar en un solo plano cuando las fuerzas están en planos distintos.</li><li>Fijar axialmente el eje en los <b>dos</b> apoyos: con la dilatación térmica, el eje se agarrota.</li></ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<div class="met" id="m15" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>Un eje gira a 1 000 rpm y transmite 2,94 kW. Lleva calado un engranaje recto de \(z=35\) y \(m=2{,}5\) mm (α = 20°) en el extremo derecho, a 100 mm del apoyo B, y una polea en el centro, a 150 mm de cada apoyo, con \(F_A=1\,643\) N y \(F_B=1\,081\) N en dirección vertical. Calcular las fuerzas del engranaje y las reacciones en los apoyos en el plano de la polea.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Par en el eje</b>: \(\omega=\dfrac{2\pi\cdot1000}{60}=104{,}72\) rad/s ⇒ \(T=\dfrac{2940}{104{,}72}=28{,}1\) N·m.</p>
+<p><b>Fuerzas del engranaje</b> (\(r_p=mz/2=43{,}75\) mm):</p>
+<p>\(F_t=\dfrac{28{,}1}{0{,}04375}=\mathbf{642\ N}\), \(F_r=642\tan20^\circ=\mathbf{234\ N}\), sin componente axial por ser recto.</p>
+<p><b>Carga de la polea sobre el eje</b>: los dos ramales <b>tiran en el mismo sentido</b>, así que la fuerza que soporta el eje es</p>
+<p>\(F_{polea}=F_A+F_B=1643+1081=\mathbf{2\,724\ N}\)</p>
+<p>(mientras que el par lo produce la <b>diferencia</b>, 562 N; es el error más repetido del tema).</p>
+<p><b>Reacciones</b> en el plano vertical, tomando momentos en A (apoyos separados 300 mm, polea en el centro):</p>
+<p>\(R_B\cdot0{,}3=2724\cdot0{,}15\ \Rightarrow\ R_B=\mathbf{1\,362\ N}\), y por simetría \(R_A=\mathbf{1\,362\ N}\).</p>
+<p>Si además se considera la fuerza radial del engranaje, situado en voladizo a 100 mm por fuera de B, hay que añadir su contribución con el signo correspondiente: el voladizo <b>descarga</b> A y <b>recarga</b> B. Para la fuerza total en cada apoyo se compone después con las reacciones del plano horizontal: \(R=\sqrt{R_V^2+R_H^2}\).</p></div></details></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T8 · Sistemas leva-seguidor</h3>
+<div class="met" id="m16" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Cómo se resuelve: Sistemas leva-seguidor</h3><ol class="steps"><li>Dibuja el <b>diagrama de desplazamiento</b> con sus tramos: subida, detención, bajada, detención, y marca L y los ángulos \(\beta\) de cada uno.</li><li>Elige la <b>curva de enlace</b> de cada tramo: cicloidal si hay detenciones a los lados y la velocidad es alta; armónica si no hay detención.</li><li>Comprueba la <b>continuidad</b> de s, v y a en las uniones entre tramos: ahí es donde se suspende el problema.</li><li>Calcula \(v_{max}\) y \(a_{max}\) con las fórmulas del tramo y la \(\omega\) de la leva.</li><li>Para el perfil: suma el desplazamiento al radio base punto a punto; con rodillo, traza la curva de paso y desplázala \(r_{rodillo}\) hacia dentro.</li><li>Verifica el <b>ángulo de presión</b>: si sale grande, aumenta el radio base.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Enlazar una detención con una curva <b>parabólica</b>: la aceleración salta y aparecen vibraciones e impactos.</li><li>Confundir la <b>curva de paso</b> (centro del rodillo) con el <b>perfil</b> real de la leva.</li><li>Olvidar \(\omega\) al pasar de derivadas respecto a \(\theta\) a derivadas respecto al tiempo: \(a=s''\omega^2\).</li><li>Diseñar con un radio base demasiado pequeño: el ángulo de presión se dispara y el seguidor se atasca.</li><li>Pensar que la curva de velocidad constante es «la más suave»: tiene aceleración infinita en los extremos.</li></ul></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<div class="met" id="m17" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p>Una leva de disco con seguidor de traslación debe elevar 25 mm durante 120° de giro, mantener la detención 60°, bajar los 25 mm en 90° y detenerse el resto. La leva gira a 300 rpm. a) ¿Qué curva de enlace conviene en la subida y por qué? b) Calcular la velocidad y la aceleración máximas del seguidor en la subida con curva cicloidal y con curva armónica. c) ¿Qué pasaría con una curva parabólica?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) La subida está entre dos <b>detenciones</b> (el reposo final del ciclo y la detención de 60°). La curva <b>cicloidal</b> es la adecuada porque empieza y acaba con <b>aceleración nula</b>, de modo que enlaza con la detención sin saltos de aceleración; es la recomendada para alta velocidad.</p>
+<p>b) Datos: \(L=0{,}025\) m, \(\beta=120^\circ=2{,}094\) rad, \(\omega=\dfrac{2\pi\cdot300}{60}=31{,}42\) rad/s.</p>
+<p><b>Cicloidal</b>:</p>
+<p>\(v_{max}=\dfrac{2L\omega}{\beta}=\dfrac{2\cdot0{,}025\cdot31{,}42}{2{,}094}=\mathbf{0{,}750\ m/s}\)</p>
+<p>\(a_{max}=\dfrac{2\pi L\omega^2}{\beta^2}=\dfrac{2\pi\cdot0{,}025\cdot987{,}0}{4{,}386}=\mathbf{35{,}4\ m/s^2}\)</p>
+<p><b>Armónica</b>:</p>
+<p>\(v_{max}=\dfrac{\pi L\omega}{2\beta}=\dfrac{\pi\cdot0{,}025\cdot31{,}42}{2\cdot2{,}094}=\mathbf{0{,}589\ m/s}\)</p>
+<p>\(a_{max}=\dfrac{\pi^2L\omega^2}{2\beta^2}=\dfrac{9{,}87\cdot0{,}025\cdot987{,}0}{2\cdot4{,}386}=\mathbf{27{,}8\ m/s^2}\)</p>
+<p>La armónica da valores máximos <b>menores</b>, pero su aceleración <b>no es nula</b> en los extremos: al enlazar con la detención hay un salto brusco de 27,8 m/s² a 0, que excita vibraciones. Por eso se prefiere la cicloidal aunque sus máximos sean un 27 % mayores.</p>
+<p>c) Con curva <b>parabólica</b>, \(a_{max}=\dfrac{4L\omega^2}{\beta^2}=\dfrac{4\cdot0{,}025\cdot987{,}0}{4{,}386}=22{,}5\) m/s², todavía menor; pero la aceleración <b>salta</b> de \(+22{,}5\) a \(-22{,}5\) m/s² en el punto medio y de 0 a 22,5 en el arranque: la sobreaceleración es <b>infinita</b> en tres puntos y el seguidor golpea. Sólo es aceptable a baja velocidad.</p></div></details></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<p>En vídeo: <a href="lecciones.html">lecciones con preguntas</a> · <a href="reels.html">reels de 30 s</a> · Para practicar: <a href="examen-rapido.html">examen rápido</a>.</p></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>

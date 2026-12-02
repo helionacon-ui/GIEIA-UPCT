@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Métodos de examen · Física I</title>
+<meta content="Las recetas para resolver los problemas de la asignatura, juntas y ordenadas por tema, paso a paso y con ejemplo." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#b4232f" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Física I" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Física I</a><span class="sep">›</span><span>Parcial 1</span><span class="sep">›</span><span>T1 · Magnitudes, unidades y vectores</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Parcial 1</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes, unidades y vectores</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Cinemática y movimiento relativo</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Dinámica, fuerzas de inercia y gravitación</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Trabajo y energía</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Movimiento oscilatorio</a>
+<div class="grp">Parcial 2</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Sistemas de partículas</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Dinámica del sólido rígido. Sistemas de fuerzas</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Estática del sólido rígido</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Estática de fluidos</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Equilibrio termodinámico y temperatura</a>
+<a href="tema-11.html" style="--tc:var(--c4)">T11 Primer y segundo principio de la termodinámica</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a aria-current="page" href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="problemas.html" style="--tc:var(--c8)">Recopilación por temas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones teóricas de examen</a>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Laboratorio y prácticas</a>
+</nav>
+<main>
+<section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
+<div class="sh"><span class="badge" aria-hidden="true">★</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="metodos">Métodos de examen</h2><p class="sub2">Todas las recetas para resolver problemas, juntas y ordenadas por tema: cómo se resuelve cada tipo, paso a paso y con su ejemplo.</p></div></div>
+<nav class="mtoc" aria-label="Métodos"><a href="#m1">T1 · Magnitudes, unidades y vectores</a><a href="#m2">T1 · Problema tipo</a><a href="#m3">T2 · Cinemática y movimiento relativo</a><a href="#m4">T2 · Problema tipo</a><a href="#m5">T3 · Dinámica, fuerzas de inercia y…</a><a href="#m6">T3 · Problema tipo</a><a href="#m7">T4 · Trabajo y energía</a><a href="#m8">T4 · Balance de energía paso a paso: un…</a><a href="#m9">T4 · Problema tipo</a><a href="#m10">T5 · Movimiento oscilatorio</a><a href="#m11">T5 · Problema tipo</a><a href="#m12">T6 · Sistemas de partículas</a><a href="#m13">T6 · Problema tipo</a><a href="#m14">T7 · Dinámica del sólido rígido. Sistemas de…</a><a href="#m15">T7 · Problema tipo</a><a href="#m16">T8 · Estática del sólido rígido</a><a href="#m17">T8 · Problema tipo</a><a href="#m18">T9 · Estática de fluidos</a><a href="#m19">T9 · Problema tipo</a><a href="#m20">T10 · Equilibrio termodinámico y temperatura</a><a href="#m21">T10 · Problema tipo</a><a href="#m22">T11 · Primer y segundo principio de la…</a><a href="#m23">T11 · Problema tipo</a></nav><h3 class="mtema">T1 · Magnitudes, unidades y vectores</h3>
+<div class="met" id="m1" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Cómo se resuelve: Magnitudes, unidades y vectores</h3><ol class="steps"><li>Escribe los vectores por componentes; para ángulos usa el producto escalar y para áreas, momentos o perpendiculares el vectorial.</li><li>En momentos respecto a un eje: calcula \(\vec M_O\) en un punto del eje, proyecta sobre \(\hat u_{eje}\).</li><li>En análisis dimensional: escribe \(X=K\,a^x b^y c^z\), iguala exponentes de M, L, T y resuelve.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Confundir producto escalar (número) y vectorial (vector); el vectorial cambia de signo al invertir el orden.</li><li>Sumar módulos como si fueran escalares.</li><li>En el momento respecto a un punto que no es el origen, olvidar restar su posición: \(\vec r=\vec r_P-\vec r_O\).</li><li>Tratar las constantes adimensionales (2π, ½) como si tuvieran dimensiones.</li></ul></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<div class="met" id="m2" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Recopilación 1.1, n.º 8)</b> Dados \(\vec A=3\hat\imath-2\hat\jmath-\hat k\) y \(\vec B=\hat\imath-2\hat k\) aplicados en \(P(3,0,-1)\), calcula el momento resultante respecto a \(O(1,2,3)\) y comprueba el teorema de Varignon.</p>
+<p><b>(n.º 16a)</b> Deduce por análisis dimensional el periodo de un péndulo, \(T=f(l,g)\), con \(K=2\pi\).</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(\vec r=P-O=(2,-2,-4)\). Resultante \(\vec R=\vec A+\vec B=(4,-2,-3)\). \(\vec M_O(\vec R)=\vec r\times\vec R=\begin{vmatrix}\hat\imath&amp;\hat\jmath&amp;\hat k\\2&amp;-2&amp;-4\\4&amp;-2&amp;-3\end{vmatrix}=(6-8,\,-16+6,\,-4+8)=(-2,-10,4)\). Por separado: \(\vec r\times\vec A=(2-8,\,-12+2,\,-4+8)=(-6,-10,4)\) y \(\vec r\times\vec B=(4,\,-4+4,\,0+2)=(4,0,2)\); la suma es \((-2,-10,4)\): Varignon se cumple. <span class="src">Resultado oficial: \(-2\hat\imath-10\hat\jmath+4\hat k\).</span></p>
+<p>Péndulo: \(T=K\,l^x g^y\) → \(T^1=L^x(LT^{-2})^y\) → \(x+y=0\), \(-2y=1\) → \(y=-\tfrac12\), \(x=\tfrac12\): \(T=2\pi\sqrt{l/g}\).</p></div></details></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T2 · Cinemática y movimiento relativo</h3>
+<div class="met" id="m3" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Cómo se resuelve: Cinemática y movimiento relativo</h3><ol class="steps"><li>Fija el sistema de ejes y qué es S y S'. Escribe \(\vec\omega\), \(\vec\alpha\), \(\vec r'\), \(\vec v'\), \(\vec a'\) como vectores.</li><li>Calcula cada término de la composición con productos vectoriales (determinantes), sin saltarte el de Coriolis.</li><li>Para el triedro intrínseco: primero \(a_t\) con el producto escalar, luego \(a_n\) y \(\rho\).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar la aceleración de Coriolis cuando hay velocidad relativa en un sistema que gira.</li><li>Usar \(a_n=\omega^2 r'\) con el radio equivocado: es la distancia al eje, no al origen.</li><li>Convertir mal r.p.m. a rad/s (\(\times2\pi/60\)).</li><li>Dar el ángulo girado en vueltas cuando se pide en radianes, o al revés.</li></ul></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<div class="met" id="m4" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema de examen n.º 1)</b> Un disco horizontal gira en sentido antihorario con \(\omega=2\) rad/s constante. Una partícula P se desliza radialmente hacia el centro con \(v'=2\) m/s y \(a'=0{,}5\) m/s² respecto al disco. Calcula la velocidad y la aceleración absolutas cuando está a 5 m del centro (P sobre el eje y).</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Ejes: \(\vec\omega=2\hat k\), \(\vec r'=5\hat\jmath\), \(\vec v'=-2\hat\jmath\), \(\vec a'=-0{,}5\hat\jmath\), \(\vec\alpha=0\), \(\vec v_0=\vec a_0=0\).</p>
+<p>Velocidad: \(\vec\omega\times\vec r'=2\hat k\times5\hat\jmath=-10\hat\imath\); \(\vec v=-10\hat\imath-2\hat\jmath\) m/s, \(|\vec v|=10{,}2\) m/s.</p>
+<p>Aceleración: arrastre \(\vec\omega\times(\vec\omega\times\vec r')=-\omega^2\vec r'=-20\hat\jmath\); Coriolis \(2\vec\omega\times\vec v'=2(2\hat k)\times(-2\hat\jmath)=8\hat\imath\); relativa \(-0{,}5\hat\jmath\). Total \(\vec a=8\hat\imath-20{,}5\hat\jmath\) m/s², \(|\vec a|=22{,}0\) m/s².</p>
+<p><b>(Recopilación 1.2, n.º 7, resultado oficial)</b> Plataforma a 10 r.p.m. con \(\alpha=0{,}5\) rad/s² y persona caminando en sentido opuesto a 2 m/s por círculos de 2,5 m: a los 8 s, \(v=10{,}63\) m/s, \(\omega=4{,}25\) rad/s, \(a_t=1{,}25\) m/s², \(a_n=45{,}16\) m/s², ángulo girado 18 rad.</p></div></details></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T3 · Dinámica, fuerzas de inercia y gravitación</h3>
+<div class="met" id="m5" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Cómo se resuelve: Dinámica, fuerzas de inercia y gravitación</h3><ol class="steps"><li>Diagrama de sólido libre de cada cuerpo (peso, normal, tensión, rozamiento, fuerzas aplicadas).</li><li>Ejes según el movimiento: en planos inclinados, paralelo y perpendicular al plano; en giros, radial (hacia el centro) y tangencial.</li><li>\(\sum F=ma\) por componentes; en movimiento circular la radial es \(mv^2/r=m\omega^2 r\).</li><li>Si hay cuerda, misma aceleración (en módulo) para los cuerpos unidos; polea ideal, misma tensión.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Poner \(F_r=\mu N\) cuando el cuerpo está parado sin deslizamiento inminente.</li><li>Suponer \(N=mg\) en planos inclinados o cuando hay fuerzas con componente vertical.</li><li>Confundir \(\mu_e\) y \(\mu_d\): el estático decide si se mueve; el dinámico, cuánto frena.</li><li>Poner la fuerza centrífuga desde el sistema inercial: desde fuera solo hay fuerzas reales.</li></ul></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<div class="met" id="m6" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Recopilación 1.3, n.º 9)</b> Un cuerpo está sobre un plano que se va elevando; empieza a deslizar cuando el plano forma 30°, y en la bajada recorre 3 m en 3 s. Calcula \(\mu_e\) y \(\mu_d\).</p>
+<p><b>(n.º 11)</b> Un cuerpo de 1 kg cae desde el reposo con rozamiento del aire \(F=0{,}1v\). Velocidad en función del tiempo y velocidad límite.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Inicio del deslizamiento: \(mg\sin30=\mu_e mg\cos30\Rightarrow\mu_e=\tan30^\circ=0{,}58\). En la bajada \(d=\tfrac12at^2\Rightarrow a=2\cdot3/9=0{,}667\) m/s²; \(a=g(\sin30-\mu_d\cos30)\Rightarrow\mu_d=\dfrac{\sin30-a/g}{\cos30}=\dfrac{0{,}5-0{,}068}{0{,}866}=0{,}50\). <span class="src">Oficial: \(\mu_d=0{,}5\), \(\mu_e=0{,}58\).</span></p>
+<p>Caída: \(m\dfrac{dv}{dt}=mg-0{,}1v\). Separando variables e integrando desde \(v=0\): \(v=\dfrac{mg}{0{,}1}\left(1-e^{-0{,}1t/m}\right)=98\left(1-e^{-t/10}\right)\) m/s; \(v_{lim}=98\) m/s. <span class="src">Oficial: coincide.</span></p></div></details></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T4 · Trabajo y energía</h3>
+<div class="met" id="m7" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Cómo se resuelve: Trabajo y energía</h3><ol class="steps"><li>Decide si hay fuerzas no conservativas; si no, \(E_{m,A}=E_{m,B}\); si sí, \(E_{m,B}-E_{m,A}=W_{roz}=-\mu N d\).</li><li>Fija el origen de \(E_p\) una vez y mantenlo.</li><li>En muelles sobre planos inclinados, suma las tres energías: cinética, elástica y gravitatoria (la ley de Hooke mide desde la longitud natural).</li><li>Si piden fuerza normal o tensión en un punto, combina energía (para v) con \(\sum F_n=mv^2/R\).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar la energía potencial gravitatoria al comprimir un muelle en un plano inclinado.</li><li>Dar el trabajo del rozamiento positivo: siempre es negativo.</li><li>Confundir la condición de "no abandonar la pista" (\(N\ge0\)) con \(v=0\).</li><li>Mezclar julios y calorías (1 cal = 4,18 J).</li></ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<div class="met" id="m8" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Balance de energía paso a paso: un bloque con rozamiento</h3><p>Cuando hay rozamiento, la energía mecánica no se conserva. El método es un balance: energía inicial, trabajo de las fuerzas no conservativas, energía final, y de ahí la velocidad. Así no hace falta conocer la aceleración.</p><p>\(E_{c,f}=E_{p,i}+W_{roz}\), con \(W_{roz}=-\mu\,m\,g\cos\theta\,d\), y \(v=\sqrt{2E_{c,f}/m}\) si parte del reposo.</p><figure class="fig"><p class="ft">Figura interactiva · plano inclinado con rozamiento, paso a paso</p><div data-sim="energiaPaso"></div><figcaption>Sube el paso: aparecen la energía potencial inicial, el trabajo del rozamiento, la energía cinética final y la velocidad. Al final se comprueba con la dinámica y la cinemática.</figcaption></figure><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar la altura \(h\) en el trabajo del rozamiento: el rozamiento actúa a lo largo de \(d=h/\sin\theta\).</li><li>Olvidar el signo negativo del trabajo de rozamiento.</li><li>Poner \(E_{c,f}\) en vez de \(v\): hay que despejar con la raíz cuadrada.</li></ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<div class="met" id="m9" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema de examen n.º 14)</b> Un muelle (\(k=100\) N/m) está en su longitud natural al pie de un plano inclinado 30°; al cuerpo (\(m=5\) kg, \(\mu=0{,}1\)) enganchado a él se le comunica \(v=10\) m/s hacia arriba. a) Distancia máxima recorrida. b) Velocidad a la mitad de esa distancia.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) Energía: \(\tfrac12mv^2=\tfrac12kd^2+mgd\sin30+\mu mg\cos30\,d\) → \(250=50d^2+(24{,}5+4{,}24)d\) → \(50d^2+28{,}74d-250=0\) → \(d=1{,}97\) m.</p>
+<p>b) En \(d/2=0{,}984\) m: \(\tfrac12mv^2=250-50(0{,}984)^2-28{,}74\cdot0{,}984=173{,}4\) J → \(v=8{,}33\) m/s.</p>
+<p><b>(Recopilación 1.4, n.º 12, oficial)</b> Lazo de radio R desde altura h: \(E_c\) arriba \(=mg(h-2R)\); \(a=2g(h-2R)/R\); \(h_{min}=5R/2\); \(N=mg(2h/R-5)\).</p></div></details></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T5 · Movimiento oscilatorio</h3>
+<div class="met" id="m10" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Cómo se resuelve: Movimiento oscilatorio</h3><ol class="steps"><li>Identifica k y m (o L y g) y calcula \(\omega\) y T.</li><li>Con las condiciones iniciales (posición y velocidad en t=0) obtén A y \(\varphi\).</li><li>Para velocidades en una posición, usa la energía; para instantes, la ecuación del movimiento.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Calculadora en grados: la fase va en radianes.</li><li>Pensar que el periodo del péndulo depende de la masa o de la amplitud (pequeña): no.</li><li>Medir x desde la longitud natural en un muelle vertical: se mide desde la posición de equilibrio.</li></ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m11" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema de examen n.º 10)</b> Una masa m unida a un muelle k sobre superficie horizontal se separa \(x=A\) y se suelta. a) Velocidad en una posición x cualquiera sin rozamiento. b) Lo mismo con coeficiente de rozamiento \(\mu\).</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(\tfrac12kA^2=\tfrac12kx^2+\tfrac12mv^2\Rightarrow v=\sqrt{\dfrac km\left(A^2-x^2\right)}\).</p>
+<p>b) El rozamiento hace un trabajo \(-\mu mg(A-x)\) en el primer recorrido: \(\tfrac12kA^2-\mu mg(A-x)=\tfrac12kx^2+\tfrac12mv^2\Rightarrow v=\sqrt{\dfrac km(A^2-x^2)-2\mu g(A-x)}\). Solo vale mientras \(v\) real; el cuerpo se para antes de llegar a \(-A\).</p></div></details></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T6 · Sistemas de partículas</h3>
+<div class="met" id="m12" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Cómo se resuelve: Sistemas de partículas</h3><ol class="steps"><li>Centro de masas: elige ejes con simetría, divide en figuras simples (huecos con masa negativa).</li><li>Choques: conserva \(\vec p\) por componentes; añade \(E_c\) solo si es elástico, o la ecuación de e si te lo dan.</li><li>Barcas y trineos sin rozamiento: \(x_{CM}\) no se mueve.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Conservar la energía cinética en choques inelásticos.</li><li>Olvidar que en el péndulo balístico la energía solo se conserva después del impacto, no durante.</li><li>Tomar la velocidad del objeto respecto al trineo como si fuera respecto al suelo.</li></ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<div class="met" id="m13" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema de examen n.º 7)</b> Una bola de billar a 2 m/s choca oblicuamente con otra idéntica en reposo. Tras el choque una se mueve a 1,5 m/s formando 30° con la dirección inicial. a) Velocidad de la otra. b) ¿Es elástico?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(\vec p\): \(2\hat\imath=1{,}5(\cos30,\sin30)+\vec v_2\Rightarrow\vec v_2=(0{,}70,-0{,}75)\) m/s: \(|\vec v_2|=1{,}03\) m/s a \(-46{,}9^\circ\) (al otro lado).</p>
+<p>b) \(E_c\) (por unidad de \(m/2\)): antes \(2^2=4\); después \(1{,}5^2+1{,}03^2=3{,}30\). Se pierde el 17 %: <b>no es elástico</b> (en el elástico entre masas iguales las velocidades finales formarían 90°).</p>
+<p><b>(Recopilación 1.5, n.º 10, oficial)</b> Péndulo balístico de 2 kg y 1 m, proyectil de 20 g, ángulo 30°: \(v=163{,}7\) m/s, \(\Delta E_c=265{,}3\) J.</p></div></details></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T7 · Dinámica del sólido rígido. Sistemas de fuerzas</h3>
+<div class="met" id="m14" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Cómo se resuelve: Dinámica del sólido rígido. Sistemas de fuerzas</h3><ol class="steps"><li>Dibuja fuerzas y elige el eje de momentos (CM, o punto de contacto en rodadura para eliminar el rozamiento).</li><li>Plantea \(\sum F=Ma_{CM}\), \(\sum M=I\alpha\) y la ligadura \(a=\alpha R\) (rodadura) o \(a=\alpha R\) para una cuerda que no desliza.</li><li>Comprueba el resultado por energías: \(Mgh=\tfrac12Mv^2+\tfrac12I\omega^2\).</li><li>Si piden si desliza: calcula el rozamiento necesario y compáralo con \(\mu N\).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar \(I_{CM}\) para un eje que no pasa por el CM sin Steiner.</li><li>Suponer la misma tensión a los dos lados de una polea con masa.</li><li>Olvidar la energía de rotación en la rodadura.</li><li>Poner el rozamiento de rodadura siempre hacia atrás: su sentido depende de dónde se aplica la fuerza (cuestión oficial 15).</li></ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<div class="met" id="m15" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema de examen n.º 2)</b> Dos poleas acopladas (radios 8 cm y 5 cm, \(I=0{,}006\) kg·m²); de la grande cuelgan 20 kg y de la pequeña 30 kg en sentidos opuestos. Calcula \(\alpha\), las aceleraciones y las tensiones.</p>
+<p><b>(Problema de examen n.º 11)</b> Cilindro (m, R) tirado por una cuerda arrollada en un tambor de radio r con fuerza T; rueda sin deslizar. a) Rozamiento y aceleración del centro. b) ¿Puede ser \(a&gt;T/m\)?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Poleas: momentos \(20g\cdot0{,}08=15{,}7\) N·m &gt; \(30g\cdot0{,}05=14{,}7\) N·m: gira hacia la masa de 20 kg. Ecuaciones: \(20g-T_1=20(0{,}08\alpha)\), \(T_2-30g=30(0{,}05\alpha)\), \(T_1\cdot0{,}08-T_2\cdot0{,}05=0{,}006\,\alpha\). Sumando: \(\alpha=\dfrac{0{,}98}{0{,}006+20\cdot0{,}08^2+30\cdot0{,}05^2}=4{,}69\) rad/s²; \(a_{20}=0{,}375\) m/s², \(a_{30}=0{,}234\) m/s²; \(T_1=188{,}5\) N, \(T_2=301{,}0\) N.</p>
+<p>Cilindro (cuerda que sale por la parte superior del tambor, hacia delante): \(T-f=ma\); momentos respecto al centro \(Tr+fR=\tfrac12mR^2(a/R)\). Resulta \(a=\dfrac{2T(R+r)}{3mR}\) y \(f=\dfrac{T(R-2r)}{3R}\): el rozamiento va hacia delante si \(r<r 2\),="" \(r="" anula="" cambia="" de="" en="" se="" sentido="" si="" y="">R/2\). b) \(a&gt;T/m\Leftrightarrow 2(R+r)&gt;3R\Leftrightarrow r&gt;R/2\): sí es posible. <span class="src">Coincide con el resultado oficial del problema 11 de la recopilación.</span></r></p></div></details></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T8 · Estática del sólido rígido</h3>
+<div class="met" id="m16" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Cómo se resuelve: Estática del sólido rígido</h3><ol class="steps"><li>Aísla cada sólido y dibuja todas las fuerzas (incluidas las reacciones según el tipo de apoyo).</li><li>Toma momentos en el punto por el que pasen más incógnitas.</li><li>Si hay rozamiento y piden valores máximos, impón \(F_r=\mu_eN\) solo en el cuerpo que está a punto de deslizar.</li><li>En 3D, usa productos vectoriales para los momentos de cables y cargas.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Poner reacciones que el apoyo no puede dar (p. ej. una componente horizontal en un rodillo).</li><li>Olvidar el peso propio de la barra, aplicado en su centro.</li><li>Dar \(F_r=\mu N\) cuando el sistema está en equilibrio con margen.</li></ul></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<div class="met" id="m17" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Recopilación 1.7, n.º 6)</b> Una viga homogénea OB de 200 N y 12 m está articulada en O (suelo) y sujeta por un cable AB a la pared; la viga forma 60° con el suelo y el cable es horizontal. Tensión del cable y reacciones en O.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Momentos respecto a O: el peso (200 N en el centro) tiene brazo \(6\cos60=3\) m; la tensión horizontal en B tiene brazo \(12\sin60=10{,}39\) m. \(T\cdot10{,}39=200\cdot3\Rightarrow T=57{,}7\) N. Fuerzas: \(R_x=T=57{,}7\) N, \(R_y=200\) N. <span class="src">Oficial: \(T=57{,}74\) N, \(\vec R=57{,}7\hat\imath+200\hat\jmath\) N.</span></p>
+<p><b>(n.º 1, oficial)</b> Bloque de 200 kg en el suelo (\(\mu=0{,}25\)) sujeto por cuerdas a 45° a una masa M colgante de 30 kg: \(F_r=294\) N, \(T_1=T_2=294\) N, \(T_3=416\) N, \(M_{max}=50\) kg.</p></div></details></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T9 · Estática de fluidos</h3>
+<div class="met" id="m18" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Cómo se resuelve: Estática de fluidos</h3><ol class="steps"><li>Identifica profundidades desde la superficie libre; usa presión manométrica salvo que pidan absoluta.</li><li>Para fuerzas sobre superficies, presión en el centro de gravedad por el área (o integra).</li><li>Flotación: iguala peso y empuje; si está totalmente sumergido, \(V_{sum}=V\).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar la presión atmosférica cuando piden presión absoluta.</li><li>Usar el volumen total en lugar del sumergido en el empuje.</li><li>Mezclar g/cm³ y kg/m³ (×1000).</li></ul></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<div class="met" id="m19" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Recopilación 1.8, n.º 7 y n.º 6)</b> ¿Qué fracción de un iceberg sobresale (\(\rho_{mar}=1{,}03\), \(\rho_{hielo}=0{,}92\) g/cm³)? Y: un cuerpo pesa 130 g en aire y 97 g en agua: densidad y volumen.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>Iceberg: fracción sumergida \(0{,}92/1{,}03=0{,}893\); sobresale el 10,7 %.</p>
+<p>Cuerpo: el empuje equivale a \(130-97=33\) g de agua, luego \(V=33\) cm³ y \(\rho=130/33=3{,}94\) g/cm³. <span class="src">Oficial: 10,7 %; \(\rho=3{,}94\) g/cm³, \(V=33\) cm³.</span></p>
+<p><b>(n.º 1, oficial)</b> Compuerta vertical de 1 m × 0,5 m con el borde superior a 10 m: \(F=\rho g\,h_{cg}S=1000\cdot9{,}8\cdot10{,}25\cdot0{,}5=50{,}2\) kN.</p></div></details></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T10 · Equilibrio termodinámico y temperatura</h3>
+<div class="met" id="m20" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Cómo se resuelve: Equilibrio termodinámico y temperatura</h3><ol class="steps"><li>Pasa todo a SI: K, Pa, m³, mol (usa M molar para masas de gas).</li><li>Con tres de las cuatro variables p, V, T, n obtén la cuarta con \(pV=nRT\).</li><li>Si el problema dice «aire», toma \(\gamma=1{,}4\), M = 28,9 g/mol.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar °C en \(pV=nRT\) o en rendimientos.</li><li>Confundir \(C_v\) con \(C_p\): \(\Delta U\) siempre con \(C_v\), aunque el proceso no sea isócoro.</li><li>Olvidar que 1 L = 10⁻³ m³ y 1 atm·L = 101,3 J.</li></ul></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<div class="met" id="m21" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Recopilación 1.9, n.º 2)</b> Un recipiente de 90 m³ contiene aire a 1 atm y 300 K. Si la temperatura sube 5 K a presión constante, ¿cuántos moles salen?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(n_1=\dfrac{pV}{RT_1}=\dfrac{101325\cdot90}{8{,}314\cdot300}=3656\) mol; \(n_2=n_1\dfrac{300}{305}=3596\) mol; salen \(\Delta n=60\) mol. <span class="src">Oficial: 60 moles.</span></p>
+<p><b>(n.º 1)</b> \(T_C=T_F\Rightarrow T/100=(T-32)/180\Rightarrow T=-40^\circ\): 233 K.</p></div></details></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T11 · Primer y segundo principio de la termodinámica</h3>
+<div class="met" id="m22" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T11</span><h3>Cómo se resuelve: Primer y segundo principio de la termodinámica</h3><ol class="steps"><li>Tabla de estados: para cada vértice del ciclo calcula p, V, T con \(pV=nRT\) y las relaciones del proceso que lo une al anterior (adiabáticas: \(pV^\gamma\)).</li><li>Dibuja el ciclo en p-V (te lo piden casi siempre).</li><li>Para cada tramo: W por su fórmula, \(\Delta U=nC_v\Delta T\), \(Q=\Delta U+W\), \(\Delta H=nC_p\Delta T\).</li><li>Suma: \(\Delta U_{ciclo}=\Delta H_{ciclo}=0\) y \(W_{ciclo}=Q_{ciclo}\) (comprobación del primer principio). Rendimiento: \(W_{ciclo}/Q_{absorbido}\) (solo los Q positivos).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Cambiar la convención de signos de W a mitad de problema.</li><li>Usar \(C_p\) en \(\Delta U\).</li><li>Dividir W entre todo el calor intercambiado en vez de entre el calor absorbido.</li><li>Poner la adiabática menos pendiente que la isoterma en el dibujo.</li></ul></div><p><a href="tema-11.html">Ver en el tema →</a></p></div>
+<div class="met" id="m23" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T11</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema de examen n.º 8)</b> Gas monoatómico a 400 K, 2 atm y 50 L sufre: compresión adiabática hasta 3 atm; expansión isobárica; vuelta al estado inicial por un proceso isócoro. a) p, V, T de cada estado y diagrama. b) Q, W y \(\Delta U\) en cada proceso y en el ciclo.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(n=pV/RT=3{,}05\) mol; \(\gamma=5/3\), \(C_v=\tfrac32R\). <b>Estado 1</b>: 2 atm, 50 L, 400 K. <b>Estado 2</b> (adiabática): \(V_2=V_1(p_1/p_2)^{1/\gamma}=50\cdot(2/3)^{0{,}6}=39{,}2\) L; \(T_2=T_1(p_2/p_1)^{(\gamma-1)/\gamma}=470{,}4\) K. <b>Estado 3</b> (isóbara a 3 atm hasta \(V_3=V_1=50\) L para que el isócoro cierre): \(T_3=T_1p_3/p_1=600\) K.</p>
+<p>1→2: \(Q=0\); \(\Delta U=nC_v(T_2-T_1)=2676\) J; \(W=-2676\) J. 2→3: \(W=p\Delta V=3\cdot101325\cdot(0{,}050-0{,}0392)=3282\) J; \(\Delta U=nC_v(600-470{,}4)=4923\) J; \(Q=8205\) J (= \(nC_p\Delta T\)). 3→1: \(W=0\); \(\Delta U=Q=nC_v(400-600)=-7599\) J.</p>
+<p>Ciclo: \(W=606\) J, \(Q=606\) J, \(\Delta U=0\): se cumple el primer principio. El ciclo se recorre en sentido horario (trabajo neto positivo).</p></div></details></div><p><a href="tema-11.html">Ver en el tema →</a></p></div>
+<p>En vídeo: <a href="lecciones.html">lecciones con preguntas</a> · <a href="reels.html">reels de 30 s</a> · Para practicar: <a href="examen-rapido.html">examen rápido</a>.</p></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>

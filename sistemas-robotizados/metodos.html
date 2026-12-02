@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Métodos de examen · Sistemas Robotizados</title>
+<meta content="Las recetas para resolver los problemas de la asignatura, juntas y ordenadas por tema, paso a paso y con ejemplo." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#7b3fa6" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Robots" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (apuntes, prácticas de MATLAB y del robot ABB, scripts y exámenes de 2016 a 2024) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Sistemas Robotizados</a><span class="sep">›</span><span>Herramientas matemáticas y cinemática directa</span><span class="sep">›</span><span>T1 · El robot industrial</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Herramientas matemáticas y cinemática directa</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 El robot industrial</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Sistemas de referencia y matrices de rotación</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Matrices de transformación homogénea</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Cuaternios</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Cinemática directa: Denavit-Hartenberg</a>
+<div class="grp">Cinemática inversa, velocidades y trayectorias</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Cinemática inversa</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Matriz jacobiana y singularidades</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Estática y dinámica del robot</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Generación de trayectorias</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Programación de robots y visión artificial</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a aria-current="page" href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="robotstudio.html" style="--tc:var(--c7)">RobotStudio paso a paso</a>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y laboratorio</a>
+</nav>
+<main>
+<section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
+<div class="sh"><span class="badge" aria-hidden="true">★</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="metodos">Métodos de examen</h2><p class="sub2">Todas las recetas para resolver problemas, juntas y ordenadas por tema: cómo se resuelve cada tipo, paso a paso y con su ejemplo.</p></div></div>
+<nav class="mtoc" aria-label="Métodos"><a href="#m1">T1 · Método paso a paso · El robot industrial</a><a href="#m2">T2 · Método paso a paso · Sistemas de…</a><a href="#m3">T3 · Método paso a paso · Matrices de…</a><a href="#m4">T4 · Método paso a paso · Cuaternios</a><a href="#m5">T5 · Método paso a paso · Cinemática directa…</a><a href="#m6">T5 · Cinemática directa de un 2R, paso a paso</a><a href="#m7">T6 · Métodos numéricos</a><a href="#m8">T6 · Método paso a paso · Cinemática inversa</a><a href="#m9">T7 · Método paso a paso · Matriz jacobiana y…</a><a href="#m10">T8 · Método paso a paso · Estática y…</a><a href="#m11">T9 · Método paso a paso · Generación de…</a><a href="#m12">T9 · Trayectoria cúbica paso a paso</a><a href="#m13">T10 · Método paso a paso · Programación de…</a></nav><h3 class="mtema">T1 · El robot industrial</h3>
+<div class="met" id="m1" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Método paso a paso · El robot industrial</h3><ol class="steps">
+<li><b>Contar grados de libertad:</b> identifica cada articulación en el dibujo, mira si gira o desliza y cuenta. No confundas eslabones con articulaciones: un robot de 6 gdl tiene 7 eslabones contando la base.</li>
+<li><b>Nombrar la configuración:</b> fíjate sólo en las <b>tres primeras</b> articulaciones y escribe la secuencia R/P. Después comprueba el volumen de trabajo que dibuja.</li>
+<li><b>Identificar la muñeca:</b> busca tres ejes consecutivos que se corten en un punto. Ese punto es el <b>centro de muñeca</b> y será el que uses en la cinemática inversa.</li>
+<li><b>Decidir si un punto es alcanzable:</b> calcula la distancia del punto a la base y compárala con los límites de alcance. Si está fuera, no hay solución de cinemática inversa.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Decir que un robot con 6 articulaciones tiene 6 eslabones. Tiene 6 articulaciones, 6 eslabones móviles y <b>7 cuerpos</b> contando la base.</li>
+<li>Confundir precisión con repetibilidad. El catálogo de un robot industrial da normalmente sólo la <b>repetibilidad</b>, que es un número mucho mejor que la precisión.</li>
+<li>Pensar que más grados de libertad siempre es mejor. Por encima de 6 el robot es <b>redundante</b>: hay infinitas soluciones de cinemática inversa, lo que da flexibilidad pero complica el control.</li>
+<li>Olvidar que el volumen de trabajo tiene <b>huecos</b>: la zona cercana a la base casi nunca es alcanzable, por eso las coronas y esferas son huecas.</li>
+</ul></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T2 · Sistemas de referencia y matrices de rotación</h3>
+<div class="met" id="m2" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Método paso a paso · Sistemas de referencia y matrices…</h3><ol class="steps">
+<li><b>Para escribir \({}^{A}R_{B}\) a partir de un dibujo:</b> coge el eje \(x_B\), mira hacia dónde apunta en el dibujo y escribe sus componentes en el sistema A. Esa es la <b>primera columna</b>. Repite con \(y_B\) y \(z_B\). No hace falta ninguna fórmula: se lee del dibujo.</li>
+<li><b>Para comprobar que una matriz es de rotación:</b> columnas unitarias, perpendiculares dos a dos y determinante \(+1\). Si el determinante da \(-1\) has escrito un sistema levógiro, casi siempre por un signo mal copiado.</li>
+<li><b>Para componer:</b> pregúntate siempre «¿este giro es respecto a los ejes de partida o respecto a los ejes que ya giraron?». Fijos premultiplican, móviles postmultiplican.</li>
+<li><b>Para invertir un cambio de sistema:</b> traspón. Nunca calcules la inversa a mano.</li>
+<li><b>Para rellenar huecos de una matriz incompleta:</b> usa ortonormalidad. Si conoces dos columnas, la tercera es su <b>producto vectorial</b>, en el orden \(z=x\times y\).</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Confundir \({}^{A}R_{B}\) con \({}^{B}R_{A}\). Memoriza la frase: «las <b>columnas</b> de \({}^{A}R_{B}\) son los <b>ejes de B</b> vistos desde <b>A</b>».</li>
+<li>Multiplicar giros en el orden equivocado. Es el error que más puntos cuesta y se evita preguntándose cada vez si los ejes son fijos o móviles.</li>
+<li>Aplicar \(\arccos\) para sacar el ángulo de giro y quedarse con una sola solución. El \(\arccos\) devuelve \([0,\pi]\): el eje \(-\vec k\) con el ángulo \(-\theta\) representa la misma rotación.</li>
+<li>Usar \(\sin\theta=0\) en la fórmula del eje: si \(\theta=0\) el eje es indeterminado y si \(\theta=\pi\) hay que sacarlo de la diagonal, no de las diferencias.</li>
+<li>Olvidar que las rotaciones <b>no conmutan</b> y comprobar un resultado girando en otro orden.</li>
+</ul></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T3 · Matrices de transformación homogénea</h3>
+<div class="met" id="m3" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Método paso a paso · Matrices de transformación…</h3><ol class="steps">
+<li><b>Escribir la cadena:</b> recorre el dibujo del origen al destino y escribe una transformación elemental por cada movimiento, en el orden en que los recorres, <b>postmultiplicando</b> (porque cada paso es respecto al sistema que acabas de colocar).</li>
+<li><b>Comprobar que los índices encajan:</b> \({}^{0}A_1\,{}^{1}A_2\,{}^{2}A_3\). Si un superíndice no coincide con el subíndice anterior, falta una inversa.</li>
+<li><b>Invertir:</b> usa la fórmula cerrada. Traspón el bloque de rotación y calcula \(-R^{T}p\).</li>
+<li><b>Despejar incógnitas:</b> premultiplica o postmultiplica por inversas hasta dejar sola la matriz buscada, como en una ecuación normal pero <b>respetando el lado</b>.</li>
+<li><b>Verificar:</b> comprueba que el bloque de rotación que te sale sigue siendo ortonormal y que la última fila es \((0,0,0,1)\). Si no, hay un fallo de multiplicación.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Multiplicar \({}^{A}T_{B}\) por \({}^{C}T_{D}\) sin comprobar que \(B=C\). El producto existe matemáticamente pero no significa nada.</li>
+<li>Invertir una MTH como \(\begin{pmatrix}R^{T}&amp;-p\end{pmatrix}\), olvidando girar la posición. El término correcto es \(-R^{T}p\).</li>
+<li>Poner un 1 en la cuarta componente de un <b>vector libre</b> (una velocidad, una dirección). Las direcciones llevan 0 y no se trasladan.</li>
+<li>Premultiplicar cuando el enunciado dice «respecto a su propio eje». Lee con cuidado si el giro es respecto al sistema que se mueve o al de referencia.</li>
+<li>Al componer muchas transformaciones, redondear en cada paso. Arrastra los valores exactos y redondea sólo al final.</li>
+</ul></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T4 · Cuaternios</h3>
+<div class="met" id="m4" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Método paso a paso · Cuaternios</h3><ol class="steps">
+<li><b>Escribir cada rotación como cuaternio:</b> coge el ángulo, pártelo por dos, y monta \((\cos\frac\theta2,\ \vec k\sin\frac\theta2)\). Si el eje no es unitario, normalízalo <b>antes</b>.</li>
+<li><b>Componer:</b> multiplica en el mismo orden en que multiplicarías las matrices. El criterio de fijos y móviles no cambia.</li>
+<li><b>Encadenar posiciones:</b> la posición del nuevo origen es la anterior <b>más</b> el vector de traslación <b>rotado</b> por el cuaternio acumulado hasta ese eslabón. Es el único paso donde se suele fallar: la traslación se rota, no se suma tal cual.</li>
+<li><b>Rotar un vector:</b> \(Q\ast(0,\vec v)\ast Q^{*}\). El resultado tiene siempre parte escalar cero; si no te sale cero, hay un error de cuentas.</li>
+<li><b>Comprobar:</b> el módulo del cuaternio debe seguir siendo 1 después de cada producto y el módulo del vector rotado no debe cambiar.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Olvidar la <b>mitad del ángulo</b>. Es el error más frecuente con diferencia: un giro de 90° lleva \(\cos 45^\circ\), no \(\cos 90^\circ\).</li>
+<li>Sumar las traslaciones sin rotarlas. Cada \({}^{i}r_{i+1}\) está expresado en el sistema \(i\) y hay que llevarlo al sistema 0.</li>
+<li>Multiplicar los cuaternios como si fueran vectores, componente a componente. El producto tiene un producto escalar, un producto vectorial y dos términos cruzados.</li>
+<li>Equivocarse con el signo del producto vectorial: \(\vec q\times\vec p\ne\vec p\times\vec q\), y ese es exactamente el motivo de que el producto no conmute.</li>
+<li>Dar por mala una solución porque el libro trae el cuaternio con todos los signos cambiados. \(Q\) y \(-Q\) son la <b>misma</b> rotación.</li>
+</ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T5 · Cinemática directa: Denavit-Hartenberg</h3>
+<div class="met" id="m5" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Método paso a paso · Cinemática directa…</h3><ol class="steps">
+<li><b>Numera</b> eslabones del 0 (base) al \(n\) y articulaciones del 1 al \(n\).</li>
+<li><b>Coloca los \(z\):</b> \(z_{i-1}\) sobre el eje de la articulación \(i\). El sentido es libre, pero elígelo para que salgan ángulos sencillos.</li>
+<li><b>Sitúa el sistema 0</b> en la base, con \(z_0\) en el eje de la primera articulación y \(x_0\) donde quieras (normalmente para que la posición de reposo dé ángulos nulos).</li>
+<li><b>Coloca los \(x\):</b> \(x_i\) a lo largo de la normal común de \(z_{i-1}\) a \(z_i\). Si se cortan, \(x_i=\pm z_{i-1}\times z_i\) y el origen va en el punto de corte. Si son paralelos, elige la normal que simplifique.</li>
+<li><b>Rellena la tabla</b> fila a fila leyendo los cuatro parámetros del dibujo, siempre en el orden \(\theta,d,a,\alpha\).</li>
+<li><b>Comprueba</b> sustituyendo una configuración conocida (por ejemplo todas las articulaciones a cero) y mirando si el extremo sale donde debe.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Poner \(z_i\) en el eje de la articulación \(i\) en vez de en el de la \(i+1\). Es un desfase de uno que arrastra toda la tabla.</li>
+<li>Medir \(\theta_i\) alrededor de \(z_i\) en vez de \(z_{i-1}\), o \(\alpha_i\) alrededor de \(x_{i-1}\) en vez de \(x_i\). El truco: \(\theta\) y \(d\) se miden sobre el \(z\) <b>viejo</b>; \(a\) y \(\alpha\) sobre el \(x\) <b>nuevo</b>.</li>
+<li>Confundir \(a_i\) (longitud, a lo largo de \(x\)) con \(d_i\) (desplazamiento, a lo largo de \(z\)).</li>
+<li>Olvidar el <b>offset</b> constante: muchos robots reales tienen \(\theta_2=q_2-90^\circ\) o \(\theta_6=q_6+180^\circ\) porque su posición de cero mecánico no coincide con la de D-H. Esos sumandos salen en la tabla de catálogo y hay que respetarlos.</li>
+<li>Multiplicar las matrices en orden inverso. La cadena va de la base al extremo: \({}^{0}A_1\,{}^{1}A_2\cdots\)</li>
+</ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m6" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Cinemática directa de un 2R, paso a paso</h3><p>Con la tabla de Denavit-Hartenberg, cada eslabón aporta una matriz de transformación. Multiplicándolas se obtiene la posición del extremo en función de los ángulos.</p><figure class="fig"><p class="ft">Figura interactiva · robot plano de 2 grados de libertad: l₁ = 1 m, l₂ = 0,5 m, θ₁ = 30°, θ₂ = 60°</p>
+<div style="font-family:system-ui,sans-serif"><div style="font-size:13px;color:#56635e;margin:4px 0">paso de la resolución (0 = problema): 0</div><div style="font-size:15px;line-height:1.5;margin-top:8px;min-height:90px"></div></div>
+<figcaption>Sube el paso: se escribe la tabla DH, se construyen A₁ y A₂, se multiplican y se comprueba la posición con la ley de cosenos.</figcaption></figure><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar grados en unas funciones y radianes en otras.</li><li>Multiplicar las matrices en el orden contrario: T = A₁·A₂, no A₂·A₁.</li><li>Olvidar que el ángulo de la segunda articulación se mide respecto al primer eslabón.</li></ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T6 · Cinemática inversa</h3>
+<div class="met" id="m7" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Métodos numéricos</h3><p>Cuando no hay solución cerrada, se usa iteración: el método de Newton con la jacobiana, o la pseudoinversa. Converge desde una estimación inicial, que debe elegirse con cuidado.</p><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<div class="met" id="m8" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Método paso a paso · Cinemática inversa</h3><ol class="steps">
+<li><b>Comprueba que el punto es alcanzable</b> antes de calcular nada: distancia a la base dentro de los límites.</li>
+<li><b>Si hay muñeca esférica, desacopla:</b> calcula el centro de muñeca restando \(d_6\vec a\) al punto del TCP. A partir de ahí trabajas con un problema de posición de 3 gdl.</li>
+<li><b>Resuelve la posición</b> por geometría: \(q_1\) con un \(\operatorname{atan2}\) en planta, y el resto como un 2R en el plano del brazo con el teorema del coseno.</li>
+<li><b>Resuelve la orientación:</b> calcula \({}^{3}R_{6}\) y extrae los tres ángulos. Recuerda que hay dos soluciones (muñeca arriba y volteada).</li>
+<li><b>Enumera todas las soluciones</b> combinando los signos y descarta las que violen límites articulares.</li>
+<li><b>Verifica</b> sustituyendo en la cinemática directa. Es la única comprobación fiable y cuesta dos minutos.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Usar \(\arctan\) en lugar de \(\operatorname{atan2}\) y perder la mitad de las soluciones o situar el brazo en el cuadrante equivocado.</li>
+<li>Dar una sola solución cuando el enunciado pide «todas las posibles». En un 2R son dos; en un robot de 6 gdl con muñeca, ocho.</li>
+<li>Olvidar restar \(d_6\vec a\) y resolver la posición con el punto del TCP en vez de con el centro de muñeca.</li>
+<li>Calcular \(q_1=\operatorname{atan2}(y,x)\) y no considerar la solución con el hombro atrás, \(q_1+180^\circ\) con el brazo reflejado.</li>
+<li>No comprobar que \(|\cos q_2|\le1\) y seguir calculando con un coseno de 1,3, que simplemente significa que el punto está fuera de alcance.</li>
+<li>En la singularidad de muñeca, intentar dar \(q_4\) y \(q_6\) por separado. Sólo está determinada su <b>suma</b>.</li>
+</ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T7 · Matriz jacobiana y singularidades</h3>
+<div class="met" id="m9" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Método paso a paso · Matriz jacobiana y singularidades</h3><ol class="steps">
+<li><b>Para construir \(J\) derivando:</b> escribe \(x,y,z\) del extremo en función de \(q\) y deriva cada coordenada respecto a cada articulación. Ordena: filas = coordenadas, columnas = articulaciones.</li>
+<li><b>Para construir \(J\) geométricamente:</b> saca de las MTH los \(\vec z_{i-1}\) (tercera columna de \({}^{0}T_{i-1}\)) y los \(\vec p_{i-1}\) (cuarta columna), y aplica la fórmula de la columna.</li>
+<li><b>Para pasar una velocidad a otro sistema:</b> multiplica por la traspuesta de la rotación. Nunca uses la MTH completa: una velocidad es un <b>vector libre</b>, no se traslada.</li>
+<li><b>Para hallar singularidades:</b> calcula \(\det J\) simbólicamente e iguala a cero. Interpreta físicamente cada solución mirando el dibujo.</li>
+<li><b>Para problemas con interpolador lineal:</b> si las articulaciones se mueven con velocidad constante \(\dot q\), entonces \(q(t)=q(0)+\dot q\,t\), pero <b>\(J\) cambia</b>, así que hay que recalcularla en el instante pedido.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Usar la jacobiana de una configuración para calcular la velocidad en otra. \(J\) depende de \(q\) y hay que reevaluarla.</li>
+<li>Trasladar una velocidad con una MTH completa. Sólo se gira: \({}^{e}\vec v=R^{T}\,{}^{0}\vec v\).</li>
+<li>Confundir «velocidad del extremo respecto al sistema 0» con «respecto al sistema del extremo». Es el <b>mismo vector</b> escrito en bases distintas: cambian las componentes, no el módulo.</li>
+<li>Pensar que en una singularidad el robot se para. Lo que ocurre es que <b>pierde una dirección de movimiento</b>; el controlador detecta velocidades articulares enormes y aborta.</li>
+<li>Invertir \(J\) sin comprobar el determinante. Cerca de cero, el resultado numérico no vale nada.</li>
+<li>Olvidar que con interpolador lineal \(\dot q\) es constante pero \(\dot{\vec x}\) <b>no</b> lo es.</li>
+</ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T8 · Estática y dinámica del robot</h3>
+<div class="met" id="m10" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Método paso a paso · Estática y dinámica del robot</h3><ol class="steps">
+<li><b>Dibuja la postura</b> a escala y marca los centros de gravedad y la carga.</li>
+<li><b>Empieza por la última articulación</b> y ve hacia la base: cada articulación soporta todo lo que hay por delante de ella.</li>
+<li><b>Calcula brazos horizontales</b>, no distancias totales: proyecta cada posición sobre la horizontal.</li>
+<li><b>Suma momentos</b> con su signo. Un par positivo es el que tiende a levantar el brazo.</li>
+<li><b>Si tienes ya la jacobiana</b>, comprueba con \(\vec\tau=J^{T}\vec F\): debe salir lo mismo para la parte de la carga en el extremo.</li>
+<li><b>Para dimensionar el motor</b>, divide por la relación de reducción y aplica un factor de seguridad; y no olvides el par dinámico de aceleración, que puede ser mayor que el estático.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Usar la distancia total en vez del <b>brazo horizontal</b>. Con la gravedad vertical sólo cuenta la proyección horizontal.</li>
+<li>Olvidar que la articulación 1 soporta también el peso del eslabón 2 y de la carga, no sólo el suyo.</li>
+<li>Aplicar \(\tau=J^{T}F\) y creer que ya están incluidos los pesos propios de los eslabones. Esa fórmula sólo traslada la <b>fuerza del extremo</b>.</li>
+<li>Pensar que la postura de máximo par es la más estirada en diagonal. Para el eje 1, el máximo es con el brazo <b>horizontal</b>, donde el brazo de palanca es mayor.</li>
+<li>Confundir el par en la articulación con el par del motor: entre los dos está la <b>reductora</b>, que divide por \(r\).</li>
+<li>Despreciar la dinámica. En movimientos rápidos el término de aceleración puede duplicar el par estático.</li>
+</ul></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T9 · Generación de trayectorias</h3>
+<div class="met" id="m11" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Método paso a paso · Generación de trayectorias</h3><ol class="steps">
+<li><b>Traduce los datos a condiciones articulares:</b> cada punto de paso, por cinemática inversa, da unos \(q_i\); cada velocidad cartesiana, por \(J^{-1}\), da unas \(\dot q_i\).</li>
+<li><b>Cuenta condiciones</b> para elegir el grado del polinomio: cuatro condiciones, cúbico; seis, quíntico.</li>
+<li><b>Resuelve cada tramo por separado</b>, tomando \(t=0\) al principio del tramo. Así los coeficientes salen directos y no hay que arrastrar potencias grandes.</li>
+<li><b>Comprueba continuidad</b> en los puntos de unión: la posición y la velocidad del final de un tramo deben coincidir con las del principio del siguiente.</li>
+<li><b>Verifica</b> que las velocidades y aceleraciones máximas no superan los límites del robot; si lo hacen, hay que alargar el tiempo.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Usar un solo polinomio cúbico para toda la trayectoria cuando hay un punto de paso con velocidad impuesta. Hacen falta <b>dos tramos</b>, uno por intervalo.</li>
+<li>No reiniciar el tiempo en cada tramo y mezclar \(t\) global con \(t\) local. Elige un criterio y mantenlo.</li>
+<li>Olvidar que con interpolador lineal la <b>velocidad del extremo no es constante</b> aunque las articulares sí lo sean.</li>
+<li>Imponer una \(t_b&gt;T/2\) en el trapezoidal: no hay tiempo para acelerar y frenar, el perfil es imposible.</li>
+<li>Interpolar en el espacio cartesiano sin comprobar que todos los puntos del camino son alcanzables y están libres de singularidades.</li>
+<li>Dar la trayectoria sólo de una articulación. Hay que dar \(q_i(t)\) de <b>todas</b>, y las tres deben tardar lo mismo.</li>
+</ul></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<div class="met" id="m12" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Trayectoria cúbica paso a paso</h3><p>Planificar una trayectoria articular es escoger una función q(t) que cumpla las condiciones inicial y final; el polinomio cúbico es la más simple.</p><figure class="fig"><p class="ft">Figura interactiva · Trayectoria cúbica paso a paso</p><div data-sim="cubicaPaso"></div><figcaption>Sube el paso: se calculan los coeficientes y se dibuja la posición; la velocidad máxima sale en t = 1 s.</figcaption></figure><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=awr6uXzKTUw" rel="noopener" target="_blank">Control cinemático e interpolación de trayecto…</a><p class="vm">César Chávez - I · YouTube</p></div></div><div class="vcard"><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=BlO8JoF068g" rel="noopener" target="_blank">Tipos de trayectorias y la interpolación de la…</a><p class="vm">Sebas DragonsYT · YouTube</p></div></div></div></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T10 · Programación de robots y visión artificial</h3>
+<div class="met" id="m13" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Método paso a paso · Programación de robots y visión…</h3><ol class="steps">
+<li><b>Para orientar una herramienta</b>, escribe primero la matriz de rotación: columna \(x_h\), columna \(y_h\), columna \(z_h\), leyendo del dibujo hacia dónde debe apuntar cada eje. Después pásala a cuaternio con las fórmulas del tema 4.</li>
+<li><b>Para relacionar cámara y robot</b>, escribe la cadena de transformaciones elementales desde el sistema de la cámara hasta la base, igual que en el tema 3, y multiplica.</li>
+<li><b>Para elegir la instrucción de movimiento:</b> \(\texttt{MoveJ}\) para aproximaciones rápidas sin obstáculos; \(\texttt{MoveL}\) cuando el camino importa (soldadura, pegado, inserción); \(\texttt{MoveC}\) para arcos.</li>
+<li><b>Para elegir la zona:</b> <code>fine</code> cuando hay que parar exactamente (coger, soltar); una zona <code>zNN</code> cuando sólo se pasa cerca, porque redondear la esquina ahorra mucho tiempo de ciclo.</li>
+<li><b>Para comprobar un programa:</b> ejecuta a velocidad reducida, verifica que ninguna posición da error de configuración y que no hay singularidades en los tramos lineales.</li>
+</ol><div class="box trap"><h4>Trampas típicas</h4><ul>
+<li>Confundir el sistema de <b>herramienta</b> con el de la <b>brida</b>. Si no se define bien el TCP, los movimientos lineales y las reorientaciones salen mal, aunque los puntos enseñados por guiado parezcan correctos.</li>
+<li>Usar <code>MoveL</code> en un tramo que pasa cerca de una singularidad. El robot se detendrá con error aunque los dos extremos sean alcanzables.</li>
+<li>Olvidar el argumento <code>\WObj</code>: el punto se interpreta entonces respecto al objeto por defecto y el robot va a otro sitio.</li>
+<li>Definir el TCP con cuatro orientaciones demasiado parecidas: el sistema queda mal condicionado y la precisión del TCP es mala.</li>
+<li>Pasar las coordenadas de la cámara al robot sin la matriz de calibración o sin convertir píxeles a milímetros.</li>
+<li>Dar por hecho que un <i>robtarget</i> alcanzable se puede alcanzar con cualquier configuración. Los datos <code>cf</code> fijan la solución concreta de la cinemática inversa.</li>
+</ul></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<p>En vídeo: <a href="lecciones.html">lecciones con preguntas</a> · <a href="reels.html">reels de 30 s</a> · Para practicar: <a href="examen-rapido.html">examen rápido</a>.</p></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31216"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>
