@@ -1,8 +1,8 @@
 /* Service worker del índice: abre sin conexión. Solo gestiona la portada;
    las guías de cada asignatura tienen su propio service worker. */
-const V = 'gieia-hub-2026-12-03-estilos2';
+const V = 'gieia-hub-2026-12-03-estilos3';
 const BASE = new URL('./', self.registration.scope).pathname;
-self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.all([BASE, BASE + 'index.html', BASE + 'piel.css?v=4', BASE + 'piel.js?v=11', BASE + 'piel-temas.css?v=6', BASE + 'estilos.html', BASE + 'sugerencias.js?v=3', BASE + 'manifest.webmanifest', BASE + 'icon-192.png', BASE + 'icon-512.png', BASE + 'icon-maskable-512.png', BASE + 'apple-touch-icon.png', BASE + 'busqueda.json'].map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });
+self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.all([BASE, BASE + 'index.html', BASE + 'piel.css?v=4', BASE + 'piel.js?v=11', BASE + 'piel-temas.css?v=7', BASE + 'estilos.html', BASE + 'sugerencias.js?v=3', BASE + 'manifest.webmanifest', BASE + 'icon-192.png', BASE + 'icon-512.png', BASE + 'icon-maskable-512.png', BASE + 'apple-touch-icon.png', BASE + 'busqueda.json'].map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('gieia-hub') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
