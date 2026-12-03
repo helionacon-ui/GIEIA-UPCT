@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes, hojas de problemas, prácticas de R y exámenes de 2014 a 2022) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Estadística Aplicada</a><span class="sep">›</span><span>UD4 · Regresión</span><span class="sep">›</span><span>T8 · El modelo de regresión lineal simple</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">UD1 · Descriptiva y probabilidad</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Estadística descriptiva</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Introducción a la probabilidad</a>
 <div class="grp">UD2 · Variables aleatorias y modelos</div>
@@ -163,6 +165,31 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c1);--tcs:var(--c1s)">
 <div class="sh"><span aria-hidden="true" class="badge">8</span><div class="shx"><p class="kick">UD4 · Regresión · Tema 8</p><h2 id="t8">El modelo de regresión lineal simple</h2><div class="tags"><span class="tag">UD4 · Regresión</span><span class="tag">Segundo parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Ajustar una recta por mínimos cuadrados:</b> El modelo y=β<sub>0</sub>+β<sub>1</sub>x+ε supone que la relación media es una recta y que el error ε es normal de media 0 y varianza constante.</li><li><b>Bondad del ajuste, inferencia y predicción:</b> El coeficiente de determinación R<sup>2</sup>=r<sup>2</sup> es la fracción de variabilidad de y explicada por la recta.</li><li><b>Lo que tienes que saber:</b> Β<sub>1</sub>=(Σ x<sub>i</sub>y<sub>i</sub>-nxy)/(Σ x<sub>i</sub><sup>2</sup>-nx<sup>2</sup>), β<sub>0</sub>=y-β<sub>1</sub>x. r=(S<sub>xy</sub>)/(√(S<sub>xx</sub>S<sub>yy</sub>)), R<sup>2</sup>=r<sup>2</sup> · σ<sup>2</sup>=(Σ e<sub>i</sub><sup>2</sup>)/(n-2).…</li><li><b>Recta de regresión paso a paso:</b> Con medias, Sxx, Sxy y Syy se obtiene la recta de mínimos cuadrados y el coeficiente R².</li></ul><div class="go"><a href="reels.html#r-t8-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t08"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 20 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\bar x\)</td><td>«equis barra»</td><td>Media de la muestra.</td></tr>
+<tr><td class="sym">\(\sigma\)</td><td>«sigma»</td><td>Desviación típica de la población.</td></tr>
+<tr><td class="sym">\(\sigma^2\)</td><td>«sigma cuadrado»</td><td>Varianza de la población.</td></tr>
+<tr><td class="sym">\(S\)</td><td>«ese»</td><td>Desviación típica (cuasidesviación) de la muestra.</td></tr>
+<tr><td class="sym">\(P\)</td><td>«pe»</td><td>Probabilidad.</td></tr>
+<tr><td class="sym">\(P(A\mid B)\)</td><td>«pe de a dado be»</td><td>Probabilidad de \(A\) sabiendo que ha pasado \(B\).</td></tr>
+<tr><td class="sym">\(\sim\)</td><td>«sigue una»</td><td>«Se distribuye como»: \(X\sim N(\mu,\sigma)\).</td></tr>
+<tr><td class="sym">\(\hat\sigma\)</td><td>«sigma gorro»</td><td>Estimación de \(\sigma\).</td></tr>
+<tr><td class="sym">\(H_0\)</td><td>«hache sub 0»</td><td>Hipótesis nula.</td></tr>
+<tr><td class="sym">\(H_1\)</td><td>«hache sub 1»</td><td>Hipótesis alternativa.</td></tr>
+<tr><td class="sym">\(S_{xy}\)</td><td>«ese sub xy»</td><td>Covarianza muestral entre \(x\) e \(y\).</td></tr>
+<tr><td class="sym">\(\beta_0\)</td><td>«beta sub 0»</td><td>Ordenada en el origen de la recta de regresión.</td></tr>
+<tr><td class="sym">\(\beta_1\)</td><td>«beta sub 1»</td><td>Pendiente de la recta de regresión.</td></tr>
+<tr><td class="sym">\(\hat\beta_1\)</td><td>«beta gorro sub 1»</td><td>Pendiente estimada con los datos.</td></tr>
+<tr><td class="sym">\(\hat y_0\)</td><td>«i griega gorro sub 0»</td><td>Predicción de \(y\) en \(x_0\).</td></tr>
+<tr><td class="sym">\(e_i\)</td><td>«e sub i»</td><td>Residuo: dato menos predicción.</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+<tr><td class="sym">\(\hat x\)</td><td>«equis gorro»</td><td>Sombrero encima: según la asignatura, vector unitario, valor de pico o valor estimado.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-08">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Estimar la recta por mínimos cuadrados, interpretar R² y los contrastes sobre los parámetros, construir intervalos de confianza y de predicción, y validar las hipótesis del modelo.</p><p class="run"><b>Modelo:</b> \(Y_i=\beta_0+\beta_1x_i+\varepsilon_i\) con las <b>cuatro hipótesis</b> que hay que citar siempre (las pregunta el examen de prácticas):</p>
 <ul><li><b>Linealidad</b>: \(E[\varepsilon_i]=0\), la relación es lineal.</li>
 <li><b>Homocedasticidad</b>: \(Var(\varepsilon_i)=\sigma^2\) constante.</li>

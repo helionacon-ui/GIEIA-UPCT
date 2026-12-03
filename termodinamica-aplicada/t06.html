@@ -123,7 +123,9 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+<script id="nota-mj">window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[]},options:{ignoreHtmlClass:".*",processHtmlClass:"nota|nota-tex"},svg:{fontCache:"global"}};</script><script defer id="nota-mj2" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
 <body data-index="search-index.json" data-page="t06">
 <a class="skip" href="#principal">Saltar al contenido</a>
 <div class="hub-bar">
@@ -139,6 +141,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="index.html#inicio" style="--tc:var(--c0)">Portada</a>
 <a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
 <div class="grp">Temas</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="t01.html" style="--tc:var(--c1)">T1 · Agua y refrigerantes</a>
 <a href="t01.html#ex19" style="font-size:.84rem;padding-left:20px;color:var(--muted)">Mezcla a 200 °C</a>
 <a href="t01.html#ex20" style="font-size:.84rem;padding-left:20px;color:var(--muted)">Vapor sobrecalentado: 1 MPa y 200 °C</a>
@@ -234,6 +237,29 @@ details.fold>.fold-in{padding:0 16px 14px}
 <div aria-label="Resultados" class="sres" hidden="" role="listbox"></div>
 </div>
 <section class="sec bloque" data-bloque="t06" id="t06" style="--tc:var(--c3);--tcs:color-mix(in srgb,var(--c3) 16%,transparent)"><div class="sh"><span class="badge">6</span><div class="shx"><p class="kick">UD3 · Tema 6</p><h2>Entropía y balances</h2></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Desde cero: Qué es la entropía:</b> Si fueras a describir un sistema con la mínima información, la entropía mide cuántas configuraciones internas son compatibles con lo que ves.</li><li><b>Desde cero: Desde cero: el signo de S_gen:</b> Si S_gen sale negativo, el proceso es imposible.</li><li><b>Balance de entropía:</b> La generación de entropía ′S<sub>gen</sub> mide la irreversibilidad.</li></ul><div class="go"><a href="reels.html#r-t6-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t06"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 18 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(P\)</td><td>«pe»</td><td>Presión.</td></tr>
+<tr><td class="sym">\(T\)</td><td>«te»</td><td>Temperatura (K).</td></tr>
+<tr><td class="sym">\(v\)</td><td>«uve»</td><td>Volumen específico (m³/kg).</td></tr>
+<tr><td class="sym">\(s\)</td><td>«ese»</td><td>Entropía específica (kJ/(kg·K)).</td></tr>
+<tr><td class="sym">\(R\)</td><td>«erre»</td><td>Constante del gas, \(R_u/M\).</td></tr>
+<tr><td class="sym">\(c_p\)</td><td>«ce sub pe»</td><td>Calor específico a presión constante.</td></tr>
+<tr><td class="sym">\(c_v\)</td><td>«ce sub uve»</td><td>Calor específico a volumen constante.</td></tr>
+<tr><td class="sym">\(Q\)</td><td>«cu»</td><td>Calor.</td></tr>
+<tr><td class="sym">\(\dot m\)</td><td>«eme punto»</td><td>Caudal másico (kg/s).</td></tr>
+<tr><td class="sym">\(\dot Q\)</td><td>«cu punto»</td><td>Calor por unidad de tiempo.</td></tr>
+<tr><td class="sym">\(S_{gen}\)</td><td>«ese sub gen»</td><td>Entropía generada (\(\ge0\)).</td></tr>
+<tr><td class="sym">\(\eta\)</td><td>«eta»</td><td>Rendimiento.</td></tr>
+<tr><td class="sym">\(T_H\)</td><td>«te sub hache»</td><td>Temperatura del foco caliente.</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\dot x\)</td><td>«equis punto»</td><td>Punto encima: derivada respecto al tiempo (\(\dot x=dx/dt\)) o, en un caudal, «por unidad de tiempo».</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-06">Notación de toda la asignatura →</a></p></div></details>
+
 <div class="box key"><h4>Objetivos (márcalos cuando los domines)</h4><div class="checks"><label><input data-chk="t06-1" type="checkbox"/> <span>Calculo Δs de gases ideales, líquidos y sustancias puras.</span></label><label><input data-chk="t06-2" type="checkbox"/> <span>Escribo el balance de entropía de un sistema cerrado y de un volumen de control.</span></label><label><input data-chk="t06-3" type="checkbox"/> <span>Calculo S_gen y uso su signo para decidir si un proceso es posible.</span></label><label><input data-chk="t06-4" type="checkbox"/> <span>Distingo un proceso adiabático de un proceso isentrópico.</span></label></div></div>
 <div class="intro"><p>La entropía es la cuenta de cuánto se ha dispersado la energía. Un proceso es posible solo si la entropía total no disminuye. Este tema es el que más puntúa en los exámenes del material.</p></div>
 <details class="fold"><summary>Desde cero: Qué es la entropía <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" data-s="1" id="z108"><p class="ft">Desde cero: Qué es la entropía</p><p class="lede">Si fueras a describir un sistema con la mínima información, la entropía mide cuántas configuraciones internas son compatibles con lo que ves. Un gas que se expande a un volumen mayor tiene más formas de estar repartido: su entropía sube. Para el cálculo, la definición práctica es: <span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0379em;">δ</span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">rev</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span>.</p></div></div></details>

@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes, boletines y prácticas) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Análisis de Circuitos</a><span class="sep">›</span><span>Segundo parcial · alterna, transitorios y trifásica</span><span class="sep">›</span><span>T8 · Régimen transitorio</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Primer parcial · continua y fasores</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes eléctricas</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Circuitos de corriente continua: reducción de redes</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Teoremas fundamentales en continua</a>
@@ -166,6 +168,31 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c1);--tcs:var(--c1s)">
 <div class="sh"><span aria-hidden="true" class="badge">8</span><div class="shx"><p class="kick">Segundo parcial · alterna, transitorios y trifásica · Tema 8</p><h2 id="t8">Régimen transitorio</h2><div class="tags"><span class="tag">Segundo parcial · alterna, transitorios y trifásica</span><span class="tag">Segundo parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Por qué hay transitorio:</b> Cuando se conecta o desconecta algo, la energía almacenada en condensadores y bobinas no puede cambiar de golpe: la tensión del condensador y la…</li><li><b>Primer orden: tres números y una exponencial:</b> Con un solo elemento almacenador, la respuesta es siempre x(t)=x<sub>∞</sub>+[x<sub>0</sub>-x<sub>∞</sub>]e<sup>-t/τ</sup>: se necesita el valor inicial x<sub>0</sub>, el final x<sub>∞</sub> y la…</li><li><b>Qué es un transitorio:</b> Cuando un circuito cambia (un interruptor, una fuente que se enciende), las bobinas y los condensadores no admiten saltos bruscos: i<sub>L</sub> y v<sub>C</sub> son…</li><li><b>Primer orden: RC y RL:</b> Esta fórmula de «tres datos» (valor inicial, valor final y τ) resuelve casi todos los problemas sin plantear la ecuación diferencial.</li><li><b>Lo que tienes que saber:</b> V<sub>C</sub> e i<sub>L</sub> son continuas: v<sub>C</sub>(0<sup>+</sup>)=v<sub>C</sub>(0<sup>-</sup>), i<sub>L</sub>(0<sup>+</sup>)=i<sub>L</sub>(0<sup>-</sup>).</li></ul><div class="go"><a href="reels.html#r-t8-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t08"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 20 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(V\)</td><td>«uve»</td><td>Tensión (V): diferencia de potencial entre dos puntos.</td></tr>
+<tr><td class="sym">\(I\)</td><td>«i mayúscula»</td><td>Intensidad de corriente (A).</td></tr>
+<tr><td class="sym">\(R\)</td><td>«erre»</td><td>Resistencia (Ω).</td></tr>
+<tr><td class="sym">\(E\)</td><td>«e mayúscula»</td><td>Fuerza electromotriz de una fuente (V).</td></tr>
+<tr><td class="sym">\(v\)</td><td>«uve»</td><td>Tensión instantánea \(v(t)\) (en minúscula: cambia con el tiempo).</td></tr>
+<tr><td class="sym">\(i\)</td><td>«i»</td><td>Corriente instantánea \(i(t)\).</td></tr>
+<tr><td class="sym">\(v_C\)</td><td>«uve sub ce»</td><td>Tensión en el condensador.</td></tr>
+<tr><td class="sym">\(i_L\)</td><td>«i sub ele»</td><td>Corriente en la bobina.</td></tr>
+<tr><td class="sym">\(L\)</td><td>«ele»</td><td>Inductancia de una bobina (H).</td></tr>
+<tr><td class="sym">\(C\)</td><td>«ce»</td><td>Capacidad de un condensador (F).</td></tr>
+<tr><td class="sym">\(\tau\)</td><td>«tau»</td><td>Constante de tiempo: \(RC\) o \(L/R\).</td></tr>
+<tr><td class="sym">\(\omega\)</td><td>«omega»</td><td>Pulsación (rad/s), \(2\pi f\).</td></tr>
+<tr><td class="sym">\(V_m\)</td><td>«uve sub eme»</td><td>Valor máximo (amplitud) de la tensión.</td></tr>
+<tr><td class="sym">\(\varphi\)</td><td>«fi»</td><td>Ángulo de desfase entre tensión e intensidad.</td></tr>
+<tr><td class="sym">\(Z\)</td><td>«zeta»</td><td>Módulo de la impedancia (Ω).</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\dot x\)</td><td>«equis punto»</td><td>Punto encima: derivada respecto al tiempo (\(\dot x=dx/dt\)) o, en un caudal, «por unidad de tiempo».</td></tr>
+<tr><td class="sym">\(\ddot x\)</td><td>«equis dos puntos»</td><td>Dos puntos encima: derivada segunda respecto al tiempo (aceleración).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-08">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Resolver circuitos de primer orden (RC y RL) y de segundo orden (RLC) con excitación continua o senoidal, identificando condiciones iniciales, constante de tiempo y tipo de amortiguamiento.</p><p class="lede">El transitorio es el paso de un estado estacionario a otro. La solución es \(x(t)=x_{\text{natural}}+x_{\text{forzada}}\): la natural se extingue (depende del circuito) y la forzada es la respuesta permanente a la fuente.</p>
 <p class="run"><b>Condiciones iniciales:</b> (lo primero SIEMPRE): \(v_C(0^+)=v_C(0^-)\) y \(i_L(0^+)=i_L(0^-)\) — no pueden saltar. Con ellas se dibuja el circuito en \(t=0^+\) (el condensador como fuente de tensión de su valor inicial, la bobina como fuente de corriente) y en \(t\to\infty\) (condensador abierto, bobina en cortocircuito).</p>
 <p class="run"><b>Primer orden:</b> (un solo elemento reactivo): \(\tau=RC\) o \(\tau=L/R\), con R la resistencia equivalente vista por el elemento. Fórmula universal: \(\boxed{x(t)=x_\infty+[x(0^+)-x_\infty]e^{-t/\tau}}\). A \(5\tau\) se considera acabado el transitorio; a \(\tau\), se ha recorrido el 63,2 %.</p>

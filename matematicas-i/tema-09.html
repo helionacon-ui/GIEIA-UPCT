@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Matemáticas I</a><span class="sep">›</span><span>UD2 Cálculo de una variable</span><span class="sep">›</span><span>T9 · Integral de Riemann</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">UD1 Álgebra</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Conceptos básicos y números complejos</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Matrices, determinantes y sistemas</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Espacios vectoriales</a>
@@ -168,6 +170,22 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c2);--tcs:var(--c2s)">
 <div class="sh"><span aria-hidden="true" class="badge">9</span><div class="shx"><p class="kick">UD2 Cálculo de una variable · Tema 9</p><h2 id="t9">Integral de Riemann</h2><div class="tags"><span class="tag">UD2 Cálculo de una variable</span><span class="tag">Segundo parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>La integral como límite de sumas:</b> ∫<sub>a</sub><sup>b</sup>fdx es el área con signo bajo la curva: el límite de sumas de rectángulos cuando su ancho tiende a cero.</li><li><b>Lo que tienes que saber:</b> Partes: ∫ udv=uv-∫ vdu (ALPES: arco, logaritmo, polinomio, exponencial, seno → qué tomar como u).</li></ul><div class="go"><a href="reels.html#r-t9-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t09"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 11 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(f'\)</td><td>«efe prima»</td><td>Derivada de \(f\).</td></tr>
+<tr><td class="sym">\(\int_a^b\)</td><td>«integral de a a be»</td><td>Integral definida entre \(a\) y \(b\).</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\lim\)</td><td>«límite cuando… tiende a…»</td><td>Límite: el valor al que se acerca la expresión.</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\Leftrightarrow\)</td><td>«si y solo si»</td><td>Si y solo si: las dos cosas son equivalentes.</td></tr>
+<tr><td class="sym">\(\mathbb R\)</td><td>«erre» (los reales)</td><td>Los números reales.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-09">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Entender la integral como límite de sumas, aplicar Barrow, dominar las técnicas de integración (partes, cambio, racionales, trigonométricas, irracionales) y calcular áreas y volúmenes.</p><p class="lede">La <b>integral de Riemann</b> es el límite de las sumas \(\sum f(\xi_i)\Delta x_i\) cuando la partición se afina; toda función continua en [a,b] es integrable. <b>Teorema fundamental</b>: \(F(x)=\int_a^xf\) es derivable con \(F'=f\); <b>Barrow</b>: \(\int_a^bf=F(b)-F(a)\).</p>
 <p>Técnicas que salen en los exámenes: por partes (\(\int\cos\sqrt x\,dx\) con cambio previo \(x=t^2\)), <b>racionales</b> por fracciones simples (enero 2015), <b>irracionales</b> completando cuadrados (\(\int\frac{x+3}{\sqrt{x^2+2x+2}}\), junio 2015, con \(\int\frac{du}{\sqrt{u^2+1}}=\operatorname{arcsenh}u\)), <b>trigonométricas</b> (\(\int\sin x\cos^4x\), \(\int\operatorname{cosec}x\)).</p></div></div></details>
 <details class="fold"><summary>Explicación ampliada <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Qué es integrar, antes de las técnicas</p><p class="lede">Hay dos ideas distintas que llevan el mismo nombre y conviene no mezclarlas:</p>

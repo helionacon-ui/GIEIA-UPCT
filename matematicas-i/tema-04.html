@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Matemáticas I</a><span class="sep">›</span><span>UD1 Álgebra</span><span class="sep">›</span><span>T4 · Aplicaciones lineales</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">UD1 Álgebra</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Conceptos básicos y números complejos</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Matrices, determinantes y sistemas</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Espacios vectoriales</a>
@@ -168,6 +170,25 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c5);--tcs:var(--c5s)">
 <div class="sh"><span aria-hidden="true" class="badge">4</span><div class="shx"><p class="kick">UD1 Álgebra · Tema 4</p><h2 id="t4">Aplicaciones lineales</h2><div class="tags"><span class="tag">UD1 Álgebra</span><span class="tag">Primer parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Una aplicación lineal es una matriz disfrazada:</b> Las columnas de la matriz son las imágenes de los vectores de la base de partida, escritas en la base de llegada.</li><li><b>Núcleo e imagen: qué se pierde y qué se alcanza:</b> Dos subespacios acompañan a toda aplicación lineal, y conviene tener la imagen mental correcta.</li><li><b>El esquema del cambio de base:</b> La misma aplicación tiene matrices distintas en bases distintas, y los exámenes piden pasar de una a otra.</li><li><b>Aplicación lineal y su matriz:</b> Una aplicación lineal queda determinada por lo que hace con una base .</li><li><b>Lo que tienes que saber:</b> M<sub>CC</sub>(f) se lee directamente de la expresión analítica: fila i = coeficientes de la componente i.</li></ul><div class="go"><a href="reels.html#r-t4-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t04"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 14 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\operatorname{Im}\)</td><td>«parte imaginaria / imagen»</td><td>Parte imaginaria; en aplicaciones lineales, la imagen.</td></tr>
+<tr><td class="sym">\(A\)</td><td>«a mayúscula»</td><td>Matriz.</td></tr>
+<tr><td class="sym">\(\dim\)</td><td>«dimensión»</td><td>Dimensión de un espacio vectorial (número de vectores de una base).</td></tr>
+<tr><td class="sym">\(\ker\)</td><td>«núcleo»</td><td>Núcleo: los vectores que van al cero.</td></tr>
+<tr><td class="sym">\(V\)</td><td>«uve»</td><td>Espacio vectorial.</td></tr>
+<tr><td class="sym">\(W\)</td><td>«uve doble»</td><td>Subespacio vectorial.</td></tr>
+<tr><td class="sym">\(\langle u,v\rangle\)</td><td>«producto escalar / generado por»</td><td>Producto escalar \(\langle u,v\rangle\) o subespacio generado \(\langle v_1,\dots,v_k\rangle\).</td></tr>
+<tr><td class="sym">\(M_{BC}\)</td><td>«eme sub BC»</td><td>Matriz de cambio de base de \(B\) a \(C\).</td></tr>
+<tr><td class="sym">\(\in\)</td><td>«pertenece a»</td><td>Pertenece a (es un elemento de).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\Leftrightarrow\)</td><td>«si y solo si»</td><td>Si y solo si: las dos cosas son equivalentes.</td></tr>
+<tr><td class="sym">\(\mathbb R\)</td><td>«erre» (los reales)</td><td>Los números reales.</td></tr>
+<tr><td class="sym">\(\det\)</td><td>«determinante»</td><td>Determinante de una matriz.</td></tr>
+<tr><td class="sym">\(\vec v\)</td><td>«vector uve»</td><td>Flecha encima: es un vector (tiene módulo, dirección y sentido).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-04">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Determinar aplicaciones lineales, su matriz en distintas bases, núcleo e imagen, clasificarlas y cambiar de base con el esquema de composición.</p><p class="lede">f: V → W es lineal si \(f(\alpha u+\beta v)=\alpha f(u)+\beta f(v)\). Queda determinada por las imágenes de una base (<b>teorema de existencia y unicidad</b>). Su <b>matriz</b> \(M_{BB'}(f)\) tiene por columnas las coordenadas en B' de las imágenes de los vectores de B; entonces \(f(v)_{B'}=M_{BB'}(f)\,v_B\).</p>
 <p class="run"><b>Núcleo:</b> \(\ker f=\{v:f(v)=0\}\) (resolver \(M\vec x=0\)); <b>imagen</b> generada por las columnas de M. \(\dim\ker f+\dim\mathrm{Im}f=\dim V\). Inyectiva (monomorfismo) ⇔ ker = {0}; sobreyectiva (epimorfismo) ⇔ rango = dim W; endomorfismo si V = W; automorfismo si biyectivo.</p>
 <p class="run"><b>Cambio de base:</b> , el esquema que usan todas las soluciones oficiales: \(V_B\xrightarrow{M_{BC}}V_C\xrightarrow{M_{CC}(f)}W_C\xrightarrow{M_{CB'}}W_{B'}\), es decir \(M_{BB'}(f)=M_{CB'}\,M_{CC}(f)\,M_{BC}=(M_{B'C})^{-1}M_{CC}(f)M_{BC}\). Dos matrices del mismo endomorfismo en bases distintas son <b>semejantes</b>: \(P^{-1}AP\).</p></div></div></details>

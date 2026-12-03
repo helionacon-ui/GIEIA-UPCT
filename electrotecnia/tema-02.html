@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guía docente, apuntes de las ocho unidades, formulario y colecciones de problemas de examen de 2012 a 2022) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Electrotecnia</a><span class="sep">›</span><span>Continua: circuitos magnéticos y máquinas de CC</span><span class="sep">›</span><span>T2 · Circuitos magnéticos y transformadores</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Continua: circuitos magnéticos y máquinas de CC</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Accionamientos y requerimientos mecánicos</a>
 <a aria-current="page" class="cur" href="tema-02.html" style="--tc:var(--c3)">T2 Circuitos magnéticos y transformadores</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Conversión de energía electromecánica</a>
@@ -161,6 +163,32 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
 <div class="sh"><span aria-hidden="true" class="badge">2</span><div class="shx"><p class="kick">Continua: circuitos magnéticos y máquinas de CC · Tema 2</p><h2 id="t2">Circuitos magnéticos y transformadores</h2><div class="tags"><span class="tag">Continua: circuitos magnéticos y máquinas de CC</span><span class="tag">1.ª prueba (35 %)</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>El circuito magnético es un circuito eléctrico con otros nombres:</b> Los problemas de circuitos magnéticos se resuelven igual que los eléctricos con esta traducción: fuerza magnetomotriz F=Ni (equivale a la tensión)…</li><li><b>El transformador: ideal, real y los dos ensayos:</b> El transformador ideal solo cambia niveles: V<sub>1</sub>/V<sub>2</sub>=N<sub>1</sub>/N<sub>2</sub>=a, I<sub>1</sub>/I<sub>2</sub>=1/a y las impedancias se pasan de un lado a otro multiplicando por…</li><li><b>Lo que tienes que saber:</b> Ampère: ∮Hdl=Σ Ni; Faraday: e=dλ/dt=Ndφ/dt; B=μH.</li><li><b>El truco de los dos ensayos: sacar el circuito equivalente:</b> El circuito equivalente del transformador tiene cuatro parámetros: R<sub>c</sub> y X<sub>m</sub> (rama en paralelo, hierro y magnetización) y R<sub>eq</sub> y X<sub>eq</sub> (serie…</li></ul><div class="go"><a href="reels.html#r-t2-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t02"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 21 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(n\)</td><td>«ene»</td><td>Velocidad del eje (rpm).</td></tr>
+<tr><td class="sym">\(P\)</td><td>«pe»</td><td>Potencia (W).</td></tr>
+<tr><td class="sym">\(\eta\)</td><td>«eta»</td><td>Rendimiento.</td></tr>
+<tr><td class="sym">\(N\)</td><td>«ene»</td><td>Número de espiras.</td></tr>
+<tr><td class="sym">\(\phi\)</td><td>«fi»</td><td>Flujo magnético (Wb).</td></tr>
+<tr><td class="sym">\(B\)</td><td>«be»</td><td>Inducción magnética (T).</td></tr>
+<tr><td class="sym">\(\mu_0\)</td><td>«mu sub 0»</td><td>Permeabilidad del vacío.</td></tr>
+<tr><td class="sym">\(\mathcal R\)</td><td>«reluctancia»</td><td>Reluctancia del circuito magnético.</td></tr>
+<tr><td class="sym">\(l_g\)</td><td>«ele sub ge»</td><td>Longitud del entrehierro.</td></tr>
+<tr><td class="sym">\(X_m\)</td><td>«equis sub eme»</td><td>Reactancia magnetizante.</td></tr>
+<tr><td class="sym">\(\Re\)</td><td>«parte real»</td><td>Parte real (de un vector espacial o fasor).</td></tr>
+<tr><td class="sym">\(r_t\)</td><td>«erre te»</td><td>Relación de transformación del transformador.</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\oint\)</td><td>«integral cerrada (circulación o flujo)»</td><td>Integral sobre una curva (o superficie) cerrada.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\nabla\)</td><td>«nabla»</td><td>Nabla: el vector de derivadas parciales \((\partial_x,\partial_y,\partial_z)\). Aplicado a una función da el gradiente.</td></tr>
+<tr><td class="sym">\(\nabla\cdot\)</td><td>«divergencia de…»</td><td>Divergencia: cuánto «sale» de un punto.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\vec v\)</td><td>«vector uve»</td><td>Flecha encima: es un vector (tiene módulo, dirección y sentido).</td></tr>
+<tr><td class="sym">\(\bar x\)</td><td>«equis barra»</td><td>Raya encima: según la asignatura, media, conjugado, negación o fasor.</td></tr>
+<tr><td class="sym">\(\mathcal F\)</td><td>«Fourier de…»</td><td>Transformada de Fourier.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-02">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> resolver un circuito magnético con entrehierro por analogía con los circuitos eléctricos, obtener inductancias, y manejar el circuito equivalente del transformador: sus parámetros a partir de los ensayos de vacío y cortocircuito, y su comportamiento en carga.</p><ul>
 <li>Las líneas de \(\vec B\) son <b>cerradas</b> (\(\nabla\cdot\vec B=0\)). Con materiales de alta permeabilidad se canalizan por donde interesa: eso es un <b>circuito magnético</b>.</li>
 <li>La <b>analogía</b> con los circuitos eléctricos: la fuerza magnetomotriz \(F=Ni\) hace de fuente de tensión, el flujo \(\phi\) de intensidad y la <b>reluctancia</b> \(\Re=l/(\mu A)\) de resistencia. Se resuelve con las mismas leyes de Kirchhoff.</li>

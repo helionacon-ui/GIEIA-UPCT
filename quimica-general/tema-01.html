@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Química General</a><span class="sep">›</span><span>Parcial 1</span><span class="sep">›</span><span>T1 · Estructura de la materia</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Parcial 1</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a aria-current="page" class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Estructura de la materia</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Sistema periódico</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Enlace químico</a>
@@ -170,6 +172,25 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c2);--tcs:var(--c2s)">
 <div class="sh"><span aria-hidden="true" class="badge">1</span><div class="shx"><p class="kick">Parcial 1 · Tema 1</p><h2 id="t1">Estructura de la materia</h2><div class="tags"><span class="tag">Parcial 1</span><span class="tag">Teoría y problemas</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Luz, energía y cuantos:</b> La luz se comporta como onda (c=λν) y como partícula: cada fotón lleva una energía indivisible E=hν=hc/λ.</li><li><b>Bohr, de Broglie y los números cuánticos:</b> Bohr: el electrón del hidrógeno solo puede estar en niveles con energía E<sub>n</sub>=-13,6/n<sup>2</sup> eV.</li><li><b>Lo que tienes que saber:</b> Rydberg: ν=1/λ=R<sub>H</sub>(1/(n<sub>f</sub><sup>2</sup>)-1/(n<sub>i</sub><sup>2</sup>)), R<sub>H</sub>=109737 cm<sup>-1</sup> (experimental 109 677,6).</li></ul><div class="go"><a href="reels.html#r-t1-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t01"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 14 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(Z\)</td><td>«zeta»</td><td>Número atómico (protones).</td></tr>
+<tr><td class="sym">\(A\)</td><td>«a mayúscula»</td><td>Número másico (protones + neutrones).</td></tr>
+<tr><td class="sym">\(n\)</td><td>«ene»</td><td>Número cuántico principal (capa).</td></tr>
+<tr><td class="sym">\(l\)</td><td>«ele»</td><td>Número cuántico secundario (forma del orbital).</td></tr>
+<tr><td class="sym">\(m_l\)</td><td>«eme sub ele»</td><td>Número cuántico magnético.</td></tr>
+<tr><td class="sym">\(m_s\)</td><td>«eme sub ese»</td><td>Número cuántico de espín, \(\pm\tfrac12\).</td></tr>
+<tr><td class="sym">\(Z_{ef}\)</td><td>«zeta sub ef»</td><td>Carga nuclear efectiva (la que «siente» el electrón).</td></tr>
+<tr><td class="sym">\(\lambda\)</td><td>«lambda»</td><td>Longitud de onda (m).</td></tr>
+<tr><td class="sym">\(\nu\)</td><td>«nu»</td><td>Frecuencia (Hz).</td></tr>
+<tr><td class="sym">\(h\)</td><td>«hache»</td><td>Constante de Planck.</td></tr>
+<tr><td class="sym">\(E\)</td><td>«e mayúscula»</td><td>Energía.</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\propto\)</td><td>«proporcional a»</td><td>Proporcional a: si uno se duplica, el otro también.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-01">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Explicar los modelos atómicos (Dalton, Thomson, Rutherford, Bohr, mecánica ondulatoria), usar la ecuación de Rydberg y De Broglie, y escribir configuraciones electrónicas con sus propiedades magnéticas.</p><p class="run"><b>Dalton:</b> (1803): cada elemento está formado por átomos indivisibles e indestructibles en los cambios químicos; todos los átomos de un elemento son iguales en masa y propiedades; los compuestos combinan átomos en relaciones numéricas enteras. <b>Thomson</b> (1897) mide m/e de los rayos catódicos: el electrón; Millikan mide su carga, \(-1{,}6022\times10^{-19}\) C. <b>Rutherford</b> (1911), tras el experimento de la lámina de oro (1 de cada 20 000 partículas α rebota): casi toda la masa y toda la carga positiva en un núcleo minúsculo; tantos electrones fuera como cargas positivas dentro. Protón (1919), neutrón (Chadwick).</p>
 <p class="run"><b>Protones, neutrones y electrones:</b> número atómico Z = protones = electrones; número másico A = protones + neutrones; neutrones = A − Z. La uma es 1/12 de la masa del ¹²C: protón 1,0073 u, neutrón 1,0087 u, electrón 0,000548 u (≈1/2000 del protón).</p>
 <p class="run"><b>Bohr:</b> (1913): el electrón del hidrógeno gira en órbitas circulares con momento angular cuantizado \(m_evr=n\frac{h}{2\pi}\); de ahí \(E_n=-\frac{m_eZ^2e^4}{8h^2\varepsilon_0^2}\frac1{n^2}\) y \(r_n\propto n^2\). Las transiciones entre niveles explican las líneas del espectro del hidrógeno (ecuación de Rydberg, series de Lyman, Balmer, Paschen…). Sommerfeld añadió órbitas elípticas (número cuántico k) y Zeeman el desdoblamiento en campo magnético.</p>

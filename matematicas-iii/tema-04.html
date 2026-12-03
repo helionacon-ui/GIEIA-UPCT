@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guiones de teoría, prácticas y controles de 2021) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Matemáticas III</a><span class="sep">›</span><span>Transformadas (control 1 · 30 %)</span><span class="sep">›</span><span>T4 · Transformadas de Laplace y de Fourier</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Variable compleja (control 2 · 50 %)</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Números complejos: operaciones y forma polar</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Funciones de variable compleja y holomorfía</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Integración compleja: Cauchy y residuos</a>
@@ -159,6 +161,23 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c5);--tcs:var(--c5s)">
 <div class="sh"><span aria-hidden="true" class="badge">4</span><div class="shx"><p class="kick">Transformadas (control 1 · 30 %) · Tema 4</p><h2 id="t4">Transformadas de Laplace y de Fourier</h2><div class="tags"><span class="tag">Transformadas (control 1 · 30 %)</span><span class="tag">Control 1 · transformadas</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Laplace: convertir ecuaciones diferenciales en álgebra:</b> La transformada de Laplace F(s)=∫<sub>0</sub><sup>∞</sup> f(t)e<sup>-st</sup>dt cambia derivar por multiplicar por s (restando las condiciones iniciales): L[f']=sF-f(0) y…</li><li><b>Desplazamientos, convolución y Fourier:</b> Dos propiedades ahorran muchos cálculos: el desplazamiento en s , L[e<sup>at</sup>f]=F(s-a) (útil para completar cuadrados: s<sup>2</sup>+4s+13=(s+2)<sup>2</sup>+9), y el…</li><li><b>Transformada de Laplace:</b> La transformada de Laplace convierte una función del tiempo f(t) en una función de la variable s.</li><li><b>Transformada de Fourier:</b> Describe el espectro de frecuencias de una señal, no solo su evolución en el tiempo.</li><li><b>Lo que tienes que saber:</b> L[f](s)=∫<sub>0</sub><sup>∞</sup> e<sup>-st</sup>f(t)dt; L[t<sup>n</sup>]=(n!)/(s<sup>n+1</sup>), L[e<sup>at</sup>]=1/(s-a).</li></ul><div class="go"><a href="reels.html#r-t4-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t04"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 12 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(z\)</td><td>«zeta»</td><td>Número complejo, \(z=x+jy\).</td></tr>
+<tr><td class="sym">\(j\)</td><td>«jota»</td><td>Unidad imaginaria (en ingeniería), \(j^2=-1\).</td></tr>
+<tr><td class="sym">\(\oint_\gamma\)</td><td>«oint sub gamma»</td><td>Integral sobre la curva cerrada \(\gamma\).</td></tr>
+<tr><td class="sym">\(\mathcal L\)</td><td>«mathcalL»</td><td>Transformada de Laplace.</td></tr>
+<tr><td class="sym">\(\mathcal F\)</td><td>«mathcalF»</td><td>Transformada de Fourier.</td></tr>
+<tr><td class="sym">\(\omega\)</td><td>«omega»</td><td>Frecuencia angular (Fourier).</td></tr>
+<tr><td class="sym">\(\delta\)</td><td>«delta»</td><td>Delta de Dirac (impulso).</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\oint\)</td><td>«integral cerrada (circulación o flujo)»</td><td>Integral sobre una curva (o superficie) cerrada.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\mathbb R\)</td><td>«erre» (los reales)</td><td>Los números reales.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-04">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Calcular transformadas directas e inversas, aplicar sus propiedades y resolver ecuaciones diferenciales e integrales con Laplace; conocer la transformada de Fourier y su interpretación en frecuencia.</p><p class="lede">Una <b>transformada integral</b> convierte una función en otra mediante un núcleo: \(T[f](z)=\int K(z,t)f(t)\,dt\). Su utilidad es que convierten <b>derivadas en multiplicaciones</b>, de modo que una EDO se transforma en una ecuación algebraica.</p>
 <p class="run"><b>Transformada de Laplace:</b> \(\mathcal L[f](s)=\displaystyle\int_0^{\infty}e^{-st}f(t)\,dt\), definida en un semiplano \(\operatorname{Re}s&gt;\sigma_0\).</p>
 <p class="run"><b>Propiedades:</b> (las que se usan en todos los problemas):</p>

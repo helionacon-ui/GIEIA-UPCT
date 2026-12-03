@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en los cursos <time datetime="2021-09">2021/22</time> y <time datetime="2024-01">2023/24</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Física II</a><span class="sep">›</span><span>UD2 · Magnetismo y alterna</span><span class="sep">›</span><span>T6 · Inducción electromagnética</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">UD1 · Electrostática y continua</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Campo electrostático</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Potencial electrostático y energía</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Conductores, condensadores y dieléctricos</a>
@@ -166,6 +168,27 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c7);--tcs:var(--c7s)">
 <div class="sh"><span aria-hidden="true" class="badge">6</span><div class="shx"><p class="kick">UD2 · Magnetismo y alterna · Tema 6</p><h2 id="t6">Inducción electromagnética</h2><div class="tags"><span class="tag">UD2 · Magnetismo y alterna</span><span class="tag">Segundo parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Faraday y Lenz: la fem y el signo:</b> Si el flujo magnético Φ=∫B· dA a través de un circuito cambia, aparece una fem: ε=-dΦ/dt.</li><li><b>Fem de movimiento y autoinducción:</b> Una barra de longitud l que se mueve con velocidad v perpendicular a B genera ε=Blv.</li><li><b>Ley de Faraday-Lenz:</b> Una variación del flujo magnético a través de un circuito induce una fem.</li><li><b>Lo que tienes que saber:</b> Ε=-NdΦ/dt; ε=BLv; generador: ε<sub>0</sub>=NBAω. ε<sub>L</sub>=-LdI/dt; solenoide L=μ<sub>0</sub>n<sup>2</sup>V; bobina real: V=RI± L|dI/dt|.</li></ul><div class="go"><a href="reels.html#r-t6-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t06"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 16 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\varepsilon\)</td><td>«épsilon»</td><td>Fuerza electromotriz (f.e.m., V) o permitividad, según el contexto.</td></tr>
+<tr><td class="sym">\(\Phi\)</td><td>«fi mayúscula»</td><td>Flujo (eléctrico o magnético) a través de una superficie.</td></tr>
+<tr><td class="sym">\(U\)</td><td>«u mayúscula»</td><td>Energía almacenada (J).</td></tr>
+<tr><td class="sym">\(I\)</td><td>«i mayúscula»</td><td>Intensidad de corriente (A).</td></tr>
+<tr><td class="sym">\(R\)</td><td>«erre»</td><td>Resistencia (Ω).</td></tr>
+<tr><td class="sym">\(\vec B\)</td><td>«vector be»</td><td>Campo magnético (T).</td></tr>
+<tr><td class="sym">\(\mu_0\)</td><td>«mu sub 0»</td><td>Permeabilidad del vacío, \(4\pi\cdot10^{-7}\) T·m/A.</td></tr>
+<tr><td class="sym">\(L\)</td><td>«ele»</td><td>Autoinductancia (H).</td></tr>
+<tr><td class="sym">\(M\)</td><td>«eme»</td><td>Inductancia mutua (H).</td></tr>
+<tr><td class="sym">\(\tau\)</td><td>«tau»</td><td>Constante de tiempo (\(RC\) o \(L/R\)) o momento de fuerza.</td></tr>
+<tr><td class="sym">\(\omega\)</td><td>«omega»</td><td>Pulsación (rad/s), \(2\pi f\).</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+<tr><td class="sym">\(\vec v\)</td><td>«vector uve»</td><td>Flecha encima: es un vector (tiene módulo, dirección y sentido).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-06">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Aplicar Faraday y Lenz, fem de movimiento, autoinducción e inducción mutua, transitorios RL y energía magnética.</p><p class="run"><b>Ley de Faraday:</b> \(\varepsilon=-\frac{d\Phi_m}{dt}\) con \(\Phi_m=\int\vec B\cdot d\vec A\) (por espira; con N vueltas, N veces). <b>Ley de Lenz</b>: el sentido inducido se opone a la variación de flujo (signo menos). Tres maneras de variar el flujo: cambiar B, cambiar el área, girar la espira (generador: \(\varepsilon=NBA\omega\operatorname{sen}\omega t\)).</p>
 <p class="run"><b>Fem de movimiento:</b> barra que se mueve en B: \(\varepsilon=BLv\). El clásico de los raíles (problema 3): \(\varepsilon=BLv=1{,}6\) V, \(I=\varepsilon/R\), fuerza para mantener v constante \(F=BIL\), y la potencia mecánica \(Fv\) coincide con la disipada \(I^2R\) (balance que piden explícitamente). Espira que se aleja de un hilo (problema 6): el flujo se calcula integrando \(B=\mu_0I/2\pi r\) y \(\varepsilon=-d\Phi/dt\) da lo mismo que sumar las fems \(BLv\) de los lados paralelos.</p>
 <p class="run"><b>Corrientes de Foucault:</b> corrientes inducidas en masas metálicas (frenado magnético, hornos de inducción; se reducen laminando).</p>

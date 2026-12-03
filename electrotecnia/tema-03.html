@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guía docente, apuntes de las ocho unidades, formulario y colecciones de problemas de examen de 2012 a 2022) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Electrotecnia</a><span class="sep">›</span><span>Continua: circuitos magnéticos y máquinas de CC</span><span class="sep">›</span><span>T3 · Conversión de energía electromecánica</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Continua: circuitos magnéticos y máquinas de CC</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Accionamientos y requerimientos mecánicos</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Circuitos magnéticos y transformadores</a>
 <a aria-current="page" class="cur" href="tema-03.html" style="--tc:var(--c4)">T3 Conversión de energía electromecánica</a>
@@ -161,6 +163,33 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c4);--tcs:var(--c4s)">
 <div class="sh"><span aria-hidden="true" class="badge">3</span><div class="shx"><p class="kick">Continua: circuitos magnéticos y máquinas de CC · Tema 3</p><h2 id="t3">Conversión de energía electromecánica</h2><div class="tags"><span class="tag">Continua: circuitos magnéticos y máquinas de CC</span><span class="tag">1.ª prueba (35 %)</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Dos campos que se «atraen» son un motor:</b> Todas las máquinas rotativas (de continua, asíncronas, síncronas) producen par por el mismo mecanismo: el campo del estátor y el del rotor tratan de…</li><li><b>De la bobina al campo: densidad de conductores y fmm:</b> Una fase con N<sub>s</sub> espiras distribuidas senoidalmente produce en el entrehierro una fmm F(θ)=(N<sub>s</sub>i)/pcosθ con valor de pico F=N<sub>s</sub>i/p (con p =…</li><li><b>Fuerza sobre un conductor y par:</b> Un conductor con corriente dentro de un campo magnético sufre una fuerza.</li><li><b>Lo que tienes que saber:</b> Densidad de conductores (máquina de p polos, N<sub>s</sub> espiras por fase): n<sub>s</sub>(θ)=(N<sub>s</sub>)/psenθ.</li></ul><div class="go"><a href="reels.html#r-t3-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t03"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 22 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(T\)</td><td>«te»</td><td>Par (N·m).</td></tr>
+<tr><td class="sym">\(T_{em}\)</td><td>«te sub em»</td><td>Par electromagnético que da la máquina.</td></tr>
+<tr><td class="sym">\(\omega\)</td><td>«omega»</td><td>Velocidad angular (rad/s) o pulsación eléctrica.</td></tr>
+<tr><td class="sym">\(\omega_m\)</td><td>«omega sub eme»</td><td>Velocidad mecánica del eje (rad/s).</td></tr>
+<tr><td class="sym">\(n_s\)</td><td>«ene sub ese»</td><td>Velocidad de sincronismo en rpm, \(60f/p\).</td></tr>
+<tr><td class="sym">\(n\)</td><td>«ene»</td><td>Velocidad del eje (rpm).</td></tr>
+<tr><td class="sym">\(p\)</td><td>«pe»</td><td>Pares de polos (a veces número de polos: mira el enunciado).</td></tr>
+<tr><td class="sym">\(P\)</td><td>«pe»</td><td>Potencia (W).</td></tr>
+<tr><td class="sym">\(P_{mec}\)</td><td>«pe sub mec»</td><td>Potencia mecánica.</td></tr>
+<tr><td class="sym">\(\eta\)</td><td>«eta»</td><td>Rendimiento.</td></tr>
+<tr><td class="sym">\(N\)</td><td>«ene»</td><td>Número de espiras.</td></tr>
+<tr><td class="sym">\(\phi\)</td><td>«fi»</td><td>Flujo magnético (Wb).</td></tr>
+<tr><td class="sym">\(B\)</td><td>«be»</td><td>Inducción magnética (T).</td></tr>
+<tr><td class="sym">\(\mu_0\)</td><td>«mu sub 0»</td><td>Permeabilidad del vacío.</td></tr>
+<tr><td class="sym">\(l_g\)</td><td>«ele sub ge»</td><td>Longitud del entrehierro.</td></tr>
+<tr><td class="sym">\(r_t\)</td><td>«erre te»</td><td>Relación de transformación del transformador.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\partial\)</td><td>«de parcial (de redonda)»</td><td>Derivada parcial: derivas respecto a una variable dejando las otras fijas.</td></tr>
+<tr><td class="sym">\(\propto\)</td><td>«proporcional a»</td><td>Proporcional a: si uno se duplica, el otro también.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\vec v\)</td><td>«vector uve»</td><td>Flecha encima: es un vector (tiene módulo, dirección y sentido).</td></tr>
+<tr><td class="sym">\(\hat x\)</td><td>«equis gorro»</td><td>Sombrero encima: según la asignatura, vector unitario, valor de pico o valor estimado.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-03">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> saber de dónde sale el par de cualquier máquina eléctrica: cómo se produce el campo en el entrehierro, cómo aparece la fuerza sobre los conductores (Lorentz) y la fuerza electromotriz inducida (Faraday), y cómo se cierra el balance de energía.</p><ul>
 <li>Toda máquina rotativa tiene <b>estátor</b>, <b>rotor</b> y <b>entrehierro</b>. El entrehierro se hace lo más pequeño posible (del orden de 1 mm para 10 kW) porque es donde se gasta casi toda la fuerza magnetomotriz.</li>
 <li>Los devanados se distribuyen de forma <b>senoidal</b> en las ranuras para que la densidad de flujo en el entrehierro sea senoidal: \(B_a(\theta)=\hat B_a\cos\theta\). Con esto, \(F\), \(H\) y \(B\) tienen la <b>misma forma de onda</b> y sólo se diferencian en un factor.</li>

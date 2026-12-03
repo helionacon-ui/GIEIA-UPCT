@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guía docente firmada, apuntes de los ocho temas, casos prácticos y material del proyecto de creación de empresas) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Organización y Gestión de Empresas</a><span class="sep">›</span><span>Producción, calidad y proyectos</span><span class="sep">›</span><span>T8 · Gestión de proyectos: PERT y CPM</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">La empresa y su gestión</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 La empresa</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 La empresa y su entorno</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Gestión empresarial</a>
@@ -161,6 +163,19 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c1);--tcs:var(--c1s)">
 <div class="sh"><span aria-hidden="true" class="badge">8</span><div class="shx"><p class="kick">Producción, calidad y proyectos · Tema 8</p><h2 id="t8">Gestión de proyectos: PERT y CPM</h2><div class="tags"><span class="tag">Producción, calidad y proyectos</span><span class="tag">Calidad y proyectos</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Planificar un proyecto: la red y el camino crítico:</b> Un proyecto es un conjunto de actividades con precedencias (una no puede empezar hasta que acaben las anteriores).</li><li><b>PERT: duraciones inciertas y probabilidad de plazo:</b> Cuando la duración es incierta se dan tres estimaciones: optimista a, más probable m y pesimista b.</li><li><b>Qué es un proyecto:</b> Un proyecto es un conjunto de tareas únicas, con inicio y fin, que buscan un resultado concreto con recursos limitados.</li><li><b>Red de actividades:</b> Las tareas se ordenan en una red: cada actividad tiene predecesoras y sucesoras.</li><li><b>PERT y CPM:</b> La duración esperada t<sub>e</sub> se usa para calcular la red; la varianza σ<sup>2</sup> sirve para estimar la probabilidad de cumplir un plazo.</li></ul><div class="go"><a href="reels.html#r-t8-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t08"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 8 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(D\)</td><td>«de»</td><td>Demanda anual.</td></tr>
+<tr><td class="sym">\(H\)</td><td>«hache»</td><td>Coste de almacenamiento por unidad y año.</td></tr>
+<tr><td class="sym">\(\sigma\)</td><td>«sigma»</td><td>Desviación típica del proceso.</td></tr>
+<tr><td class="sym">\(t_e\)</td><td>«te sub e»</td><td>Tiempo esperado de una actividad (PERT), \((a+4m+b)/6\).</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\max\)</td><td>«máximo»</td><td>El mayor de los valores.</td></tr>
+<tr><td class="sym">\(\min\)</td><td>«mínimo»</td><td>El menor de los valores.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-08">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> construir la red de un proyecto, calcular tiempos, holguras y camino crítico, y estimar la probabilidad de cumplir un plazo.</p><ul>
 <li>Un <b>proyecto</b> es un conjunto de actividades con un objetivo, un comienzo y un final, sujeto a tres restricciones: <b>calidad, coste y plazo</b>. Mejorar una suele empeorar las otras.</li>
 <li><b>CPM</b> (camino crítico) usa duraciones <b>deterministas</b>; <b>PERT</b> trabaja con tres estimaciones y una duración <b>probabilística</b>. En la práctica se combinan.</li>

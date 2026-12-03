@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes, hojas y exámenes de 2020 y 2021) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Matemáticas II</a><span class="sep">›</span><span>Segundo parcial · integral múltiple y EDO</span><span class="sep">›</span><span>T4 · La integral múltiple</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Primer parcial · integral y varias variables</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 La integral de Riemann</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Topología, límites y continuidad en varias variables</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Cálculo diferencial de funciones de varias variables</a>
@@ -158,6 +160,24 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c5);--tcs:var(--c5s)">
 <div class="sh"><span aria-hidden="true" class="badge">4</span><div class="shx"><p class="kick">Segundo parcial · integral múltiple y EDO · Tema 4</p><h2 id="t4">La integral múltiple</h2><div class="tags"><span class="tag">Segundo parcial · integral múltiple y EDO</span><span class="tag">Segundo parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Una integral doble es un «barrido»: primero una rebanada, luego todas:</b> Iint<sub>Ω</sub> fdA mide el volumen bajo la superficie z=f(x,y) sobre el recinto Ω (cuando f≥0).</li><li><b>Cambiar el orden de integración: el truco que desbloquea integrales imposibles:</b> A veces la integral interior no se puede calcular con primitivas elementales: e^{y<sup>2</sup>}, seny/y, e^{x<sup>2</sup>}...</li><li><b>Por qué el jacobiano es un factor de área (y de dónde sale la r de las polares):</b> Cuando cambias de variables, el pequeño rectángulo dudv se transforma en un pequeño paralelogramo en el plano xy, y ese paralelogramo no tiene la…</li><li><b>Cambio de variables y el jacobiano:</b> Al cambiar de coordenadas hay que corregir el elemento de área por cuánto «estira» el cambio: el determinante jacobiano .</li><li><b>Lo que tienes que saber:</b> Tipo I: ∫<sub>a</sub><sup>b</sup>∫_{g<sub>1</sub>(x)}<sup>g<sub>2</sub>(x)</sup>fdydx · Tipo II: ∫<sub>c</sub><sup>d</sup>∫_{h<sub>1</sub>(y)}<sup>h<sub>2</sub>(y)</sup>fdxdy.</li></ul><div class="go"><a href="reels.html#r-t4-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t04"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 13 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\int_a^b\)</td><td>«integral de a a be»</td><td>Integral definida entre \(a\) y \(b\).</td></tr>
+<tr><td class="sym">\(J\)</td><td>«jota»</td><td>Jacobiano: factor de escala del cambio de variables.</td></tr>
+<tr><td class="sym">\(\iint_\Omega\)</td><td>«iint sub omega mayúscula»</td><td>Integral doble sobre la región \(\Omega\).</td></tr>
+<tr><td class="sym">\(\Omega\)</td><td>«omega mayúscula»</td><td>Región de integración.</td></tr>
+<tr><td class="sym">\(\rho\)</td><td>«ro»</td><td>Radio en coordenadas polares o cilíndricas.</td></tr>
+<tr><td class="sym">\(\theta\)</td><td>«theta»</td><td>Ángulo en polares, cilíndricas o esféricas.</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\iint\)</td><td>«integral doble»</td><td>Integral doble: suma sobre una superficie.</td></tr>
+<tr><td class="sym">\(\iiint\)</td><td>«integral triple»</td><td>Integral triple: suma sobre un volumen.</td></tr>
+<tr><td class="sym">\(\partial\)</td><td>«de parcial (de redonda)»</td><td>Derivada parcial: derivas respecto a una variable dejando las otras fijas.</td></tr>
+<tr><td class="sym">\(\in\)</td><td>«pertenece a»</td><td>Pertenece a (es un elemento de).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\bar x\)</td><td>«equis barra»</td><td>Raya encima: según la asignatura, media, conjugado, negación o fasor.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-04">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Calcular integrales dobles y triples en recintos, cambiar el orden de integración, usar coordenadas polares, cilíndricas y esféricas con su jacobiano, y aplicarlas a áreas, volúmenes y centros de masa.</p><p class="run"><b>Integral doble:</b> sobre un recinto: si f es continua en un recinto básico, es integrable, y para \(f\ge0\) la integral es el <b>volumen</b> bajo la superficie. Propiedades: linealidad, monotonía y aditividad respecto de recintos que sólo comparten frontera.</p>
 <p class="run"><b>Teorema de Fubini:</b> la integral doble se calcula como <b>integral iterada</b>. Para un recinto de <b>tipo I</b> (\(a\le x\le b\), \(g_1(x)\le y\le g_2(x)\)):</p>
 <p class="lede">\(\displaystyle\iint_\Omega f=\int_a^b\left(\int_{g_1(x)}^{g_2(x)}f(x,y)\,dy\right)dx\)</p>

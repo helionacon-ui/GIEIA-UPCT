@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Física I</a><span class="sep">›</span><span>Parcial 2</span><span class="sep">›</span><span>T11 · Primer y segundo principio de la termodinámica</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Parcial 1</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes, unidades y vectores</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Cinemática y movimiento relativo</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Dinámica, fuerzas de inercia y gravitación</a>
@@ -164,6 +166,28 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c4);--tcs:var(--c4s)">
 <div class="sh"><span aria-hidden="true" class="badge">11</span><div class="shx"><p class="kick">Parcial 2 · Tema 11</p><h2 id="t11">Primer y segundo principio de la termodinámica</h2><div class="tags"><span class="tag">Parcial 2</span><span class="tag">Problemas</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Primer principio: la energía se conserva:</b> Δ U=Q-W con el convenio de este curso: Q&gt;0 si el sistema recibe calor y W&gt;0 si realiza trabajo (los libros que definen W sobre el sistema escriben Δ…</li><li><b>Segundo principio: máquinas y entropía:</b> No se puede convertir todo el calor en trabajo (Kelvin–Planck) ni pasar calor espontáneamente de un foco frío a otro caliente (Clausius).</li><li><b>Lo que tienes que saber:</b> Δ U=nC<sub>v</sub>Δ T (siempre); Δ H=nC<sub>p</sub>Δ T (siempre); Q=Δ U+W.</li></ul><div class="go"><a href="reels.html#r-t11-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t11"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 17 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(W\)</td><td>«uve doble»</td><td>Trabajo (J): fuerza por desplazamiento en su dirección.</td></tr>
+<tr><td class="sym">\(p\)</td><td>«pe»</td><td>Presión (Pa).</td></tr>
+<tr><td class="sym">\(V\)</td><td>«uve»</td><td>Volumen.</td></tr>
+<tr><td class="sym">\(Q\)</td><td>«cu»</td><td>Calor (J).</td></tr>
+<tr><td class="sym">\(U\)</td><td>«u mayúscula»</td><td>Energía interna.</td></tr>
+<tr><td class="sym">\(C_v\)</td><td>«ce sub uve»</td><td>Capacidad calorífica a volumen constante.</td></tr>
+<tr><td class="sym">\(C_p\)</td><td>«ce sub pe»</td><td>Capacidad calorífica a presión constante.</td></tr>
+<tr><td class="sym">\(\gamma\)</td><td>«gamma»</td><td>Coeficiente adiabático, \(C_p/C_v\).</td></tr>
+<tr><td class="sym">\(\eta\)</td><td>«eta»</td><td>Rendimiento de una máquina térmica.</td></tr>
+<tr><td class="sym">\(S\)</td><td>«ese»</td><td>Entropía (J/K).</td></tr>
+<tr><td class="sym">\(R\)</td><td>«erre»</td><td>Constante de los gases, 8,314 J/(mol·K).</td></tr>
+<tr><td class="sym">\(T\)</td><td>«te»</td><td>Temperatura (K).</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-11">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Aplicar el primer principio a procesos del gas ideal, calcular rendimientos y usar la entropía.</p><p class="run"><b>Primer principio:</b> \(\Delta U=Q-W\), con W el trabajo hecho <em>por</em> el gas (\(W=\int p\,dV\), área bajo la curva en p-V; positivo al expandirse). U es función de estado: en un ciclo \(\Delta U=0\) y \(W_{ciclo}=Q_{ciclo}\) = área encerrada (positivo si el ciclo se recorre en sentido horario; negativo si antihorario, cuestión oficial 10). La entalpía \(H=U+pV\) cumple \(\Delta H=nC_p\Delta T\) y es el calor a presión constante.</p>
 <p class="run"><b>Segundo principio:</b> (resumen del profesor): Clausius (el calor no pasa espontáneamente de frío a caliente), Kelvin (no se puede convertir todo el calor de un solo foco en trabajo), Ostwald (no existe el móvil perpetuo de segunda especie). <b>Máquina térmica</b>: toma \(Q_1\) del foco caliente, da trabajo W y cede \(Q_2\) al frío. <b>Refrigerador</b> y <b>bomba de calor</b>: el ciclo inverso.</p>
 <p class="run"><b>Carnot:</b> dos isotermas y dos adiabáticas; su rendimiento \(1-T_2/T_1\) es el máximo posible entre esos focos. <b>Entropía</b>: mide el desorden; en todo proceso real aumenta (igualdad solo en los reversibles).</p></div></div></details>

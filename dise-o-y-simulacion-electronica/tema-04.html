@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guía docente, transparencias, prácticas y exámenes de 2013 a 2016) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Diseño y Simulación Electrónica</a><span class="sep">›</span><span>Diseño analógico y simulación</span><span class="sep">›</span><span>T4 · Cálculo térmico y disipadores</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Diseño analógico y simulación</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 El flujo de diseño electrónico</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Fuentes de alimentación lineales</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Reguladores: zener, lineales y LDO</a>
@@ -163,6 +165,24 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c5);--tcs:var(--c5s)">
 <div class="sh"><span aria-hidden="true" class="badge">4</span><div class="shx"><p class="kick">Diseño analógico y simulación · Tema 4</p><h2 id="t4">Cálculo térmico y disipadores</h2><div class="tags"><span class="tag">Diseño analógico y simulación</span><span class="tag">1.er parcial (30 %)</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>El calor es una corriente y las resistencias térmicas se suman:</b> La analogía térmica es idéntica a la eléctrica: potencia disipada P<sub>d</sub> = corriente , temperatura = tensión , y resistencia térmica R<sub>th</sub> (°C/W) =…</li><li><b>Método de elección del disipador:</b> Pasos: (1) calcula P<sub>d</sub> en el peor caso (por ejemplo (V<sub>in,max</sub>-V<sub>out</sub>)I<sub>max</sub>); (2) fija T<sub>j,max</sub> (125 °C en silicio comercial, mejor diseñar a…</li><li><b>Potencia disipada y temperatura:</b> Todo componente que disipa potencia se calienta.</li><li><b>Fórmulas y datos que hay que saber:</b> T<sub>j</sub>=T<sub>a</sub>+P<sub>d</sub>(R<sub>jc</sub>+R<sub>cs</sub>+R<sub>sa</sub>).</li><li><b>Elegir un disipador, paso a paso:</b> El calor de un componente sigue un camino de resistencias térmicas en serie, igual que la corriente en un circuito.</li></ul><div class="go"><a href="reels.html#r-t4-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t04"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 13 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(V_{in}\)</td><td>«uve sub in»</td><td>Tensión de entrada al regulador.</td></tr>
+<tr><td class="sym">\(V_{out}\)</td><td>«uve sub out»</td><td>Tensión de salida.</td></tr>
+<tr><td class="sym">\(I_Q\)</td><td>«i mayúscula sub cu»</td><td>Corriente de reposo del regulador.</td></tr>
+<tr><td class="sym">\(I_L\)</td><td>«i mayúscula sub ele»</td><td>Corriente de carga.</td></tr>
+<tr><td class="sym">\(P_d\)</td><td>«pe sub de»</td><td>Potencia disipada (W).</td></tr>
+<tr><td class="sym">\(T_j\)</td><td>«te sub jota»</td><td>Temperatura de la unión del semiconductor.</td></tr>
+<tr><td class="sym">\(T_a\)</td><td>«te sub a»</td><td>Temperatura ambiente.</td></tr>
+<tr><td class="sym">\(R_{jc}\)</td><td>«erre sub jc»</td><td>Resistencia térmica unión-cápsula (°C/W).</td></tr>
+<tr><td class="sym">\(R_{cs}\)</td><td>«erre sub cs»</td><td>Resistencia térmica cápsula-disipador.</td></tr>
+<tr><td class="sym">\(R_{sa}\)</td><td>«erre sub sa»</td><td>Resistencia térmica disipador-ambiente.</td></tr>
+<tr><td class="sym">\(R_{ja}\)</td><td>«erre sub ja»</td><td>Resistencia térmica unión-ambiente.</td></tr>
+<tr><td class="sym">\(Q\)</td><td>«cu»</td><td>Factor de calidad del filtro.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-04">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> calcular si un componente necesita disipador y cuál, con el modelo de resistencias térmicas en serie entre la unión y el ambiente.</p><ul>
 <li>El calor se trata como un <b>circuito eléctrico</b>: la potencia disipada hace de corriente, la temperatura de tensión y las resistencias térmicas se suman en serie.</li>
 <li>La cadena es \(T_j\to T_c\to T_s\to T_a\): unión, cápsula, disipador y ambiente, con \(R_{jc}\), \(R_{cs}\) y \(R_{sa}\).</li>

@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (transparencias de los temas, formulario oficial, guía docente, prácticas y el 1.er parcial resuelto de 2022/23) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Regulación Automática</a><span class="sep">›</span><span>Modelado de sistemas</span><span class="sep">›</span><span>T2 · Señales y transformada de Laplace</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Modelado de sistemas</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Qué es controlar un sistema</a>
 <a aria-current="page" class="cur" href="tema-02.html" style="--tc:var(--c3)">T2 Señales y transformada de Laplace</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Modelado de sistemas físicos y linealización</a>
@@ -162,6 +164,24 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
 <div class="sh"><span aria-hidden="true" class="badge">2</span><div class="shx"><p class="kick">Modelado de sistemas · Tema 2</p><h2 id="t2">Señales y transformada de Laplace</h2><div class="tags"><span class="tag">Modelado de sistemas</span><span class="tag">1.er parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Laplace convierte cálculo en álgebra:</b> La transformada de Laplace F(s)=∫<sub>0</sub><sup>∞</sup> f(t)e<sup>-st</sup>dt tiene una propiedad que lo cambia todo: derivar en el tiempo es multiplicar por s (con…</li><li><b>Fracciones simples y teoremas del valor final e inicial:</b> Cada polo de Y(s) aporta un término a la respuesta: un polo en s=p da e<sup>pt</sup>.</li><li><b>Transformada de Laplace en control:</b> Con condiciones iniciales nulas, la derivada se convierte en s.</li><li><b>Fórmulas que hay que saber usar:</b> Definición: F(s)=∫<sub>0</sub><sup>∞</sup> f(t)e<sup>-st</sup>dt.</li></ul><div class="go"><a href="reels.html#r-t2-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t02"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 13 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(s\)</td><td>«ese»</td><td>Variable de Laplace, \(s=\sigma+j\omega\).</td></tr>
+<tr><td class="sym">\(\mathcal L\)</td><td>«mathcalL»</td><td>Transformada de Laplace.</td></tr>
+<tr><td class="sym">\(G\)</td><td>«ge»</td><td>Función de transferencia de la planta.</td></tr>
+<tr><td class="sym">\(G(s)\)</td><td></td><td>Salida entre entrada en Laplace, con condiciones iniciales nulas.</td></tr>
+<tr><td class="sym">\(\sigma\)</td><td>«sigma»</td><td>Parte real del polo: lo rápido que se apaga.</td></tr>
+<tr><td class="sym">\(e\)</td><td>«e»</td><td>Error: referencia menos salida.</td></tr>
+<tr><td class="sym">\(\lim_{s\to0}\)</td><td>«límite cuando ese tiende a cero»</td><td>Teorema del valor final (régimen permanente).</td></tr>
+<tr><td class="sym">\(p_i\)</td><td>«pe sub i»</td><td>Polos.</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\lim\)</td><td>«límite cuando… tiende a…»</td><td>Límite: el valor al que se acerca la expresión.</td></tr>
+<tr><td class="sym">\(\dot x\)</td><td>«equis punto»</td><td>Punto encima: derivada respecto al tiempo (\(\dot x=dx/dt\)) o, en un caudal, «por unidad de tiempo».</td></tr>
+<tr><td class="sym">\(\ddot x\)</td><td>«equis dos puntos»</td><td>Dos puntos encima: derivada segunda respecto al tiempo (aceleración).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-02">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> pasar del dominio del tiempo al de \(s\) y volver, manejar las propiedades que realmente se usan y aplicar los teoremas del valor inicial y final.</p><ul>
 <li>La transformada de Laplace convierte <b>ecuaciones diferenciales en ecuaciones algebraicas</b>: ésa es toda su utilidad aquí.</li>
 <li>La variable \(s=\sigma+j\omega\) es compleja. La parte real controla el <b>crecimiento o decaimiento</b> y la imaginaria la <b>oscilación</b>.</li>

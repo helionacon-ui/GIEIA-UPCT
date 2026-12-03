@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guiones de teoría, prácticas y exámenes de diciembre de 2022 y enero de 2023) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Fundamentos de Electrónica Industrial</a><span class="sep">›</span><span>Diodos</span><span class="sep">›</span><span>T3 · Otros diodos: zener, LED y fotodiodos</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Diodos</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a la electrónica</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 El diodo rectificador</a>
 <a aria-current="page" class="cur" href="tema-03.html" style="--tc:var(--c4)">T3 Otros diodos: zener, LED y fotodiodos</a>
@@ -160,6 +162,25 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c4);--tcs:var(--c4s)">
 <div class="sh"><span aria-hidden="true" class="badge">3</span><div class="shx"><p class="kick">Diodos · Tema 3</p><h2 id="t3">Otros diodos: zener, LED y fotodiodos</h2><div class="tags"><span class="tag">Diodos</span><span class="tag">Diodos · 1.er parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>El zener: un diodo hecho para trabajar en inversa:</b> Un diodo zener se construye para que, polarizado en inversa , entre en ruptura a una tensión definida V<sub>Z</sub> y la mantenga casi constante aunque…</li><li><b>LED, fotodiodos y recortadores:</b> Un LED es un diodo que emite luz: cae V<sub>F</sub> (1,8–3,3 V según el color) y necesita su corriente limitada por una resistencia , R=(V-V<sub>F</sub>)/I<sub>F</sub> (típ.</li><li><b>Diodo zener:</b> El diodo zener se polariza en inversa por encima de su tensión zener V<sub>Z</sub>.</li><li><b>Lo que tienes que saber:</b> Zener: I<sub>S</sub>=(V<sub>in</sub>-V<sub>Z</sub>)/(R<sub>S</sub>), I<sub>Z</sub>=I<sub>S</sub>-I<sub>L</sub>, P<sub>Z</sub>=V<sub>Z</sub>I<sub>Z</sub>≤ P<sub>D</sub>.</li></ul><div class="go"><a href="reels.html#r-t3-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t03"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 14 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(I_F\)</td><td>«i mayúscula sub efe»</td><td>Corriente directa del diodo.</td></tr>
+<tr><td class="sym">\(V_Z\)</td><td>«uve sub zeta»</td><td>Tensión zener.</td></tr>
+<tr><td class="sym">\(I_Z\)</td><td>«i mayúscula sub zeta»</td><td>Corriente por el zener.</td></tr>
+<tr><td class="sym">\(I_{ZM}\)</td><td>«i mayúscula sub ZM»</td><td>Corriente máxima del zener.</td></tr>
+<tr><td class="sym">\(I_B\)</td><td>«i mayúscula sub be»</td><td>Corriente de base del BJT.</td></tr>
+<tr><td class="sym">\(I_C\)</td><td>«i mayúscula sub ce»</td><td>Corriente de colector.</td></tr>
+<tr><td class="sym">\(\beta\)</td><td>«beta»</td><td>Ganancia de corriente del BJT, \(I_C/I_B\).</td></tr>
+<tr><td class="sym">\(V_{BE}\)</td><td>«uve sub BE»</td><td>Tensión base-emisor (≈0,7 V en activa).</td></tr>
+<tr><td class="sym">\(V_{CE}\)</td><td>«uve sub CE»</td><td>Tensión colector-emisor.</td></tr>
+<tr><td class="sym">\(V_{CE\,sat}\)</td><td>«uve ce e de saturación»</td><td>\(V_{CE}\) en saturación (≈0,2 V).</td></tr>
+<tr><td class="sym">\(V_{th}\)</td><td>«uve sub th»</td><td>Tensión umbral del MOSFET.</td></tr>
+<tr><td class="sym">\(R_{th}\)</td><td>«erre sub th»</td><td>Resistencia de Thévenin.</td></tr>
+<tr><td class="sym">\(\parallel\)</td><td>«parallel»</td><td>En paralelo con.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-03">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Diseñar y analizar reguladores y limitadores con diodo zener, dimensionar circuitos con LED y conocer fotodiodos, LDR y diodos especiales.</p><p class="run"><b>Diodo zener:</b> se usa <b>en polarización inversa</b>, trabajando en la zona de ruptura, donde mantiene una tensión casi constante \(V_Z\) aunque varíe la corriente. Datos de la hoja (BZX85C): \(V_Z\), \(I_{ZM}\) (corriente máxima) y \(P_D\) = 1,3 W. También hay una \(I_{Z\,min}\) (típicamente el 10 % de \(I_{ZM}\)) por debajo de la cual deja de regular.</p>
 <p class="run"><b>Regulador zener:</b> con resistencia serie \(R_S\) y carga \(R_L\):</p>
 <p class="lede">\(I_S=\dfrac{V_{in}-V_Z}{R_S}\), \(I_L=\dfrac{V_Z}{R_L}\), \(I_Z=I_S-I_L\).</p>

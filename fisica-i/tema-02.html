@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Física I</a><span class="sep">›</span><span>Parcial 1</span><span class="sep">›</span><span>T2 · Cinemática y movimiento relativo</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Parcial 1</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes, unidades y vectores</a>
 <a aria-current="page" class="cur" href="tema-02.html" style="--tc:var(--c3)">T2 Cinemática y movimiento relativo</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Dinámica, fuerzas de inercia y gravitación</a>
@@ -164,6 +166,31 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
 <div class="sh"><span aria-hidden="true" class="badge">2</span><div class="shx"><p class="kick">Parcial 1 · Tema 2</p><h2 id="t2">Cinemática y movimiento relativo</h2><div class="tags"><span class="tag">Parcial 1</span><span class="tag">Problemas</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Posición, velocidad, aceleración: tres derivadas encadenadas:</b> Si conoces la posición r(t), la velocidad es su derivada y la aceleración, la derivada de la velocidad.</li><li><b>Movimiento relativo: sumar velocidades como vectores:</b> Si un objeto P se mueve con velocidad v<sub>P/B</sub> respecto a un sistema móvil B y este se mueve con v<sub>B/A</sub> respecto a tierra A, entonces…</li><li><b>Todo sale de dos definiciones:</b> Velocidad y aceleración son derivadas ; las ecuaciones del movimiento son sus integrales .</li><li><b>Movimiento circular: de dónde sale v^{2}/R:</b> Un punto en una circunferencia de radio R tiene r=R(cosθ,sinθ).</li><li><b>Lo que tienes que saber:</b> MRUA: x=x<sub>0</sub>+v<sub>0</sub>t+1/2at<sup>2</sup>, v=v<sub>0</sub>+at, v<sup>2</sup>=v<sub>0</sub><sup>2</sup>+2aΔ x.</li></ul><div class="go"><a href="reels.html#r-t2-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t02"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 20 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\vec r\)</td><td>«vector erre»</td><td>Vector de posición (m).</td></tr>
+<tr><td class="sym">\(\vec v\)</td><td>«vector uve»</td><td>Velocidad (m/s): cómo cambia la posición, \(\vec v=d\vec r/dt\).</td></tr>
+<tr><td class="sym">\(\vec a\)</td><td>«vector a»</td><td>Aceleración (m/s²): cómo cambia la velocidad.</td></tr>
+<tr><td class="sym">\(a_t\)</td><td>«a sub te»</td><td>Aceleración tangencial: cambia el módulo de la velocidad.</td></tr>
+<tr><td class="sym">\(a_n\)</td><td>«a sub ene»</td><td>Aceleración normal (centrípeta): cambia la dirección, \(a_n=v^2/R\).</td></tr>
+<tr><td class="sym">\(\hat\imath\)</td><td>«i gorro»</td><td>Vector unitario en el eje \(x\).</td></tr>
+<tr><td class="sym">\(\hat\jmath\)</td><td>«jota gorro»</td><td>Vector unitario en el eje \(y\).</td></tr>
+<tr><td class="sym">\(\hat k\)</td><td>«ka gorro»</td><td>Vector unitario en el eje \(z\).</td></tr>
+<tr><td class="sym">\(g\)</td><td>«ge»</td><td>Aceleración de la gravedad, \(\approx9{,}8\) m/s².</td></tr>
+<tr><td class="sym">\(\omega\)</td><td>«omega»</td><td>Velocidad angular (rad/s); en oscilaciones, pulsación.</td></tr>
+<tr><td class="sym">\(\vec\omega\)</td><td>«vector omega»</td><td>Vector velocidad angular (dirección del eje de giro).</td></tr>
+<tr><td class="sym">\(\alpha\)</td><td>«alfa»</td><td>Aceleración angular (rad/s²).</td></tr>
+<tr><td class="sym">\(\theta\)</td><td>«theta»</td><td>Ángulo (rad).</td></tr>
+<tr><td class="sym">\(R\)</td><td>«erre»</td><td>Radio (m).</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\dot x\)</td><td>«equis punto»</td><td>Punto encima: derivada respecto al tiempo (\(\dot x=dx/dt\)) o, en un caudal, «por unidad de tiempo».</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\hat x\)</td><td>«equis gorro»</td><td>Sombrero encima: según la asignatura, vector unitario, valor de pico o valor estimado.</td></tr>
+<tr><td class="sym">\(\bar x\)</td><td>«equis barra»</td><td>Raya encima: según la asignatura, media, conjugado, negación o fasor.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-02">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Describir el movimiento con posición, velocidad y aceleración; usar componentes intrínsecas y resolver problemas de movimiento relativo.</p><p class="lede">Velocidad y aceleración instantáneas son derivadas de la posición: \(\vec v=d\vec r/dt\), \(\vec a=d\vec v/dt\); al revés, se integra. El <b>tiro parabólico</b> es un MRU en x y un MRUA en y.</p>
 <p>Pregunta de razonar del profesor: <em>¿en el punto más alto de un lanzamiento la velocidad y la aceleración son cero?</em> No: se anula \(v_y\), pero \(v_x\) se mantiene y \(\vec a=-g\hat\jmath\) siempre.</p>
 <p>La aceleración se descompone en el <b>triedro intrínseco</b>: tangencial \(a_t=dv/dt\) (cambia el módulo) y normal \(a_n=v^2/\rho\) (cambia la dirección), con \(\rho\) el radio de curvatura.</p>

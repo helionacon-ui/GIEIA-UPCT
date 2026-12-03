@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Física I</a><span class="sep">›</span><span>Parcial 1</span><span class="sep">›</span><span>T5 · Movimiento oscilatorio</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Parcial 1</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Magnitudes, unidades y vectores</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Cinemática y movimiento relativo</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Dinámica, fuerzas de inercia y gravitación</a>
@@ -164,6 +166,23 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c6);--tcs:var(--c6s)">
 <div class="sh"><span aria-hidden="true" class="badge">5</span><div class="shx"><p class="kick">Parcial 1 · Tema 5</p><h2 id="t5">Movimiento oscilatorio</h2><div class="tags"><span class="tag">Parcial 1</span><span class="tag">Problemas</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Por qué el muelle oscila: la fuerza recuperadora:</b> Cuando la fuerza es proporcional al desplazamiento y de signo contrario, F=-kx, el movimiento es un movimiento armónico simple .</li><li><b>Amplitud y fase a partir de las condiciones iniciales:</b> A y φ no dependen del sistema, sino de cómo lo sueltas .</li><li><b>Por qué un muelle oscila de forma sinusoidal:</b> Pide una función cuya derivada segunda sea ella misma cambiada de signo (y multiplicada por ω<sub>0</sub><sup>2</sup>).</li><li><b>Amortiguamiento y resonancia:</b> Con rozamiento viscoso -b′x la ecuación es ″x+2γ′x+ω<sub>0</sub><sup>2</sup>x=0, con γ=b/2m.</li><li><b>Lo que tienes que saber:</b> X=Acos(ω t+φ), v=-Aωsin(ω t+φ), a=-ω<sup>2</sup>x; v<sub>max</sub>=Aω, a<sub>max</sub>=Aω<sup>2</sup>. ω=√(k/m), T=2π√(m/k).</li></ul><div class="go"><a href="reels.html#r-t5-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t05"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 12 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(m\)</td><td>«eme»</td><td>Masa (kg).</td></tr>
+<tr><td class="sym">\(g\)</td><td>«ge»</td><td>Aceleración de la gravedad, \(\approx9{,}8\) m/s².</td></tr>
+<tr><td class="sym">\(k\)</td><td>«ka»</td><td>Constante elástica del muelle (N/m).</td></tr>
+<tr><td class="sym">\(\omega\)</td><td>«omega»</td><td>Velocidad angular (rad/s); en oscilaciones, pulsación.</td></tr>
+<tr><td class="sym">\(\omega_0\)</td><td>«omega sub 0»</td><td>Pulsación natural del oscilador, \(\sqrt{k/m}\).</td></tr>
+<tr><td class="sym">\(\theta\)</td><td>«theta»</td><td>Ángulo (rad).</td></tr>
+<tr><td class="sym">\(\varphi\)</td><td>«fi»</td><td>Fase inicial de una oscilación.</td></tr>
+<tr><td class="sym">\(A\)</td><td>«a mayúscula»</td><td>Amplitud de la oscilación.</td></tr>
+<tr><td class="sym">\(T\)</td><td>«te»</td><td>Periodo (s).</td></tr>
+<tr><td class="sym">\(\dot x\)</td><td>«equis punto»</td><td>Punto encima: derivada respecto al tiempo (\(\dot x=dx/dt\)) o, en un caudal, «por unidad de tiempo».</td></tr>
+<tr><td class="sym">\(\ddot x\)</td><td>«equis dos puntos»</td><td>Dos puntos encima: derivada segunda respecto al tiempo (aceleración).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-05">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Describir el MAS, relacionar sus magnitudes y aplicarlo al muelle y al péndulo.</p><p class="lede">Muelle (\(F=-kx\)) y péndulo para ángulos pequeños (\(F_t=-mg\sin\theta\approx-mg\,s/L\)) tienen la misma forma: fuerza recuperadora proporcional al desplazamiento. De \(m\ddot x=-kx\) sale el <b>MAS</b>: \(x=A\cos(\omega t+\varphi)\), que es solución si \(\omega^2=k/m\).</p>
 <p class="run"><b>Magnitudes:</b> amplitud A, elongación x, periodo T, frecuencia \(f=1/T\), pulsación \(\omega=2\pi f\), fase \(\omega t+\varphi\) (radianes).</p>
 <p class="run"><b>Amortiguado:</b> con \(F_r=-bv\) la amplitud decae exponencialmente. <b>Forzado</b>: con una fuerza \(F_0\cos\omega_f t\) la parte estacionaria oscila a \(\omega_f\); si \(\omega_f\approx\omega_0\) la amplitud se hace muy grande: <b>resonancia</b>.</p></div></div></details>

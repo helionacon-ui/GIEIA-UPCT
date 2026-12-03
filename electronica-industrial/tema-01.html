@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guiones de teoría, prácticas y exámenes de diciembre de 2022 y enero de 2023) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Fundamentos de Electrónica Industrial</a><span class="sep">›</span><span>Diodos</span><span class="sep">›</span><span>T1 · Introducción a la electrónica</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Diodos</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a aria-current="page" class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a la electrónica</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 El diodo rectificador</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Otros diodos: zener, LED y fotodiodos</a>
@@ -160,6 +162,20 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c2);--tcs:var(--c2s)">
 <div class="sh"><span aria-hidden="true" class="badge">1</span><div class="shx"><p class="kick">Diodos · Tema 1</p><h2 id="t1">Introducción a la electrónica</h2><div class="tags"><span class="tag">Diodos</span><span class="tag">Diodos · 1.er parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Los semiconductores en dos ideas:</b> El silicio puro conduce poco.</li><li><b>Dos herramientas que usarás en todo el curso:</b> Divisor de tensión: dos resistencias en serie reparten la tensión en proporción a su valor, V<sub>x</sub>=VR<sub>x</sub>/Σ R, pero solo si no se saca corriente .</li><li><b>Lo que tienes que saber:</b> Divisor: V<sub>x</sub>=V(R<sub>x</sub>)/(Σ R) · Thévenin: V<sub>th</sub>, R<sub>th</sub> vistos desde los bornes.</li></ul><div class="go"><a href="reels.html#r-t1-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t01"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 9 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(V_\gamma\)</td><td>«uve sub gamma»</td><td>Tensión de codo del diodo (≈0,7 V en silicio).</td></tr>
+<tr><td class="sym">\(V_{RRM}\)</td><td>«uve sub RRM»</td><td>Tensión inversa máxima repetitiva que aguanta el diodo.</td></tr>
+<tr><td class="sym">\(V_{th}\)</td><td>«uve sub th»</td><td>Tensión umbral del MOSFET.</td></tr>
+<tr><td class="sym">\(R_{th}\)</td><td>«erre sub th»</td><td>Resistencia de Thévenin.</td></tr>
+<tr><td class="sym">\(\parallel\)</td><td>«parallel»</td><td>En paralelo con.</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\Delta\)</td><td>«incremento de…»</td><td>Incremento: valor final menos valor inicial.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\ln\)</td><td>«logaritmo neperiano»</td><td>Logaritmo neperiano (base \(e\)).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-01">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Situar la electrónica analógica y digital, repasar los conceptos de circuito necesarios (divisores, Thévenin, carga) y entender los semiconductores, el dopado y la unión PN.</p><p class="lede">La <b>electrónica</b> trabaja con señales que llevan información. Una señal <b>analógica</b> toma infinitos valores (la salida de un sensor); una <b>digital</b> sólo dos niveles. Casi todo sistema real combina ambas: sensor → <b>acondicionamiento</b> (amplificar y desplazar) → <b>conversión A/D</b> → procesado digital → <b>actuación</b> (relé, motor, LED). Ese es exactamente el esquema de los problemas de examen.</p>
 <p class="run"><b>Repaso imprescindible:</b> (viene de Análisis de Circuitos y se usa todo el curso):</p>
 <ul><li><b>Divisor de tensión</b> \(V_x=V\dfrac{R_x}{\sum R}\) y <b>divisor de corriente</b>.</li>
