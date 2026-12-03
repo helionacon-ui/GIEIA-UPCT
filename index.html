@@ -180,9 +180,10 @@ body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;bac
 .nota-inst{margin:0;color:var(--muted);font-size:15px;line-height:1.65;max-width:62ch}
 </style>
 
-<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");var o={cuaderno:1,poster:1,parciales:1};if(p==="min"||o[p])d.setAttribute("data-piel",p);var t=s.getItem("apuntes-tema");if(o[p])t="dark";if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
 <link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
+<link rel="stylesheet" href="piel-temas.css?v=5">
+<script src="piel.js?v=10" defer></script>
 <script src="sugerencias.js?v=7" defer></script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
@@ -219,7 +220,7 @@ body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;bac
     </div>
     <div class="pills">
       <a class="btn pri" href="#cursos" id="p-cont">Empieza por tu curso</a>
-      <a class="btn" href="#cursos" data-curso="1">1.º</a><a class="btn" href="#cursos" data-curso="2">2.º</a><a class="btn" href="#cursos" data-curso="3">3.º</a><a class="btn" href="#cursos" data-curso="4">4.º</a><a class="btn" href="animaciones/">Animaciones</a>
+      <a class="btn" href="#cursos" data-curso="1">1.º</a><a class="btn" href="#cursos" data-curso="2">2.º</a><a class="btn" href="#cursos" data-curso="3">3.º</a><a class="btn" href="#cursos" data-curso="4">4.º</a><a class="btn" href="animaciones/">Animaciones</a><a class="btn" href="estilos.html">◐ Estilos</a>
     </div>
   </div>
   <figure class="hero-art">
