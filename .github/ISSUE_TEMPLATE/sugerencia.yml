@@ -1,0 +1,32 @@
+name: Sugerencia para una guía
+description: Propón una mejora o avisa de un error en una página de las guías.
+title: "Sugerencia: "
+labels: ["sugerencia"]
+body:
+  - type: markdown
+    attributes:
+      value: "Gracias. Si se aprueba, aparecerá publicada debajo de la página correspondiente. No escribas datos personales."
+  - type: textarea
+    id: texto
+    attributes:
+      label: Sugerencia
+      description: Qué mejorarías o qué está mal.
+    validations:
+      required: true
+  - type: input
+    id: tipo
+    attributes:
+      label: Tipo
+      placeholder: "Hay un error / No se entiende / Falta algo / Idea o mejora"
+  - type: input
+    id: guia
+    attributes:
+      label: Guía
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+  - type: input
+    id: url
+    attributes:
+      label: Dirección de la página

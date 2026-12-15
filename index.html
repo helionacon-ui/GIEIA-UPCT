@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apuntes · GIEyA</title>
+<meta name="description" content="Apuntes y material de estudio personal para repasar las asignaturas del grado: resúmenes de teoría, simuladores interactivos y ejercicios resueltos. Proyecto no oficial y sin ánimo de lucro.">
+<meta name="theme-color" content="#1f4fd1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-260 -260 520 520'%3E%3Crect x='-260' y='-260' width='520' height='520' rx='110' fill='%231f4fd1'/%3E%3Cpath d='M18 191L122 64L47 -65M-18 -191L-122 -64L-47 65' fill='none' stroke='white' stroke-width='86' stroke-miterlimit='6'/%3E%3C/svg%3E">
+
+
+<!--no-lectura-->
+<script>try{var t=localStorage.getItem('hub-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<style>
+:root{
+  --bg:#f5f7f6; --surface:#ffffff; --fg:#18232b; --muted:#5a6870; --line:#d3dcdf;
+  --accent:#1f4fd1; --accent-soft:#e9effc; --on-accent:#fff;
+  --c1:#1f4fd1; --c1s:#e9effc; --c2:#1d7a4c; --c2s:#e2f0e8; --c3:#b85a07; --c3s:#fbf1e4; --c4:#b33a2c; --c4s:#f7e3df;
+  --ok:#1d7a4c;
+  --display:"Inter","Inter Display",-apple-system,"Segoe UI",system-ui,sans-serif;
+  --body:"Caladea","Cambria",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --shadow:0 1px 2px rgba(20,30,40,.06),0 6px 24px rgba(20,30,40,.06);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1519; --surface:#151d22; --fg:#e2e9ed; --muted:#94a3ab; --line:#2b373e;
+  --accent:#7ea4ff; --accent-soft:#18233a; --on-accent:#0f1519;
+  --c1:#7ea4ff; --c1s:#18233a; --c2:#4cc38a; --c2s:#16302a; --c3:#f0a24a; --c3s:#2a2116; --c4:#ff7d6c; --c4s:#3a1f1b; --ok:#4cc38a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.25); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1519; --surface:#151d22; --fg:#e2e9ed; --muted:#94a3ab; --line:#2b373e;
+  --accent:#7ea4ff; --accent-soft:#18233a; --on-accent:#0f1519;
+  --c1:#7ea4ff; --c1s:#18233a; --c2:#4cc38a; --c2s:#16302a; --c3:#f0a24a; --c3s:#2a2116; --c4:#ff7d6c; --c4s:#3a1f1b; --ok:#4cc38a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.25); color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:21px;line-height:1.62;letter-spacing:.004em;word-spacing:.02em;padding-bottom:64px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0 0 14px;max-width:70ch}
+.in{max-width:1180px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.mono,.label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+/* barra superior fija */
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:10px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);margin-right:auto;min-width:0}
+.brand .mk{flex:none;width:62px;height:40px;display:grid;place-items:center}.brand .mk svg{width:62px;height:38px}
+.brand b{font-family:var(--display);font-weight:800;font-size:25px;letter-spacing:.01em;text-transform:uppercase;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand b span{color:var(--accent)}
+.btn{font:600 16px/1 var(--body);letter-spacing:.01em;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;text-decoration:none;white-space:nowrap;box-shadow:var(--shadow)}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+@media (max-width:640px){.top .btn.opt{display:none}.brand b{font-size:21px}}
+@media (max-width:420px){.brand{gap:9px}.brand .mk{width:46px;height:30px}.brand .mk svg{width:46px;height:28px}.brand b{font-size:16px;letter-spacing:0}.top .btn{padding:10px 13px}}
+/* portada */
+header.hero{background:linear-gradient(135deg,var(--accent-soft),var(--bg) 70%);border-bottom:1px solid var(--line);margin-bottom:34px}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:center;padding-block:46px 40px}
+@media (max-width:820px){.hero-in{grid-template-columns:minmax(0,1fr);padding-block:30px 26px}.hero-art{display:none}}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.fecha{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+header.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(44px,7.4vw,84px);line-height:.98;text-transform:uppercase;letter-spacing:-.005em;margin:12px 0 6px}
+header.hero h1 span{color:var(--accent)}
+.sub{font-family:var(--display);font-size:clamp(20px,2.6vw,27px);font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+.lede{color:var(--muted);max-width:62ch;margin:0 0 4px;line-height:1.75}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:24px 0 20px;max-width:680px}
+@media (max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow)}
+.stats b{display:block;font-family:var(--display);font-weight:800;font-size:38px;line-height:1.05;color:var(--accent);font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:13.5px;line-height:1.35;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.hero-art{text-align:center}
+.hero-art svg{width:100%;height:auto;max-width:400px}
+.hero-art{margin:0}
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 40px}
+@media (max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);font-size:16.5px;line-height:1.6}
+.step i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font:800 18px/1 var(--display);font-style:normal}
+.step p{margin:0}
+/* continuar y favoritas */
+.cont{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--surface);border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));border-left:6px solid var(--accent);border-radius:16px;padding:16px 20px;margin:0 0 30px;box-shadow:var(--shadow)}
+.cont .tx{flex:1 1 260px;min-width:0}
+.cont .tx b{display:block;font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase;line-height:1.1}
+.cont .tx span{color:var(--muted);font-size:15px}
+.fav{margin:0 0 34px}
+.fav .row{display:flex;flex-wrap:wrap;gap:8px}
+.fav a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px}
+.fav a:hover{border-color:var(--accent)}
+.fav a u{text-decoration:none;font:500 12px var(--mono);color:var(--muted)}
+/* títulos de sección */
+h2.sec{font-family:var(--display);font-weight:700;font-size:32px;line-height:1.15;text-transform:uppercase;letter-spacing:.02em;padding-left:12px;border-left:5px solid var(--accent);margin:0 0 6px}
+.sect-s{color:var(--muted);font-size:16px;margin:0 0 18px}
+/* buscador y filtros */
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
+.search{position:relative;flex:1 1 300px;min-width:0}
+.search input{width:100%;font:inherit;font-size:16.5px;padding:13px 46px 13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);box-shadow:var(--shadow)}
+.search input::-webkit-search-cancel-button,.search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
+#clr{position:absolute;right:9px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:0;background:color-mix(in srgb,var(--fg) 10%,transparent);color:var(--fg);font:600 18px/1 system-ui,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0 0 2px}
+.chip{font:600 16px/1 var(--body);padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px}
+.chips2 .label{color:var(--muted);margin-right:4px}
+#res{min-height:1.6em;font-size:14.5px;color:var(--muted);margin:2px 2px 0}
+.acc-tools{display:flex;gap:16px;margin:0 0 14px}
+.link{background:none;border:0;padding:4px 0;font:600 16px var(--body);color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+mark{background:color-mix(in srgb,var(--accent) 24%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+/* cursos */
+details.curso{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--k);border-radius:20px;margin:0 0 16px;box-shadow:var(--shadow);overflow:clip}
+details.curso>summary{list-style:none;display:flex;align-items:center;gap:16px;padding:18px 22px;cursor:pointer}
+details.curso>summary::-webkit-details-marker{display:none}
+details.curso .n{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;color:#fff;font:800 25px/1 var(--display)}
+details.curso .nm{font-family:var(--display);font-weight:700;font-size:30px;text-transform:uppercase;letter-spacing:.02em;line-height:1.1}
+details.curso .pr{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:7px;font-size:14px;color:var(--muted)}
+details.curso .pr b{color:var(--k);font-size:16px}
+.pb{display:block;width:210px;max-width:36vw;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.pb i{display:block;height:100%;background:var(--k);border-radius:99px}
+details.curso h3.cuatri{margin:6px 22px 10px;font:700 13px/1 var(--mono,monospace);letter-spacing:.08em;text-transform:uppercase;color:var(--k);display:flex;align-items:center;gap:10px}details.curso h3.cuatri::after{content:'';flex:1;height:1px;background:var(--line)}details.curso h3.cuatri~h3.cuatri{margin-top:22px}
+details.curso .chev{flex:none;width:12px;height:12px;border-right:3px solid var(--muted);border-bottom:3px solid var(--muted);transform:rotate(45deg);transition:transform .2s;margin:0 6px 4px}
+details.curso[open] .chev{transform:rotate(-135deg);margin-bottom:-4px}
+@media (max-width:640px){details.curso>summary{flex-wrap:wrap;padding:16px}details.curso .pr{flex-basis:100%;margin-left:0;align-items:flex-start}.pb{width:100%;max-width:none}details.curso .nm{font-size:26px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;padding:4px 22px 22px}
+@media (max-width:640px){.grid{padding:4px 14px 18px}}
+/* tarjetas de asignatura */
+.card{position:relative;display:flex;flex-direction:column;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;box-shadow:var(--shadow);overflow:hidden;transition:transform .15s,border-color .15s}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--k)}
+.card.ready:hover{transform:translateY(-2px);border-color:var(--k)}
+.card .top2{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card .ic{width:50px;height:50px;border-radius:12px;background:var(--k);color:#fff;display:grid;place-items:center;font:800 20px/1 var(--display);letter-spacing:.02em}
+.card .ic.im{background:var(--surface);box-shadow:inset 0 0 0 2.5px var(--k);overflow:hidden;width:56px;height:56px;border-radius:14px}
+.card .ic.im svg{width:44px;height:44px;display:block;--accent:var(--k);--warn:#e08a1e;--c6:#4d9a2b}
+.card .ic.im svg *{vector-effect:non-scaling-stroke;stroke-width:1.8px}
+.card .ic.im svg circle[fill]:not([fill=none]){stroke-width:1px}
+.card .ic.im svg .orbit{animation:none!important}
+.card .lb{font:500 11.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card .t{font-family:var(--display);font-weight:700;font-size:25px;line-height:1.12;text-transform:uppercase;letter-spacing:.015em}
+.card .t a{color:inherit;text-decoration:none}
+.card .t a::after{content:"";position:absolute;inset:0;z-index:1}
+.card .d{font-size:15px;line-height:1.6;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tags{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{font:500 11.5px/1 var(--mono);letter-spacing:.03em;padding:6px 8px;border-radius:7px;color:var(--k);background:color-mix(in srgb,var(--k) 11%,transparent);border:1px solid color-mix(in srgb,var(--k) 25%,transparent)}
+.tags li.x{color:var(--muted);background:transparent;border-style:dashed}
+.card .ft{margin-top:auto;padding-top:6px;display:flex;align-items:center;gap:10px}
+.card .go{font:500 13px var(--mono);color:var(--k);letter-spacing:.03em}
+.card .mini{flex:1;min-width:0;display:flex;align-items:center;gap:8px;font:500 12px var(--mono);color:var(--muted)}
+.card .mini .pb{width:auto;flex:1;height:6px}
+.card .star{position:relative;z-index:2;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0}
+.card .star[aria-pressed="true"]{background:var(--c3s);color:var(--c3);border-color:var(--c3)}
+.card.soon{border-style:dashed;background:transparent;box-shadow:none;opacity:.78}
+.card.soon::before{background:repeating-linear-gradient(90deg,var(--k) 0 10px,transparent 10px 16px);opacity:.5}
+.badge{font:600 11.5px/1 var(--mono);letter-spacing:.04em;padding:6px 9px;border-radius:999px;white-space:nowrap}
+.badge.ok{color:var(--ok);background:color-mix(in srgb,var(--ok) 13%,transparent);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent)}
+.badge.soon{color:var(--muted);border:1px dashed var(--muted)}
+.badge.obra{color:#fff;background:#e8590c;border:1px solid #c2410c;font-weight:700;box-shadow:0 0 0 3px color-mix(in srgb,#e8590c 25%,transparent);animation:obra-pulso 2.4s ease-in-out infinite}
+@keyframes obra-pulso{50%{box-shadow:0 0 0 6px color-mix(in srgb,#e8590c 8%,transparent)}}
+@media (prefers-reduced-motion:reduce){.badge.obra{animation:none}}
+.empty{padding:30px 0;color:var(--muted);text-align:center}
+.sk{height:88px;margin:0 0 16px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(100deg,var(--surface) 30%,color-mix(in srgb,var(--fg) 6%,var(--surface)) 50%,var(--surface) 70%) 0 0/300% 100%;animation:sk 1.4s linear infinite}
+@keyframes sk{to{background-position:-300% 0}}
+@media (prefers-reduced-motion:reduce){.sk{animation:none}.card,details.curso .chev{transition:none}html{scroll-behavior:auto}}
+#list{min-height:420px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;color:var(--muted);font-size:14.5px;line-height:1.7}
+footer p{max-width:90ch}
+#up{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:16px;width:46px;height:46px;border-radius:50%;border:0;background:var(--accent);color:var(--on-accent);font:700 22px/1 system-ui;cursor:pointer;box-shadow:var(--shadow);display:none}
+#up.show{display:grid;place-items:center}
+@media print{.top,#up,.bar,.chips2,.acc-tools{display:none!important}}
+body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:var(--accent);opacity:.055;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20360%20360%22%20width%3D%22360%22%20height%3D%22360%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2210%22%20y%3D%2260%22%20font-size%3D%2258%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%E2%88%AB%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%2252%22%20font-size%3D%2244%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%E2%88%91%3C%2Ftext%3E%3Ctext%20x%3D%22176%22%20y%3D%2264%22%20font-size%3D%2240%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%CF%80%3C%2Ftext%3E%3Cpolygon%20points%3D%22279.7%2C55.7%20288.9%2C56.9%20288.9%2C63.1%20279.7%2C64.3%20277.3%2C72.5%20284.4%2C78.4%20281.0%2C83.6%20272.7%2C79.6%20266.2%2C85.2%20269.0%2C94.1%20263.3%2C96.7%20258.5%2C88.8%20250.0%2C90.0%20247.6%2C98.9%20241.4%2C98.0%20241.5%2C88.8%20233.8%2C85.2%20226.9%2C91.4%20222.2%2C87.3%20227.3%2C79.6%20222.7%2C72.5%20213.6%2C73.9%20211.8%2C68.0%20220.3%2C64.3%20220.3%2C55.7%20211.8%2C52.0%20213.6%2C46.1%20222.7%2C47.5%20227.3%2C40.4%20222.2%2C32.7%20226.9%2C28.6%20233.8%2C34.8%20241.5%2C31.2%20241.4%2C22.0%20247.6%2C21.1%20250.0%2C30.0%20258.5%2C31.2%20263.3%2C23.3%20269.0%2C25.9%20266.2%2C34.8%20272.7%2C40.4%20281.0%2C36.4%20284.4%2C41.6%20277.3%2C47.5%22%2F%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%2260%22%20r%3D%2210.5%22%2F%3E%3Cg%20transform%3D%22translate%28330%2060%29%20scale%280.16%29%22%3E%3Cpath%20d%3D%22M18%20191L122%2064L47%20-65M-18%20-191L-122%20-64L-47%2065%22%20stroke-width%3D%2216.2%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M10%20150Q60%2070%20110%20150%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22110%22%20r%3D%225%22%20fill%3D%22%23000%22%2F%3E%3Cpath%20d%3D%22M130%20150h30l7-14%2010%2028%2010-28%2010%2028%207-14h30%22%2F%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%22254%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%23000%22%2F%3E%3Cpolygon%20points%3D%22329.1%2C161.0%20310.0%2C172.0%20290.9%2C161.0%20290.9%2C139.0%20310.0%2C128.0%20329.1%2C139.0%22%2F%3E%3Ccircle%20cx%3D%22310%22%20cy%3D%22150%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M20%20230h30M20%20252h30M50%20216v50h34a25%2025%200%200%200%200-50z%22%2F%3E%3Cpath%20d%3D%22M110%20241h24%22%2F%3E%3Ctext%20x%3D%22150%22%20y%3D%22250%22%20font-size%3D%2220%22%20font-family%3D%22monospace%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EQ%3C%2Ftext%3E%3Cpath%20d%3D%22M200%20214v60l60-30z%22%2F%3E%3Ctext%20x%3D%22205%22%20y%3D%22238%22%20font-size%3D%2216%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%E2%88%92%3C%2Ftext%3E%3Ctext%20x%3D%22205%22%20y%3D%22262%22%20font-size%3D%2216%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%2B%3C%2Ftext%3E%3Cpath%20d%3D%22M170%20226h30M170%20262h30M260%20244h30%22%2F%3E%3Cpath%20d%3D%22M10.0%20320.0L17.5%20315.1L25.0%20310.6L32.5%20307.1L40.0%20304.8L47.5%20304.0L55.0%20304.8L62.5%20307.1L70.0%20310.6L77.5%20315.1L85.0%20320.0L92.5%20324.9L100.0%20329.4L107.5%20332.9L115.0%20335.2L122.5%20336.0L130.0%20335.2L137.5%20332.9L145.0%20329.4L152.5%20324.9L160.0%20320.0%22%2F%3E%3Crect%20x%3D%22190%22%20y%3D%22296%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%224%22%2F%3E%3Cpath%20d%3D%22M200%20296v-12M215%20296v-12M230%20296v-12M200%20346v12M215%20346v12M230%20346v12M190%20306h-12M190%20321h-12M190%20336h-12M240%20306h12M240%20321h12M240%20336h12%22%2F%3E%3Cg%20transform%3D%22translate%28215%20321%29%20scale%280.1%29%22%3E%3Cpath%20d%3D%22M18%20191L122%2064L47%20-65M-18%20-191L-122%20-64L-47%2065%22%20stroke-width%3D%2226.0%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M280%20290a40%2040%200%201%200%200.1%200%22%2F%3E%3Cpath%20d%3D%22M240%20330h80%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22330%22%20r%3D%223%22%20fill%3D%22%23000%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22300%22%20font-size%3D%2214%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EIm%3C%2Ftext%3E%3Cpath%20d%3D%22M296%20214l20%2020-20%2020%22%2F%3E%3Ctext%20x%3D%22330%22%20y%3D%22262%22%20font-size%3D%2220%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3Edx%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),radial-gradient(ellipse 85% 75% at 50% 40%,rgba(0,0,0,.22) 0%,rgba(0,0,0,.5) 55%,#000 100%);-webkit-mask-size:360px 360px,100% 100%;-webkit-mask-repeat:repeat,no-repeat;-webkit-mask-composite:source-in;mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20360%20360%22%20width%3D%22360%22%20height%3D%22360%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2210%22%20y%3D%2260%22%20font-size%3D%2258%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%E2%88%AB%3C%2Ftext%3E%3Ctext%20x%3D%22100%22%20y%3D%2252%22%20font-size%3D%2244%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%E2%88%91%3C%2Ftext%3E%3Ctext%20x%3D%22176%22%20y%3D%2264%22%20font-size%3D%2240%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%CF%80%3C%2Ftext%3E%3Cpolygon%20points%3D%22279.7%2C55.7%20288.9%2C56.9%20288.9%2C63.1%20279.7%2C64.3%20277.3%2C72.5%20284.4%2C78.4%20281.0%2C83.6%20272.7%2C79.6%20266.2%2C85.2%20269.0%2C94.1%20263.3%2C96.7%20258.5%2C88.8%20250.0%2C90.0%20247.6%2C98.9%20241.4%2C98.0%20241.5%2C88.8%20233.8%2C85.2%20226.9%2C91.4%20222.2%2C87.3%20227.3%2C79.6%20222.7%2C72.5%20213.6%2C73.9%20211.8%2C68.0%20220.3%2C64.3%20220.3%2C55.7%20211.8%2C52.0%20213.6%2C46.1%20222.7%2C47.5%20227.3%2C40.4%20222.2%2C32.7%20226.9%2C28.6%20233.8%2C34.8%20241.5%2C31.2%20241.4%2C22.0%20247.6%2C21.1%20250.0%2C30.0%20258.5%2C31.2%20263.3%2C23.3%20269.0%2C25.9%20266.2%2C34.8%20272.7%2C40.4%20281.0%2C36.4%20284.4%2C41.6%20277.3%2C47.5%22%2F%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%2260%22%20r%3D%2210.5%22%2F%3E%3Cg%20transform%3D%22translate%28330%2060%29%20scale%280.16%29%22%3E%3Cpath%20d%3D%22M18%20191L122%2064L47%20-65M-18%20-191L-122%20-64L-47%2065%22%20stroke-width%3D%2216.2%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M10%20150Q60%2070%20110%20150%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22110%22%20r%3D%225%22%20fill%3D%22%23000%22%2F%3E%3Cpath%20d%3D%22M130%20150h30l7-14%2010%2028%2010-28%2010%2028%207-14h30%22%2F%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%22254%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%23000%22%2F%3E%3Cpolygon%20points%3D%22329.1%2C161.0%20310.0%2C172.0%20290.9%2C161.0%20290.9%2C139.0%20310.0%2C128.0%20329.1%2C139.0%22%2F%3E%3Ccircle%20cx%3D%22310%22%20cy%3D%22150%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M20%20230h30M20%20252h30M50%20216v50h34a25%2025%200%200%200%200-50z%22%2F%3E%3Cpath%20d%3D%22M110%20241h24%22%2F%3E%3Ctext%20x%3D%22150%22%20y%3D%22250%22%20font-size%3D%2220%22%20font-family%3D%22monospace%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EQ%3C%2Ftext%3E%3Cpath%20d%3D%22M200%20214v60l60-30z%22%2F%3E%3Ctext%20x%3D%22205%22%20y%3D%22238%22%20font-size%3D%2216%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%E2%88%92%3C%2Ftext%3E%3Ctext%20x%3D%22205%22%20y%3D%22262%22%20font-size%3D%2216%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%2B%3C%2Ftext%3E%3Cpath%20d%3D%22M170%20226h30M170%20262h30M260%20244h30%22%2F%3E%3Cpath%20d%3D%22M10.0%20320.0L17.5%20315.1L25.0%20310.6L32.5%20307.1L40.0%20304.8L47.5%20304.0L55.0%20304.8L62.5%20307.1L70.0%20310.6L77.5%20315.1L85.0%20320.0L92.5%20324.9L100.0%20329.4L107.5%20332.9L115.0%20335.2L122.5%20336.0L130.0%20335.2L137.5%20332.9L145.0%20329.4L152.5%20324.9L160.0%20320.0%22%2F%3E%3Crect%20x%3D%22190%22%20y%3D%22296%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%224%22%2F%3E%3Cpath%20d%3D%22M200%20296v-12M215%20296v-12M230%20296v-12M200%20346v12M215%20346v12M230%20346v12M190%20306h-12M190%20321h-12M190%20336h-12M240%20306h12M240%20321h12M240%20336h12%22%2F%3E%3Cg%20transform%3D%22translate%28215%20321%29%20scale%280.1%29%22%3E%3Cpath%20d%3D%22M18%20191L122%2064L47%20-65M-18%20-191L-122%20-64L-47%2065%22%20stroke-width%3D%2226.0%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M280%20290a40%2040%200%201%200%200.1%200%22%2F%3E%3Cpath%20d%3D%22M240%20330h80%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22330%22%20r%3D%223%22%20fill%3D%22%23000%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22300%22%20font-size%3D%2214%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EIm%3C%2Ftext%3E%3Cpath%20d%3D%22M296%20214l20%2020-20%2020%22%2F%3E%3Ctext%20x%3D%22330%22%20y%3D%22262%22%20font-size%3D%2220%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3Edx%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"),radial-gradient(ellipse 85% 75% at 50% 40%,rgba(0,0,0,.22) 0%,rgba(0,0,0,.5) 55%,#000 100%);mask-size:360px 360px,100% 100%;mask-repeat:repeat,no-repeat;mask-composite:intersect}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body::before{opacity:.09}}:root[data-theme="dark"] body::before{opacity:.09}
+@media print{body::before{display:none}}
+.temas{margin:12px 0 18px;padding:14px 16px;border:1px solid var(--line,#d0d7e2);border-radius:12px;background:var(--surface)}
+.temas ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.temas li span{color:var(--muted,#5a6372)}
+
+.instalar{margin:34px 0 40px}
+.instalar h2{font:700 clamp(20px,3vw,26px)/1.2 var(--display);letter-spacing:-.015em;margin:0 0 10px}
+.instalar>p{margin:0 0 16px;max-width:62ch;line-height:1.7}
+.pasos2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 14px}
+@media (max-width:720px){.pasos2{grid-template-columns:minmax(0,1fr)}}
+.nota-inst{margin:0;color:var(--muted);font-size:15px;line-height:1.65;max-width:62ch}
+</style>
+
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");var o={cuaderno:1,poster:1,parciales:1};if(p==="min"||o[p])d.setAttribute("data-piel",p);var t=s.getItem("apuntes-tema");if(o[p])t="dark";if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link rel="stylesheet" href="piel.css?v=4">
+<link rel="stylesheet" href="piel-temas.css?v=15">
+<script src="piel.js?v=13" defer></script>
+<script src="sugerencias.js?v=7" defer></script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Apuntes">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="brand" href="#" aria-label="Apuntes, ir al inicio">
+    <span class="mk"><svg class="bchip" viewBox="-128 -56 256 152" width="50" height="25" aria-hidden="true"><path d="M-109.1 31.0 L-123.0 39.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M109.1 31.0 L123.0 39.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-84.9 45.0 L-98.7 53.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M84.9 45.0 L98.7 53.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-60.6 59.0 L-74.5 67.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M60.6 59.0 L74.5 67.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-36.4 73.0 L-50.2 81.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M36.4 73.0 L50.2 81.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-12.1 87.0 L-26.0 95.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M12.1 87.0 L26.0 95.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><polygon points="-121.2,14.0 0.0,84.0 0.0,100.0 -121.2,30.0" fill="color-mix(in srgb,var(--accent) 20%,var(--surface))" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/><polygon points="121.2,14.0 0.0,84.0 0.0,100.0 121.2,30.0" fill="color-mix(in srgb,var(--accent) 32%,var(--surface))" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/><polygon points="0.0,-56.0 121.2,14.0 0.0,84.0 -121.2,14.0" fill="var(--surface)" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/><polygon points="-95.3,11.0 0.0,66.0 0.0,69.0 -95.3,14.0" fill="color-mix(in srgb,var(--accent) 32%,var(--surface))" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/><polygon points="95.3,11.0 0.0,66.0 0.0,69.0 95.3,14.0" fill="color-mix(in srgb,var(--accent) 32%,var(--surface))" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/><polygon points="0.0,-44.0 95.3,11.0 0.0,66.0 -95.3,11.0" fill="color-mix(in srgb,var(--accent) 10%,var(--surface))" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/><g transform="matrix(0.866 .5 -0.866 .5 0 11)"><g transform="scale(0.27)" fill="none" stroke="var(--accent)" stroke-width="72" stroke-miterlimit="6"><path d="M18 191L122 64L47 -65M-18 -191L-122 -64L-47 65"/></g></g></svg></span>
+  </a>
+  <a class="btn opt" href="#cursos">Cursos</a>
+  <button class="btn opt" type="button" id="go-q">Buscar</button>
+  <button class="btn" type="button" id="theme" aria-label="Cambiar entre tema claro y oscuro">◐ Tema</button>
+</div></div>
+
+<header class="hero"><div class="in hero-in">
+  <div>
+    <div class="eyebrow">Material de estudio personal · GIEyA</div>
+    <p class="fecha">Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time> · Apuntes y exámenes de referencia: curso 2021/22</p>
+    <h1>Apuntes</h1>
+    <p class="sub">Teoría · Simuladores · Ejercicios resueltos</p>
+    <p class="lede">Apuntes y material de estudio personal, de elaboración propia, para repasar las asignaturas de un grado de ingeniería: resúmenes de teoría, simuladores interactivos, vídeos de apoyo y ejercicios resueltos paso a paso. Proyecto no oficial y sin ánimo de lucro.</p>
+    <div class="stats">
+      <div><b id="s-ready">–</b><span>guías disponibles</span></div>
+      <div><b id="s-total">–</b><span>asignaturas del grado</span></div>
+      <div><b>4</b><span>cursos</span></div>
+      <div><b id="s-prog">0 %</b><span>de tu progreso marcado</span></div>
+    </div>
+    <div class="pills">
+      <a class="btn pri" href="#cursos" id="p-cont">Empieza por tu curso</a>
+      <a class="btn" href="#cursos" data-curso="1">1.º</a><a class="btn" href="#cursos" data-curso="2">2.º</a><a class="btn" href="#cursos" data-curso="3">3.º</a><a class="btn" href="#cursos" data-curso="4">4.º</a><a class="btn" href="animaciones/">Animaciones</a><a class="btn" href="estilos.html">◐ Estilos</a><a class="btn" href="https://ko-fi.com/jnse_01" target="_blank" rel="noopener">☕ Apoyar</a>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <svg viewBox="-170 -170 340 340" role="img" aria-label="Un microchip en 3D con la runa Jera"><defs><radialGradient id="rg"><stop offset="0" stop-color="var(--accent)" stop-opacity=".5"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></radialGradient></defs><ellipse cx="0" cy="40" rx="170" ry="110" fill="url(#rg)"/><path d="M-109.1 31.0 L-123.0 39.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M109.1 31.0 L123.0 39.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-84.9 45.0 L-98.7 53.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M84.9 45.0 L98.7 53.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-60.6 59.0 L-74.5 67.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M60.6 59.0 L74.5 67.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-36.4 73.0 L-50.2 81.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M36.4 73.0 L50.2 81.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M-12.1 87.0 L-26.0 95.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><path d="M12.1 87.0 L26.0 95.0" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/><polygon points="-121.2,14.0 0.0,84.0 0.0,100.0 -121.2,30.0" fill="color-mix(in srgb,var(--accent) 20%,var(--surface))" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/><polygon points="121.2,14.0 0.0,84.0 0.0,100.0 121.2,30.0" fill="color-mix(in srgb,var(--accent) 32%,var(--surface))" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/><polygon points="0.0,-56.0 121.2,14.0 0.0,84.0 -121.2,14.0" fill="var(--surface)" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/><polygon points="-95.3,11.0 0.0,66.0 0.0,69.0 -95.3,14.0" fill="color-mix(in srgb,var(--accent) 32%,var(--surface))" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/><polygon points="95.3,11.0 0.0,66.0 0.0,69.0 95.3,14.0" fill="color-mix(in srgb,var(--accent) 32%,var(--surface))" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/><polygon points="0.0,-44.0 95.3,11.0 0.0,66.0 -95.3,11.0" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/><g transform="matrix(0.866 .5 -0.866 .5 0 11)"><g transform="scale(0.27)" fill="none" stroke="var(--accent)" stroke-width="72" stroke-miterlimit="6"><path d="M18 191L122 64L47 -65M-18 -191L-122 -64L-47 65"/></g></g></svg>
+  </figure>
+</div></header>
+
+<div class="in">
+<div class="steps">
+  <div class="step"><i>1</i><p>Elige tu <b>curso</b> y abre la guía de la asignatura. Dentro de cada guía, la sección «Empieza aquí» sirve si partes de cero.</p></div>
+  <div class="step"><i>2</i><p>Sigue los temas en orden: <b>teoría, simuladores y vídeos</b>. Marca cada tema al terminarlo y verás tu progreso aquí.</p></div>
+  <div class="step"><i>3</i><p>Practica con los <b>exámenes resueltos</b> y la autoevaluación antes de presentarte.</p></div>
+</div>
+
+<div id="cont" class="cont" hidden>
+  <div class="tx"><span class="label">Continuar donde lo dejaste</span><b id="cont-t"></b><span id="cont-s"></span></div>
+  <a class="btn pri" id="cont-a" href="#">Seguir →</a>
+</div>
+<div id="fav" class="fav" hidden><span class="label">★ Mis asignaturas</span><div class="row" id="fav-row" style="margin-top:8px"></div></div>
+
+<h2 class="sec" id="cursos">Todas las asignaturas por curso</h2>
+<p class="sect-s">Despliega un curso o escribe para buscar: se abren solos los cursos con coincidencias. Pulsa ☆ en una tarjeta para fijar tus asignaturas.</p>
+<div class="bar" role="search">
+  <div class="search">
+    <input id="q" type="search" placeholder="Buscar asignatura, tema o recurso…  ( / )" aria-label="Buscar asignatura" aria-controls="list" autocomplete="off" enterkeyhint="search">
+    <button id="clr" type="button" aria-label="Borrar búsqueda" hidden>×</button>
+  </div>
+  <button class="chip" type="button" data-f="all" aria-pressed="true">Todas</button>
+  <button class="chip" type="button" data-f="ready" aria-pressed="false">Con guía</button>
+  <button class="chip" type="button" data-f="fav" aria-pressed="false">★ Favoritas</button>
+</div>
+<div class="chips2" role="group" aria-label="Filtrar por curso"><span class="label">Curso</span>
+  <button class="chip" type="button" data-c="0" aria-pressed="true">Todos</button><button class="chip" type="button" data-c="1" aria-pressed="false">1.º</button><button class="chip" type="button" data-c="2" aria-pressed="false">2.º</button><button class="chip" type="button" data-c="3" aria-pressed="false">3.º</button><button class="chip" type="button" data-c="4" aria-pressed="false">4.º</button>
+</div>
+<div id="res" role="status" aria-live="polite"></div>
+<div class="acc-tools"><button class="link" type="button" id="open-all">Desplegar todos los cursos</button><button class="link" type="button" id="close-all">Plegar todos</button></div>
+
+<section id="temas" class="temas" aria-label="Temas que coinciden" hidden><span class="label">Temas que coinciden</span><ul id="temas-ul"></ul></section>
+<main id="list" aria-busy="true"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><noscript><p class="empty">Activa JavaScript para ver el listado de asignaturas.</p></noscript></main>
+<p class="empty" id="empty" hidden>No hay ninguna asignatura que coincida con la búsqueda.</p>
+
+<section class="instalar" aria-labelledby="instalar-t">
+  <h2 id="instalar-t">Llévatela en el móvil</h2>
+  <p>Cada guía se instala como una aplicación: icono propio, pantalla completa y sin barra del
+     navegador. Una vez abierta, se lee <b>sin cobertura</b>, así que sirve en el metro o en un aula
+     sin wifi. No hay que pasar por ninguna tienda.</p>
+  <div class="pasos2">
+    <div class="step"><i>A</i><p><b>Android.</b> Abre la guía en Chrome, toca el menú de los tres
+      puntos y elige <b>«Instalar aplicación»</b> o <b>«Añadir a pantalla de inicio»</b>.</p></div>
+    <div class="step"><i>i</i><p><b>iPhone y iPad.</b> Abre la guía en Safari, toca
+      <b>Compartir</b> y elige <b>«Añadir a pantalla de inicio»</b>. Tiene que ser Safari; desde
+      Chrome en iPhone no sale la opción.</p></div>
+  </div>
+  <p class="nota-inst">Instala esta portada para tenerlas todas a mano, o cada asignatura por
+     separado si prefieres un icono por materia. El aspecto que elijas —clásico o minimalista— se
+     mantiene también dentro de la aplicación.</p>
+</section>
+
+<footer>
+  <p>Proyecto personal de estudio, hecho por un estudiante y sin ánimo de lucro. No es una página oficial ni está afiliada, revisada o respaldada por la universidad ni por la Escuela, y no sustituye a la documentación de las asignaturas. Los vídeos enlazados son material externo de otros autores. Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time>.</p>
+  <p>La lista de asignaturas es orientativa: consulta el plan de estudios vigente en la web de la Escuela.</p>
+</footer>
+</div>
+<button id="up" type="button" aria-label="Volver arriba">↑</button>
+
+<script>
+/* Para añadir una guía nueva: pon su dirección en "url" y, si quieres, una descripción en "d". */
+const CURSOS = [
+  {n:1, nombre:'Primer curso', color:'var(--c1)', asig:[
+    {t:'Matemáticas I', cu:1, url:'matematicas-i/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Complejos, matrices, espacios vectoriales, aplicaciones lineales, diagonalización, euclídeo, cálculo de una y varias variables, integrales y EDO. Figuras interactivas y exámenes 2011-2022 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Matemáticas II', cu:2, url:'matematicas-ii/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Integral de Riemann e impropias, volúmenes de revolución, límites y continuidad en varias variables, diferenciabilidad y extremos, integral múltiple y ecuaciones diferenciales. 12 figuras interactivas y el parcial de 2021 resuelto. Ampliada: cada tema con explicación desde cero y cuatro ejercicios resueltos paso a paso.'},{t:'Física I', cu:1, url:'fisica-i/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario', 'Autoevaluación'],
+     d:'Vectores, cinemática, dinámica, energía, sólido rígido, fluidos y termodinámica. Simuladores interactivos, problemas tipo resueltos y autoevaluación. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Física II', cu:2, url:'fisica-ii/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Electrostática, condensadores, continua, campo magnético, inducción, materia magnética, alterna y ondas. 9 figuras interactivas, hojas oficiales con resultado y el examen 2024 resuelto. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Química general', cu:1, url:'quimica-general/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Estructura atómica, enlace, formulación, gases, estequiometría, termoquímica, equilibrio y fases. Figuras interactivas, las 52 preguntas teóricas de examen respondidas y problemas resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},
+    {t:'Informática aplicada', cu:1, url:'https://helionacon-ui.github.io/Inform-tica-Aplicada/', r:['Teoría', 'Simulador', 'Exámenes', 'Autoevaluación'],
+     d:'Arquitectura, binario e IEEE 754, programación en C (control, vectores, funciones y punteros), SO y SQL. Test de examen interactivo, lista cerrada de teoría respondida y 10 problemas resueltos en C.'},{t:'Expresión gráfica', cu:1, url:'https://helionacon-ui.github.io/Expresi-n-gr-fica/', r:['Teoría', 'Simulador'],
+     d:'Tangencias, cónicas, diédrico, isométrica, normalización, acotación, roscas, tolerancias y ajustes ISO, CAD y esquemas. Calculadora de ajustes, 14 figuras interactivas y exámenes 2005-2012 resueltos.'},{t:'Estadística aplicada', cu:2, url:'estadistica-aplicada/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Descriptiva, probabilidad y Bayes, variables aleatorias, teorema central del límite, intervalos de confianza, contrastes y p-valor, bondad de ajuste y regresión. 10 figuras interactivas con calculadora de tablas y exámenes resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},
+    {t:'Ciencia e ingeniería de materiales', cu:2, url:'https://helionacon-ui.github.io/Ciencia-e-ingenier-a-de-materiales/', r:['Teoría', 'Simulador', 'Exámenes'],
+     d:'Estructura cristalina, defectos y difusión, ensayos mecánicos, diagramas de fase y Fe-C, tratamientos térmicos, aceros, polímeros y compuestos, semiconductores, magnetismo y corrosión. 16 figuras interactivas, cuestiones oficiales respondidas y problemas resueltos.'},{t:'Análisis de circuitos', cu:2, url:'analisis-de-circuitos/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Redes de continua, teoremas (Thévenin, Norton, Millman, MTP), fasores, impedancia, potencia y fdp, transitorios y trifásica con Aarón. 10 figuras interactivas. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'}]},
+  {n:2, nombre:'Segundo curso', color:'var(--c2)', asig:[
+    {t:'Matemáticas III', cu:1, url:'matematicas-iii/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Variable compleja y transformadas: números complejos, holomorfía, teorema de los residuos, Laplace, Fourier y Z, series de Laurent y EDP por diferencias finitas. 7 figuras interactivas y los controles de 2021 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Fundamentos de electrónica industrial', cu:1, url:'electronica-industrial/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Diodos y modelos, rectificadores con filtro y rizado, zener, LED y LDR, transistores BJT y MOSFET y amplificadores operacionales. 6 figuras interactivas y los exámenes de diciembre de 2022 y enero de 2023 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Mecánica de máquinas', cu:1, url:'mecanica-de-maquinas/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Grados de libertad y Grashof, cinemática por vectores y CIR, dinámica y volante de inercia, vibraciones y aislamiento, engranajes y trenes, correas y cadenas, ejes y levas. 9 figuras interactivas y los parciales de 2021-2023 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},
+    {t:'Termodinámica aplicada', cu:1, url:'termodinamica-aplicada/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario', 'Prácticas', 'Autoevaluación'],
+     d:'Teoría desde cero, exámenes resueltos, simuladores y autoevaluación. Prácticas I1 e I2 con código y salida.'},{t:'Resistencia de materiales', cu:1, url:'resistencia-de-materiales/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Tensor de tensiones y círculo de Mohr, criterios de plasticidad, propiedades de la sección, leyes de esfuerzos, axil, flexión pura, simple, desviada y compuesta, deformaciones por fuerzas virtuales y dimensionado. 10 figuras interactivas y los exámenes 2021-2023 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Inglés técnico', cu:1, url:'ingles-tecnico/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Vocabulario de energía, materiales, fabricación y tecnología, inglés de electrónica, control y robótica, registro formal y académico, presentaciones y correo profesional. 12 ejercicios interactivos corregidos y las tareas del portafolio con modelo. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Mecánica de fluidos', cu:2, url:'mecanica-de-fluidos/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Propiedades y viscosidad, fluidostática y manometría, fuerzas hidrostáticas y flotación, cinemática, conservación de masa, impulso y energía, Navier-Stokes y flujo laminar, análisis dimensional y semejanza, flujo ideal y toberas. 10 figuras interactivas y los problemas de las colecciones oficiales resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},
+    {t:'Electrotecnia', cu:2, url:'electrotecnia/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Accionamientos y requerimientos mecánicos, circuitos magnéticos y transformadores, conversión electromecánica, máquinas de continua, vectores espaciales y campo giratorio, asíncronas, síncronas de imanes permanentes y reluctancia conmutada. 9 figuras interactivas y los problemas de examen de 2012-2022 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Diseño y simulación electrónica', cu:2, url:'dise-o-y-simulacion-electronica/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Flujo de diseño, fuentes lineales y rizado, reguladores zener, 78XX y LDO, cálculo térmico y disipadores, LTspice, esquemáticos y creación de componentes, SMD, filtros pasivos y activos, diseño de PCB y salida a fabricación. 12 figuras interactivas y los problemas de examen de 2013-2016 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Transmisión del calor', cu:2, url:'transmision-del-calor/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Conducción y ecuación general con k variable, resistencias térmicas y aletas, diferencias finitas, régimen transitorio y número de Biot, capa límite, convección forzada externa e interna, convección natural, radiación térmica e intercambiadores por LMTD y NTU. 13 figuras interactivas y los exámenes de 2019-2021 resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},
+    {t:'Regulación automática', cu:2, url:'regulacion-automatica/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Lazo abierto y cerrado, transformada de Laplace, modelado y linealización, diagramas de bloques, análisis temporal de primer y segundo orden, errores y coeficientes estáticos, criterio de Routh, lugar de las raíces y diseño de compensadores de adelanto y atraso. 11 figuras interactivas que simulan de verdad y el 1.er parcial de 2022/23 resuelto. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Organización y gestión de empresas', cu:2, url:'organizacion-gestion-empresas/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'La empresa y sus objetivos, el entorno y las cinco fuerzas, toma de decisiones con Laplace, Wald, maximax y Savage, productividad y punto muerto, VAN, TIR y payback, localización, pedido óptimo y gestión de stocks, control estadístico del proceso con Cp y Cpk, y redes PERT con camino crítico. 10 figuras interactivas que calculan de verdad y 8 problemas tipo resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'}]},
+  {n:3, nombre:'Tercer curso', color:'var(--c3)', asig:[
+    {t:'Control por computador', cu:1, url:'https://helionacon-ui.github.io/Control-por-computador-GIEIA/', r:['Teoría', 'Simulador'],
+     d:'Muestreo, transformada Z, estabilidad, Ragazzini y deadbeat. 24 simuladores y exámenes 2012–2026 resueltos.'},
+    {t:'Tecnología medioambiental', cu:1, url:'https://helionacon-ui.github.io/Tecnolog-a-Medioambiental/', r:['Teoría', 'Simulador', 'Exámenes'],
+     d:'Legislación UE, calidad y tratamiento del agua, dispersión y control de contaminantes. Problemas resueltos, banco de preguntas y simulador de examen.'},{t:'Electrónica digital', cu:1, url:'https://helionacon-ui.github.io/Electr-nica-digital/', r:['Teoría', 'Simulador', 'Prácticas'],
+     d:'Numeración, Boole, combinacional, biestables, autómatas y VHDL. Exámenes y hojas resueltos paso a paso, prácticas con simulador y simulacros.'},{t:'Informática para la automatización industrial', cu:1, url:'informatica-automatizacion-industrial/', obra:true, r:['Teoría', 'Simulador', 'Formulario'],
+     d:'La pirámide de la automatización, redes OSI y TCP/IP, buses PROFIBUS, PROFINET, MODBUS y CAN, PLC y firmware, SCADA y HMI con la ISA-101, OPC UA, C++ orientado a objetos, Qt con signal-slot, hilos y tiempo real, SOA, microservicios y MQTT, ROS2, MES y ERP, Industria 4.0 y ciberseguridad, e IA industrial. 15 temas con 133 cuestiones respondidas, 12 figuras interactivas y 10 problemas resueltos con código compilado.'},
+    {t:'Modelado y simulación de sistemas', cu:1, url:'https://helionacon-ui.github.io/Modelado-y-Simulaci-n-de-Sistemas/', r:['Teoría', 'Exámenes', 'Prácticas'],
+     d:'Modelado, identificación, métodos numéricos, análisis del error, prácticas y qué se pregunta en el examen (2023–2026).'},{t:'Electrónica analógica', cu:1, url:'electronica-analogica/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Amplificadores y decibelios, el operacional ideal y sus aplicaciones lineales, comparadores y disparadores de Schmitt, el AO real con GBW, slew rate, offset y CMRR, diagramas de Bode y filtros activos, cuadripolos y respuesta en frecuencia de amplificadores con transistores con el teorema de Miller. 10 figuras interactivas y 8 problemas resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Sistemas basados en microprocesador', cu:2, url:'sistemas-microprocesador/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'El PIC16F84A en ensamblador: arquitectura y bancos de memoria, las 35 instrucciones, operaciones aritméticas y máscaras, retardos por cuenta de ciclos, el temporizador TMR0 y su preescalador, puertas de E/S y límites de corriente, displays de siete segmentos y teclados, interrupciones y memoria EEPROM. 10 figuras interactivas y 8 ejercicios de examen resueltos con el código completo. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},
+    {t:'Programación de sistemas en tiempo real', cu:2, url:'programacion-tiempo-real/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'C++ moderno y la STL, clases, herencia y polimorfismo, hilos, mutex y variables de condición, el planificador del sistema operativo, planificación en tiempo real con RM, DM y EDF, ejecutivo cíclico, tiempos de respuesta con techo de prioridad, lógica difusa y kNN. 12 figuras interactivas y 8 ejercicios resueltos con código completo. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Sistemas robotizados', cu:2, url:'sistemas-robotizados/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario', 'Prácticas', 'Autoevaluación'],
+     d:'El robot industrial y su volumen de trabajo, matrices de rotación y transformación homogénea, cuaternios, Denavit-Hartenberg, cinemática inversa con todas las soluciones, jacobiana y singularidades, estática, trayectorias con splines y programación en RAPID. 12 figuras interactivas que calculan de verdad y 8 problemas tipo resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},{t:'Automatización industrial', cu:2, url:'automatizacion-industrial/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Neumática y electroneumática con FluidSim, válvulas n/m y fuerzas del cilindro, relés, enclavamientos y temporizadores, circuitos de mando y potencia, protecciones y pérdida de fase, arranque estrella-triángulo e inversión de giro, GRAFCET con alternativas, paralelos y contadores, y el PLC S7-1200 con la traducción a diagrama de contactos. 10 figuras interactivas y 8 problemas resueltos. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'},
+    {t:'Ingeniería de control', cu:1, url:'https://helionacon-ui.github.io/Ingenieria-de-control/', r:['Teoría'],
+     d:'Bode, Nyquist, márgenes de fase y ganancia, PID y compensadores de adelanto y retardo. Exámenes resueltos y simulacro.'},
+    {t:'Ingeniería de los sistemas de producción', cu:2, url:'sistemas-produccion/', r:['Teoría', 'Simulador', 'Exámenes', 'Formulario'],
+     d:'Los flujos de un proceso de fabricación, deformación plástica y temperaturas de restauración y recristalización, curvas de tensión-deformación reales y punto de inestabilidad, tensor de tensiones y criterio de Von Mises, forja y recalcado, laminación, extrusión y trefilado, conformado de chapa, fundición, soldadura y programación de control numérico. 10 figuras interactivas y 8 problemas resueltos con los parciales de 2020. Ampliada: cada tema con explicación desde cero y tres ejercicios resueltos paso a paso.'}]},
+  {n:4, nombre:'Cuarto curso', color:'var(--c4)', asig:[
+    {t:'Proyectos de ingeniería', cu:1},{t:'Electrónica de potencia', cu:1},{t:'Instrumentación electrónica', cu:1},
+    {t:'Optativas', cu:2},{t:'Trabajo fin de grado', cu:2}]}
+];
+/* temas por guía (para el progreso): clave de localStorage → [nombre, dirección, nº de temas] */
+const PROG = {"mates1-progreso": ["Matemáticas I", "https://helionacon-ui.github.io/GIEIA-UPCT/matematicas-i/", 13], "matematicas2-progreso": ["Matemáticas II", "https://helionacon-ui.github.io/GIEIA-UPCT/matematicas-ii/", 5], "fisica1-progreso": ["Física I", "https://helionacon-ui.github.io/GIEIA-UPCT/fisica-i/", 11], "fisica2-progreso": ["Física II", "https://helionacon-ui.github.io/GIEIA-UPCT/fisica-ii/", 9], "quimica-progreso": ["Química general", "https://helionacon-ui.github.io/GIEIA-UPCT/quimica-general/", 11], "informatica-progreso": ["Informática aplicada", "https://helionacon-ui.github.io/Inform-tica-Aplicada/", 9], "eg-progreso": ["Expresión gráfica", "https://helionacon-ui.github.io/Expresi-n-gr-fica/", 14], "estadistica-progreso": ["Estadística aplicada", "https://helionacon-ui.github.io/GIEIA-UPCT/estadistica-aplicada/", 8], "materiales-progreso": ["Ciencia e ingeniería de materiales", "https://helionacon-ui.github.io/Ciencia-e-ingenier-a-de-materiales/", 16], "circuitos-progreso": ["Análisis de circuitos", "https://helionacon-ui.github.io/GIEIA-UPCT/analisis-de-circuitos/", 10], "matematicas3-progreso": ["Matemáticas III", "https://helionacon-ui.github.io/GIEIA-UPCT/matematicas-iii/", 6], "fei-progreso": ["Fundamentos de electrónica industrial", "https://helionacon-ui.github.io/GIEIA-UPCT/electronica-industrial/", 5], "mecmaq-progreso": ["Mecánica de máquinas", "https://helionacon-ui.github.io/GIEIA-UPCT/mecanica-de-maquinas/", 8], "resmat-progreso": ["Resistencia de materiales", "https://helionacon-ui.github.io/GIEIA-UPCT/resistencia-de-materiales/", 10], "ingles-tecnico-progreso": ["Inglés técnico", "https://helionacon-ui.github.io/GIEIA-UPCT/ingles-tecnico/", 10], "fluidos-progreso": ["Mecánica de fluidos", "https://helionacon-ui.github.io/GIEIA-UPCT/mecanica-de-fluidos/", 10], "electrotecnia-progreso": ["Electrotecnia", "https://helionacon-ui.github.io/GIEIA-UPCT/electrotecnia/", 8], "dse-progreso": ["Diseño y simulación electrónica", "https://helionacon-ui.github.io/GIEIA-UPCT/dise-o-y-simulacion-electronica/", 10], "transmision-calor-progreso": ["Transmisión del calor", "https://helionacon-ui.github.io/GIEIA-UPCT/transmision-del-calor/", 11], "regulacion-automatica-progreso": ["Regulación automática", "https://helionacon-ui.github.io/GIEIA-UPCT/regulacion-automatica/", 9], "oge-progreso": ["Organización y gestión de empresas", "https://helionacon-ui.github.io/GIEIA-UPCT/organizacion-gestion-empresas/", 8], "analogica-progreso": ["Electrónica analógica", "https://helionacon-ui.github.io/GIEIA-UPCT/electronica-analogica/", 8], "micro-progreso": ["Sistemas basados en microprocesador", "https://helionacon-ui.github.io/GIEIA-UPCT/sistemas-microprocesador/", 9], "pstr-progreso": ["Programación de sistemas en tiempo real", "https://helionacon-ui.github.io/GIEIA-UPCT/programacion-tiempo-real/", 10], "robotizados-progreso": ["Sistemas robotizados", "https://helionacon-ui.github.io/GIEIA-UPCT/sistemas-robotizados/", 10], "automatizacion-progreso": ["Automatización industrial", "https://helionacon-ui.github.io/GIEIA-UPCT/automatizacion-industrial/", 10], "produccion-progreso": ["Ingeniería de los sistemas de producción", "https://helionacon-ui.github.io/GIEIA-UPCT/sistemas-produccion/", 10], "infautom-progreso": ["Informática para la automatización industrial", "https://helionacon-ui.github.io/GIEIA-UPCT/informatica-automatizacion-industrial/", 15]};
+
+const $ = s => document.querySelector(s);
+const list = $('#list'), q = $('#q'), empty = $('#empty'), clr = $('#clr'), resEl = $('#res');
+let filtro = 'all', cursoSel = 0;
+
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+/* Búsqueda de temas dentro de las guías: busqueda.json lo genera scripts/build-busqueda.js y se carga en la primera búsqueda */
+let TEMAS = null, temasP = null;
+function cargarTemas(){
+  if (!temasP) temasP = fetch('busqueda.json').then(r => r.ok ? r.json() : []).catch(() => []).then(d => {
+    TEMAS = d.flatMap(g => g.t.map(t => ({ g, n: t.n, f: t.f, h: norm(t.n + ' ' + g.n) })));
+    return TEMAS;
+  });
+  return temasP;
+}
+function renderTemas(toks){
+  const box = $('#temas'), ul = $('#temas-ul');
+  ul.replaceChildren();
+  if (!toks.length || !TEMAS){ box.hidden = true; return; }
+  const hits = TEMAS.filter(t => toks.every(k => t.h.includes(k)));
+  box.hidden = !hits.length;
+  hits.slice(0, 40).forEach(t => {
+    const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('span');
+    a.href = t.g.u + t.f; a.textContent = t.n; s.textContent = ' · ' + t.g.n;
+    li.append(a, s); ul.append(li);
+  });
+}
+function mono(t){ const w=t.replace(/\b(de|del|la|las|los|y|e|en|para|por|a)\b/gi,'').split(/\s+/).filter(Boolean); const r=(w[0]||'')[0]+((w[1]||'')[0]||''); return /\b(I{1,3})$/.test(t)? (w[0][0]+t.match(/(I{1,3})$/)[1]).slice(0,3) : r.toUpperCase(); }
+const cap = (tag, cls, txt) => { const e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; };
+const slug = u => { try{ return new URL(u, location.href).pathname.split('/').filter(Boolean).pop().toLowerCase(); }catch(e){ return String(u).split('/').filter(Boolean).pop().toLowerCase(); } };
+const href = a => a.url;
+
+/* texto de búsqueda precalculado (título + descripción + recursos + curso) */
+for (const c of CURSOS) for (const a of c.asig) a._h = norm([a.t, a.d||'', (a.r||[]).join(' '), c.nombre, c.n+'º curso'].join(' '));
+
+/* progreso guardado por cada guía en este navegador (mismo origen en GitHub Pages) */
+const PBY = {}; for (const k in PROG) PBY[slug(PROG[k][1])] = [k, PROG[k][2]];
+function prog(a){
+  if(!a.url) return null; const p = PBY[slug(a.url)]; if(!p) return null;
+  let saved = {}; try{ saved = JSON.parse(localStorage.getItem(p[0])||'{}'); }catch(e){}
+  let n = 0; for (const id in saved) if (saved[id]===true) n++;
+  return [Math.min(n,p[1]), p[1]];
+}
+/* favoritas */
+let favs = new Set(); try{ JSON.parse(localStorage.getItem('hub-fav')||'[]').forEach(t=>favs.add(t)); }catch(e){}
+const saveFavs = () => { try{ localStorage.setItem('hub-fav', JSON.stringify([...favs])); }catch(e){} };
+
+/* resalta los términos sin innerHTML y sin romper tildes */
+function hl(el, text, toks){
+  if (!toks.length){ el.textContent = text; return el; }
+  let ns = '', map = [];
+  for (let i=0;i<text.length;i++){ const n = norm(text[i]); for (const ch of n){ ns += ch; map.push(i); } }
+  const rg = [];
+  for (const t of toks){ for (let p=ns.indexOf(t); p>=0; p=ns.indexOf(t,p+t.length)) rg.push([map[p], map[p+t.length-1]+1]); }
+  if (!rg.length){ el.textContent = text; return el; }
+  rg.sort((a,b)=>a[0]-b[0]);
+  const m = [rg[0]];
+  for (const r of rg.slice(1)){ const l=m[m.length-1]; r[0]<=l[1] ? l[1]=Math.max(l[1],r[1]) : m.push(r); }
+  let i = 0;
+  for (const [a,b] of m){ if (a>i) el.append(text.slice(i,a)); el.append(cap('mark',null,text.slice(a,b))); i=b; }
+  if (i<text.length) el.append(text.slice(i));
+  return el;
+}
+
+const abiertos = new Set();
+try { JSON.parse(localStorage.getItem('hub-open')||'null')?.forEach(n=>abiertos.add(n)); } catch(e) {}
+const guardar = () => { try { localStorage.setItem('hub-open', JSON.stringify([...abiertos])); } catch(e) {} };
+
+const ICONS = {"informatica-automatizacion-industrial": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><polygon points=\"0,-84 26,-52 -26,-52\" fill=\"none\" stroke=\"var(--c5)\" stroke-width=\"2.5\"/><polygon points=\"-30,-46 30,-46 54,-16 -54,-16\" fill=\"none\" stroke=\"var(--c4)\" stroke-width=\"2.5\"/><polygon points=\"-58,-10 58,-10 82,20 -82,20\" fill=\"none\" stroke=\"var(--c3)\" stroke-width=\"2.5\"/><polygon points=\"-86,26 86,26 110,56 -110,56\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><text fill=\"var(--muted)\" font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" text-anchor=\"middle\" x=\"0\" y=\"-28\">MES</text><text fill=\"var(--muted)\" font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" text-anchor=\"middle\" x=\"0\" y=\"9\">SCADA</text><text fill=\"var(--muted)\" font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" text-anchor=\"middle\" x=\"0\" y=\"45\">PLC</text><text fill=\"var(--muted)\" font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" text-anchor=\"middle\" x=\"0\" y=\"-98\">ERP</text><text fill=\"var(--muted)\" font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" text-anchor=\"middle\" x=\"0\" y=\"78\">sensores &#183; actuadores</text><text fill=\"var(--muted)\" font-family=\"IBM Plex Mono, monospace\" font-size=\"10\" text-anchor=\"middle\" x=\"0\" y=\"100\">OSI &#183; TCP/IP &#183; PROFINET &#183; MODBUS</text></svg>", "matematicas-i": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"-116\" x2=\"116\" y1=\"0\" y2=\"0\"></line><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"0\" x2=\"0\" y1=\"-116\" y2=\"116\"></line><g stroke=\"var(--line)\" stroke-width=\"1\"><line x1=\"-100\" y1=\"-60\" x2=\"100\" y2=\"40\"/><line x1=\"-100\" y1=\"-90\" x2=\"100\" y2=\"10\"/><line x1=\"-100\" y1=\"-30\" x2=\"100\" y2=\"70\"/><line x1=\"-70\" y1=\"-110\" x2=\"-20\" y2=\"110\"/><line x1=\"-30\" y1=\"-110\" x2=\"20\" y2=\"110\"/><line x1=\"10\" y1=\"-110\" x2=\"60\" y2=\"110\"/></g><line x1=\"0\" y1=\"0\" x2=\"60\" y2=\"-30\" stroke=\"var(--accent)\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"-30\" r=\"5\" fill=\"var(--accent)\"/><line x1=\"0\" y1=\"0\" x2=\"20\" y2=\"80\" stroke=\"var(--warn)\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"80\" r=\"5\" fill=\"var(--warn)\"/><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-70\" r=\"6\" fill=\"var(--accent)\" fill-opacity=\".6\"></circle></g><circle r=\"70\" fill=\"none\" stroke=\"var(--accent)\" stroke-opacity=\".35\" stroke-width=\"2\" stroke-dasharray=\"4 4\"></circle></svg>", "matematicas-ii": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><path d=\"M -90 60 C -40 60 -30 -70 20 -70 C 60 -70 70 -20 90 -20\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path><line stroke=\"var(--line)\" stroke-width=\"2\" x1=\"-100\" x2=\"100\" y1=\"60\" y2=\"60\"></line><g fill=\"var(--accent)\" opacity=\"0.2\"><rect height=\"64\" width=\"22\" x=\"-70\" y=\"-4\"></rect><rect height=\"92\" width=\"22\" x=\"-46\" y=\"-32\"></rect><rect height=\"118\" width=\"22\" x=\"-22\" y=\"-58\"></rect><rect height=\"128\" width=\"22\" x=\"2\" y=\"-68\"></rect><rect height=\"112\" width=\"22\" x=\"26\" y=\"-52\"></rect><rect height=\"86\" width=\"22\" x=\"50\" y=\"-26\"></rect></g><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-98\" fill=\"var(--accent)\" r=\"5\"></circle></g></svg>", "fisica-i": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"-116\" x2=\"116\" y1=\"0\" y2=\"0\"></line><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"0\" x2=\"0\" y1=\"-116\" y2=\"116\"></line><path d=\"M-100 60 Q0 -140 100 60\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\" stroke-dasharray=\"4 4\"></path><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-40\" r=\"7\" fill=\"var(--warn)\"></circle></g><circle r=\"80\" fill=\"none\" stroke=\"var(--accent)\" stroke-opacity=\".35\" stroke-width=\"2\"></circle></svg>", "fisica-ii": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-70\" r=\"7\" fill=\"var(--warn)\"></circle></g><circle cx=\"0\" cy=\"0\" r=\"70\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\" stroke-dasharray=\"4 5\"></circle><circle cx=\"0\" cy=\"0\" r=\"12\" fill=\"var(--accent)\" fill-opacity=\".9\"></circle><path d=\"M -95 55 q 12 -28 24 0 q 12 28 24 0 q 12 -28 24 0 q 12 28 24 0 q 12 -28 24 0\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></path></svg>", "quimica-general": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><circle r=\"10\" fill=\"var(--accent)\"></circle><ellipse rx=\"100\" ry=\"38\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\"></ellipse><ellipse rx=\"100\" ry=\"38\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\" transform=\"rotate(60)\"></ellipse><ellipse rx=\"100\" ry=\"38\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\" transform=\"rotate(-60)\"></ellipse><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"100\" cy=\"0\" r=\"6\" fill=\"var(--warn)\"></circle></g><circle cx=\"-50\" cy=\"33\" r=\"6\" fill=\"var(--accent)\" fill-opacity=\".6\"></circle><circle cx=\"-50\" cy=\"-33\" r=\"6\" fill=\"var(--accent)\" fill-opacity=\".6\"></circle></svg>", "inform-tica-aplicada": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-100\" y=\"-80\" width=\"200\" height=\"140\" rx=\"10\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"></rect><rect x=\"-100\" y=\"-80\" width=\"200\" height=\"26\" rx=\"10\" fill=\"var(--accent)\" fill-opacity=\".15\"></rect><circle cx=\"-86\" cy=\"-67\" r=\"4\" fill=\"var(--accent)\"></circle><circle cx=\"-72\" cy=\"-67\" r=\"4\" fill=\"var(--warn)\"></circle><g class=\"orbit\" style=\"transform-origin:0 0\"><rect x=\"76\" y=\"-6\" width=\"12\" height=\"12\" fill=\"var(--warn)\"></rect></g></svg>", "expresi-n-gr-fica": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><g stroke=\"var(--line)\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M -100 60 L 100 60\"></path><path d=\"M -60 -90 L -60 60 M 20 -90 L 20 60\"></path></g><g stroke=\"var(--accent)\" stroke-width=\"2.5\" fill=\"none\"><path d=\"M -95 50 L -75 50 L -75 10 L -45 10 L -45 50 L -25 50 L -25 -40 L -95 -40 Z\"></path><ellipse cx=\"-60\" cy=\"-15\" rx=\"16\" ry=\"9\"></ellipse></g><g stroke=\"var(--warn)\" stroke-width=\"2\" fill=\"none\"><path d=\"M 35 50 L 95 50 L 95 -10 L 65 -40 L 35 -10 Z\"></path><path d=\"M 35 -10 L 95 -10 M 65 -40 L 65 50\" stroke-dasharray=\"5 4\"></path></g><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-104\" r=\"5\" fill=\"var(--accent)\"></circle></g></svg>", "estadistica-aplicada": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><path d=\"M -100 40 C -60 40 -45 -60 0 -60 C 45 -60 60 40 100 40\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path><line stroke=\"var(--line)\" stroke-width=\"2\" x1=\"-105\" x2=\"105\" y1=\"40\" y2=\"40\"></line><line stroke=\"var(--warn)\" stroke-dasharray=\"5 4\" stroke-width=\"2\" x1=\"0\" x2=\"0\" y1=\"40\" y2=\"-62\"></line><g fill=\"var(--accent)\" opacity=\"0.18\"><path d=\"M 36 40 C 52 36 70 40 100 40 L 100 40 Z\"></path></g><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-96\" fill=\"var(--accent)\" r=\"5\"></circle></g></svg>", "ciencia-e-ingenier-a-de-materiales": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect fill=\"none\" height=\"120\" rx=\"3\" stroke=\"var(--line)\" stroke-width=\"2\" width=\"120\" x=\"-60\" y=\"-60\"></rect><g fill=\"var(--accent)\"><circle cx=\"-60\" cy=\"-60\" r=\"9\"></circle><circle cx=\"60\" cy=\"-60\" r=\"9\"></circle><circle cx=\"-60\" cy=\"60\" r=\"9\"></circle><circle cx=\"60\" cy=\"60\" r=\"9\"></circle></g><circle cx=\"0\" cy=\"0\" fill=\"var(--warn)\" r=\"9\"></circle><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"-60\" x2=\"60\" y1=\"-60\" y2=\"60\"></line><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"60\" x2=\"-60\" y1=\"-60\" y2=\"60\"></line><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-96\" fill=\"var(--accent)\" r=\"5\"></circle></g></svg>", "analisis-de-circuitos": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-90\" y=\"-60\" width=\"180\" height=\"120\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\" rx=\"4\"></rect><rect x=\"-26\" y=\"-68\" width=\"52\" height=\"16\" fill=\"var(--bg)\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><circle cx=\"-90\" cy=\"0\" r=\"14\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></circle><line x1=\"-99\" y1=\"0\" x2=\"-81\" y2=\"0\" stroke=\"var(--accent)\" stroke-width=\"2\"></line><line x1=\"-90\" y1=\"-9\" x2=\"-90\" y2=\"9\" stroke=\"var(--accent)\" stroke-width=\"2\"></line><rect x=\"64\" y=\"-26\" width=\"16\" height=\"52\" fill=\"var(--bg)\" stroke=\"var(--warn)\" stroke-width=\"2.5\"></rect><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-86\" r=\"6\" fill=\"var(--warn)\"></circle></g></svg>", "matematicas-iii": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><circle cx=\"0\" cy=\"0\" fill=\"none\" r=\"70\" stroke=\"var(--line)\" stroke-width=\"2\"></circle><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"-100\" x2=\"100\" y1=\"0\" y2=\"0\"></line><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"0\" x2=\"0\" y1=\"-100\" y2=\"100\"></line><g fill=\"var(--accent)\"><circle cx=\"70\" cy=\"0\" r=\"6\"></circle><circle cx=\"0\" cy=\"-70\" r=\"6\"></circle><circle cx=\"-70\" cy=\"0\" r=\"6\"></circle><circle cx=\"0\" cy=\"70\" r=\"6\"></circle></g><g stroke=\"var(--warn)\" stroke-width=\"2.5\"><line x1=\"26\" x2=\"40\" y1=\"-40\" y2=\"-26\"></line><line x1=\"26\" x2=\"40\" y1=\"-26\" y2=\"-40\"></line><line x1=\"-40\" x2=\"-26\" y1=\"26\" y2=\"40\"></line><line x1=\"-40\" x2=\"-26\" y1=\"40\" y2=\"26\"></line></g><g class=\"orbit\" style=\"transform-origin:0 0\"><circle cx=\"0\" cy=\"-96\" fill=\"var(--accent)\" r=\"5\"></circle></g></svg>", "electronica-industrial": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-100\" y=\"-70\" width=\"200\" height=\"140\" rx=\"10\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"></rect><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"-100\" x2=\"-60\" y1=\"-30\" y2=\"-30\"></line><g fill=\"var(--accent)\"><polygon points=\"-60,-45 -60,-15 -30,-30\"></polygon></g><line stroke=\"var(--accent)\" stroke-width=\"3\" x1=\"-30\" x2=\"-30\" y1=\"-48\" y2=\"-12\"></line><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"-30\" x2=\"20\" y1=\"-30\" y2=\"-30\"></line><g fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2.5\"><polyline points=\"20,-30 40,-30 40,-55 70,-30 40,-5 40,-30\"></polyline></g><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"70\" x2=\"95\" y1=\"-30\" y2=\"-30\"></line><g stroke=\"var(--accent)\" stroke-width=\"2.5\" fill=\"none\"><line x1=\"-70\" x2=\"-40\" y1=\"40\" y2=\"40\"></line><line x1=\"-40\" x2=\"-40\" y1=\"20\" y2=\"60\"></line><line x1=\"-40\" x2=\"-10\" y1=\"28\" y2=\"14\"></line><line x1=\"-40\" x2=\"-10\" y1=\"52\" y2=\"66\"></line><line x1=\"-10\" x2=\"-10\" y1=\"0\" y2=\"14\"></line><line x1=\"-10\" x2=\"-10\" y1=\"66\" y2=\"80\"></line></g></svg>", "mecanica-de-maquinas": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><circle cx=\"-70\" cy=\"40\" r=\"7\" fill=\"var(--accent)\"></circle><circle cx=\"70\" cy=\"40\" r=\"7\" fill=\"var(--accent)\"></circle><line x1=\"-70\" y1=\"40\" x2=\"-20\" y2=\"-50\" stroke=\"var(--accent)\" stroke-width=\"5\"></line><line x1=\"-20\" y1=\"-50\" x2=\"40\" y2=\"-20\" stroke=\"var(--warn)\" stroke-width=\"5\"></line><line x1=\"40\" y1=\"-20\" x2=\"70\" y2=\"40\" stroke=\"var(--accent)\" stroke-width=\"5\"></line><line x1=\"-70\" y1=\"40\" x2=\"70\" y2=\"40\" stroke=\"var(--line)\" stroke-width=\"2\" stroke-dasharray=\"6 4\"></line><circle cx=\"-20\" cy=\"-50\" r=\"5\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2.5\"></circle><circle cx=\"40\" cy=\"-20\" r=\"5\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2.5\"></circle><g class=\"orbit\" style=\"transform-origin:-70px 40px\"><circle cx=\"-20\" cy=\"-50\" r=\"3\" fill=\"var(--accent)\"></circle></g></svg>", "termodinamica-aplicada": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><line x1=\"-100\" y1=\"-104\" x2=\"-100\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"1.5\"></line><line x1=\"-100\" y1=\"100\" x2=\"104\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"1.5\"></line><path d=\"M-62 56L-62 -22Q-10 -78 56 -30L56 56Q-4 22 -62 56Z\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path><circle cx=\"-62\" cy=\"-22\" r=\"7\" fill=\"var(--warn)\"></circle><circle cx=\"56\" cy=\"56\" r=\"7\" fill=\"var(--warn)\"></circle></svg>", "resistencia-de-materiales": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><circle cx=\"0\" cy=\"0\" r=\"70\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></circle><line x1=\"-100\" y1=\"0\" x2=\"100\" y2=\"0\" stroke=\"var(--line)\" stroke-width=\"1.5\"></line><line x1=\"0\" y1=\"-95\" x2=\"0\" y2=\"95\" stroke=\"var(--line)\" stroke-width=\"1.5\"></line><circle cx=\"70\" cy=\"0\" r=\"6\" fill=\"var(--accent)\"></circle><circle cx=\"-70\" cy=\"0\" r=\"6\" fill=\"var(--accent)\"></circle><circle cx=\"35\" cy=\"-60\" r=\"6\" fill=\"var(--warn)\"></circle><line x1=\"0\" y1=\"0\" x2=\"35\" y2=\"-60\" stroke=\"var(--warn)\" stroke-width=\"2\"></line></svg>", "ingles-tecnico": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-92\" y=\"-66\" width=\"184\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"></rect><line x1=\"-70\" y1=\"-36\" x2=\"48\" y2=\"-36\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><line x1=\"-70\" y1=\"-12\" x2=\"68\" y2=\"-12\" stroke=\"var(--line)\" stroke-width=\"3\"></line><line x1=\"-70\" y1=\"12\" x2=\"20\" y2=\"12\" stroke=\"var(--line)\" stroke-width=\"3\"></line><line x1=\"-70\" y1=\"34\" x2=\"58\" y2=\"34\" stroke=\"var(--warn)\" stroke-width=\"3\"></line><circle cx=\"62\" cy=\"76\" r=\"18\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></circle><path d=\"M 56 70 l 6 8 l 12 -16\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path></svg>", "mecanica-de-fluidos": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><path d=\"M -100 -40 C -40 -40, -40 10, 0 10 C 40 10, 60 -20, 100 -20\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></path><path d=\"M -100 0 C -40 0, -30 40, 0 40 C 40 40, 60 16, 100 16\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2\" opacity=\"0.7\"></path><path d=\"M -100 -80 C -40 -80, -50 -30, 0 -30 C 40 -30, 60 -52, 100 -52\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2\" opacity=\"0.7\"></path><path d=\"M -70 60 L 10 60 L 34 86 L -46 86 Z\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2\"></path><circle cx=\"0\" cy=\"10\" r=\"5\" fill=\"var(--warn)\"></circle></svg>", "electrotecnia": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><circle cx=\"0\" cy=\"0\" r=\"78\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\"></circle><circle cx=\"0\" cy=\"0\" r=\"52\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></circle><line x1=\"0\" y1=\"0\" x2=\"74\" y2=\"0\" stroke=\"var(--line)\" stroke-width=\"1.2\"></line><line x1=\"0\" y1=\"0\" x2=\"-37\" y2=\"-64\" stroke=\"var(--line)\" stroke-width=\"1.2\"></line><line x1=\"0\" y1=\"0\" x2=\"-37\" y2=\"64\" stroke=\"var(--line)\" stroke-width=\"1.2\"></line><line x1=\"0\" y1=\"0\" x2=\"45\" y2=\"-26\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><circle cx=\"45\" cy=\"-26\" r=\"5\" fill=\"var(--accent)\"></circle><path d=\"M 30 -17 A 35 35 0 0 1 10 -33\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2\"></path></svg>", "dise-o-y-simulacion-electronica": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-96\" y=\"-72\" width=\"192\" height=\"144\" rx=\"8\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"></rect><path d=\"M -78 -48 h 44 v 30 h 52 v -24 h 40\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"4\" stroke-linecap=\"round\"></path><path d=\"M -78 20 h 30 v 28 h 60 v -20 h 46\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"4\" stroke-linecap=\"round\"></path><rect x=\"-26\" y=\"-14\" width=\"34\" height=\"22\" rx=\"3\" fill=\"none\" stroke=\"var(--fg)\" stroke-width=\"2.5\"></rect><circle cx=\"-78\" cy=\"-48\" r=\"4.5\" fill=\"var(--accent)\"></circle><circle cx=\"58\" cy=\"-42\" r=\"4.5\" fill=\"var(--accent)\"></circle><circle cx=\"-78\" cy=\"20\" r=\"4.5\" fill=\"var(--warn)\"></circle><circle cx=\"58\" cy=\"28\" r=\"4.5\" fill=\"var(--warn)\"></circle><circle cx=\"24\" cy=\"-18\" r=\"3.5\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1.8\"></circle><circle cx=\"-40\" cy=\"48\" r=\"3.5\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1.8\"></circle></svg>", "transmision-del-calor": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-96\" y=\"-66\" width=\"40\" height=\"132\" rx=\"3\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"></rect><path d=\"M -56 -40 q 30 -14 58 0 q 28 14 54 0\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3.5\" stroke-linecap=\"round\"></path><path d=\"M -56 0 q 30 -14 58 0 q 28 14 54 0\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3.5\" stroke-linecap=\"round\" opacity=\".7\"></path><path d=\"M -56 40 q 30 -14 58 0 q 28 14 54 0\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3.5\" stroke-linecap=\"round\" opacity=\".45\"></path><line x1=\"-88\" y1=\"-46\" x2=\"-88\" y2=\"46\" stroke=\"var(--warn)\" stroke-width=\"4\" stroke-linecap=\"round\"></line><circle cx=\"-76\" cy=\"-30\" r=\"4\" fill=\"var(--warn)\"></circle><circle cx=\"-76\" cy=\"10\" r=\"4\" fill=\"var(--warn)\" opacity=\".6\"></circle></svg>", "regulacion-automatica": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><circle cx=\"-72\" cy=\"0\" r=\"13\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2\"></circle><rect x=\"-36\" y=\"-18\" width=\"48\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><rect x=\"34\" y=\"-18\" width=\"48\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2.5\"></rect><line x1=\"-100\" y1=\"0\" x2=\"-85\" y2=\"0\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><line x1=\"-59\" y1=\"0\" x2=\"-36\" y2=\"0\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><line x1=\"12\" y1=\"0\" x2=\"34\" y2=\"0\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><line x1=\"82\" y1=\"0\" x2=\"104\" y2=\"0\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><path d=\"M 94 0 L 94 48 L -72 48 L -72 13\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"2\"></path><circle cx=\"94\" cy=\"0\" r=\"3\" fill=\"var(--muted)\"></circle><path d=\"M -92 -74 q 28 -26 50 10 q 20 26 44 -2 q 16 -18 36 -4\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\" stroke-linecap=\"round\"></path><line x1=\"-96\" y1=\"-50\" x2=\"92\" y2=\"-50\" stroke=\"var(--line)\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"></line></svg>", "organizacion-gestion-empresas": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-96\" y=\"-18\" width=\"30\" height=\"76\" rx=\"3\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2.5\"></rect><rect x=\"-52\" y=\"-54\" width=\"30\" height=\"112\" rx=\"3\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><rect x=\"-8\" y=\"-86\" width=\"30\" height=\"144\" rx=\"3\" fill=\"var(--accent)\" fill-opacity=\"0.18\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><rect x=\"36\" y=\"-40\" width=\"30\" height=\"98\" rx=\"3\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"2.5\"></rect><line x1=\"-104\" y1=\"58\" x2=\"78\" y2=\"58\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><path d=\"M -96 30 L -52 6 L -8 -36 L 36 -20 L 76 -62\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"76\" cy=\"-62\" r=\"4.5\" fill=\"var(--warn)\"></circle></svg>", "control-por-computador-gieia": "<svg aria-hidden=\"true\" viewbox=\"-120 -120 240 240\"><defs><radialgradient cx=\"50%\" cy=\"50%\" id=\"zg\" r=\"50%\"><stop offset=\"0%\" stop-color=\"var(--accent)\" stop-opacity=\".28\"></stop><stop offset=\"100%\" stop-color=\"var(--accent)\" stop-opacity=\".06\"></stop></radialgradient></defs><circle fill=\"var(--warn)\" fill-opacity=\".07\" r=\"112\"></circle><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"-116\" x2=\"116\" y1=\"0\" y2=\"0\"></line><line stroke=\"var(--line)\" stroke-width=\"1.5\" x1=\"0\" x2=\"0\" y1=\"-116\" y2=\"116\"></line><circle fill=\"url(#zg)\" r=\"80\" stroke=\"var(--accent)\" stroke-width=\"2.2\"></circle><g class=\"orbit\"><line stroke=\"var(--fg)\" stroke-width=\"1.6\" x1=\"0\" x2=\"80\" y1=\"0\" y2=\"0\"></line><circle cx=\"80\" cy=\"0\" fill=\"var(--fg)\" r=\"6\"></circle></g><g stroke=\"var(--accent)\" stroke-linecap=\"round\" stroke-width=\"3\"><path d=\"M28 -38 l12 12 M40 -38 l-12 12\"></path><path d=\"M28 26 l12 12 M40 26 l-12 12\"></path></g><g stroke=\"var(--warn)\" stroke-linecap=\"round\" stroke-width=\"3\"><path d=\"M88 -6 l12 12 M100 -6 l-12 12\"></path></g></svg>", "tecnolog-a-medioambiental": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><line x1=\"-104\" y1=\"96\" x2=\"104\" y2=\"96\" stroke=\"var(--line)\" stroke-width=\"1.5\"></line><path d=\"M-72 50C-76 -32 -20 -92 72 -88C82 -8 36 62 -72 50Z\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path><path d=\"M-72 50L34 -42\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path><path d=\"M-10 6L-10 -34M20 -18L50 -18\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2\"></path><path d=\"M62 44Q86 76 62 96Q38 76 62 44Z\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"3\"></path></svg>", "electr-nica-digital": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><line x1=\"0\" y1=\"-116\" x2=\"0\" y2=\"-116\" stroke=\"none\"></line><path d=\"M-58 -54H-12A54 54 0 0 1 -12 54H-58Z\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path><line x1=\"-104\" y1=\"-27\" x2=\"-58\" y2=\"-27\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><line x1=\"-104\" y1=\"27\" x2=\"-58\" y2=\"27\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><line x1=\"42\" y1=\"0\" x2=\"82\" y2=\"0\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><circle cx=\"92\" cy=\"0\" r=\"10\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></circle><path d=\"M-96 98H-60V76H-20V98H20V76H60V98H96\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"3\"></path></svg>", "modelado-y-simulaci-n-de-sistemas": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><line x1=\"-100\" y1=\"-104\" x2=\"-100\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"1.5\"></line><line x1=\"-100\" y1=\"100\" x2=\"104\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"1.5\"></line><path d=\"M-100 -50H100\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"></path><path d=\"M-100 100C-40 100 -50 -86 6 -78S54 -40 100 -50\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></path><circle cx=\"6\" cy=\"-78\" r=\"7\" fill=\"var(--warn)\"></circle></svg>", "electronica-analogica": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><path d=\"M -30 -46 L 52 0 L -30 46 Z\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\" stroke-linejoin=\"round\"></path><line x1=\"-92\" y1=\"-23\" x2=\"-30\" y2=\"-23\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><line x1=\"-92\" y1=\"23\" x2=\"-30\" y2=\"23\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><line x1=\"52\" y1=\"0\" x2=\"96\" y2=\"0\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><path d=\"M 70 0 L 70 -62 L -62 -62 L -62 -23\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2\"></path><rect x=\"-26\" y=\"-70\" width=\"30\" height=\"16\" rx=\"2\" fill=\"var(--warn)\" fill-opacity=\"0.2\" stroke=\"var(--warn)\" stroke-width=\"2\"></rect><rect x=\"-80\" y=\"-31\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"2\"></rect><circle cx=\"96\" cy=\"0\" r=\"4\" fill=\"var(--c2)\"></circle><path d=\"M -92 74 Q -46 50 0 74 T 92 74\" fill=\"none\" stroke=\"var(--c2)\" stroke-width=\"2\"></path></svg>", "sistemas-microprocesador": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-52\" y=\"-46\" width=\"104\" height=\"92\" rx=\"5\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><circle cx=\"-38\" cy=\"-32\" r=\"4\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2\"></circle><g stroke=\"var(--muted)\" stroke-width=\"2.5\"><line x1=\"-72\" y1=\"-34\" x2=\"-52\" y2=\"-34\"></line><line x1=\"-72\" y1=\"-14\" x2=\"-52\" y2=\"-14\"></line><line x1=\"-72\" y1=\"6\" x2=\"-52\" y2=\"6\"></line><line x1=\"-72\" y1=\"26\" x2=\"-52\" y2=\"26\"></line><line x1=\"52\" y1=\"-34\" x2=\"72\" y2=\"-34\"></line><line x1=\"52\" y1=\"-14\" x2=\"72\" y2=\"-14\"></line><line x1=\"52\" y1=\"6\" x2=\"72\" y2=\"6\"></line><line x1=\"52\" y1=\"26\" x2=\"72\" y2=\"26\"></line></g><circle cx=\"86\" cy=\"-34\" r=\"5\" fill=\"var(--warn)\"></circle><circle cx=\"86\" cy=\"-14\" r=\"5\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2\"></circle><circle cx=\"86\" cy=\"6\" r=\"5\" fill=\"var(--warn)\"></circle><circle cx=\"86\" cy=\"26\" r=\"5\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2\"></circle><path d=\"M -96 -58 l 0 -14 l 12 0 l 0 14\" fill=\"none\" stroke=\"var(--c2)\" stroke-width=\"2\"></path></svg>", "programacion-tiempo-real": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-98\" y=\"-54\" width=\"60\" height=\"22\" rx=\"4\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><rect x=\"-98\" y=\"-20\" width=\"60\" height=\"22\" rx=\"4\" fill=\"var(--accent)\" fill-opacity=\"0.18\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><rect x=\"-98\" y=\"14\" width=\"60\" height=\"22\" rx=\"4\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><line x1=\"-34\" y1=\"-43\" x2=\"16\" y2=\"-43\" stroke=\"var(--warn)\" stroke-width=\"3\"></line><line x1=\"-34\" y1=\"-9\" x2=\"52\" y2=\"-9\" stroke=\"var(--warn)\" stroke-width=\"3\"></line><line x1=\"-34\" y1=\"25\" x2=\"34\" y2=\"25\" stroke=\"var(--warn)\" stroke-width=\"3\"></line><line x1=\"-34\" y1=\"-66\" x2=\"-34\" y2=\"48\" stroke=\"var(--muted)\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"></line><line x1=\"86\" y1=\"-66\" x2=\"86\" y2=\"48\" stroke=\"var(--muted)\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"></line><circle cx=\"16\" cy=\"-43\" r=\"4\" fill=\"var(--c2)\"></circle><circle cx=\"52\" cy=\"-9\" r=\"4\" fill=\"var(--c2)\"></circle><circle cx=\"34\" cy=\"25\" r=\"4\" fill=\"var(--c2)\"></circle></svg>", "sistemas-robotizados": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><line x1=\"-96\" y1=\"70\" x2=\"96\" y2=\"70\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><rect x=\"-76\" y=\"52\" width=\"36\" height=\"18\" rx=\"3\" fill=\"var(--accent)\" fill-opacity=\"0.18\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><line x1=\"-58\" y1=\"52\" x2=\"-58\" y2=\"-6\" stroke=\"var(--accent)\" stroke-width=\"7\" stroke-linecap=\"round\"></line><line x1=\"-58\" y1=\"-6\" x2=\"14\" y2=\"-48\" stroke=\"var(--warn)\" stroke-width=\"7\" stroke-linecap=\"round\"></line><line x1=\"14\" y1=\"-48\" x2=\"72\" y2=\"-22\" stroke=\"var(--accent)\" stroke-width=\"7\" stroke-linecap=\"round\"></line><circle cx=\"-58\" cy=\"-6\" r=\"5.5\" fill=\"var(--fg)\"></circle><circle cx=\"14\" cy=\"-48\" r=\"5.5\" fill=\"var(--fg)\"></circle><circle cx=\"72\" cy=\"-22\" r=\"6.5\" fill=\"var(--warn)\"></circle><path d=\"M -58 -6 m 0 -34 a 34 34 0 0 1 28 14\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"></path><path d=\"M -96 36 Q -10 -92 86 -34\" fill=\"none\" stroke=\"var(--c2)\" stroke-width=\"2\" stroke-dasharray=\"5 4\"></path><line x1=\"72\" y1=\"-22\" x2=\"96\" y2=\"-34\" stroke=\"var(--c2)\" stroke-width=\"2\"></line><line x1=\"72\" y1=\"-22\" x2=\"84\" y2=\"2\" stroke=\"var(--c6)\" stroke-width=\"2\"></line></svg>", "automatizacion-industrial": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><rect x=\"-44\" y=\"-78\" width=\"88\" height=\"30\" rx=\"3\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><rect x=\"-40\" y=\"-74\" width=\"80\" height=\"22\" rx=\"2\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"1.2\"></rect><line x1=\"0\" y1=\"-48\" x2=\"0\" y2=\"-26\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><line x1=\"-12\" y1=\"-26\" x2=\"12\" y2=\"-26\" stroke=\"var(--c2)\" stroke-width=\"2.5\"></line><rect x=\"-44\" y=\"-16\" width=\"60\" height=\"30\" rx=\"3\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect><line x1=\"16\" y1=\"-1\" x2=\"34\" y2=\"-1\" stroke=\"var(--warn)\" stroke-width=\"2\"></line><rect x=\"34\" y=\"-14\" width=\"42\" height=\"26\" rx=\"3\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"2\"></rect><line x1=\"-14\" y1=\"14\" x2=\"-14\" y2=\"36\" stroke=\"var(--muted)\" stroke-width=\"2\"></line><line x1=\"-26\" y1=\"36\" x2=\"-2\" y2=\"36\" stroke=\"var(--c2)\" stroke-width=\"2.5\"></line><rect x=\"-44\" y=\"46\" width=\"60\" height=\"30\" rx=\"3\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\"></rect></svg>", "sistemas-produccion": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><path d=\"M -86 44 L -86 -4 L -30 -4 L -30 -30 L 24 -30 L 24 -4 L 78 -4 L 78 44 Z\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2.5\" stroke-linejoin=\"round\"></path><path d=\"M -86 44 L -74 58 L 90 58 L 78 44\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1.4\"></path><path d=\"M 78 -4 L 90 10 L 90 58\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1.4\"></path><path d=\"M 24 -30 L 36 -16 L 90 -16 L 90 10\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1.4\"></path><path d=\"M 24 -4 L 36 -16\" fill=\"none\" stroke=\"var(--muted)\" stroke-width=\"1.4\"></path><line x1=\"-30\" y1=\"-48\" x2=\"-30\" y2=\"-34\" stroke=\"var(--warn)\" stroke-width=\"2.5\"></line><path d=\"M -36 -34 l 6 8 l 6 -8 z\" fill=\"var(--warn)\"></path><line x1=\"24\" y1=\"-48\" x2=\"24\" y2=\"-34\" stroke=\"var(--warn)\" stroke-width=\"2.5\"></line><path d=\"M 18 -34 l 6 8 l 6 -8 z\" fill=\"var(--warn)\"></path></svg>", "ingenieria-de-control": "<svg aria-hidden=\"true\" viewBox=\"-120 -120 240 240\"><circle cx=\"-62\" cy=\"0\" r=\"16\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></circle><path d=\"M-72 -10L-52 10M-72 10L-52 -10\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"2\"></path><line x1=\"-108\" y1=\"0\" x2=\"-78\" y2=\"0\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><line x1=\"-46\" y1=\"0\" x2=\"-20\" y2=\"0\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><rect x=\"-20\" y=\"-30\" width=\"62\" height=\"60\" rx=\"6\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\"></rect><line x1=\"42\" y1=\"0\" x2=\"108\" y2=\"0\" stroke=\"var(--accent)\" stroke-width=\"3\"></line><path d=\"M76 0V74H-62V16\" fill=\"none\" stroke=\"var(--warn)\" stroke-width=\"3\"></path></svg>"};
+function card(a, c, toks){
+  const ready = !!a.url;
+  const el = cap('article','card '+(ready?'ready':'soon'));
+  el.style.setProperty('--k', c.color);
+  const top = cap('div','top2');
+  const ic = cap('div','ic',mono(a.t)); ic.setAttribute('aria-hidden','true');
+  const _ic = ICONS[slug(a.url||'')]; if(_ic){ ic.textContent=''; ic.classList.add('im'); ic.innerHTML=_ic; }
+  top.append(ic, cap('span','badge '+(ready?(a.obra?'obra':'ok'):'soon'), ready ? (a.obra ? '🚧 Guía en proceso' : 'Guía disponible') : (a.wip ? 'En progreso' : 'Próximamente')));
+  if (ready && a.obra) el.title = 'Guía en construcción: se puede usar, pero aún se está completando';
+  const t = cap('h3','t');
+  if (ready){ const l = cap('a'); l.href = a.url; hl(l, a.t, toks); t.append(l); } else hl(t, a.t, toks);
+  el.append(top, cap('div','lb',c.n+'.º curso'), t);
+  if (a.d) el.append(hl(cap('div','d'), a.d, toks));
+  if (ready && a.r){
+    const ul = cap('ul','tags'); ul.setAttribute('aria-label','Recursos incluidos');
+    a.r.slice(0,4).forEach(r => ul.append(cap('li',null,r)));
+    if (a.r.length>4) ul.append(cap('li','x','+'+(a.r.length-4)));
+    el.append(ul);
+  }
+  const ft = cap('div','ft');
+  if (ready){
+    const p = prog(a);
+    if (p && p[0]>0){
+      const mini = cap('div','mini'), pb = cap('span','pb'), i = cap('i'); i.style.width = Math.round(100*p[0]/p[1])+'%'; pb.append(i);
+      mini.append(pb, document.createTextNode(p[0]+'/'+p[1])); ft.append(mini);
+    } else ft.append(cap('span','go','Abrir la guía →'));
+    const st = cap('button','star', favs.has(a.t)?'★':'☆'); st.type='button';
+    st.setAttribute('aria-pressed', String(favs.has(a.t))); st.setAttribute('aria-label', (favs.has(a.t)?'Quitar de favoritas: ':'Fijar como favorita: ')+a.t); st.title = 'Favorita';
+    st.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); favs.has(a.t) ? favs.delete(a.t) : favs.add(a.t); saveFavs(); render(); renderFav(); });
+    ft.append(st); ft.style.justifyContent = 'space-between';
+  }
+  el.append(ft);
+  return el;
+}
+
+function curso(c, items, toks){
+  const det = cap('details','curso'); det.style.setProperty('--k', c.color);
+  const conGuia = c.asig.filter(a=>a.url).length;
+  det.open = toks.length>0 || filtro!=='all' || cursoSel>0 || abiertos.has(c.n);   // auto-expansión
+  const sm = cap('summary');
+  const n = cap('span','n',c.n+'º'); n.style.background = c.color;
+  const pr = cap('span','pr'), ct = cap('span','ct');
+  toks.length ? ct.append(cap('b',null,items.length), ' '+(items.length===1?'coincidencia':'coincidencias'))
+              : ct.append(cap('b',null,conGuia), ' de '+c.asig.length+' con guía');
+  const pb = cap('span','pb'), pi = cap('i'); pi.style.width = (100*conGuia/c.asig.length)+'%'; pb.append(pi);
+  pr.append(ct, pb);
+  const ch = cap('span','chev'); ch.setAttribute('aria-hidden','true');
+  sm.append(n, cap('span','nm',c.nombre), pr, ch);
+  det.addEventListener('toggle', () => { if (toks.length || filtro!=='all' || cursoSel>0) return; det.open ? abiertos.add(c.n) : abiertos.delete(c.n); guardar(); });
+  det.append(sm);
+  /* por cuatrimestre */
+  [1, 2].forEach(k => { const its = items.filter(a => (a.cu||1) === k); if (!its.length) return;
+    const h = cap('h3','cuatri', k === 1 ? '1.er cuatrimestre' : '2.º cuatrimestre'); det.append(h);
+    const g = cap('div','grid'); its.forEach(a => g.append(card(a, c, toks))); det.append(g); });
+  return det;
+}
+
+function render(){
+  const toks = norm(q.value.trim()).split(/\s+/).filter(Boolean);
+  const f = document.createDocumentFragment();
+  let shown = 0, cursos = 0;
+  for (const c of CURSOS){
+    if (cursoSel && c.n!==cursoSel) continue;
+    const items = c.asig.filter(a => (filtro==='all' || (filtro==='ready' && a.url) || (filtro==='fav' && favs.has(a.t))) && toks.every(t => a._h.includes(t)));
+    if (!items.length) continue;
+    f.append(curso(c, items, toks)); shown += items.length; cursos++;
+  }
+  list.replaceChildren(f); list.removeAttribute('aria-busy');
+  empty.hidden = shown>0;
+  empty.textContent = filtro==='fav' && !favs.size ? 'Aún no has fijado ninguna asignatura: pulsa ☆ en una tarjeta.' : 'No hay ninguna asignatura que coincida con la búsqueda.';
+  clr.hidden = !q.value;
+  resEl.textContent = toks.length ? (shown ? shown+(shown===1?' resultado':' resultados')+' en '+cursos+(cursos===1?' curso':' cursos') : '') : '';
+  if (toks.length) cargarTemas().then(() => renderTemas(toks)); else renderTemas([]);
+}
+
+/* fila de favoritas y «continuar» */
+function renderFav(){
+  const box = $('#fav'), row = $('#fav-row'); row.replaceChildren();
+  const all = CURSOS.flatMap(c=>c.asig).filter(a=>a.url && favs.has(a.t));
+  box.hidden = !all.length;
+  all.forEach(a => { const l = cap('a',null,a.t); l.href = a.url; const p = prog(a); if (p && p[0]) l.append(cap('u',null,p[0]+'/'+p[1])); row.append(l); });
+}
+function ago(ts){ const m = Math.round((Date.now()-ts)/60000); if (m<2) return 'hace un momento'; if (m<60) return 'hace '+m+' min'; const h = Math.round(m/60); if (h<24) return 'hace '+h+' h'; const d = Math.round(h/24); return 'hace '+d+(d===1?' día':' días'); }
+function renderCont(){
+  let last = null; try{ last = JSON.parse(localStorage.getItem('gieia-last')||'null'); }catch(e){}
+  if (!last || !last.u || !last.t) return;
+  $('#cont').hidden = false;
+  $('#cont-t').textContent = last.t;
+  $('#cont-s').textContent = (last.p ? last.p+' · ' : '') + ago(last.ts||Date.now());
+  $('#cont-a').href = last.u;
+  const pc = $('#p-cont'); pc.textContent = 'Continuar: '+last.t; pc.href = last.u;
+}
+
+let tm;
+q.addEventListener('input', () => { clr.hidden = !q.value; clearTimeout(tm); tm = setTimeout(render, 60); });
+clr.addEventListener('click', () => { q.value = ''; render(); q.focus(); });
+q.addEventListener('keydown', e => { if (e.key==='Escape' && q.value){ e.preventDefault(); q.value=''; render(); } });
+addEventListener('keydown', e => { if (e.key==='/' && !e.ctrlKey && !e.metaKey && !e.altKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)){ e.preventDefault(); q.focus(); q.select(); } });
+$('#go-q').addEventListener('click', () => { $('#cursos').scrollIntoView(); q.focus(); });
+
+$('#open-all').addEventListener('click', () => { CURSOS.forEach(c=>abiertos.add(c.n)); guardar(); render(); });
+$('#close-all').addEventListener('click', () => { abiertos.clear(); guardar(); filtro='all'; cursoSel=0; syncChips(); render(); });
+function syncChips(){
+  document.querySelectorAll('.chip[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.f===filtro)));
+  document.querySelectorAll('.chip[data-c]').forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.c===cursoSel)));
+}
+document.querySelectorAll('.chip[data-f]').forEach(b => b.addEventListener('click', () => { filtro = b.dataset.f; syncChips(); render(); }));
+document.querySelectorAll('.chip[data-c]').forEach(b => b.addEventListener('click', () => { cursoSel = +b.dataset.c; syncChips(); render(); }));
+document.querySelectorAll('[data-curso]').forEach(b => b.addEventListener('click', () => { cursoSel = +b.dataset.curso; syncChips(); render(); }));
+
+const total = CURSOS.reduce((s,c)=>s+c.asig.length,0);
+const ready = CURSOS.reduce((s,c)=>s+c.asig.filter(a=>a.url).length,0);
+$('#s-total').textContent = total; $('#s-ready').textContent = ready;
+(function(){ let d=0,t=0; for(const k in PROG){ let s={}; try{ s=JSON.parse(localStorage.getItem(k)||'{}'); }catch(e){} let n=0; for(const i in s) if(s[i]===true) n++; d+=Math.min(n,PROG[k][2]); t+=PROG[k][2]; } $('#s-prog').textContent = (t?Math.round(100*d/t):0)+' %'; })();
+
+const root = document.documentElement;
+$('#theme').addEventListener('click', () => {
+  const dark = root.dataset.theme ? root.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('hub-theme', root.dataset.theme); } catch(e) {}
+});
+const up = $('#up'); addEventListener('scroll', () => up.classList.toggle('show', scrollY>800), {passive:true});
+up.addEventListener('click', () => scrollTo({top:0}));
+document.querySelector('.brand').addEventListener('click', e => { e.preventDefault(); scrollTo({top:0}); });
+
+render(); renderFav(); renderCont();
+if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script>
+</body>
+</html>
