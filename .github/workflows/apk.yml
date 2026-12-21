@@ -1,0 +1,100 @@
+# Compila la app Android «Apuntes» con todas las guías dentro (cifradas, se abren con la
+# contraseña de JeraMath) y la deja en la pre-release «apk»:
+#   https://github.com/helionacon-ui/GIEIA-UPCT/releases/tag/apk
+# Se rehace con cada cambio en main y cada lunes (para recoger las guías de otros repos).
+name: APK de los Apuntes
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 1'
+
+concurrency:
+  group: apk-apuntes
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+
+      # Firma estable para poder actualizar la app sin desinstalarla. Si existen los secretos
+      # APUNTES_KEYSTORE_BASE64 / APUNTES_KEYSTORE_PASSWORD se usan; si no, una llave generada
+      # una vez y guardada en la caché privada de Actions (no se publica en ningún sitio).
+      - name: Restaurar la llave de firma
+        uses: actions/cache@v4
+        with:
+          path: ~/.firma-apuntes
+          key: firma-apuntes-v1
+
+      - name: Preparar la firma
+        env:
+          B64: ${{ secrets.APUNTES_KEYSTORE_BASE64 }}
+          PW: ${{ secrets.APUNTES_KEYSTORE_PASSWORD }}
+        run: |
+          mkdir -p ~/.firma-apuntes
+          if [ -n "$B64" ] && [ -n "$PW" ]; then
+            echo "$B64" | base64 -d > "$RUNNER_TEMP/apuntes.jks"
+            echo "APUNTES_KEYSTORE=$RUNNER_TEMP/apuntes.jks" >> "$GITHUB_ENV"
+            echo "::add-mask::$PW"
+            echo "APUNTES_KEYSTORE_PASSWORD=$PW" >> "$GITHUB_ENV"
+          else
+            if [ ! -f ~/.firma-apuntes/apuntes.jks ]; then
+              openssl rand -hex 24 > ~/.firma-apuntes/pw
+              keytool -genkeypair -keystore ~/.firma-apuntes/apuntes.jks -alias apuntes -keyalg RSA -keysize 2048 \
+                -validity 20000 -dname "CN=Apuntes GIEyA" \
+                -storepass "$(cat ~/.firma-apuntes/pw)" -keypass "$(cat ~/.firma-apuntes/pw)" >/dev/null
+            fi
+            echo "::add-mask::$(cat ~/.firma-apuntes/pw)"
+            echo "APUNTES_KEYSTORE=$HOME/.firma-apuntes/apuntes.jks" >> "$GITHUB_ENV"
+            echo "APUNTES_KEYSTORE_PASSWORD=$(cat ~/.firma-apuntes/pw)" >> "$GITHUB_ENV"
+          fi
+
+      - name: Reunir las guías
+        run: bash android/recoger.sh 2>&1 | tee -a registro.txt
+
+      - name: Compilar la APK
+        working-directory: android
+        run: gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee -a ../registro.txt
+
+      - name: Publicar en la pre-release «apk»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk Apuntes.apk
+          ls -la Apuntes.apk | tee -a registro.txt
+          sha256sum Apuntes.apk | tee Apuntes.apk.sha256 | tee -a registro.txt
+          gh release delete apk --yes --cleanup-tag || true
+          gh release create apk Apuntes.apk Apuntes.apk.sha256 --prerelease --target "$GITHUB_SHA" \
+            --title "Apuntes para Android (versión 1.${GITHUB_RUN_NUMBER})" \
+            --notes "Todas las guías dentro de la app, para leerlas sin conexión. La primera vez pide la contraseña de JeraMath (la del periodo actual). Si la contraseña rota y hay conexión, la vuelve a pedir, igual que la web. Se actualiza sola con cada cambio del portal."
+
+      - name: Guardar el registro de la compilación
+        if: always()
+        env:
+          ESTADO: ${{ job.status }}
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/reg && cp registro.txt /tmp/reg/ 2>/dev/null || true
+          cd /tmp/reg
+          { echo "$ESTADO · ejecución $GITHUB_RUN_NUMBER · $(date -u) · $GITHUB_SHA"; ls -la "$GITHUB_WORKSPACE/Apuntes.apk" 2>/dev/null || true; } > estado.txt
+          git init -q -b apk-registro
+          git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "Registro APK $GITHUB_RUN_NUMBER: $ESTADO"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" HEAD:apk-registro

@@ -1,0 +1,45 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "io.github.helionacon.apuntes"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "io.github.helionacon.apuntes"
+        minSdk 26
+        targetSdk 34
+        versionCode((System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger())
+        versionName "1." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+    }
+
+    // La firma nunca está en el repo: la pone la compilación (secretos o caché privada de Actions).
+    def almacen = System.getenv("APUNTES_KEYSTORE")
+    signingConfigs {
+        apuntes {
+            if (almacen) {
+                storeFile file(almacen)
+                storePassword System.getenv("APUNTES_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("APUNTES_KEY_ALIAS") ?: "apuntes"
+                keyPassword System.getenv("APUNTES_KEYSTORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig almacen ? signingConfigs.apuntes : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    androidResources {
+        // Sin esto aapt descarta carpetas que empiezan por «_» y archivos ocultos de las guías.
+        ignoreAssetsPattern "!.git:!.svn:!.DS_Store:!thumbs.db:!*~"
+        noCompress "cif", "png", "jpg", "jpeg", "webp", "mp4", "woff2"
+    }
+}
