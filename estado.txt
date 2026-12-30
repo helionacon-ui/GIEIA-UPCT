@@ -1,0 +1,2 @@
+success · ejecución 30 · Wed Dec 30 14:24:50 UTC 2026 · ee70635764ee67f79d205ff7245f0cf2ecbf6467
+-rw-r--r-- 1 runner runner 182526890 Dec 30 14:24 /home/runner/work/GIEIA-UPCT/GIEIA-UPCT/Apuntes.apk
