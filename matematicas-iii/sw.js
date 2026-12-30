@@ -5,7 +5,7 @@
    antes. Sin llave, o si la contraseña ha rotado, se sirve la página-puerta.
    Guarda copia de los .cif (cifrados) para poder leer sin conexión. */
 "use strict";
-const VERSION = "017abc87d9d2";
+const VERSION = "b4a33e47e0e9";
 const CACHE = "apuntes-cif-" + VERSION;
 const BASE = self.registration.scope;
 const BASE_PATH = new URL(BASE).pathname;
