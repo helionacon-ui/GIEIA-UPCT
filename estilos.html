@@ -237,5 +237,17 @@ document.addEventListener('DOMContentLoaded',function(){
   marcar();
 });
 </script>
+<style>
+.jera-fabs{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;flex-direction:column;gap:10px}
+.jera-fabs a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--accent,#1f4fd1);box-shadow:var(--shadow,0 2px 10px rgba(0,0,0,.22));border:1px solid rgba(0,0,0,.06);text-decoration:none}
+.jera-fabs a svg{width:29px;height:29px;display:block}
+.jera-fabs a:hover{filter:brightness(1.1)}
+#up{bottom:calc(124px + env(safe-area-inset-bottom,0px))!important}
+@media print{.jera-fabs{display:none!important}}
+</style>
+<div class="jera-fabs" aria-label="Simuladores">
+ <a class="jf-sim" href="https://helionacon-ui.github.io/jerasim/" target="_blank" rel="noopener" title="Abrir JeraSim (simulador de circuitos)" aria-label="Abrir JeraSim"><svg viewBox="0 0 100 100" aria-hidden="true"><g stroke="#cfe0ff" stroke-width="5" stroke-linecap="round"><path d="M34 15v-7M50 15v-7M66 15v-7M34 92v8M50 92v8M66 92v8M15 34H7M15 50H7M15 66H7M92 34h8M92 50h8M92 66h8"/></g><rect x="15" y="15" width="70" height="70" rx="10" fill="#0a1a3f" stroke="#cfe0ff" stroke-width="3"/><svg x="27" y="22" width="46" height="56" viewBox="-190 -250 380 500"><path d="M18 191L122 64L47 -65M-18 -191L-122 -64L-47 65" fill="none" stroke="#fff" stroke-width="95" stroke-linejoin="round" stroke-linecap="round"/></svg></svg></a>
+ <a class="jf-mat" href="https://helionacon-ui.github.io/jeralab/" target="_blank" rel="noopener" title="Abrir JeraMath" aria-label="Abrir JeraMath"><svg viewBox="-190 -250 380 500" aria-hidden="true"><path d="M18 191L122 64L47 -65M-18 -191L-122 -64L-47 65" fill="none" stroke="#fff" stroke-width="90" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
+</div>
 </body>
 </html>
