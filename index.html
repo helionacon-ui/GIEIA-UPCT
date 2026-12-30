@@ -120,7 +120,7 @@ details.curso h3.cuatri{margin:6px 22px 10px;font:700 13px/1 var(--mono,monospac
 details.curso .chev{flex:none;width:12px;height:12px;border-right:3px solid var(--muted);border-bottom:3px solid var(--muted);transform:rotate(45deg);transition:transform .2s;margin:0 6px 4px}
 details.curso[open] .chev{transform:rotate(-135deg);margin-bottom:-4px}
 @media (max-width:640px){details.curso>summary{flex-wrap:wrap;padding:16px}details.curso .pr{flex-basis:100%;margin-left:0;align-items:flex-start}.pb{width:100%;max-width:none}details.curso .nm{font-size:26px}}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;padding:4px 22px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:14px;padding:4px 22px 22px}
 @media (max-width:640px){.grid{padding:4px 14px 18px}}
 /* tarjetas de asignatura */
 .card{position:relative;display:flex;flex-direction:column;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;box-shadow:var(--shadow);overflow:hidden;transition:transform .15s,border-color .15s}
